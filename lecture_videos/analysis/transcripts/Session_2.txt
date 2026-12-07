@@ -1,0 +1,1371 @@
+# Transcript: Session_2.mp4
+# Detected Language: en (verified; low-conf non-ASCII chunks re-decoded as en)
+# Model: faster-whisper medium (cuda, int8_float16)
+
+[00:05:20 -> 00:05:26] So, RTH means regular trading hours and this is only for intraday.
+[00:05:26 -> 00:05:34] If you are a positional player, then it is extended trading hours.
+[00:05:34 -> 00:05:44] You should not, if you are a positional player, even in one minute time frame positional player also, you should not use RTH.
+[00:05:44 -> 00:05:49] RTH is 100% intraday, morning taking the position, 3.15 closing it.
+[00:05:49 -> 00:06:02] Now, when it comes to intraday, if you go to the settings, all these are not applicable for you.
+[00:06:02 -> 00:06:09] Sorry, this G by R G cell is not applicable for you.
+[00:06:09 -> 00:06:16] Rest everything is applicable for you.
+[00:06:16 -> 00:06:19] And I am going to talk one by one by one by one, so don't worry about it.
+[00:06:19 -> 00:06:23] So now, first what we need to do, we need to click this and we need to keep.
+[00:06:23 -> 00:06:28] You should not use G by R G cell.
+[00:06:28 -> 00:06:33] G by R G cell is only for positional player, even if it is one minute time frame.
+[00:06:33 -> 00:06:37] So, based on this, you need to trade.
+[00:06:37 -> 00:06:43] Now, I am going to tell you how to trade if you are going to use one minute time frame.
+[00:06:43 -> 00:06:46] Now, let us take today's example.
+[00:06:46 -> 00:06:50] Now, today the market opened here.
+[00:06:50 -> 00:06:55] Now, one candle, so understand one thing.
+[00:06:55 -> 00:07:04] Suppose, if yesterday it is in cell, you should not consider.
+[00:07:04 -> 00:07:09] If you are an intraday player, you should not consider what happened yesterday.
+[00:07:09 -> 00:07:12] Forget that. Past is past.
+[00:07:12 -> 00:07:15] For you, the first candle matters.
+[00:07:15 -> 00:07:23] Now, once the first candle comes, if this is going to be a buy,
+[00:07:23 -> 00:07:30] if any candle closes above the buy, it becomes genuine for you.
+[00:07:30 -> 00:07:33] It means it is genuine buy.
+[00:07:33 -> 00:07:40] Now, you can enter here also, but the best of the best entry is only at the blue.
+[00:07:40 -> 00:07:48] Always, you need to enter whenever it comes and touches the blue.
+[00:07:48 -> 00:07:54] For example, you entered here today.
+[00:07:54 -> 00:07:56] Now, where is the stop loss?
+[00:07:56 -> 00:08:01] The stop loss is once you get any candle, cell candle,
+[00:08:01 -> 00:08:09] if any candle closes below that cell candle, then you need to exit here.
+[00:08:09 -> 00:08:14] Once you exited, you need to again wait for the blue to touch.
+[00:08:14 -> 00:08:21] You need to go short here.
+[00:08:21 -> 00:08:25] Now, once you went short, now where is the stop loss?
+[00:08:25 -> 00:08:30] The stop loss is once you get a buy here,
+[00:08:30 -> 00:08:34] if any candle closes above, you need to close your position.
+[00:08:34 -> 00:08:36] So, now what happened today?
+[00:08:36 -> 00:08:38] You bought, stop loss it.
+[00:08:38 -> 00:08:40] You sold, stop loss it.
+[00:08:40 -> 00:08:42] Two times, both the sides it.
+[00:08:42 -> 00:08:44] Now, after that what happened?
+[00:08:44 -> 00:08:46] It went up, it went up, it went up.
+[00:08:46 -> 00:08:50] There is no entry for you because it does not touch the blue.
+[00:08:50 -> 00:08:53] Whenever it comes and touches the blue.
+[00:08:53 -> 00:08:56] For example, it went up and came down, it went up.
+[00:08:56 -> 00:09:00] Suppose, if this candle touch here, you can take an entry,
+[00:09:00 -> 00:09:04] but in this case, there is no entry.
+[00:09:04 -> 00:09:06] This is for one minute play.
+[00:09:06 -> 00:09:08] Now, let us go and talk about three minutes.
+[00:09:08 -> 00:09:10] Now, this is three minutes.
+[00:09:10 -> 00:09:15] Now, again the market opened.
+[00:09:15 -> 00:09:18] One candle closed above.
+[00:09:18 -> 00:09:23] It came and touched the blue, you took the entry.
+[00:09:23 -> 00:09:26] Then, there is no sell till up to the end.
+[00:09:26 -> 00:09:29] 3.15 closed the position and run away.
+[00:09:29 -> 00:09:32] Finished.
+[00:09:32 -> 00:09:35] Sometimes, it will come and touch the three minutes blue and red
+[00:09:35 -> 00:09:38] or sometimes, it will come and touch the one minute red and blue
+[00:09:38 -> 00:09:40] and it will not touch the three minutes red and blue.
+[00:09:40 -> 00:09:43] So, what do you need to do?
+[00:09:43 -> 00:09:46] If you are following three minutes, stay in three minutes.
+[00:09:46 -> 00:09:48] According to me, three minutes is peaceful.
+[00:09:48 -> 00:09:54] But if you want to trade in 1 minute time frame, you can trade 1 minute time frame, but provided
+[00:09:54 -> 00:09:58] it should come and touch the blue.
+[00:09:58 -> 00:10:02] If it is not touching the blue, then this is not for you.
+[00:10:02 -> 00:10:03] Forget to trade.
+[00:10:03 -> 00:10:06] No need to trade.
+[00:10:06 -> 00:10:10] That discipline you need to bring it.
+[00:10:10 -> 00:10:11] Right?
+[00:10:11 -> 00:10:12] Now this is for intraday.
+[00:10:12 -> 00:10:16] For stocks, for commodity, for bitcoin, for gold, anything and everything, this
+[00:10:16 -> 00:10:18] is the rule.
+[00:10:18 -> 00:10:27] It should be in RTH and you can trade based on 1 minute or 3 minute only, no 5 minutes.
+[00:10:27 -> 00:10:29] Now the next thing will come like this.
+[00:10:29 -> 00:10:38] For example, in 3 minutes, now let's say, let's say, now we'll take this example.
+[00:10:38 -> 00:10:44] It gave a sell here.
+[00:10:44 -> 00:10:53] Then a candle closed below this candle here, done.
+[00:10:53 -> 00:10:56] So you exited your long push.
+[00:10:56 -> 00:11:02] Now when you want to sell now, whenever the market closed here, on that day the market
+[00:11:02 -> 00:11:13] closed here, the new candle came here and it is still in red only and it is still in
+[00:11:13 -> 00:11:14] red only.
+[00:11:14 -> 00:11:22] So whenever it goes back and touches this red color line, again go short.
+[00:11:22 -> 00:11:27] Then till you get the green color candle, you can enjoy this entire portion.
+[00:11:27 -> 00:11:28] So what happened?
+[00:11:28 -> 00:11:34] Whole day it wasn't sell only.
+[00:11:34 -> 00:11:37] So you capture the entire momentum.
+[00:11:37 -> 00:11:40] Now that day is over, you closed your portion at 3.15.
+[00:11:40 -> 00:11:45] Now again the next day, the new candle came, 9.15 candle.
+[00:11:45 -> 00:11:47] Again it is in red and it touches the blue.
+[00:11:47 -> 00:11:49] Again go short.
+[00:11:49 -> 00:11:53] If you are not able to go short here, wait for it to come and touch the blue,
+[00:11:53 -> 00:11:57] you short here.
+[00:11:57 -> 00:12:00] Then again wait for it and see what happens.
+[00:12:00 -> 00:12:10] Again red color, red color, red color and that day is also closed somewhere here.
+[00:12:10 -> 00:12:13] That day also you made money.
+[00:12:13 -> 00:12:21] Now the next day, the next day it opened, somewhere I think, somewhere here it opened.
+[00:12:21 -> 00:12:27] Then if it goes and touches the blue, you can sell here and this you got a buy here,
+[00:12:27 -> 00:12:29] the stop-loss triggered here.
+[00:12:29 -> 00:12:33] Then again you need to wait for the blue, whenever it touches the blue in intraday,
+[00:12:33 -> 00:12:37] you can take the intay.
+[00:12:37 -> 00:12:42] Now there is one critical scenario will come here like this, I will show if there is
+[00:12:42 -> 00:12:44] an example, whichever I can see that.
+[00:12:44 -> 00:12:56] I have a question here.
+[00:12:56 -> 00:13:13] I will come to your question, please wait.
+[00:13:13 -> 00:13:17] Okay, now watch this.
+[00:13:17 -> 00:13:24] Now it ended in sell, previous day it ended in sell.
+[00:13:24 -> 00:13:27] Right, we are not going to bother about what is going to happen yesterday,
+[00:13:27 -> 00:13:28] what happened yesterday.
+[00:13:28 -> 00:13:34] The next day morning opened here, it is a gap of two.
+[00:13:34 -> 00:13:38] So it gave a buy here, yes or no?
+[00:13:38 -> 00:13:40] Yes sir.
+[00:13:40 -> 00:13:47] Now, whether any candle closed above this buy of the candle?
+[00:13:47 -> 00:13:49] No sir.
+[00:13:49 -> 00:13:54] It means this is called fake buy.
+[00:13:54 -> 00:14:03] So if I open this system and if I activate this, it will automatically tell me,
+[00:14:03 -> 00:14:15] what happened, why it is not telling me that.
+[00:14:15 -> 00:14:28] I think it is okay, it is okay.
+[00:14:28 -> 00:14:31] Sir, I guess it is 3 minutes, so it is not strange.
+[00:14:31 -> 00:14:34] I press okay.
+[00:14:34 -> 00:14:35] It should tell.
+[00:14:35 -> 00:14:37] I press okay.
+[00:14:37 -> 00:14:40] I pressed okay also.
+[00:14:40 -> 00:14:43] Delete the signal and then again.
+[00:14:43 -> 00:14:45] Yeah, now it.
+[00:14:45 -> 00:14:48] Okay, but anyway, I don't know why it has not come.
+[00:14:48 -> 00:14:51] Just to refresh the screen, sir.
+[00:14:51 -> 00:14:53] No, no, no, it should come, anyway it has come, no problem.
+[00:14:53 -> 00:14:55] Now in this case, this is a fake buy.
+[00:14:55 -> 00:15:00] What you can do, once any candle closes below, you can go short here,
+[00:15:00 -> 00:15:07] stop-loss eye of this candle and you can run the position for the entire day.
+[00:15:07 -> 00:15:15] Once it closes above here, on the same day, you can close your position.
+[00:15:15 -> 00:15:21] The next day morning gap up, it has one candle must to close above this candle.
+[00:15:21 -> 00:15:24] Then only it is genuine, otherwise it is fake.
+[00:15:24 -> 00:15:32] You can go short here itself and you can continue the entire momentum on the downside.
+[00:15:32 -> 00:15:36] The same thing for positional player also.
+[00:15:36 -> 00:15:41] If you are a positional player, then you should not use RTH.
+[00:15:41 -> 00:15:43] You need to use ETH.
+[00:15:43 -> 00:15:50] This ETH can be applied even in one minute time frame also.
+[00:15:50 -> 00:15:54] If you are a positional player, you can start from here.
+[00:15:54 -> 00:15:55] So now I am in three minutes.
+[00:15:55 -> 00:15:58] In three minutes, it gave a buy here.
+[00:15:58 -> 00:16:00] It came and touched the blue here.
+[00:16:00 -> 00:16:04] So you are going to take the entry here yesterday evening around 3.15.
+[00:16:04 -> 00:16:09] And you need to be in the buy till it gives the sell.
+[00:16:09 -> 00:16:14] If you are a 15 minutes player, it gave a sell here.
+[00:16:14 -> 00:16:18] And now I need to open G-buy and G-sell.
+[00:16:18 -> 00:16:24] Now for 15 minutes player and all, only G-buy and G-sell will speak.
+[00:16:24 -> 00:16:26] Not the normal buy and normal sell.
+[00:16:26 -> 00:16:29] Normal buy and normal sell only for the intraday players.
+[00:16:29 -> 00:16:35] For the positional player, even if you are trading in one minute time frame also,
+[00:16:35 -> 00:16:38] you need to consider only G-buy and G-sell.
+[00:16:38 -> 00:16:43] And this should be in ETH only.
+[00:16:43 -> 00:16:45] Now let's see what happens today.
+[00:16:45 -> 00:16:48] It gave a sell.
+[00:16:48 -> 00:16:50] One candle close to below.
+[00:16:50 -> 00:16:52] It came back and touched the blue.
+[00:16:52 -> 00:16:54] You need to go short here.
+[00:16:54 -> 00:16:57] Then next day, market opened.
+[00:16:57 -> 00:16:58] And it was a fake buy.
+[00:16:58 -> 00:17:01] It clearly says fake buy sell.
+[00:17:01 -> 00:17:02] Why?
+[00:17:02 -> 00:17:07] Because this candle I is not crossed.
+[00:17:07 -> 00:17:10] And one candle close to below.
+[00:17:10 -> 00:17:12] So you need to go short here also.
+[00:17:12 -> 00:17:21] And unfortunately, your stop loss got triggered here once it closed above the buy candle.
+[00:17:21 -> 00:17:24] If you are a one hour player, the same rule.
+[00:17:24 -> 00:17:26] Don't go to 30 minutes time frame.
+[00:17:26 -> 00:17:32] So one hour, it gave a buy.
+[00:17:32 -> 00:17:35] It become genuine.
+[00:17:35 -> 00:17:39] It came and touched the blue.
+[00:17:39 -> 00:17:40] This is your entry.
+[00:17:40 -> 00:17:42] And till now, there is no sell.
+[00:17:42 -> 00:17:44] Enjoy the market.
+[00:17:44 -> 00:17:48] Understood?
+[00:17:48 -> 00:17:49] Now.
+[00:17:49 -> 00:17:50] Yes, sir.
+[00:17:50 -> 00:17:53] What are all the methods to trade this fortune signal?
+[00:17:53 -> 00:17:56] First, if you ask me, I'll teach you how I will trade.
+[00:17:56 -> 00:18:01] Then you can understand which one is right for you, you choose.
+[00:18:01 -> 00:18:05] But I will tell you how I will trade in case if I am using fortune signal.
+[00:18:05 -> 00:18:07] First one.
+[00:18:07 -> 00:18:17] Once I get a buy or a sell, if any candle closes above, I take one lot here.
+[00:18:17 -> 00:18:21] Example I'm giving.
+[00:18:21 -> 00:18:27] Then whenever it comes and touches the blue, I will trade.
+[00:18:27 -> 00:18:31] I will take one more lot here.
+[00:18:31 -> 00:18:35] Then whenever it comes and gives the magical candle.
+[00:18:35 -> 00:18:37] For example, magical candle, I will show you.
+[00:18:37 -> 00:18:42] Maybe in the before magical candle in the buy side.
+[00:18:42 -> 00:18:47] In Nifty, it was difficult.
+[00:18:47 -> 00:18:49] Very rarely you get one hour magical candle.
+[00:18:49 -> 00:18:52] You are not clicking the magical candle and it's in one hour.
+[00:18:52 -> 00:18:55] It's in one hour time frame.
+[00:18:55 -> 00:18:57] Yeah, yeah, yeah, yeah, yeah.
+[00:18:57 -> 00:18:57] I think it's yesterday.
+[00:18:57 -> 00:19:05] Wait, wait, wait, wait, wait, wait, wait, wait, wait, wait.
+[00:19:05 -> 00:19:05] Yes.
+[00:19:05 -> 00:19:06] Yeah.
+[00:19:06 -> 00:19:09] It is in sell, but still I will take the magical candle.
+[00:19:09 -> 00:19:10] How to trade the magical candle?
+[00:19:10 -> 00:19:15] Again, mark the high, mark the low.
+[00:19:15 -> 00:19:20] It says buy magical candle.
+[00:19:20 -> 00:19:22] It means I need to buy the magical candle.
+[00:19:22 -> 00:19:27] When I will buy the magical candle, once any candle closes above,
+[00:19:27 -> 00:19:30] if it comes and gives the retracement to the magical candle,
+[00:19:30 -> 00:19:33] I will take the entry here.
+[00:19:33 -> 00:19:34] Then I will proceed.
+[00:19:34 -> 00:19:36] Then again, the market went up.
+[00:19:36 -> 00:19:37] Then again, it came down.
+[00:19:37 -> 00:19:39] But still, it is in G cell here.
+[00:19:39 -> 00:19:42] I will not take the entry here.
+[00:19:42 -> 00:19:47] It should be in buy. Once it is in buy, if it comes and gives the magical candle, I will take
+[00:19:47 -> 00:19:55] the entry here and my stop loss for the magical candle is one candle closing below this candle.
+[00:19:56 -> 00:20:04] And the final entry, and the final entry for me is the fake sell. Once anywhere it gives the
+[00:20:04 -> 00:20:22] fake sell, maybe if I go to daily, I can explain that. Yeah. So now my final entry here is
+[00:20:22 -> 00:20:29] it has to give a fake sell, fake genuine sell, and this candle must be ailed. Then again,
+[00:20:30 -> 00:20:36] once the candle closes above the G cell candle I, once it touches the blue color line or the
+[00:20:36 -> 00:20:43] I of the G cell, I will take the entry here. That was my fourth entry. First to one lot,
+[00:20:44 -> 00:20:50] once it closes above the candle, I will take one lot. The second lot, when it comes and
+[00:20:50 -> 00:20:55] touches the blue, I will take the second lot. The third lot, I will take on the magical candle.
+[00:20:56 -> 00:21:02] Fourth lot, I will take based on the fake sell. If any candle closes below here,
+[00:21:02 -> 00:21:08] I will exit and book all the four. I will book loss in all the four. Till that time,
+[00:21:08 -> 00:21:17] I will write the trade. Now the question is, sir, which one is the best? Now,
+[00:21:18 -> 00:21:22] according to me, all are best, but I will tell you which one you can trade
+[00:21:22 -> 00:21:29] to start with so that your stop loss will be small and your targets will be big. Suppose
+[00:21:30 -> 00:21:47] if you are entering based on the buy, the stop loss is huge. The sell you may get here.
+[00:21:48 -> 00:21:54] So from here to here, it will be roughly around 1000 points when it comes to daily,
+[00:21:54 -> 00:21:58] but when it comes to 15 minutes, it will be roughly around 150 points, but 150 points
+[00:21:58 -> 00:22:04] you will not give. Yes or no? No. Then I will wait for it to come and touch the blue.
+[00:22:06 -> 00:22:17] Even if I buy here, the stop loss is very big. So then what to do? So if your capital is less,
+[00:22:17 -> 00:22:25] now listen to me very carefully. If your capital is less, then try to trade only on two condition.
+[00:22:26 -> 00:22:37] One condition is magical candle and the second condition is fake sell or fake buy.
+[00:22:45 -> 00:22:49] Whichever time frame you are using. If you are a 15 minutes player, same rule. If you are a
+[00:22:49 -> 00:22:54] one minute player, same rule. Three minutes player, same rule. Daily time frame, same rule.
+[00:22:54 -> 00:23:00] Weekly also same rule. Whenever you get a magical candle, you react only to that. Till that
+[00:23:00 -> 00:23:08] time, the more you do this, the more you are going to make money. The more you open,
+[00:23:08 -> 00:23:17] the more you are going to lose money. Till that time, watch, play to whatever you want to do.
+[00:23:18 -> 00:23:23] Try to act only on magical candle or try to act only on fake sell and fake buy.
+[00:23:24 -> 00:23:31] The next question will come. Sir, will it come every day? Or will it come every two? Gopinath,
+[00:23:31 -> 00:23:36] please put your hands down. Once I explain everything, Vinayak will give you all the
+[00:23:36 -> 00:23:41] answers. So first, I want to finish this and go because I did not have my food also. So
+[00:23:41 -> 00:23:43] I thought I can finish it and go and then Vinayak will answer all your questions.
+[00:23:43 -> 00:23:52] Now, the magical candle and the fake buy and fake sell candle, if you have a little capital
+[00:23:52 -> 00:23:57] or even if you are a bigger capital also, you can trade. But will it come every day? No.
+[00:24:00 -> 00:24:05] Even in one minute, you will not get. So you will be keeping like this only.
+[00:24:05 -> 00:24:13] But according to me, it is better. Trade only when the rule comes. Otherwise,
+[00:24:13 -> 00:24:20] keep it. So now what happened here? It gave a buy. It went all the way. It came and touched
+[00:24:20 -> 00:24:25] the blue. So if I have traded, what I will do? I would have bought one lot here. I would have
+[00:24:25 -> 00:24:31] bought second lot here. And third lot, I got a magical candle here. So now what you can do?
+[00:24:31 -> 00:24:51] Very simply, mark the high and low. So I marked the magical candle high and low.
+[00:24:56 -> 00:25:00] Then it went up and came and touched the magical candle. I am entering here.
+[00:25:02 -> 00:25:08] If you are playing only based on the magical candle, once it closed below the magical candle,
+[00:25:08 -> 00:25:17] your stop loss is it. You are out from the system. Then if you are not using magical candle,
+[00:25:17 -> 00:25:23] you are using only the fake buy and fake sell candle, then it closed above. You got the
+[00:25:23 -> 00:25:29] entry because this is where the bottom of the bottom you are going to buy or the top of the
+[00:25:29 -> 00:25:35] top you are going to sell. But will it happen every day? No. Will it happen once in three
+[00:25:35 -> 00:25:42] days? Possible. In daily time frame, will it happen every day? No. Will it happen once in
+[00:25:42 -> 00:25:49] three months? Possible. Okay. The more you wait, the more market is going to give you money.
+[00:25:50 -> 00:25:58] The more you rush, the market is going to take everything from you. So now you need to decide
+[00:25:58 -> 00:26:04] whether I can trade based on a confirmation of the candle. It means after the buy,
+[00:26:04 -> 00:26:10] one candle must close above. Whether I am going to trade this or I am going to wait for the blue,
+[00:26:10 -> 00:26:20] then only I will enter or magical candle or fake buy or fake sell. Now decision is always yours.
+[00:26:22 -> 00:26:28] But once you decided, you need to stick to that system at least for three months. Magical
+[00:26:28 -> 00:26:34] candle means only magical candle. Sir, I am trading only nifty, sir. The magical candle is
+[00:26:34 -> 00:26:39] not coming, sir. So immediately I opened Bank Nifty, sir. The Bank Nifty is having a magical
+[00:26:39 -> 00:26:45] candle, sir. Why not? Since I am not having any trade today in Nifty, why not I should try
+[00:26:46 -> 00:26:54] Bank Nifty magical candle? No. One wife, one life. If your wife is nifty, only nifty.
+[00:26:55 -> 00:27:02] No second wife. Let the second wife be the first wife of somebody. Forget that. It is not
+[00:27:02 -> 00:27:10] yours. So trade only when your wife come into the system or your wife come into the rule.
+[00:27:11 -> 00:27:17] Then you play with her. Till that time, don't touch her. Let her go anywhere. She will come
+[00:27:17 -> 00:27:25] back to you. At that time you react. Or according to me, this is God. Let the God go
+[00:27:25 -> 00:27:32] anywhere. Forget the God because the God is playing for somebody. At that time, you don't
+[00:27:32 -> 00:27:37] go and disturb the God. But obviously if you sit, the God will come back to you.
+[00:27:39 -> 00:27:46] That time you react. If you do this simple thing and if you go and do the homework,
+[00:27:46 -> 00:27:52] let's say you are doing in one minute time frame candle. If you go and do homework for
+[00:27:52 -> 00:28:00] the last one month, you will be astonished to see the returns. Simple one candle. I am
+[00:28:00 -> 00:28:05] not telling you this is the Marbozo candle, that candle, this candle, you know, Doji candle,
+[00:28:05 -> 00:28:10] I am not telling all that. Simple if it is a magical candle, I am going to trade but till
+[00:28:10 -> 00:28:14] that time I am not going to trade. You can write a paper, you know, in a full paper,
+[00:28:14 -> 00:28:21] you can write and you can keep that paper as a chart. Put a frame and put near to your system.
+[00:28:23 -> 00:28:27] Read every time. Ten times you read that. I will trade only when the magical candle comes.
+[00:28:27 -> 00:28:32] I will trade only when the magical candle comes. Again and again and again and again you read.
+[00:28:33 -> 00:28:37] The subconscious mind will understand. So when the subconscious mind understand,
+[00:28:37 -> 00:28:47] you are not going to jump in any of this candle. Your life is peaceful. Whenever the
+[00:28:47 -> 00:28:52] magical candle comes, you are going to trade. So let's go and check. Let's go and check in one
+[00:28:52 -> 00:28:56] minute time frame when we got the magical candle. Let's say you are trading a magical candle.
+[00:28:56 -> 00:29:03] Now one minute is intraday or positional? Intraday.
+[00:29:03 -> 00:29:15] If you are an intraday player, then it is intraday. If you are a positional player,
+[00:29:15 -> 00:29:20] also you can use magical candle. So the magical candle is applicable to everyone.
+[00:29:22 -> 00:29:26] But if you are an intraday player, 3.15, you need to close. If you are a positional player,
+[00:29:26 -> 00:29:29] you are going to carry on. That's all. No difference in that. No doubt.
+[00:29:30 -> 00:29:37] So now let's watch. Let's watch today. Whether you got any magical candle? Yes,
+[00:29:37 -> 00:29:39] I got a magical candle today.
+[00:29:42 -> 00:29:52] Where is the magical candle? The magical candle was here. So I mark the high and low. One
+[00:29:52 -> 00:30:05] candle close to below this candle. Are you able to see it? This is the magical candle.
+[00:30:05 -> 00:30:17] I am going to put the high in blue color line and the low in red color line. Once
+[00:30:17 -> 00:30:23] any candle closes below that, even one rupee also, this signal will come on the
+[00:30:23 -> 00:30:30] top automatically. Now you know it is one minute magical candle. Now you went short
+[00:30:30 -> 00:30:39] here on the retracement, but your stop loss got hit. Yes or no? Yes or no? Yes,
+[00:30:39 -> 00:30:46] sir. How much you lost? How much you lost? 8 rupees you lost. This is your maximum
+[00:30:46 -> 00:30:53] loss. 8 rupees. No problem. Done. Today I have traded. My stop loss got hit. I am
+[00:30:53 -> 00:30:58] through. I am not going to trade today till I get a magical candle. So after that,
+[00:30:58 -> 00:31:08] do you see any magical candle today? No, sir. But the problem is once the market goes about like
+[00:31:08 -> 00:31:20] this, no, the idiot told me to trade only in magical candle. Bloody because of that,
+[00:31:20 -> 00:31:26] you know, the market is, it's my stop loss. I made the loss and after that the market was
+[00:31:26 -> 00:31:31] going and I was simply keeping quiet. Nothing to, no, I have not done anything, not made money.
+[00:31:31 -> 00:31:40] Full day is wasted. Yes or no? Yes, sir. Yes, sir. All that is nothing but your gorilla,
+[00:31:42 -> 00:31:53] not even monkey, not even monkey. It is gorilla or chimpanzee. Our mind will be always
+[00:31:53 -> 00:32:04] like that. Now, let's say you are not going with the rule. Your monkey says,
+[00:32:05 -> 00:32:11] after this candle high, I need to go and touch, Partha told. Another strategy. Or it came and
+[00:32:11 -> 00:32:15] touched the blue. I need to take the entry because I made a loss. So I need to recover
+[00:32:15 -> 00:32:24] the loss. Enter here. One candle comes here. You are out. Yes or no? Today everything was
+[00:32:24 -> 00:32:29] green. So no, no problem. But suddenly if it comes down and then it gives the magical candle
+[00:32:29 -> 00:32:39] and the magical candle also again going, you know, two times loss. Yes or no? Yes, sir.
+[00:32:40 -> 00:32:43] So possibility you are going to do that because this is a post-mortem we are seeing here.
+[00:32:46 -> 00:32:55] The market can reverse any time. So never do that. Once the stop loss got it, you are not
+[00:32:55 -> 00:33:00] in the trade. Let the market go anywhere. Even thousand points from here also you should
+[00:33:00 -> 00:33:07] not gain. That is called discipline. Now let's go and check the same thing in Bank Nifty today.
+[00:33:09 -> 00:33:16] Now Bank Nifty, it started here. It went up. No magical candle. No magical candle. No magical
+[00:33:16 -> 00:33:30] candle. Full day no magical candle. You don't need to trade, Vass. You don't need to trade.
+[00:33:31 -> 00:33:41] Now one day prior and check what happened. Now I think this was the maybe somewhere. Yeah.
+[00:33:41 -> 00:33:47] Now this is where it started. Now what you are going to do? First you are going to mark the candle
+[00:33:47 -> 00:34:13] iron room. Right. After that a candle closed above. Then it gave the retracement here.
+[00:34:14 -> 00:34:20] You took the entry. Now what is the stop loss? The stop loss is roughly around 60 points.
+[00:34:20 -> 00:34:28] If any candle closes below here, you are out. Now touch wood by God grace. Market started
+[00:34:28 -> 00:34:35] moving up. Moving up. Moving up. Moving up. Moving up. I think moving up. Moving up.
+[00:34:36 -> 00:34:45] And around somewhere here. Yeah it closed. So how much you made today? So from here to here
+[00:34:45 -> 00:34:52] roughly around 600 points you made. Now the next question will come. Sir in between I am
+[00:34:52 -> 00:35:04] seeing some magical candle. What to do? My entry was here. Then it went up. Again it gave a
+[00:35:04 -> 00:35:13] magical candle here. One more entry if you want. One more entry. Then again you are proceeding
+[00:35:13 -> 00:35:23] with that. Again one more entry. Third entry. But here it gave a magical candle on the cell
+[00:35:23 -> 00:35:33] side. Yes or no? Yes sir. Once any candle closes below the cell side, you need to exit
+[00:35:33 -> 00:35:40] whatever you bought. All the three lots you need to exit. Then again once it candle closes
+[00:35:40 -> 00:35:48] below go short. And again it came down. And it came down. It came down. It came down. And
+[00:35:48 -> 00:35:54] more or less at 3.15, once the candle closes above this magical candle, your stop loss got it
+[00:35:56 -> 00:36:04] and you are through with the day. You are through with the day. But if you trade, even
+[00:36:04 -> 00:36:10] if you are an intraday player, if you trade only with three minutes magical candle, it will
+[00:36:10 -> 00:36:20] give you better result. But will I get the magical candle every day? I don't know. Now in
+[00:36:20 -> 00:36:29] this case what happened? The magical candle came. It closed below. Sorry it closed above.
+[00:36:29 -> 00:36:36] I took the entry but my stop loss got hit here. Yes or no? Because it closed below the
+[00:36:36 -> 00:36:43] magical candle. I am out. No problem. Again go back and check where you got the magical
+[00:36:43 -> 00:36:50] candle before. Maybe here. You can sell here. Mark the high and low and take the day. But
+[00:36:50 -> 00:37:01] if the magical candle is very big, around 170 points, don't trade it. Put a condition.
+[00:37:03 -> 00:37:11] If the magical candle in Bank Nifty, if the Bank Nifty is roughly around let's say 55,000,
+[00:37:16 -> 00:37:22] the maximum high and low of the magical candle should not be more than 100 rupees
+[00:37:22 -> 00:37:29] or should not be more than 70 rupees. Condition. If it is within that 70 rupees only,
+[00:37:29 -> 00:37:36] I trade. Otherwise no trade. Anything above 70 rupees, I don't care. I don't want.
+[00:37:37 -> 00:37:44] No trade. It should come within my rule that magical candle high and low should not be more
+[00:37:44 -> 00:37:51] than 70 points or 50 points or 100 points. Anything above 100 points, I don't want that
+[00:37:51 -> 00:37:59] magical candle. Let others trade the magical candle. I don't want it. You need to put
+[00:37:59 -> 00:38:07] all these rules. Then market will take care. So last two days there is no entry in Bank Nifty.
+[00:38:07 -> 00:38:15] I know you people will be crying. Yes or no? Yes or no? Yes, sir. Right. Now again you got
+[00:38:15 -> 00:38:22] the magical candle here. It gave a magical candle. It came down below and you enjoyed the entire
+[00:38:22 -> 00:38:33] money. 500 points done. Believe me, again I am saying, I have my WhatsApp group for you.
+[00:38:33 -> 00:38:38] I have my Telegram group which you are seeing there and I have two more groups where I interact
+[00:38:38 -> 00:38:44] with my people. Those are all very jambavans when it comes to stock market and all our technical
+[00:38:44 -> 00:38:50] jambavans where we interact and even to get into that particular group itself, they will do
+[00:38:50 -> 00:38:56] evaluation and all. Only then you can get into that group. Otherwise you are unfit to be in
+[00:38:56 -> 00:39:02] that group. All our Elliott Wave Masters, Ichi Moko Master, Gan Master, Prize Action Master,
+[00:39:02 -> 00:39:06] Master Master. Everybody is master and everybody is the coach only. Most of them are teaching.
+[00:39:08 -> 00:39:16] Believe me, they are not able to make 250 points in Nifty per week and they are not able to make
+[00:39:16 -> 00:39:25] 500 points in Bank Nifty per week. They are still struggling. They are putting too
+[00:39:25 -> 00:39:30] many combinations inside and they are not able to deliver the result. And all are teachers.
+[00:39:34 -> 00:39:41] If you go and see their prediction for the week, no, next level, but nothing will happen
+[00:39:41 -> 00:39:42] here.
+[00:39:42 -> 00:39:46] You can predict 10,000 things, execution is the problem here.
+[00:39:46 -> 00:39:52] The execution is the key here.
+[00:39:52 -> 00:39:54] The execution is the key here.
+[00:39:54 -> 00:39:59] I think two batches before, one gentleman joined.
+[00:39:59 -> 00:40:04] Okay, he also a teacher, but he teaches options, strategies and all that.
+[00:40:04 -> 00:40:08] Then he joined my course, then I said, he learned everything, he was a very nice
+[00:40:08 -> 00:40:09] guy, actually.
+[00:40:09 -> 00:40:11] So he learned everything.
+[00:40:11 -> 00:40:19] And based on my teaching, he derived one, you know, Nifty formula for himself.
+[00:40:19 -> 00:40:22] And believe me, most of the day it is working.
+[00:40:22 -> 00:40:27] So he was showing me, sir, see how I predicted this top, bottom, everything, every day
+[00:40:27 -> 00:40:32] I'm predicting, because he posed that, you know, observation before the market opens
+[00:40:32 -> 00:40:34] to me.
+[00:40:34 -> 00:40:35] I'm seeing that.
+[00:40:37 -> 00:40:41] Then he will say, sir, see 10 o'clock morning, 9 o'clock, I predicted this will be the
+[00:40:41 -> 00:40:42] high of the market.
+[00:40:42 -> 00:40:49] And I also told that it will come and touch that number at this time itself.
+[00:40:49 -> 00:40:53] Exactly in that time, it will go and that also I predicted, so I kept quiet for
+[00:40:53 -> 00:40:54] 15 days.
+[00:40:54 -> 00:40:55] I said, okay, no problem.
+[00:40:55 -> 00:40:59] So now what is the problem in making money?
+[00:40:59 -> 00:41:00] No, sir, I don't have capital, sir.
+[00:41:00 -> 00:41:03] If I have capital, I will make next levels.
+[00:41:03 -> 00:41:06] Okay, I'll give capital, take the capital.
+[00:41:06 -> 00:41:09] I will transfer the money.
+[00:41:09 -> 00:41:10] I transferred the money.
+[00:41:10 -> 00:41:12] I told Bagesh, transfer the money to him.
+[00:41:12 -> 00:41:18] Because I know he is very poor and he is struggling to, you know, help his father.
+[00:41:18 -> 00:41:19] And he is also old.
+[00:41:19 -> 00:41:21] And I said, okay, let him help his grandfather.
+[00:41:21 -> 00:41:25] I said, Bagesh, send the money to him first, let him trade and make money.
+[00:41:25 -> 00:41:29] I told very clearly, I'm giving this money only one thing.
+[00:41:29 -> 00:41:31] Whatever profit comes, it is yours.
+[00:41:31 -> 00:41:35] I don't want even a single paisa.
+[00:41:35 -> 00:41:41] Once you make whatever I gave to you, once you make that corpus, which I gave it to you
+[00:41:41 -> 00:41:44] now, you return my money back.
+[00:41:44 -> 00:41:46] I don't want your profit.
+[00:41:46 -> 00:41:47] He accepted it.
+[00:41:47 -> 00:41:51] I said, I will do it because I know that gentleman is very nice gentleman.
+[00:41:51 -> 00:41:52] So he accepted it.
+[00:41:52 -> 00:41:53] Then he started trading.
+[00:41:53 -> 00:42:03] First day profit 100 rupees, second day minus 200 rupees, but believe me, system
+[00:42:03 -> 00:42:06] is working.
+[00:42:06 -> 00:42:09] Then I asked, sir, why you made the last 200 rupees?
+[00:42:09 -> 00:42:11] The system is exact, no?
+[00:42:11 -> 00:42:12] Whatever you predicted, it is happening.
+[00:42:12 -> 00:42:13] No, no, no, sir.
+[00:42:13 -> 00:42:17] Some mistake, you know, I went outside and then came, my father is not well, blah, blah,
+[00:42:17 -> 00:42:18] blah, blah.
+[00:42:18 -> 00:42:19] He gave the reason.
+[00:42:19 -> 00:42:20] I said, okay, no problem.
+[00:42:20 -> 00:42:21] You continue.
+[00:42:21 -> 00:42:27] Third day loss, fourth day loss, fourth day loss.
+[00:42:27 -> 00:42:29] And I said, what is happening?
+[00:42:29 -> 00:42:30] Your system is working.
+[00:42:30 -> 00:42:31] Exactly.
+[00:42:31 -> 00:42:36] Whatever line you are putting, it is going and touching exactly that line only.
+[00:42:36 -> 00:42:37] And it is reversing.
+[00:42:37 -> 00:42:40] Why you are making a loss?
+[00:42:40 -> 00:42:41] No, no, sir.
+[00:42:41 -> 00:42:42] It is your money.
+[00:42:42 -> 00:42:43] No.
+[00:42:43 -> 00:42:45] So I'm I'm very skeptical.
+[00:42:45 -> 00:42:48] I don't want to lose money, sir.
+[00:42:49 -> 00:42:50] I said, that money you make loss also.
+[00:42:50 -> 00:42:52] You make zero.
+[00:42:52 -> 00:42:53] I will not take that money back.
+[00:42:53 -> 00:42:56] If you make zero, I'm not going to call you, why are you doing this?
+[00:42:56 -> 00:42:57] You gave the money.
+[00:42:57 -> 00:42:58] I don't want that money.
+[00:42:58 -> 00:42:59] Okay.
+[00:42:59 -> 00:43:00] It's all gone in the market.
+[00:43:00 -> 00:43:01] Okay.
+[00:43:01 -> 00:43:02] Let it go.
+[00:43:02 -> 00:43:03] I tried something.
+[00:43:03 -> 00:43:04] I wanted to help you, but it is not worked.
+[00:43:04 -> 00:43:06] It's okay.
+[00:43:06 -> 00:43:07] No problem.
+[00:43:07 -> 00:43:08] But the system is working.
+[00:43:08 -> 00:43:13] You are not working.
+[00:43:13 -> 00:43:18] Then after that seven days, no trade in his account.
+[00:43:18 -> 00:43:19] System is working.
+[00:43:19 -> 00:43:21] He is not trading.
+[00:43:21 -> 00:43:22] Then I asked him why?
+[00:43:22 -> 00:43:23] No, no, no, sir.
+[00:43:23 -> 00:43:24] Three days continuous loss.
+[00:43:24 -> 00:43:25] No.
+[00:43:25 -> 00:43:26] I don't want to take a break.
+[00:43:26 -> 00:43:28] I said, okay.
+[00:43:28 -> 00:43:33] So when you will start from 1st January, I will start January, no trade, 2nd January,
+[00:43:33 -> 00:43:35] no trade.
+[00:43:35 -> 00:43:41] System is working.
+[00:43:41 -> 00:43:43] So the problem is not the system.
+[00:43:43 -> 00:43:47] The problem is the mind.
+[00:43:47 -> 00:43:49] And that system was derived by you only.
+[00:43:49 -> 00:43:52] One day I will call him.
+[00:43:52 -> 00:43:55] He will speak in front of you.
+[00:43:55 -> 00:43:56] Okay.
+[00:43:56 -> 00:44:00] You only derive the system and you are only telling me 20 days before I gave
+[00:44:00 -> 00:44:01] the money.
+[00:44:02 -> 00:44:05] Sir, see how I know it is touching the top, how is it touching the bottom.
+[00:44:05 -> 00:44:09] I predicted everything, the pivot point, that point, this point, everything you are
+[00:44:09 -> 00:44:11] telling.
+[00:44:11 -> 00:44:15] Now you are not putting even a single message to me.
+[00:44:15 -> 00:44:16] Why?
+[00:44:16 -> 00:44:17] System is not working.
+[00:44:17 -> 00:44:18] No, system is working.
+[00:44:18 -> 00:44:25] Your monkey is the problem.
+[00:44:25 -> 00:44:31] And he is also coaching many people in option statistics, but very miniscule.
+[00:44:31 -> 00:44:33] He don't have that much of money.
+[00:44:33 -> 00:44:37] So he is teaching maybe three students, five students in a month, whoever referred.
+[00:44:38 -> 00:44:39] He is a good teacher.
+[00:44:39 -> 00:44:41] No doubt about it.
+[00:44:41 -> 00:44:46] But the problem is the execution.
+[00:44:46 -> 00:44:47] Why I am telling you?
+[00:44:47 -> 00:44:51] You will be having lot of emotions here.
+[00:44:51 -> 00:44:53] Aiyo, market is not giving me entry.
+[00:44:53 -> 00:44:56] Aiyo, market is not giving me entry.
+[00:44:56 -> 00:45:02] But when it gives the entry, if you are not going to trade, then what is the
+[00:45:02 -> 00:45:08] purpose of this magical candle?
+[00:45:08 -> 00:45:11] It may not give entry for the three days, four days, five days.
+[00:45:11 -> 00:45:12] There is no entry.
+[00:45:12 -> 00:45:15] Enjoy your life.
+[00:45:16 -> 00:45:18] Till you don't have position, your heart is fine.
+[00:45:18 -> 00:45:21] Your ECG is fine.
+[00:45:21 -> 00:45:24] You are enjoying your life.
+[00:45:25 -> 00:45:26] So let it be, no.
+[00:45:26 -> 00:45:28] Why you want to take unnecessarily?
+[00:45:28 -> 00:45:30] Because of some nonsense Partha told you.
+[00:45:30 -> 00:45:31] You went and bought it.
+[00:45:31 -> 00:45:33] Then your emotions will be like, aiyo, ayo, ayo, ayo.
+[00:45:33 -> 00:45:37] YargируOver, YargrihoOver, Aiyo, Aiyo...coming, going on, coming.
+[00:45:37 -> 00:45:41] Why?
+[00:45:41 -> 00:45:46] Why you want that?
+[00:45:46 -> 00:45:48] So never do that.
+[00:45:49 -> 00:45:53] If you go and check, let's say in three minutes, magical candle, if you go and
+[00:45:53 -> 00:45:57] the homework in magical candle in the last one and that is the homework for you today.
+[00:45:57 -> 00:46:00] Every day I will give homework boss but one time one thing I'm telling you
+[00:46:01 -> 00:46:09] every day I will give homework. If you are not going to do the homework you will be the biggest
+[00:46:09 -> 00:46:21] loser of your life. The more you do homework the more I will teach. I will go out of the way
+[00:46:21 -> 00:46:28] and teach strategies but I want to see the homework. Whether you did homework in your
+[00:46:28 -> 00:46:34] school days I don't care but here homework is compulsory. So today the homework is you choose
+[00:46:34 -> 00:46:39] whichever you know system you want to trade whether after you know candle closes you will buy there
+[00:46:40 -> 00:46:44] when it comes and touches the blue you will buy there or you will trade only based on the
+[00:46:44 -> 00:46:48] magical candle or you will trade only based on the fake buy and fake sell everything you
+[00:46:48 -> 00:46:56] decide option all is yours but you need to do the homework. If you choose an only magical
+[00:46:56 -> 00:47:01] candle you need to do the homework. How many times magical candle came in bank nifty the last
+[00:47:01 -> 00:47:09] one month if I traded that magical candle how many times I made money if you are an intraday
+[00:47:09 -> 00:47:13] trader 315 you are closing it if you are a positional player you are carrying it till
+[00:47:13 -> 00:47:18] you get the sell or till you get the next magical candle do the homework you will not
+[00:47:18 -> 00:47:23] attend the next class. I'll give it to you in writing because your system is already done
+[00:47:25 -> 00:47:31] here after only money making you will not attend the second class I am giving it to you in writing
+[00:47:31 -> 00:47:41] now it's done your strategy is already done you don't need any more strategy so homework
+[00:47:41 -> 00:47:51] is compulsory and you need to submit the homework to me every day no no no sir you teach
+[00:47:51 -> 00:47:57] everything Saturday Sunday only I'm having all day that time I will do believe me you will not
+[00:47:57 -> 00:48:05] do and if you do the homework at least you remember the strategy if you don't do the
+[00:48:05 -> 00:48:09] homework believe me after two months you will come and again join and say sir I want to do
+[00:48:09 -> 00:48:16] the retake yeah come please I'm ready to charge you retake is nothing but punishment I'm giving
+[00:48:16 -> 00:48:23] it to you because you didn't do the homework when when I conducted the main batch you didn't
+[00:48:23 -> 00:48:30] do the homework so retake is nothing but a punishment sir I forgot everything how will you
+[00:48:30 -> 00:48:35] forget because there is no homework and that is why you are forgetting everything
+[00:48:39 -> 00:48:44] so start doing the homework and whenever I teach anything make a notes nowadays I am going to
+[00:48:44 -> 00:48:48] give you notes also with you so you can keep the notes with you whenever you you have any
+[00:48:48 -> 00:48:54] doubt you can refer that notes the notes will clearly tell you but if you do the homework
+[00:48:54 -> 00:49:05] on your own and if you write the notes that is what is going to stick with you so now
+[00:49:05 -> 00:49:09] according to me I don't know whether you have 20 years experience 30 years experience 50 years
+[00:49:09 -> 00:49:13] experience one month experience two month experience according to me all are same
+[00:49:16 -> 00:49:23] you need to do the homework
+[00:49:19 -> 00:49:20] Understood?
+[00:49:20 -> 00:49:23] Understood?
+[00:49:23 -> 00:49:24] Yes, sir.
+[00:49:24 -> 00:49:25] Yes, sir.
+[00:49:25 -> 00:49:26] Yes.
+[00:49:26 -> 00:49:30] Now, let's say, let's say you are a positional player, somebody, when I, when they joined,
+[00:49:30 -> 00:49:33] they said, sir, I do only equity investment, sir.
+[00:49:33 -> 00:49:35] I don't want this F&O, I lost heavy money, sir.
+[00:49:35 -> 00:49:38] I don't understand the crap also.
+[00:49:38 -> 00:49:40] I want to buy only in equity.
+[00:49:40 -> 00:49:43] I want to buy only share, not future.
+[00:49:43 -> 00:49:49] I want to buy only BEL, not future, not option, and I want to make money.
+[00:49:49 -> 00:49:50] Same rule.
+[00:49:52 -> 00:49:57] Go to daily or go to even one hour, whichever you like, you take.
+[00:49:57 -> 00:50:02] And whenever it gives the fake sell or a fake buy, let's take, let's take Indian
+[00:50:02 -> 00:50:03] bank.
+[00:50:03 -> 00:50:04] Okay.
+[00:50:04 -> 00:50:08] So now, in this, again, you are seeing a lot of, you know, magical candle, you
+[00:50:08 -> 00:50:09] know, all that.
+[00:50:09 -> 00:50:16] So now, if you are an investor, you need to trade only based on the magical candle.
+[00:50:16 -> 00:50:22] Now watch this.
+[00:50:22 -> 00:50:33] The magical candle came here.
+[00:50:33 -> 00:50:44] It came on April 2024, April 2024, and now we are in April 2026 or July 2026.
+[00:50:44 -> 00:50:46] So now what happened?
+[00:50:46 -> 00:50:50] It closed above, it gave an entry.
+[00:50:50 -> 00:50:52] So now where is my stop loss?
+[00:50:52 -> 00:50:57] If I entered at 498, my stop loss is 468.
+[00:50:57 -> 00:51:04] If any candle closes below this magical candle, I am out of the position.
+[00:51:04 -> 00:51:05] Now what happened?
+[00:51:05 -> 00:51:06] It started moving up.
+[00:51:06 -> 00:51:07] It started moving up.
+[00:51:07 -> 00:51:08] It started moving up.
+[00:51:08 -> 00:51:09] It started moving up.
+[00:51:09 -> 00:51:10] It started moving up.
+[00:51:10 -> 00:51:11] It started moving up.
+[00:51:11 -> 00:51:12] It started moving up.
+[00:51:12 -> 00:51:13] Again, you got a magical candle.
+[00:51:13 -> 00:51:18] And where are you now?
+[00:51:18 -> 00:51:22] Doubled.
+[00:51:22 -> 00:51:28] Money doubled, boss.
+[00:51:28 -> 00:51:33] Nobody will give you for 3%, 4% stop loss.
+[00:51:33 -> 00:51:38] Nobody will give you 100% return, boss.
+[00:51:38 -> 00:51:44] Even GAN also cannot give this.
+[00:51:44 -> 00:51:45] GAN also cannot give this.
+[00:51:45 -> 00:51:49] Believe me.
+[00:51:49 -> 00:51:53] Your investment is done and you doubled your money.
+[00:51:53 -> 00:51:55] Yes or no?
+[00:51:55 -> 00:51:59] Whether I am putting trend line, EMA, SMMA, anything I am putting.
+[00:51:59 -> 00:52:02] Or whether I am putting EMNO, HMOCO.
+[00:52:02 -> 00:52:04] GAN strategy?
+[00:52:04 -> 00:52:05] No.
+[00:52:05 -> 00:52:06] Only one.
+[00:52:06 -> 00:52:10] Whenever I get a magical candle, bloody I will mark the ILO and take the trade
+[00:52:10 -> 00:52:11] cut-off.
+[00:52:11 -> 00:52:12] Over here.
+[00:52:12 -> 00:52:15] My job is over.
+[00:52:15 -> 00:52:17] Now it went up.
+[00:52:17 -> 00:52:24] Then it gave, before that, so my magical candle entry was here.
+[00:52:24 -> 00:52:26] Okay, sir.
+[00:52:26 -> 00:52:29] I don't want to trade magical candle, sir.
+[00:52:29 -> 00:52:31] Because it is getting hitting the stop loss also, sir.
+[00:52:31 -> 00:52:36] I will try to trade only the fake buy and fake sell, sir.
+[00:52:36 -> 00:52:40] Because I exited at the top and I will buy at the bottom.
+[00:52:40 -> 00:52:42] I want only this strategy.
+[00:52:42 -> 00:52:44] I don't want magical strategy, sir.
+[00:52:44 -> 00:52:45] Okay, no problem.
+[00:52:45 -> 00:52:46] Take it.
+[00:52:46 -> 00:52:47] Now, wait for it.
+[00:52:47 -> 00:52:49] Where you got the fake sell?
+[00:52:49 -> 00:52:51] You got a fake sell here?
+[00:52:51 -> 00:52:57] Now mark the high end low.
+[00:52:57 -> 00:53:00] Enjoy.
+[00:53:00 -> 00:53:05] Again, from 492, now you got a one sell candle here.
+[00:53:05 -> 00:53:10] If any candle closes below, it should be in G cell because we are in daily.
+[00:53:10 -> 00:53:13] So it should be in G buy and G sell only.
+[00:53:13 -> 00:53:14] It's okay.
+[00:53:14 -> 00:53:15] Now there is no G buy and G sell here.
+[00:53:15 -> 00:53:24] So you are going to trade that if any candle closes below, you are out 100% return guaranteed.
+[00:53:24 -> 00:53:32] Even Indian bank owner doesn't know this, boss.
+[00:53:32 -> 00:53:35] If you are a positional player, swing player, 15 minutes.
+[00:53:35 -> 00:53:41] If you are a three months player, one hour.
+[00:53:41 -> 00:53:44] Or you can even extend it for even six months also.
+[00:53:44 -> 00:53:48] Trade only based on the magical candle or trade only based on the fake buy and fake sell.
+[00:53:48 -> 00:53:52] Your life is set.
+[00:53:52 -> 00:53:56] You don't want any more strategy in the world.
+[00:53:56 -> 00:53:57] Your life is set.
+[00:53:57 -> 00:54:03] But only one thing is from here on, from when you started here, there is no magical
+[00:54:03 -> 00:54:04] candle.
+[00:54:04 -> 00:54:06] So you need to keep quiet.
+[00:54:06 -> 00:54:16] But when the buy came, the buy came here at 145, the buy came here, the buy magical
+[00:54:17 -> 00:54:24] candle came at 145 and till 900 rupees, there is no candle.
+[00:54:24 -> 00:54:30] You can simply hold on.
+[00:54:30 -> 00:54:39] Investment, no brain needed.
+[00:54:39 -> 00:54:44] And for investment, bloody this mutual fund player and all will give stop loss 30%, 40%.
+[00:54:44 -> 00:54:50] Here we are not giving more than one and a half percent stop loss or doubling the
+[00:54:50 -> 00:54:52] money.
+[00:54:52 -> 00:54:53] Not doubling.
+[00:54:53 -> 00:54:56] To get 100% return, our stop loss is only 2%.
+[00:54:58 -> 00:55:00] Now, there will be one scenario here.
+[00:55:00 -> 00:55:05] Now, I got a magical candle here.
+[00:55:05 -> 00:55:07] But again, I got a magical sell candle here.
+[00:55:07 -> 00:55:12] So now what to do here?
+[00:55:12 -> 00:55:17] But in this case, it closed above, but not given a retracement here.
+[00:55:17 -> 00:55:21] But unnecessarily it gave one magical candle here.
+[00:55:21 -> 00:55:26] Since I don't get the entry here, I need to follow this candle.
+[00:55:26 -> 00:55:29] I need to go short here.
+[00:55:29 -> 00:55:35] Then it came down and it came and touched the blue.
+[00:55:35 -> 00:55:38] At that time, the magical candle is intact.
+[00:55:38 -> 00:55:40] I can go long.
+[00:55:40 -> 00:55:43] Can we consider the previous magical buy?
+[00:55:43 -> 00:55:45] Yes, that is what I am telling.
+[00:55:45 -> 00:55:50] Little common sense because it is coming and touching the blue and that is where
+[00:55:50 -> 00:55:52] your magical candle lies.
+[00:55:52 -> 00:55:59] Entry, entry.
+[00:55:59 -> 00:56:03] And if you see here, you got one more magical candle here that is also matching
+[00:56:04 -> 00:56:09] this magical candle, yes or no?
+[00:56:09 -> 00:56:11] Entry.
+[00:56:11 -> 00:56:16] Little common sense, that is all.
+[00:56:16 -> 00:56:19] Your investment is done.
+[00:56:19 -> 00:56:21] You can keep going.
+[00:56:21 -> 00:56:24] Sir, magical candle, can you explain one minute please?
+[00:56:24 -> 00:56:26] Actually, I am not...
+[00:56:26 -> 00:56:30] Whatever I am showing in daily, the same rule in one minute.
+[00:56:30 -> 00:56:32] Yes and no sir, the definition actually.
+[00:56:32 -> 00:56:34] I need to go the basic video.
+[00:56:34 -> 00:56:36] Can you re-explain the magical candle rule, sir?
+[00:56:36 -> 00:56:39] Boss, I don't know what to say.
+[00:56:40 -> 00:56:45] Now, let's take the real example now, which is running now.
+[00:56:45 -> 00:56:52] Let's take gold.
+[00:56:52 -> 00:56:54] Forget daily and all.
+[00:56:54 -> 00:57:04] Let's take three minutes, okay?
+[00:57:04 -> 00:57:13] Now, you got a magical candle here.
+[00:57:13 -> 00:57:16] Sir, I mean what is magical candle, sir?
+[00:57:16 -> 00:57:18] Okay, what is magical candle?
+[00:57:18 -> 00:57:26] The magical candle means any candle closes below this red color line and one
+[00:57:26 -> 00:57:28] candle will form.
+[00:57:28 -> 00:57:33] And if this candle low is edited, this is called magical candle.
+[00:57:33 -> 00:57:35] Immediately next candle, sir.
+[00:57:35 -> 00:57:36] Yes.
+[00:57:36 -> 00:57:38] If you read the PPT, you will understand.
+[00:57:38 -> 00:57:41] I have already given everything in the PPT.
+[00:57:41 -> 00:57:45] If you go down and check, I have already given what is magical
+[00:57:45 -> 00:57:47] candle, the master stroke.
+[00:57:47 -> 00:57:49] Everything is explained here.
+[00:57:49 -> 00:57:50] Yes.
+[00:57:50 -> 00:57:53] You need to read.
+[00:57:53 -> 00:57:54] Yes.
+[00:57:54 -> 00:58:00] If you read, you will not ask the doubt, okay?
+[00:58:00 -> 00:58:09] But now, in this case, in this case, whether my stop loss triggered or not?
+[00:58:09 -> 00:58:10] Yes, sir.
+[00:58:10 -> 00:58:11] Triggered, sir.
+[00:58:11 -> 00:58:12] Triggered, sir.
+[00:58:12 -> 00:58:13] I am out.
+[00:58:13 -> 00:58:14] I am out.
+[00:58:14 -> 00:58:15] Triggered, sir.
+[00:58:15 -> 00:58:16] Yes, sir.
+[00:58:16 -> 00:58:18] Again, you can try.
+[00:58:18 -> 00:58:20] No problem.
+[00:58:20 -> 00:58:21] Again, you can try.
+[00:58:21 -> 00:58:22] Next week, again, it went up.
+[00:58:22 -> 00:58:23] It closed above.
+[00:58:23 -> 00:58:24] You can try on the retracement.
+[00:58:24 -> 00:58:25] Then you can run.
+[00:58:25 -> 00:58:27] But as of now here, I am out.
+[00:58:27 -> 00:58:28] My stop loss got hit.
+[00:58:28 -> 00:58:29] Yes or no?
+[00:58:30 -> 00:58:33] Then again, the market is moving up, moving up, moving up, moving up.
+[00:58:33 -> 00:58:34] Until now, I don't know.
+[00:58:34 -> 00:58:36] Again, you got a magical candle.
+[00:58:36 -> 00:58:45] But sir, last time when magical candle made and stop loss hit, after that, again,
+[00:58:45 -> 00:58:48] the high of magical candle is broken.
+[00:58:48 -> 00:58:51] You can take.
+[00:58:51 -> 00:58:53] Now, the next one.
+[00:58:53 -> 00:58:55] Again, you got a magical candle here.
+[00:58:55 -> 00:58:58] Yes, sir.
+[00:58:58 -> 00:59:02] The candle closed above.
+[00:59:02 -> 00:59:03] Yes, sir.
+[00:59:03 -> 00:59:04] Yes.
+[00:59:04 -> 00:59:05] Whether it gave the entry.
+[00:59:06 -> 00:59:17] No. No. No, where I got the entry? Whether any candle came and touched blue colour line?
+[00:59:17 -> 00:59:31] No sir. After that what happened? So from 60 to 1147 roughly around 60 points for a
+[00:59:31 -> 00:59:40] stop loss of 3 dollars but no entry so at time you will be searching all the bad words
+[00:59:40 -> 00:59:51] in the dictionary and you are going to pull down me, yes or no? No sir. Entry not given
+[00:59:51 -> 00:59:56] no Partha only told bloody wait-wait-wait God will come and touch it but the guard
+[00:59:56 -> 01:00:03] has not touched no? Pranayam Sir. Guard is not touched but suddenly I got one
+[01:00:03 -> 01:00:05] incase if i would have bought here
+[01:00:07 -> 01:00:11] I would have made a killing. Partha Sir the idiot told me not to buy it. It touched,
+[01:00:11 -> 01:00:17] waited-waited but not touch the blue but suddenly this happened and everybody
+[01:00:17 -> 01:00:24] made money i am the loser? It touched blue line sir right anyway that all are bound
+[01:00:24 -> 01:00:34] to happen is market. The rule is whenever you get a magical candle if any candle after
+[01:00:34 -> 01:00:40] closing above if it touches here that is where you are entering. The same rule for
+[01:00:41 -> 01:00:45] intraday player, the same rule for positional players and the same rule
+[01:00:45 -> 01:00:52] for the investor also. Is that a blue line? No it does not touch
+[01:00:52 -> 01:01:03] where it touched the blue line? No no actually. Even though its not touching
+[01:01:03 -> 01:01:09] the blue line, stop loss is also very low right once it causes a magical candle.
+[01:01:09 -> 01:01:12] All mental observation boss this has already happened you know that
+[01:01:12 -> 01:01:26] why the mind will say all these now i am here talk now. Then too the
+[01:01:26 -> 01:01:31] stop loss is like less right. Bullshit boss because i have already shown
+[01:01:35 -> 01:01:39] now what you will do suppose let's say the market is going above here,
+[01:01:39 -> 01:01:43] about here ,about here where he will buy? You tell me in which candle
+[01:01:44 -> 01:01:47] No i am telling immediately after the magical candle. Market is not giving entry
+[01:01:48 -> 01:01:50] It has given no entry sir
+[01:01:50 -> 01:01:53] No Entry If there is no entry, no entry pass
+[01:01:55 -> 01:02:03] Forget it forget if you want to buy here welcome
+[01:02:03 -> 01:02:04] The stop loss is here
+[01:02:06 -> 01:02:09] That this is only buy sir we are getting
+[01:02:09 -> 01:02:11] You can buy a year also no problem
+[01:02:11 -> 01:02:12] The stop loss is here
+[01:02:14 -> 01:02:16] You can buy a year also no problem
+[01:02:19 -> 01:02:21] The risk management is very much important
+[01:02:24 -> 01:02:27] I will tell you one story about the gold. See when i went to
+[01:02:27 -> 01:02:31] Bombay last time so Bagesh told me there was small guy used
+[01:02:31 -> 01:02:33] To come our office he's only 16 years old
+[01:02:34 -> 01:02:37] So Bagesh Told Me Hey Partha every day
+[01:02:37 -> 01:02:39] Is coming and sitting doing nothing
+[01:02:40 -> 01:02:41] Teach one strategy let him make money
+[01:02:44 -> 01:02:47] I said okay i'll teach so i took the magical candle
+[01:02:47 -> 01:02:49] In gold in 15 seconds time
+[01:02:53 -> 01:02:54] I told this is your rule
+[01:02:55 -> 01:02:56] The Rule Is
+[01:02:57 -> 01:02:58] The Magical Candle
+[01:02:58 -> 01:03:01] In 15 Seconds should not be more than $3
+[01:03:03 -> 01:03:05] If it is not then three dollars
+[01:03:05 -> 01:03:12] Then trade and your target
+[01:03:12 -> 01:03:12] Is minimum
+[01:03:12 -> 01:03:15] Your Target is minimum 100 Dollars per day
+[01:03:16 -> 01:03:16] Profit
+[01:03:19 -> 01:03:20] When i said do the homework first
+[01:03:21 -> 01:03:21] Do the homework
+[01:03:21 -> 01:03:22] And come back to me
+[01:03:22 -> 01:03:24] And tell me whether it is working or not
+[01:03:24 -> 01:03:26] So he did the homework and came back to
+[01:03:26 -> 01:03:26] Me
+[01:03:26 -> 01:03:28] I need i put one more person
+[01:03:28 -> 01:03:28] To watch
+[01:03:28 -> 01:03:29] Whether He's really trading
+[01:03:29 -> 01:03:30] Whether
+[01:03:30 -> 01:03:30] Is really doing
+[01:03:30 -> 01:03:31] The back work
+[01:03:31 -> 01:03:32] Or not
+[01:03:32 -> 01:03:33] Yes on everything
+[01:03:33 -> 01:03:34] so then that gentleman
+[01:03:34 -> 01:03:36] He's also my member only
+[01:03:36 -> 01:03:36] But he sits in
+[01:03:36 -> 01:03:37] My office
+[01:03:37 -> 01:03:38] So he called
+[01:03:38 -> 01:03:38] And said
+[01:03:38 -> 01:03:38] That sir
+[01:03:38 -> 01:03:39] He was
+[01:03:39 -> 01:03:39] Doing
+[01:03:39 -> 01:03:39] The Work
+[01:03:39 -> 01:03:40] Properly
+[01:03:40 -> 01:03:41] So let him give
+[01:03:41 -> 01:03:42] One demo account
+[01:03:42 -> 01:03:42] Let
+[01:03:42 -> 01:03:42] Him start
+[01:03:42 -> 01:03:42] The demo
+[01:03:42 -> 01:03:43] Account
+[01:03:43 -> 01:03:43] So
+[01:03:43 -> 01:03:43] I gave
+[01:03:43 -> 01:03:44] The demo
+[01:03:44 -> 01:03:44] Account
+[01:03:44 -> 01:03:44] An
+[01:03:44 -> 01:03:45] Every day
+[01:03:45 -> 01:03:46] Profit
+[01:03:48 -> 01:03:48] Then we
+[01:03:48 -> 01:03:48] Gave
+[01:03:48 -> 01:03:49] A real
+[01:03:49 -> 01:03:49] Account
+[01:03:50 -> 01:03:50] Everyday
+[01:03:50 -> 01:03:51] Profit
+[01:03:53 -> 01:03:54] Then when i went to mumbai
+[01:03:54 -> 01:03:55] For the seminar
+[01:03:55 -> 01:03:56] I gave him
+[01:03:56 -> 01:03:56] One hour
+[01:03:56 -> 01:03:56] To
+[01:03:57 -> 01:03:58] Show
+[01:03:58 -> 01:03:58] The strategy
+[01:03:58 -> 01:03:59] To everyone
+[01:03:59 -> 01:04:00] Now everybody
+[01:04:00 -> 01:04:00] Is making money
+[01:04:02 -> 01:04:03] In 15 seconds
+[01:04:03 -> 01:04:04] Time frame
+[01:04:04 -> 01:04:04] Magical
+[01:04:04 -> 01:04:04] Candle
+[01:04:04 -> 01:04:05] Gold
+[01:04:07 -> 01:04:08] then
+[01:04:08 -> 01:04:08] I took
+[01:04:08 -> 01:04:08] Him
+[01:04:08 -> 01:04:09] To Hyderabad
+[01:04:09 -> 01:04:09] now
+[01:04:09 -> 01:04:10] I told
+[01:04:10 -> 01:04:11] Him
+[01:04:11 -> 01:04:11] Explain
+[01:04:12 -> 01:04:13] Strategy
+[01:04:13 -> 01:04:13] Let
+[01:04:13 -> 01:04:14] Everybody
+[01:04:14 -> 01:04:14] Trade
+[01:04:14 -> 01:04:14] Now
+[01:04:14 -> 01:04:15] Everybody
+[01:04:15 -> 01:04:15] Is trading
+[01:04:15 -> 01:04:15] That
+[01:04:18 -> 01:04:19] that guy
+[01:04:19 -> 01:04:19] Doesn't know
+[01:04:19 -> 01:04:19] Anything
+[01:04:19 -> 01:04:20] About stock market
+[01:04:23 -> 01:04:24] Nothing
+[01:04:24 -> 01:04:24] About stock
+[01:04:24 -> 01:04:24] Market
+[01:04:26 -> 01:04:26] Zero
+[01:04:26 -> 01:04:27] Knowledge
+[01:04:27 -> 01:04:27] In stock
+[01:04:27 -> 01:04:27] Market
+[01:04:29 -> 01:04:30] But he's
+[01:04:30 -> 01:04:30] Making
+[01:04:30 -> 01:04:30] Money
+[01:04:32 -> 01:04:33] That is why
+[01:04:33 -> 01:04:34] One of the gentleman
+[01:04:34 -> 01:04:36] If you go to my telegram channel
+[01:04:36 -> 01:04:37] He named that strategy
+[01:04:37 -> 01:04:38] As Sogam
+[01:04:38 -> 01:04:39] His name
+[01:04:39 -> 01:04:39] Is Sogam
+[01:04:40 -> 01:04:40] so
+[01:04:40 -> 01:04:41] he
+[01:04:41 -> 01:04:42] Named
+[01:04:42 -> 01:04:43] The strategy
+[01:04:43 -> 01:04:43] Itself
+[01:04:43 -> 01:04:43] as
+[01:05:05 -> 01:05:06] A guy
+[01:05:06 -> 01:05:06] Who doesn't know
+[01:05:06 -> 01:05:09] Anything about stock market
+[01:05:09 -> 01:05:10] Sir I think still
+[01:05:10 -> 01:05:11] You have not had your
+[01:05:11 -> 01:05:11] Dinner
+[01:05:11 -> 01:05:11] sir
+[01:05:11 -> 01:05:12] i think it's
+[01:05:12 -> 01:05:13] Time
+[01:05:13 -> 01:05:13] Yeah
+[01:05:13 -> 01:05:14] That's okay
+[01:05:14 -> 01:05:14] That's okay
+[01:05:14 -> 01:05:14] Yes
+[01:05:16 -> 01:05:17] Conducting
+[01:05:17 -> 01:05:17] The seminar
+[01:05:17 -> 01:05:18] On Hyderabad
+[01:05:18 -> 01:05:18] Which is very
+[01:05:18 -> 01:05:19] Useful
+[01:05:19 -> 01:05:19] Especially
+[01:05:19 -> 01:05:19] And
+[01:05:19 -> 01:05:20] I did
+[01:05:20 -> 01:05:21] Gold trade
+[01:05:21 -> 01:05:21] and yesterday
+[01:05:21 -> 01:05:21] And today
+[01:05:21 -> 01:05:22] Sogam strategy
+[01:05:22 -> 01:05:23] Working nice
+[01:05:23 -> 01:05:23] Comfortably
+[01:05:23 -> 01:05:24] I'm entering
+[01:05:24 -> 01:05:24] and exiting
+[01:05:24 -> 01:05:25] In forex also
+[01:05:29 -> 01:05:30] Simple strategy
+[01:05:30 -> 01:05:30] Boss
+[01:05:31 -> 01:05:32] Sir if you don't mind
+[01:05:32 -> 01:05:33] Can just open
+[01:05:33 -> 01:05:33] The Indian bank
+[01:05:35 -> 01:05:35] Now
+[01:05:35 -> 01:05:36] One guy
+[01:05:36 -> 01:05:37] in Mumbai
+[01:05:37 -> 01:05:38] He made this
+[01:05:38 -> 01:05:38] For him
+[01:05:41 -> 01:05:41] Sogam
+[01:05:41 -> 01:05:42] A quiet
+[01:05:42 -> 01:05:43] Operator
+[01:05:43 -> 01:05:44] a simple
+[01:05:44 -> 01:05:44] Strategy
+[01:05:47 -> 01:05:48] No cluster
+[01:05:48 -> 01:05:49] no over
+[01:05:49 -> 01:05:50] Use of tools
+[01:05:50 -> 01:05:51] No messing up
+[01:05:51 -> 01:05:52] Just clarity
+[01:05:52 -> 01:05:53] Discipline
+[01:05:53 -> 01:05:53] And pure
+[01:05:53 -> 01:05:54] Execution
+[01:05:58 -> 01:05:58] Every day
+[01:05:59 -> 01:06:00] Your students
+[01:06:01 -> 01:06:02] He's not my student
+[01:06:02 -> 01:06:03] His bag is relative
+[01:06:03 -> 01:06:03] he's
+[01:06:03 -> 01:06:04] Not
+[01:06:04 -> 01:06:04] My
+[01:06:04 -> 01:06:05] Student
+[01:06:05 -> 01:06:05] Is
+[01:06:05 -> 01:06:05] My
+[01:06:05 -> 01:06:05] Bag
+[01:06:05 -> 01:06:05] Is
+[01:06:05 -> 01:06:06] Relative
+[01:06:07 -> 01:06:08] So now every day
+[01:06:08 -> 01:06:08] He's treating
+[01:06:10 -> 01:06:10] And even the
+[01:06:10 -> 01:06:11] People
+[01:06:11 -> 01:06:11] Those who know
+[01:06:11 -> 01:06:12] Price action
+[01:06:12 -> 01:06:12] They are
+[01:06:12 -> 01:06:12] Not able to make
+[01:06:12 -> 01:06:13] 100 Dollars per
+[01:06:13 -> 01:06:13] Day
+[01:06:17 -> 01:06:18] The so-called
+[01:06:18 -> 01:06:18] Price Action
+[01:06:18 -> 01:06:19] Player
+[01:06:19 -> 01:06:19] they're
+[01:06:19 -> 01:06:19] Not
+[01:06:19 -> 01:06:19] Able
+[01:06:19 -> 01:06:19] To
+[01:06:19 -> 01:06:19] Make
+[01:06:19 -> 01:06:20] 100 Dollars
+[01:06:20 -> 01:06:20] Per
+[01:06:20 -> 01:06:20] Day
+[01:06:20 -> 01:06:20] In
+[01:06:20 -> 01:06:20] Gold
+[01:06:21 -> 01:06:22] But this guy
+[01:06:22 -> 01:06:22] Is doing
+[01:06:26 -> 01:06:26] Why
+[01:06:26 -> 01:06:27] Simple
+[01:06:27 -> 01:06:27] Magical
+[01:06:27 -> 01:06:28] Candle
+[01:06:28 -> 01:06:29] in 15 seconds
+[01:06:29 -> 01:06:29] Time frame
+[01:06:29 -> 01:06:29] Katham
+[01:06:32 -> 01:06:32] Sir that
+[01:06:32 -> 01:06:33] ETH
+[01:06:34 -> 01:06:34] RTH
+[01:06:35 -> 01:06:36] For
+[01:06:36 -> 01:06:36] This one
+[01:06:36 -> 01:06:37] No need of
+[01:06:37 -> 01:06:37] ETH
+[01:06:37 -> 01:06:38] Because
+[01:06:38 -> 01:06:38] This is
+[01:06:38 -> 01:06:39] Stating 24 hours
+[01:06:39 -> 01:06:39] So only
+[01:06:39 -> 01:06:40] For the
+[01:06:40 -> 01:06:40] Indian Market
+[01:06:40 -> 01:06:40] You need
+[01:06:40 -> 01:06:41] ETH
+[01:06:41 -> 01:06:41] And RTH
+[01:06:41 -> 01:06:42] Finished
+[01:06:42 -> 01:06:43] so now watch
+[01:06:43 -> 01:06:43] this
+[01:06:43 -> 01:06:43] Magical
+[01:06:43 -> 01:06:44] Candle
+[01:06:44 -> 01:06:44] Now watch
+[01:06:45 -> 01:06:45] I'm going to
+[01:06:45 -> 01:06:46] Show you
+[01:06:46 -> 01:06:46] These
+[01:06:46 -> 01:06:46] Magical
+[01:06:46 -> 01:06:47] Candles
+[01:06:57 -> 01:06:57] What
+[01:06:57 -> 01:06:58] Is the
+[01:06:58 -> 01:06:58] Stop Loss
+[01:07:02 -> 01:07:02] High Fs
+[01:07:05 -> 01:07:06] Less than
+[01:07:06 -> 01:07:06] Two
+[01:07:06 -> 01:07:06] Dollars
+[01:07:12 -> 01:07:12] Less
+[01:07:12 -> 01:07:12] Than
+[01:07:12 -> 01:07:12] Two
+[01:07:12 -> 01:07:13] Dollars
+[01:07:14 -> 01:07:14] So
+[01:07:14 -> 01:07:14] Now
+[01:07:14 -> 01:07:15] From there
+[01:07:15 -> 01:07:16] He has done
+[01:07:16 -> 01:07:16] A little bit
+[01:07:16 -> 01:07:17] Of tweak
+[01:07:17 -> 01:07:17] In the
+[01:07:17 -> 01:07:18] Strategy
+[01:07:19 -> 01:07:20] That strategy
+[01:07:20 -> 01:07:20] Also working
+[01:07:20 -> 01:07:21] Very good
+[01:07:21 -> 01:07:21] So he
+[01:07:21 -> 01:07:21] Has done
+[01:07:22 -> 01:07:22] Sometimes
+[01:07:22 -> 01:07:23] Another
+[01:07:23 -> 01:07:23] Magical
+[01:07:23 -> 01:07:23] Candle
+[01:07:23 -> 01:07:24] Now I started
+[01:07:24 -> 01:07:24] Trading one
+[01:07:24 -> 01:07:25] Is to three
+[01:07:28 -> 01:07:28] now why
+[01:07:28 -> 01:07:28] i gave this
+[01:07:28 -> 01:07:29] Strategy
+[01:07:29 -> 01:07:29] To him
+[01:07:29 -> 01:07:30] Because
+[01:07:30 -> 01:07:30] I know
+[01:07:30 -> 01:07:31] This strategy
+[01:07:31 -> 01:07:31] Works
+[01:07:31 -> 01:07:31] I
+[01:07:31 -> 01:07:31] Know
+[01:07:31 -> 01:07:32] The strategy
+[01:07:32 -> 01:07:32] Works
+[01:07:32 -> 01:07:33] And
+[01:07:34 -> 01:07:34] One
+[01:07:34 -> 01:07:35] Gentleman
+[01:07:35 -> 01:07:35] Came
+[01:07:35 -> 01:07:36] To my
+[01:07:36 -> 01:07:36] Chennai
+[01:07:36 -> 01:07:37] Seminar
+[01:07:37 -> 01:07:37] When
+[01:07:37 -> 01:07:37] I did
+[01:07:37 -> 01:07:38] This
+[01:07:38 -> 01:07:38] Chennai
+[01:07:38 -> 01:07:38] Seminar
+[01:07:39 -> 01:07:39] One
+[01:07:39 -> 01:07:40] Gentleman
+[01:07:40 -> 01:07:40] Came
+[01:07:40 -> 01:07:41] and
+[01:07:42 -> 01:07:42] Actually
+[01:07:42 -> 01:07:42] He came
+[01:07:42 -> 01:07:42] For
+[01:07:42 -> 01:07:43] POB
+[01:07:43 -> 01:07:43] To learn
+[01:07:43 -> 01:07:44] POB
+[01:07:44 -> 01:07:44] From me
+[01:07:45 -> 01:07:45] It is
+[01:07:45 -> 01:07:46] Hard
+[01:07:46 -> 01:07:46] Core
+[01:07:47 -> 01:07:47] Forex
+[01:07:47 -> 01:07:48] Trader
+[01:07:48 -> 01:07:49] And
+[01:07:53 -> 01:07:53] He trades
+[01:07:53 -> 01:07:54] Only in
+[01:07:54 -> 01:07:54] Funded
+[01:07:54 -> 01:07:55] Account
+[01:07:55 -> 01:07:55] he doesn't
+[01:07:55 -> 01:07:56] Put his own money
+[01:07:56 -> 01:07:57] He trades
+[01:07:57 -> 01:07:57] Only in
+[01:07:57 -> 01:07:57] Funded
+[01:07:57 -> 01:07:59] Account
+[01:07:59 -> 01:07:59] So then
+[01:08:00 -> 01:08:00] The person
+[01:08:00 -> 01:08:01] Who
+[01:08:01 -> 01:08:01] Brought
+[01:08:01 -> 01:08:02] That
+[01:08:02 -> 01:08:02] Gentleman
+[01:08:02 -> 01:08:03] To me
+[01:08:03 -> 01:08:03] so
+[01:08:03 -> 01:08:04] that time
+[01:08:04 -> 01:08:04] only
+[01:08:04 -> 01:08:04] Introduced
+[01:08:04 -> 01:08:05] Me
+[01:08:05 -> 01:08:05] Sir
+[01:08:05 -> 01:08:06] Is Mr
+[01:08:06 -> 01:08:06] You know
+[01:08:06 -> 01:08:06] Vijay
+[01:08:08 -> 01:08:08] So kindly
+[01:08:08 -> 01:08:09] Have a look
+[01:08:09 -> 01:08:09] And he is
+[01:08:09 -> 01:08:09] A very big
+[01:08:09 -> 01:08:10] Trader
+[01:08:10 -> 01:08:11] In India
+[01:08:11 -> 01:08:11] and
+[01:08:11 -> 01:08:11] It has
+[01:08:11 -> 01:08:12] Only
+[01:08:12 -> 01:08:12] In forex
+[01:08:12 -> 01:08:13] Also
+[01:08:13 -> 01:08:13] And
+[01:08:13 -> 01:08:13] He's
+[01:08:13 -> 01:08:13] Trading
+[01:08:13 -> 01:08:14] Only
+[01:08:14 -> 01:08:14] Based
+[01:08:14 -> 01:08:14] On the
+[01:08:14 -> 01:08:15] Magical
+[01:08:15 -> 01:08:15] Candle
+[01:08:15 -> 01:08:16] Oh I said
+[01:08:16 -> 01:08:16] Okay
+[01:08:16 -> 01:08:16] Very good
+[01:08:16 -> 01:08:17] Sir
+[01:08:18 -> 01:08:18] So
+[01:08:18 -> 01:08:18] Then
+[01:08:18 -> 01:08:19] We were
+[01:08:19 -> 01:08:19] Speaking
+[01:08:19 -> 01:08:19] And
+[01:08:19 -> 01:08:19] Then
+[01:08:19 -> 01:08:20] He said
+[01:08:20 -> 01:08:20] Sir
+[01:08:20 -> 01:08:20] Partha
+[01:08:20 -> 01:08:21] I introduced
+[01:08:21 -> 01:08:21] 40
+[01:08:21 -> 01:08:21] More
+[01:08:21 -> 01:08:22] Clients
+[01:08:22 -> 01:08:22] to you
+[01:08:22 -> 01:08:23] They are also
+[01:08:23 -> 01:08:23] Following
+[01:08:23 -> 01:08:24] Same thing
+[01:08:25 -> 01:08:25] Then I asked
+[01:08:25 -> 01:08:26] So what is
+[01:08:26 -> 01:08:26] Your background
+[01:08:26 -> 01:08:27] And all that
+[01:08:27 -> 01:08:27] He said
+[01:08:27 -> 01:08:27] Partha
+[01:08:27 -> 01:08:28] You named
+[01:08:28 -> 01:08:29] The course
+[01:08:29 -> 01:08:29] In India
+[01:08:31 -> 01:08:32] Have done
+[01:08:34 -> 01:08:35] you
+[01:08:35 -> 01:08:35] Named the
+[01:08:35 -> 01:08:36] Course in
+[01:08:36 -> 01:08:36] India
+[01:08:36 -> 01:08:37] Astrology
+[01:08:37 -> 01:08:37] i did
+[01:08:37 -> 01:08:38] Prize action
+[01:08:38 -> 01:08:39] I did
+[01:08:39 -> 01:08:39] SMT
+[01:08:39 -> 01:08:40] Kusum
+[01:08:40 -> 01:08:40] T
+[01:08:40 -> 01:08:40] You name
+[01:08:40 -> 01:08:41] The guru
+[01:08:41 -> 01:08:42] You ask
+[01:08:42 -> 01:08:42] Vijay
+[01:08:42 -> 01:08:42] Bhaskar
+[01:08:42 -> 01:08:42] Who
+[01:08:42 -> 01:08:43] Is Vijaya
+[01:08:43 -> 01:08:43] Bhaskar
+[01:08:43 -> 01:08:43] They will know
+[01:08:44 -> 01:08:44] His
+[01:08:44 -> 01:08:45] Name
+[01:08:45 -> 01:08:45] Is Vijaya
+[01:08:45 -> 01:08:45] Bhasker
+[01:08:45 -> 01:08:45] Sir
+[01:08:57 -> 01:08:58] Dubai to meet you
+[01:08:58 -> 01:08:58] Is only
+[01:08:58 -> 01:08:59] One thing
+[01:09:01 -> 01:09:07] And I want to show you one thing. I said, okay, show to me. So he said, sir, this is my last
+[01:09:07 -> 01:09:19] week withdrawal, which is $400,000. How much? $400,000. $400,000 withdrawal from funded
+[01:09:19 -> 01:09:26] account. Then I asked, sir, which strategy you use? Simple, sir, your strategy only.
+[01:09:26 -> 01:09:33] Then I asked which strategy, please, because I was curious to know. He said, sir, magical
+[01:09:34 -> 01:09:42] trade, sir. Yes, sir, magical trade. I said, sir, you are bluffing. Oh, I am bluffing.
+[01:09:42 -> 01:09:49] Sir, take this PDF. He gave me PDF. And he told me one thing, sir, I made this $400,000
+[01:09:49 -> 01:09:59] in 45 trades. 39 are profit, 6 are loss. And he showed the PDF also, how he traded.
+[01:10:02 -> 01:10:06] And he trades only with one is to one risk reward. At least now we are talking about
+[01:10:06 -> 01:10:14] the bigger money. One is to one risk reward. And he said, sir, this you need to talk to
+[01:10:14 -> 01:10:20] my people. It's a goosebumps to hear all this from you. And you are a veteran in forex trading.
+[01:10:20 -> 01:10:25] So please give one delivery speech to everyone so that they should also understand. So he gave
+[01:10:25 -> 01:10:31] the speech to everyone. And he showed the technique. He opened the PDF and showed
+[01:10:31 -> 01:10:38] how he executed the trade based on magical trade. And on the day when he was arriving,
+[01:10:38 -> 01:10:42] he got one more appreciation certificate. That $400,000 video is there in the YouTube.
+[01:10:42 -> 01:10:46] You can go and check. He made the, you know, when somebody was interviewing him
+[01:10:46 -> 01:10:51] for that $400,000 withdrawal, so he gave the speech also that is there in the
+[01:10:51 -> 01:10:55] YouTube channel. Not in my YouTube channel. In regular YouTube channel, that video is there.
+[01:10:55 -> 01:11:00] Then he said, Partha, I am going to give fortune signals. I am going to recommend
+[01:11:00 -> 01:11:04] fortune signals to everybody. In that, I am going to tell only one thing. Don't forget
+[01:11:04 -> 01:11:09] the sell, forget the buy, forget the fake sell, forget the blue line, nothing. Whenever magical
+[01:11:09 -> 01:11:21] candle comes trade. He trades in one minute time. A veteran in stock market. That's what
+[01:11:21 -> 01:11:31] I am telling. Swear on market. He's saying, Partha, now I am, the peace of mind is extreme
+[01:11:31 -> 01:11:38] now. Earlier 20 indicators, ICT, SMG, you know, order block, that block, this block,
+[01:11:38 -> 01:11:41] you know, trend line, that one. Everything I used to put astro,
+[01:11:42 -> 01:11:47] astro timing, that timing, intraday timing, everything I used to do, my chart will be looking like
+[01:11:48 -> 01:11:58] mad. But nowadays nothing. Sir, finally your study works. And whenever I want to trade,
+[01:11:58 -> 01:12:01] I can trade. I don't need to trade in the morning. I don't need to trade in the night.
+[01:12:01 -> 01:12:07] Whenever magical candle happens, and it's my priority to come and trade. See,
+[01:12:07 -> 01:12:11] see the benefit of it. If I want to trade in the evening, I will come and trade in the
+[01:12:11 -> 01:12:15] evening because I know in one minute, one magical candle is going to come in the evening.
+[01:12:15 -> 01:12:24] I will trade only that candle. So nowadays Partha, I am sleeping well. What a beauty to hear all
+[01:12:24 -> 01:12:37] this. A veteran in stock market. Simple magical candle. Sir, show something for on options,
+[01:12:37 -> 01:12:43] sir. Please index options. Nifty. Oh, now you want to go only two rupees top loss or 200 rupees
+[01:12:43 -> 01:12:50] gain. Yes or no? Just show something, sir. Can you just keep the gold chart, sir? One second.
+[01:12:50 -> 01:12:53] Pure. No, no, wait, wait, wait. No, no, no.
+[01:12:55 -> 01:13:01] Vinayak will be there to explain everything. Don't worry. I have one question. In this gold
+[01:13:01 -> 01:13:07] chart, you said that after the G, this magical candle is formed, it should touch the blue line.
+[01:13:10 -> 01:13:15] The high of the magical candle to take the entry. That's all. In this case,
+[01:13:15 -> 01:13:19] it touched here, you are taking entry, you are stop loss ticket. No, but my question is,
+[01:13:19 -> 01:13:25] if you see the blue line is above the magical candle. I am not talking about this magic.
+[01:13:27 -> 01:13:32] But does the blue line being above the magical candle in any ways affect?
+[01:13:32 -> 01:13:36] Of course, yes. If you get a magical candle, if you get a magical candle,
+[01:13:36 -> 01:13:43] the blue line will be in top here only. No other go. Okay. Okay. No other go. Okay.
+[01:13:43 -> 01:13:48] Let's go to the options. But after that, if I show this secret now,
+[01:13:48 -> 01:13:52] but you need to join whenever I take class. Otherwise, I'll be speaking only to the wall.
+[01:13:55 -> 01:13:58] Understood or not? Yes, sir.
+[01:13:58 -> 01:14:02] Yes, sir. I teach now in option. Then you'll say,
+[01:14:02 -> 01:14:07] bye-bye, Partha. Hereafter, I don't want your class, idiot. Chumma night and all, you are,
+[01:14:07 -> 01:14:11] you know, holding me as undone, you know, screwing our happiness. Magical candle is done
+[01:14:11 -> 01:14:21] in option. I am. Yes or no? Tell me. Any option, you tell me. Option,
+[01:14:21 -> 01:14:27] Cypress, you tell me. Tell me. Sir, 24,000 call 24,000.
+[01:14:28 -> 01:14:30] 24,000. Sir, 24,150.
+[01:14:30 -> 01:14:36] Okay. No, no, no, no. And again, one more thing. Never trade. Never trade in 150, 250,
+[01:14:36 -> 01:14:43] 350. Trade only the rounding pattern. 2400, 24,200, 24,300, 24,400, 24,500. Now,
+[01:14:44 -> 01:14:48] in this, anything you can select, which one you want to select? First of all.
+[01:14:48 -> 01:14:50] Sir, seventh only, sir. Seventh only.
+[01:14:51 -> 01:14:58] Now, call. Sir, call. 24,000 call. 24,000 call.
+[01:14:58 -> 01:15:01] Okay. All agree to 24,000 call? Yes, sir.
+[01:15:04 -> 01:15:14] Now, wait, wait, wait, wait, wait, wait. Now, tell me which time frame you want to see.
+[01:15:15 -> 01:15:17] One minute, sir. One minute.
+[01:15:17 -> 01:15:19] One minute. One minute.
+[01:15:19 -> 01:15:23] Three minutes. Three minutes.
+[01:15:23 -> 01:15:40] We believe in one minute, sir. Sir, three minutes would be better, sir.
+[01:15:40 -> 01:15:42] No, no, no. Wait, wait, boss. Wait, boss. Wait, boss.
+[01:15:49 -> 01:16:00] Hey, unfortunately, no, wait, wait. Okay. Let's take the recent magical candle.
+[01:16:00 -> 01:16:03] Today, it came, sir. Okay, okay. Let's see.
+[01:16:03 -> 01:16:07] Okay. Now, today, it is at the end. So, forget that. Let's go to yesterday.
+[01:16:07 -> 01:16:10] Yesterday, there is no magical candle. But here, you got the magical. Now, watch this.
+[01:16:10 -> 01:16:35] Beautiful. Put the mute. Put the mute. It closed above, gave the entry here. You took
+[01:16:35 -> 01:16:40] the entry. But unfortunately, it closed to below. This is a fake cell. Forget that. You
+[01:16:40 -> 01:16:44] are not trading based on the fake cell. But anyway, not a problem. You got exited
+[01:16:44 -> 01:16:51] and your loss was you bought at 175. I think you sold it roughly around 165. 10 rupees loss.
+[01:16:51 -> 01:16:53] Correct? Correct, sir.
+[01:16:53 -> 01:16:55] Yes, sir. Correct. Yes, sir.
+[01:16:55 -> 01:17:06] Again, again, we will go here. Again, you shorted. It came down. It shorted here.
+[01:17:07 -> 01:17:11] None of the candle closed above. Then it came down and came down and came down.
+[01:17:11 -> 01:17:20] And it closed here. Sorry, you went short here. And you covered it somewhere here.
+[01:17:22 -> 01:17:28] So, you sold at what rate? You sold at 184. And you covered at 155. So, 30 rupees profit
+[01:17:28 -> 01:17:31] net. 20 rupees profit. Yes or no? Yes, sir.
+[01:17:31 -> 01:17:35] Yes, sir. Sometimes, the stop loss is only 3 rupees.
+[01:17:36 -> 01:17:40] Intraday, sir. If God is with you, it will give 40-50 rupees.
+[01:17:41 -> 01:17:43] Only 3 rupees is the stop loss. Believe me.
+[01:17:50 -> 01:17:58] Let's go to 15 minutes time. You should attend the class. Okay. After this,
+[01:17:58 -> 01:18:00] you should not say that I am not. No, sir. No, sir. We won't run away.
+[01:18:01 -> 01:18:04] We are waiting for many more surprises like this.
+[01:18:04 -> 01:18:09] Okay. So, now again, I am going to mark the high. I am going to mark the low.
+[01:18:09 -> 01:18:11] It closed above. Gave the entry here. Yes or no?
+[01:18:12 -> 01:18:13] Yes, sir. Yes.
+[01:18:13 -> 01:18:19] Again, one magical candle again came. So, now, let's take this to this. So, from 285,
+[01:18:19 -> 01:18:23] it went to 340. But this is 15 minutes time frame. Unfortunately, again, it came down
+[01:18:23 -> 01:18:27] and hit the stop loss, blah, blah, blah, blah, blah. And here also, it came and hit
+[01:18:27 -> 01:18:33] the stop loss. As of now, no stop loss. You can take it. So, now, what you can do?
+[01:18:33 -> 01:18:41] Very simple method. Around 18th or 20th of every month, wherever the market stands,
+[01:18:41 -> 01:18:56] wherever the market stands. For example, let's say on 20th of July, let's say 20th of June,
+[01:18:57 -> 01:19:00] market was trading at 24,000.
+[01:18:59 -> 01:19:13] So, what you can do, open the monthly chart. Open the monthly next month chart. Don't trade in weekly. You can apply this in weekly, no doubt about it.
+[01:19:13 -> 01:19:26] If you want to make money, take the next month wherever the strike price is. Take that option and simply trade only based on the magical candle, 1000% profit guaranteed.
+[01:19:27 -> 01:19:43] What? Guaranteed. Pardon sir, pardon. Sir, please repeat once again. Next month. On June 20th, the market is trading at 24,000.
+[01:19:45 -> 01:20:13] Then go to the July contract, 24,000 monthly, not the weekly. Monthly or even fortnight. It means the second week end. It means the third week beginning, third expiry beginning. You can start. Keep that in 15 minutes time trade. Whenever you get a magical candle trade.
+[01:20:13 -> 01:20:22] Sir, are we seeing the colour of candle or open-close, sir?
+[01:20:22 -> 01:20:26] Boss, open-close, boss. Then only you will get a magical candle. No, boss.
+[01:20:26 -> 01:20:34] No, no. I mean to say, sir, below red line, if one green candle is seen, then it's...
+[01:20:34 -> 01:20:44] Forget everything, boss. Forget everything. Mark the candle, eye and note, take the trade, boss. Green candle, red candle, that candle, this candle. The colour itself is killing you.
+[01:20:44 -> 01:20:53] The colour of the candle is the major problem for you people. Better to keep the hollow candle and trade because there is no colour.
+[01:20:53 -> 01:21:03] I am sorry, sir, but monthly candle cannot understand, sir.
+[01:21:03 -> 01:21:13] What monthly candle cannot understand, boss? June 28th, it is 24,000 call means July 24,000 call, the last weekly expiry, last week expiry.
+[01:21:13 -> 01:21:15] That is the monthly expiry.
+[01:21:15 -> 01:21:17] Okay, okay, okay, sir. Thank you, thank you.
+[01:21:17 -> 01:21:19] Now, let's go to one hour time frame.
+[01:21:19 -> 01:21:23] Can we backtest that now? That June, the monthly strategy.
+[01:21:23 -> 01:21:26] You go and do the backtesting. No, that is your homework. Why you are giving homework to me?
+[01:21:26 -> 01:21:27] Okay, sir.
+[01:21:27 -> 01:21:29] Sir, please have your dinner.
+[01:21:29 -> 01:21:34] Yeah, I am going. I am going now. So, that is what you can do. Very simple method.
+[01:21:34 -> 01:21:45] So now, what you can do, you can also go and do the homework in spot chart or even in any stock chart or even in option chart also.
+[01:21:45 -> 01:21:57] No problem. Do the homework. But I strongly believe or I strongly suggest trade the magical candle based on the spot and take the entry based on the spot.
+[01:21:57 -> 01:22:04] Don't put the magical candle in the option because in option if you try, the time value will erode the magical candle.
+[01:22:04 -> 01:22:17] So, whenever the magical candle comes in the spot, mark the high and low of the spot in the spot chart and come and trade the option chart. Understood?
+[01:22:17 -> 01:22:19] Yes.
+[01:22:19 -> 01:22:31] Now, I take leave. Vinayak will be here and he will be explaining about fake sell fake buy also and he will give you homework. Kindly do the homework.
+[01:22:31 -> 01:22:33] Thank you, sir.
+[01:22:33 -> 01:22:34] Thank you, sir.
+[01:22:34 -> 01:22:35] Thank you, sir.
+[01:22:35 -> 01:22:37] Thank you, sir. Good night.
+[01:22:37 -> 01:22:38] Thank you.
+[01:22:38 -> 01:22:40] Vinayak, you can take it now.
+[01:22:40 -> 01:22:41] Thank you, sir. Thank you.
+[01:22:41 -> 01:22:42] Good night, sir.
+[01:22:42 -> 01:22:43] Thank you, sir.
+[01:22:43 -> 01:22:44] Good night.
+[01:22:44 -> 01:22:45] Thank you.
+[01:22:45 -> 01:22:46] Good night, sir.
+[01:22:46 -> 01:22:47] Okay, this is my night.
+[01:22:47 -> 01:22:48] Good night, sir.
+[01:22:48 -> 01:22:49] Good night.
+[01:22:49 -> 01:22:51] Hey, tomorrow also I am not there.
+[01:22:51 -> 01:22:58] Tomorrow 6 o'clock morning I need to go to hospital and tomorrow I am taking my laptop there.
+[01:22:58 -> 01:23:01] So, no need to worry. Mostly the updates will start from the hospital.
+[01:23:01 -> 01:23:02] No problem, sir.
+[01:23:02 -> 01:23:03] No problem, sir.
+[01:23:03 -> 01:23:04] You take care.
+[01:23:04 -> 01:23:05] Take care, sir.
+[01:23:05 -> 01:23:06] Take care, sir.
+[01:23:06 -> 01:23:07] Good night, sir.
+[01:23:07 -> 01:23:08] Take care, sir.
+[01:23:08 -> 01:23:09] Take care, sir.
+[01:23:09 -> 01:23:10] Thank you.
+[01:23:10 -> 01:23:11] Good night.
+[01:23:11 -> 01:23:12] Thank you, sir.
+[01:23:12 -> 01:23:13] Take care, sir.
+[01:23:13 -> 01:23:14] Thank you.
+[01:23:14 -> 01:23:15] Welcome, Vinayak, sir.
+[01:23:15 -> 01:23:19] Yes, welcome to the forum again.
+[01:23:19 -> 01:23:26] So, what you understood basically from the magical buy and magical sale, right?
+[01:23:26 -> 01:23:30] So, just want to know, is there any query you can raise the hand?
+[01:23:30 -> 01:23:32] I will at least first clear out the queries.
+[01:23:32 -> 01:23:36] Sir, I was…
+[01:23:36 -> 01:23:37] No, no.
+[01:23:37 -> 01:23:40] Mr. Kunal, you have to raise the hand if you have any query.
+[01:23:40 -> 01:23:41] I will take out the…
+[01:23:41 -> 01:23:42] Yeah.
+[01:23:42 -> 01:23:45] Kunal, you have to raise the hand.
+[01:23:45 -> 01:23:46] Okay.
+[01:23:48 -> 01:23:54] So, first, Mantan Sharma, if you have any query, just let me know so we can clarify anything.
+[01:23:54 -> 01:23:55] Yeah.
+[01:23:55 -> 01:23:56] Hi, sir.
+[01:23:56 -> 01:24:02] So, I just need to know that in the premium version, whenever the magical candle signal
+[01:24:02 -> 01:24:08] comes, is there any notification option available we get?
+[01:24:08 -> 01:24:09] I didn't get you.
+[01:24:09 -> 01:24:10] What is the…
+[01:24:10 -> 01:24:11] What option?
+[01:24:11 -> 01:24:19] Whenever the magical candle comes, in trading premium view, we have any option
+[01:24:19 -> 01:24:21] of a notification come about that?
+[01:24:21 -> 01:24:22] Yes, yes, yes.
+[01:24:22 -> 01:24:25] You can just go to the alert and set the alert over there.
+[01:24:25 -> 01:24:27] You will get that notification.
+[01:24:27 -> 01:24:31] Only in premium, right?
+[01:24:31 -> 01:24:32] No, no.
+[01:24:32 -> 01:24:34] In basic version also we will get it.
+[01:24:34 -> 01:24:37] I think basic version also we will get the notification.
+[01:24:37 -> 01:24:38] One notification.
+[01:24:38 -> 01:24:44] He is telling that if magical can arise, then we get a…
+[01:24:44 -> 01:24:45] Yeah, yeah.
+[01:24:45 -> 01:24:46] I understood his query.
+[01:24:46 -> 01:24:48] That's why I am telling you.
+[01:24:48 -> 01:24:51] Notification means, notification will not come automatically.
+[01:24:51 -> 01:24:53] You have to set the alert.
+[01:24:53 -> 01:24:56] There is a system called alert on the trading view.
+[01:24:56 -> 01:24:57] Got it.
+[01:24:57 -> 01:24:59] So, is there any option available?
+[01:24:59 -> 01:25:00] Okay, understood.
+[01:25:00 -> 01:25:01] Thank you.
+[01:25:01 -> 01:25:02] Yeah.
+[01:25:02 -> 01:25:03] Thank you.
+[01:25:03 -> 01:25:05] Sourabh Bakshi, please.
+[01:25:05 -> 01:25:08] Introduce yourself.
+[01:25:08 -> 01:25:09] Sourabh Bakshi.
+[01:25:09 -> 01:25:12] Sir, good evening.
+[01:25:12 -> 01:25:13] Yes, good evening.
+[01:25:13 -> 01:25:14] Tell me.
+[01:25:14 -> 01:25:16] Sir, I just wanted to clarify.
+[01:25:16 -> 01:25:22] Can we view the option chart also in the trading view with the purchase signals?
+[01:25:22 -> 01:25:23] Yes, you can.
+[01:25:23 -> 01:25:26] Sir, Partha sir was showing you the same thing, right, just now.
+[01:25:26 -> 01:25:28] He was showing the option chart.
+[01:25:28 -> 01:25:29] Yeah.
+[01:25:29 -> 01:25:32] But what is the important thing is that…

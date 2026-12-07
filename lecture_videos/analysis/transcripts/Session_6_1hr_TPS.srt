@@ -1,0 +1,4168 @@
+1
+00:00:07,760 --> 00:00:41,140
+If 18th is holiday, why 18th? Saturday means straight away Monday morning first 1 hour can.
+
+2
+00:00:41,140 --> 00:00:46,040
+But if it comes in the market time then you need to mark the market timing candle and
+
+3
+00:01:13,020 --> 00:01:17,720
+gold, silver, BTC and all 24 hours market. So more or less you will get the exact timing
+
+4
+00:01:43,440 --> 00:01:54,980
+zone we need to consider sir for this. Which time zone? Indian Time. Now let us go and
+
+5
+00:01:54,980 --> 00:02:00,000
+check how to trade the timing candle because this is very crucial and mostly Vinayak is
+
+6
+00:02:00,000 --> 00:02:11,000
+going take a time cycle session but first of all, I will open that. So now this is
+
+7
+00:02:11,000 --> 00:02:18,040
+a simple rule which you can follow even on day-to-day basis. But when it combines with
+
+8
+00:02:18,040 --> 00:02:23,660
+the time cycle, any time cycle for that matter whether it is Astro, Cyclic Light or any
+
+9
+00:02:23,660 --> 00:02:29,620
+time cycle if we are going to get this formation then its going do under but
+
+10
+00:02:29,620 --> 00:02:35,680
+even on a normal day also you can follow this rule. Now let us see the rule, first
+
+11
+00:03:07,430 --> 00:03:14,310
+It means what? If open is equal to I, most of the time market will not move above the
+
+12
+00:03:14,310 --> 00:03:20,670
+5 minutes candle I. So you need look only for the shorting opportunity it means
+
+13
+00:03:20,670 --> 00:03:28,980
+You have to go and buy putt. Unless an until if the market is not crossing
+
+14
+00:03:28,980 --> 00:03:34,460
+and closing above the first 5 minutes candle. I will show you in the chart what is open
+
+15
+00:03:34,460 --> 00:03:39,860
+equal to I, open equal to low everything but understand the meaning of it. So if
+
+16
+00:04:04,290 --> 00:04:14,130
+the retest, go short here stop loss any candle closing above this candle. Now if
+
+17
+00:04:14,130 --> 00:04:22,920
+open is equal to I and after 15 minutes time frame If the market breaks the open
+
+18
+00:04:22,920 --> 00:04:32,420
+is equal to i then it will flare like this all the short coverings will happen
+
+19
+00:04:32,420 --> 00:04:38,590
+Here so that the market will try trend on upper side in a bigger way likewise
+
+20
+00:04:38,590 --> 00:04:48,750
+If you come to open is equal to low then no sell. You should not sell the market
+
+21
+00:04:48,750 --> 00:04:54,030
+you need wait for the market close above 15 minutes I, then you
+
+22
+00:04:54,030 --> 00:05:06,400
+need to buy the call. For example if open is equal
+
+23
+00:05:06,400 --> 00:05:14,850
+to low, If market breaks the low after 15 minutes time frame then
+
+24
+00:05:14,850 --> 00:05:21,560
+The market will try trend like that on down side. So first 5 minutes candle itself
+
+25
+00:05:21,560 --> 00:05:26,320
+is going to tell you whether market is going to trend upside or market
+
+26
+00:05:26,320 --> 00:05:33,250
+Is going to trend downside. That 5 minutes candle will decide everything
+
+27
+00:05:33,250 --> 00:05:38,530
+In case if there no open equal I and low then normally we are
+
+28
+00:05:38,530 --> 00:05:42,090
+Going mark the 15 minutes high and low and take the trade
+
+29
+00:05:42,090 --> 00:05:45,570
+But If open is equal to i or open is equal
+
+30
+00:05:46,170 --> 00:05:54,890
+If that happens possibility that the market is going to trend one side. Suppose if open
+
+31
+00:05:54,890 --> 00:05:56,890
+Is equal to i or open is equal
+
+32
+00:05:56,890 --> 00:06:01,810
+To low on a major time cycle date, If open is
+
+33
+00:06:01,810 --> 00:06:06,810
+Equal I then it will be high at least for next few days
+
+34
+00:06:06,810 --> 00:06:14,640
+Few months For example on August 1st the daily candle
+
+35
+00:06:14,640 --> 00:06:20,280
+Is open is equal to i then predominantly the market will be downside for
+
+36
+00:06:20,280 --> 00:06:38,810
+The entire month. If open is
+
+37
+00:06:38,810 --> 00:06:40,330
+Equal I or open is equal
+
+38
+00:06:40,330 --> 00:06:45,210
+To low on 1st day of the month then possibility that if open is
+
+39
+00:06:46,170 --> 00:06:51,970
+Equal to i the market will slide full month. For example I'll show you one
+
+40
+00:06:51,970 --> 00:07:00,280
+Example if you go to Nifty and if
+
+41
+00:07:00,280 --> 00:07:16,980
+You go December this candle is open is equal
+
+42
+00:07:16,980 --> 00:07:20,000
+To high for example If I click that
+
+43
+00:07:21,050 --> 00:07:29,360
+You will see here watch this here when I click that candle the open and
+
+44
+00:07:29,360 --> 00:07:30,840
+The high are same. Yes or no?
+
+45
+00:07:33,770 --> 00:07:35,330
+This is called open is equal to i
+
+46
+00:07:36,250 --> 00:07:38,330
+We'll be seeing in 5 minutes candle also
+
+47
+00:07:38,370 --> 00:07:40,010
+First five minute candle it will show you
+
+48
+00:07:40,050 --> 00:07:41,010
+Open Is Equal To I
+
+49
+00:07:41,290 --> 00:07:44,450
+If this happens on 1st day of the month
+
+50
+00:07:44,690 --> 00:07:46,770
+Or the first day of the week
+
+51
+00:07:47,450 --> 00:07:49,090
+That would be top of the week
+
+52
+00:07:52,390 --> 00:07:56,910
+Then open is equal to low for example if I click this here
+
+53
+00:08:03,720 --> 00:08:05,720
+But it's not open Is Equal To Low
+
+54
+00:08:07,740 --> 00:08:12,560
+Maybe more or less
+
+55
+00:08:12,600 --> 00:08:13,360
+This is open is equal
+
+56
+00:08:13,400 --> 00:08:15,720
+For example, If you take five minutes time frame
+
+57
+00:08:23,980 --> 00:08:25,180
+This is more or less open
+
+58
+00:08:25,220 --> 00:08:25,500
+Is equal
+
+59
+00:08:25,540 --> 00:08:26,020
+To low
+
+60
+00:08:26,740 --> 00:08:27,220
+Okay
+
+61
+00:08:27,260 --> 00:08:28,180
+Or
+
+62
+00:08:31,480 --> 00:08:34,440
+This is open Is Equall
+
+63
+00:08:34,480 --> 00:08:36,560
+To i on the 1st 5 minute time frame
+
+64
+00:08:36,800 --> 00:08:37,760
+Mark the high and low
+
+65
+00:08:37,800 --> 00:08:40,100
+And take the trade. Suppose
+
+66
+00:08:40,100 --> 00:08:45,390
+If it is a gap up and open Is Equal To i
+
+67
+00:08:46,790 --> 00:08:48,070
+Whenever there is a gap
+
+68
+00:08:48,110 --> 00:08:48,870
+Up if open
+
+69
+00:08:48,910 --> 00:08:49,750
+Is equal to I
+
+70
+00:08:49,990 --> 00:08:52,750
+Possibility that the market will come down drastically
+
+71
+00:08:52,790 --> 00:08:53,470
+But in this case
+
+72
+00:08:53,510 --> 00:08:54,070
+It has not come
+
+73
+00:08:54,110 --> 00:08:54,430
+Down
+
+74
+00:08:54,630 --> 00:08:55,310
+but normally
+
+75
+00:08:55,350 --> 00:08:55,750
+The
+
+76
+00:08:55,790 --> 00:08:56,190
+Market
+
+77
+00:08:56,230 --> 00:08:56,390
+Will
+
+78
+00:08:56,430 --> 00:08:56,630
+Come
+
+79
+00:08:56,670 --> 00:08:56,870
+Down
+
+80
+00:08:56,910 --> 00:08:57,350
+Heavily
+
+81
+00:08:57,390 --> 00:08:57,550
+On
+
+82
+00:08:57,590 --> 00:08:57,670
+The
+
+83
+00:08:57,710 --> 00:08:58,190
+Downside
+
+84
+00:08:59,640 --> 00:08:59,960
+Okay
+
+85
+00:09:00,040 --> 00:09:00,400
+And
+
+86
+00:09:01,240 --> 00:09:01,400
+on
+
+87
+00:09:01,440 --> 00:09:02,360
+The lower side
+
+88
+00:09:03,920 --> 00:09:06,000
+Sir yesterday Godrej's stock
+
+89
+00:09:06,040 --> 00:09:06,440
+Is open
+
+90
+00:09:06,480 --> 00:09:06,680
+Equal
+
+91
+00:09:06,720 --> 00:09:06,920
+To low
+
+92
+00:09:06,960 --> 00:09:07,200
+sir
+
+93
+00:09:07,720 --> 00:09:08,080
+Which one?
+
+94
+00:09:08,120 --> 00:09:08,360
+Don't mind
+
+95
+00:09:09,080 --> 00:09:09,560
+Godrej sir
+
+96
+00:09:09,600 --> 00:09:10,040
+Godrej
+
+97
+00:09:14,680 --> 00:09:15,400
+Godrej CP
+
+98
+00:09:17,220 --> 00:09:17,420
+Yes
+
+99
+00:09:17,420 --> 00:09:18,060
+Yes sir only
+
+100
+00:09:18,100 --> 00:09:18,700
+Oh yes sir
+
+101
+00:09:23,730 --> 00:09:24,410
+Godrej end
+
+102
+00:09:24,450 --> 00:09:24,650
+Sir
+
+103
+00:09:24,690 --> 00:09:25,010
+I and D
+
+104
+00:09:25,050 --> 00:09:25,250
+Sir
+
+105
+00:09:25,290 --> 00:09:25,690
+Godrej
+
+106
+00:09:25,730 --> 00:09:26,010
+End
+
+107
+00:09:26,050 --> 00:09:26,490
+End
+
+108
+00:09:26,530 --> 00:09:26,690
+I
+
+109
+00:09:26,730 --> 00:09:26,850
+And
+
+110
+00:09:26,890 --> 00:09:26,930
+D
+
+111
+00:09:26,970 --> 00:09:27,130
+Sir
+
+112
+00:09:30,800 --> 00:09:31,000
+Yes
+
+113
+00:09:31,040 --> 00:09:31,360
+Sir
+
+114
+00:09:34,360 --> 00:09:34,600
+Open
+
+115
+00:09:34,640 --> 00:09:34,800
+Equal
+
+116
+00:09:34,840 --> 00:09:35,160
+To low
+
+117
+00:09:40,180 --> 00:09:40,620
+No
+
+118
+00:09:44,960 --> 00:09:45,200
+No
+
+119
+00:09:45,240 --> 00:09:45,480
+No
+
+120
+00:09:46,080 --> 00:09:46,480
+No
+
+121
+00:09:47,720 --> 00:09:49,520
+Sir yesterday given the indicator
+
+122
+00:09:50,080 --> 00:09:51,120
+The open was
+
+123
+00:09:51,400 --> 00:09:51,920
+The open
+
+124
+00:09:51,960 --> 00:09:52,360
+Was
+
+125
+00:09:52,760 --> 00:09:53,200
+12
+
+126
+00:09:53,240 --> 00:09:53,760
+17
+
+127
+00:09:53,800 --> 00:09:53,960
+6
+
+128
+00:09:54,000 --> 00:09:54,320
+0
+
+129
+00:09:54,360 --> 00:09:54,680
+The low
+
+130
+00:09:54,720 --> 00:09:54,920
+Was
+
+131
+00:09:54,960 --> 00:09:55,160
+12
+
+132
+00:09:55,200 --> 00:09:55,680
+10
+
+133
+00:09:55,720 --> 00:09:55,920
+0.
+
+134
+00:09:55,960 --> 00:09:56,360
+0
+
+135
+00:09:56,400 --> 00:09:56,560
+No
+
+136
+00:09:56,600 --> 00:09:57,040
+This is not
+
+137
+00:09:57,080 --> 00:09:57,240
+Open
+
+138
+00:09:57,280 --> 00:09:57,400
+Is
+
+139
+00:09:57,440 --> 00:09:57,560
+Equal
+
+140
+00:09:57,600 --> 00:09:57,640
+To
+
+141
+00:09:57,680 --> 00:09:57,920
+Low
+
+142
+00:09:58,810 --> 00:09:59,010
+Okay
+
+143
+00:09:59,050 --> 00:09:59,250
+Sir
+
+144
+00:09:59,290 --> 00:10:00,170
+I have a list of
+
+145
+00:10:00,210 --> 00:10:00,530
+Open
+
+146
+00:10:00,570 --> 00:10:01,010
+Is equal
+
+147
+00:10:01,050 --> 00:10:01,410
+to low
+
+148
+00:10:01,450 --> 00:10:01,650
+And
+
+149
+00:10:01,690 --> 00:10:01,930
+Open
+
+150
+00:10:01,970 --> 00:10:02,410
+Is equal
+
+151
+00:10:02,450 --> 00:10:02,730
+To high
+
+152
+00:10:02,770 --> 00:10:03,410
+Of 1st
+
+153
+00:10:03,530 --> 00:10:04,010
+June
+
+154
+00:10:05,520 --> 00:10:11,520
+No, there are many counters will be there and there are some indicators also there. Screener.com
+
+155
+00:10:11,520 --> 00:10:15,600
+will tell you open is equal to low, open is equal to high. It will give you at 9.15 itself
+
+156
+00:10:15,600 --> 00:10:18,600
+which are the stocks are open is equal to high, which are the stocks are open is equal
+
+157
+00:10:18,600 --> 00:10:23,160
+to low. You can also trade that but there will be 20, 40, 50 counters will be there.
+
+158
+00:10:23,160 --> 00:10:28,000
+Forget that. Whichever counter you have selected, if that counter is going to
+
+159
+00:10:28,000 --> 00:10:33,810
+give you open is equal to high or open is equal to low, apply this formula. Apply
+
+160
+00:10:33,810 --> 00:10:39,010
+this formula. But predominantly try to watch this open is equal to low, open is equal to high
+
+161
+00:10:39,010 --> 00:10:45,410
+in index rather than stocks. But stocks also will work but predominantly index will give
+
+162
+00:10:45,410 --> 00:10:52,450
+you much better view in the first five minutes itself whether market is going to trend or not.
+
+163
+00:10:52,450 --> 00:10:59,070
+For example, if you take BankNifty yesterday, no, it is not open is equal to high. This is
+
+164
+00:10:59,070 --> 00:11:04,790
+different. The low was different, high was different and the open was different. So now
+
+165
+00:11:04,790 --> 00:11:08,470
+this is not open is equal to high and low. So now what you can do? Simply mark the candle
+
+166
+00:11:08,470 --> 00:11:19,390
+high and low and take the trade. That's all. Okay. Now this is the rule to trade the open is
+
+167
+00:11:19,390 --> 00:11:23,310
+equal to high, open is equal to low. For example, now if you take here but this is
+
+168
+00:11:23,310 --> 00:11:29,150
+not open is equal to high. Because if you talk, no, I will throw you out.
+
+169
+00:11:32,390 --> 00:11:33,270
+Guruji Namaskar.
+
+170
+00:11:35,090 --> 00:11:47,650
+Wait. So now if you go here, more or less, yeah boss, what do you want?
+
+171
+00:11:47,650 --> 00:11:52,930
+Guruji, Guruji Namaskar. If open is equal to high and low, is there any deviation,
+
+172
+00:11:52,930 --> 00:11:56,370
+say one or two points, one or two points minus one or two points.
+
+173
+00:11:56,370 --> 00:11:59,810
+You can give. You can give. Now in this case it is open is equal to more or less high.
+
+174
+00:11:59,810 --> 00:12:06,100
+It is only 10 rupees difference. This candle only 10 rupees difference. But exactly if open
+
+175
+00:12:06,100 --> 00:12:10,740
+is equal to high, open is equal to low, it will try to give you lot of indication that
+
+176
+00:12:11,460 --> 00:12:17,860
+how the market is going to perform. Thank you. I am not able to see it somewhere.
+
+177
+00:12:20,740 --> 00:12:26,740
+Nifty reality index is giving open equal to high in the first five minutes.
+
+178
+00:12:40,790 --> 00:12:46,240
+Okay. So now yesterday this was open is equal to high. So now what happened?
+
+179
+00:12:46,960 --> 00:12:54,000
+If the market is going to break the open is equal to high, then the index will trend like this.
+
+180
+00:12:57,390 --> 00:13:02,510
+So you will know very clearly if open is equal to high and if it is breaking the high,
+
+181
+00:13:02,510 --> 00:13:10,710
+it means market is going to trend like this. If open is equal to low, if open is equal to low,
+
+182
+00:13:10,710 --> 00:13:16,510
+for example, and if it is going to break the low, then the market will trend on the
+
+183
+00:13:16,510 --> 00:13:22,750
+downside like this. So you will know very clearly in the first five minutes itself whether the
+
+184
+00:13:22,750 --> 00:13:30,160
+market is going to trend or not. That is what it shows. So now you need to follow this rule
+
+185
+00:13:30,160 --> 00:13:35,680
+even on a daily basis and when it combines this rule with the time cycle date, it is going to
+
+186
+00:13:35,680 --> 00:13:40,310
+give you much more clarity on the market. And that is what I am coming to. Nothing more than
+
+187
+00:13:40,310 --> 00:13:47,360
+that. Okay. Now let us get into the one hour price time square. See there are lot of
+
+188
+00:13:47,360 --> 00:13:52,370
+price time square in the market. One I showed you in the introduction webinar,
+
+189
+00:13:53,250 --> 00:14:02,670
+the time and the price meets on candle here. And again, this candle also, if any candle
+
+190
+00:14:02,670 --> 00:14:09,620
+is inside this candle or the wick is touching this candle, the time is same, the price is
+
+191
+00:14:09,620 --> 00:14:17,110
+same. So it is called TP square, time price square possibility of a bigger move after that
+
+192
+00:14:17,110 --> 00:14:22,550
+candle. Now we are going to do this. You can do this in five minutes time frame and
+
+193
+00:14:22,550 --> 00:14:27,110
+15 minutes time frame. The discard alert is everything based on TP square only.
+
+194
+00:14:27,110 --> 00:14:33,270
+But we are going to identify time price square system in one hour time frame, which is
+
+195
+00:14:34,870 --> 00:14:39,190
+according to me 95%. You can also go and do the homework and you can find it out.
+
+196
+00:14:39,190 --> 00:14:47,350
+Now how to get the one hour price time square? First what we need to do, let us take Nifty,
+
+197
+00:14:55,950 --> 00:15:03,650
+keep it in one hour time frame. All time cycle, all timing candle you need to mark only in RTH,
+
+198
+00:15:06,030 --> 00:15:14,430
+not in ETH, only in RTH. Now I am going to find out the one hour time price square.
+
+199
+00:15:15,070 --> 00:15:25,010
+How to do it? Very simple. Open the zigzag. The zigzag will automatically point you the
+
+200
+00:15:25,010 --> 00:15:37,170
+high and low. So now this is the low, this is the high. Now we are going to use this low and high
+
+201
+00:15:37,170 --> 00:15:42,530
+and we are going to put it in the system in the indicator. It will automatically show you
+
+202
+00:15:42,530 --> 00:15:48,910
+that one hour price time square candle. Now let us go and check that. So now I have the
+
+203
+00:15:48,910 --> 00:15:56,190
+indicator and the indicator details are already given in the website itself. You can put the
+
+204
+00:15:56,190 --> 00:15:59,710
+date, you can put the time, you can put the date, you can put the time, finished.
+
+205
+00:16:00,430 --> 00:16:06,270
+Now what is this previous and what is this latest? That you need to understand. Now when
+
+206
+00:16:06,270 --> 00:16:18,450
+you come here, this is the latest I, correct? And this is the previous low, correct? Whichever
+
+207
+00:16:18,450 --> 00:16:28,980
+comes latest, you need to put the date here and the time here. Whichever is previous,
+
+208
+00:16:28,980 --> 00:16:34,720
+you need to put the date here and the time here. Now I will show this in indicator,
+
+209
+00:16:34,720 --> 00:16:40,640
+then we will come to the actual calculator. Now I am opening the indicator. There is something
+
+210
+00:16:40,640 --> 00:16:44,080
+called one hour price time square. This indicator will be given to you today.
+
+211
+00:16:44,080 --> 00:16:51,910
+You can start doing your OMOT. Now I am clicking this. First I need to enter the previous date.
+
+212
+00:16:51,910 --> 00:16:59,510
+The previous date is here. What was the date? It was 8th June 915 candle. So now I am going
+
+213
+00:16:59,510 --> 00:17:30,030
+here, 8th June 915 candle. Then the high, 7th July 1115 candle. Just a minute.
+
+214
+00:17:52,850 --> 00:18:11,300
+So now I mark this I and I mark this low. Now I open the indicator. Now it says 11th August
+
+215
+00:18:11,300 --> 00:18:21,440
+is the timing candle. 11th August. But 11th August is next month. We need to trade this month.
+
+216
+00:18:24,260 --> 00:18:33,190
+And it will also give you support and resistance candle. Now let us go to the previous thing
+
+217
+00:18:33,190 --> 00:18:36,470
+and then we will try to mark that so that you will understand much better.
+
+218
+00:18:36,470 --> 00:18:43,270
+So now previously we have this candle I and this candle low. So now, oh, oh, oh,
+
+219
+00:18:43,270 --> 00:18:49,760
+okay, I am sorry, I am sorry. I need to change 50-50. Sorry. Okay. Now we will get that.
+
+220
+00:18:51,630 --> 00:19:01,940
+Now let us take this recent I and this recent low. Now we will mark that in the indicator.
+
+221
+00:19:07,070 --> 00:19:31,730
+This is recent I and this is recent low. Right. Now see this. This is the support
+
+222
+00:19:31,730 --> 00:19:41,860
+and resistance candle and this is the timing candle. In this case, it has not done well.
+
+223
+00:19:41,860 --> 00:19:46,340
+It has hit your stop loss twice and now also again it came and hit the stop loss.
+
+224
+00:19:46,340 --> 00:19:52,420
+So what you need to do? Always try to connect the predominant I and the predominant low.
+
+225
+00:19:52,420 --> 00:19:56,350
+Always.
+
+226
+00:19:56,280 --> 00:20:03,740
+Suppose if you want to trade this on August month, try to get the timing candle, the one
+
+227
+00:20:03,740 --> 00:20:11,300
+hour price time candle, within the first week, with that candle you can trade the entire
+
+228
+00:20:11,300 --> 00:20:13,100
+month.
+
+229
+00:20:13,100 --> 00:20:18,130
+For example, we will go and check how in case if you use this Time Price Square
+
+230
+00:20:18,130 --> 00:20:22,800
+in June month to identify the July candle, we will go and see.
+
+231
+00:20:23,120 --> 00:20:30,080
+Now first what we do, we will go to the first June month and we will check where the high
+
+232
+00:20:30,080 --> 00:20:32,860
+happened in June month.
+
+233
+00:20:32,860 --> 00:20:40,060
+This is May, this is also May.
+
+234
+00:20:40,060 --> 00:20:58,150
+June month the low was here and the high was somewhere here.
+
+235
+00:20:58,150 --> 00:21:04,380
+So the entire month the low is here and the high is here.
+
+236
+00:21:04,380 --> 00:21:08,120
+Now based on this we are going to trade July.
+
+237
+00:21:08,120 --> 00:21:14,820
+Now how to do that, again go here, mark this candle low.
+
+238
+00:21:14,820 --> 00:21:38,720
+This candle low was 8th June, 9.15 and the next candle was 25th June, 9.15.
+
+239
+00:21:38,720 --> 00:21:40,160
+I mark the high and low.
+
+240
+00:21:40,160 --> 00:21:51,400
+Now this is the timing candle, this is the support and resistance candle.
+
+241
+00:21:51,400 --> 00:21:55,640
+Now how to trade, very simple, first mark the high and low of the candle.
+
+242
+00:21:55,640 --> 00:22:04,450
+The high and low is already marked here, the high and low is already marked here and
+
+243
+00:22:04,450 --> 00:22:06,290
+you will see the timing candle here.
+
+244
+00:22:06,290 --> 00:22:13,350
+High also will be here, low also will be here, everything the indicator will give.
+
+245
+00:22:13,350 --> 00:22:18,910
+Then once it close below that candle, wait for the retracement and go short and
+
+246
+00:22:18,910 --> 00:22:20,740
+enjoy the trade.
+
+247
+00:22:20,740 --> 00:22:27,060
+Now what you can do, to capture this momentum on the downside, you can simply apply POB.
+
+248
+00:22:27,060 --> 00:22:29,460
+Now how to apply the POB?
+
+249
+00:22:29,460 --> 00:22:33,580
+This candle closed below the timing candle.
+
+250
+00:22:33,580 --> 00:22:46,460
+So go to the POB, first mark this candle low, the low was 24.418 and the recent high
+
+251
+00:22:46,460 --> 00:22:50,700
+because if you mark the POB in the timing candle you are going to get only very
+
+252
+00:22:50,700 --> 00:22:54,960
+less points but we are going to trade this for the entire month.
+
+253
+00:22:54,960 --> 00:22:56,380
+So go to the recent high.
+
+254
+00:22:56,380 --> 00:23:02,860
+What was the recent high, 24.531.
+
+255
+00:23:03,780 --> 00:23:15,430
+Sir, it's in range can't finish.
+
+256
+00:23:15,430 --> 00:23:19,550
+Actually, this is old POB, maybe I will take the new POB.
+
+257
+00:23:19,550 --> 00:23:28,950
+Sir, that low is immediate next candle low or that candle?
+
+258
+00:23:28,950 --> 00:23:30,530
+No, timing candle low.
+
+259
+00:23:30,530 --> 00:23:36,150
+But sir, in last class we understood that immediately next candle if low is gone.
+
+260
+00:23:36,150 --> 00:23:38,030
+No, it was timing candle low only.
+
+261
+00:23:38,030 --> 00:23:39,230
+Okay sir.
+
+262
+00:23:39,230 --> 00:23:42,150
+Then the high was 24.531.
+
+263
+00:23:42,150 --> 00:23:52,410
+All targets done on the downside?
+
+264
+00:23:52,410 --> 00:23:53,970
+All the targets done?
+
+265
+00:23:53,970 --> 00:23:55,330
+Yes sir.
+
+266
+00:23:55,370 --> 00:23:56,930
+This is how you need to capture the POB.
+
+267
+00:23:56,930 --> 00:23:58,730
+But sir, no retracement no?
+
+268
+00:23:58,730 --> 00:24:00,370
+In this case no retracement.
+
+269
+00:24:00,370 --> 00:24:02,650
+I understand that.
+
+270
+00:24:02,650 --> 00:24:06,970
+Okay, you need to wait for the retracement to go short but in this there is no retracement.
+
+271
+00:24:06,970 --> 00:24:08,130
+So now what you can do?
+
+272
+00:24:08,130 --> 00:24:11,340
+If there is no retracement, what to do now?
+
+273
+00:24:11,340 --> 00:24:23,220
+Go to fortune signal, go to the lowest time frame and take the entry exactly
+
+274
+00:24:23,220 --> 00:24:45,010
+it gave a cell here, it gave a G cell here, it closed below, you can go.
+
+275
+00:24:45,010 --> 00:24:46,010
+Bas, please.
+
+276
+00:24:46,010 --> 00:24:47,650
+Who is that?
+
+277
+00:24:47,650 --> 00:24:51,270
+Who is that?
+
+278
+00:24:51,270 --> 00:24:52,270
+Bas, put the mute.
+
+279
+00:24:52,270 --> 00:24:59,960
+Bas, do whatever you want to do.
+
+280
+00:24:59,960 --> 00:25:00,960
+Put the mute.
+
+281
+00:25:00,960 --> 00:25:01,960
+Jayaprakash, what is the doubt?
+
+282
+00:25:01,960 --> 00:25:05,840
+Jayaprakash, what is the doubt?
+
+283
+00:25:05,840 --> 00:25:06,840
+Okay.
+
+284
+00:25:06,840 --> 00:25:16,320
+Now let's go and do the same thing in stock.
+
+285
+00:25:16,320 --> 00:25:17,320
+Let's take Dixon.
+
+286
+00:25:17,320 --> 00:25:27,940
+Now first close the indicator, open the zigzag, the zigzag will automatically give
+
+287
+00:25:27,940 --> 00:25:33,460
+you the high and low.
+
+288
+00:25:33,460 --> 00:25:46,120
+Now first we need to mark the June month high and the June month low.
+
+289
+00:25:46,120 --> 00:25:57,270
+This is June month low and June month high.
+
+290
+00:25:57,270 --> 00:26:03,500
+This is June month high.
+
+291
+00:26:03,500 --> 00:26:07,930
+Now we are going to mark it.
+
+292
+00:26:07,930 --> 00:26:09,590
+The previous candle is this one.
+
+293
+00:26:09,590 --> 00:26:19,620
+So we are going to mark 3rd June 12-15.
+
+294
+00:26:19,620 --> 00:26:21,580
+Then we need to mark the high.
+
+295
+00:26:21,580 --> 00:26:32,720
+The high was 18th June and the timing was 9-15 candle.
+
+296
+00:26:32,720 --> 00:26:34,720
+Now open the indicator.
+
+297
+00:26:34,720 --> 00:26:39,480
+The indicator will give you the timing candle and the support and resistance candle.
+
+298
+00:26:39,480 --> 00:26:40,480
+Now how to trade this?
+
+299
+00:26:40,480 --> 00:26:41,480
+Let's go and see.
+
+300
+00:26:41,480 --> 00:26:55,500
+This is the timing candle high and low.
+
+301
+00:26:55,500 --> 00:26:57,680
+It closed below.
+
+302
+00:26:57,680 --> 00:27:03,930
+We need to go short and the stop loss, maybe you can keep this high, the stop
+
+303
+00:27:03,930 --> 00:27:09,890
+loss got triggered, but there is no retracement, but there is no retracement.
+
+304
+00:27:09,890 --> 00:27:18,440
+So if there is no retracement, kindly go to the 5 minutes time frame, use fortune
+
+305
+00:27:18,440 --> 00:27:25,460
+signals and take the trade and you can enjoy the full momentum.
+
+306
+00:27:25,460 --> 00:27:26,920
+You can put the P.O.B also.
+
+307
+00:27:26,920 --> 00:27:28,800
+Now let's go to P.O.B.
+
+308
+00:27:28,800 --> 00:27:31,040
+Now I will close this fortune signals.
+
+309
+00:27:31,040 --> 00:27:39,270
+Let's go and put the P.O.B.
+
+310
+00:27:39,270 --> 00:27:41,230
+So now this is the high of the candle.
+
+311
+00:27:41,230 --> 00:27:53,240
+So now go to the P.O.B, troll 0, 7, 1 and the low, you can take even this low or even
+
+312
+00:27:53,240 --> 00:27:54,240
+this low.
+
+313
+00:27:54,240 --> 00:27:55,240
+Whichever low you want you can take.
+
+314
+00:27:55,240 --> 00:27:57,530
+Normally I go with the previous low only.
+
+315
+00:27:57,530 --> 00:28:10,080
+The previous low is 7, 11, 7, 1, 6, 11, 7, 1, 6, put the P.O.B.
+
+316
+00:28:10,080 --> 00:28:11,080
+All targets done?
+
+317
+00:28:11,080 --> 00:28:14,960
+Yes or no?
+
+318
+00:28:14,960 --> 00:28:16,320
+Yes sir.
+
+319
+00:28:16,320 --> 00:28:20,870
+So the low is previous low or timing candle low?
+
+320
+00:28:20,870 --> 00:28:21,870
+No boss.
+
+321
+00:28:21,870 --> 00:28:27,770
+When you are going to derive the P.O.B. target, don't use the timing candle low.
+
+322
+00:28:27,770 --> 00:28:31,630
+You will not get bigger picture.
+
+323
+00:28:31,630 --> 00:28:32,630
+Then previous low.
+
+324
+00:28:32,630 --> 00:28:33,630
+Previous low.
+
+325
+00:28:33,630 --> 00:28:38,180
+And sir what is the use of support line?
+
+326
+00:28:38,180 --> 00:28:44,170
+Now let's come to the support line.
+
+327
+00:28:44,170 --> 00:28:51,250
+If the support line is on the downside, below the timing candle, the support and
+
+328
+00:28:51,250 --> 00:28:58,650
+resistance line will act as a major support and then it will move.
+
+329
+00:28:58,650 --> 00:29:04,250
+Suppose if the support and resistance on the higher side here, it will go and reject
+
+330
+00:29:04,250 --> 00:29:08,340
+here and it will come down.
+
+331
+00:29:08,340 --> 00:29:16,140
+If the support and resistance line and the timing candle line both are within convergence,
+
+332
+00:29:16,140 --> 00:29:19,740
+this talk is going to do mad.
+
+333
+00:29:19,740 --> 00:29:21,420
+That is what you need to understand.
+
+334
+00:29:21,420 --> 00:29:26,940
+If the support and resistance candle and the timing candle both are within the timing
+
+335
+00:29:26,940 --> 00:29:32,420
+candle high and low, then this talk is going to bust on one side.
+
+336
+00:29:32,420 --> 00:29:34,940
+It may be on the higher side, it may be on the lower side.
+
+337
+00:29:34,940 --> 00:29:37,680
+Can we have an example sir?
+
+338
+00:29:37,680 --> 00:29:39,960
+If there is an example, I will show you.
+
+339
+00:29:39,960 --> 00:29:42,120
+As of now, I am not able to see any example here.
+
+340
+00:29:42,120 --> 00:29:45,580
+But normally you will get lot of examples when you do the homework.
+
+341
+00:29:45,580 --> 00:29:51,860
+But in this case, suppose it breaks below, possibility that it will come and take the
+
+342
+00:29:51,860 --> 00:29:56,870
+support here and from there it will move.
+
+343
+00:29:56,870 --> 00:29:58,250
+Then you can watch it.
+
+344
+00:29:58,250 --> 00:30:02,110
+If it is taking a support here, you should understand that okay, the market is going
+
+345
+00:30:02,110 --> 00:30:03,110
+to bottom out.
+
+346
+00:30:03,110 --> 00:30:05,190
+Dixson is going to bottom out and we need to trade from here.
+
+347
+00:30:06,210 --> 00:30:11,410
+You can add one quantity here based on fortune signal and you can add another quantity here
+
+348
+00:30:11,410 --> 00:30:12,610
+and you can write the show.
+
+349
+00:30:12,610 --> 00:30:20,190
+Suppose if the support and resistance line is going to be on the top, it happens.
+
+350
+00:30:20,190 --> 00:30:23,730
+Then it will go here and it will reject here and it will come down.
+
+351
+00:30:23,730 --> 00:30:25,610
+So you need to be very careful here.
+
+352
+00:30:25,610 --> 00:30:30,210
+If it is rejecting the resistance candle, high and low, then you need to exit part
+
+353
+00:30:30,210 --> 00:30:32,290
+of your positions.
+
+354
+00:30:32,290 --> 00:30:37,220
+Use fortune signals for that to exit or even POB third target to exit.
+
+355
+00:30:37,700 --> 00:30:40,420
+Now let us go and check some other counter.
+
+356
+00:30:40,420 --> 00:30:41,540
+Now let us take BSE.
+
+357
+00:30:43,550 --> 00:30:44,670
+Now first what we need to do?
+
+358
+00:30:46,070 --> 00:30:53,490
+First understand the June month candle high and low first.
+
+359
+00:30:53,490 --> 00:30:54,770
+So where is the June month here?
+
+360
+00:30:56,050 --> 00:30:58,880
+The June month low is here.
+
+361
+00:31:01,220 --> 00:31:04,610
+The June month high is here.
+
+362
+00:31:07,330 --> 00:31:11,920
+Now we are going to draw the candle.
+
+363
+00:31:12,850 --> 00:31:14,130
+Sorry 1 hour price time square.
+
+364
+00:31:15,150 --> 00:31:22,470
+Now this is 8th June, 9.15 candle.
+
+365
+00:31:24,960 --> 00:31:32,850
+Then 17th June, 9.15 candle.
+
+366
+00:31:32,850 --> 00:31:33,350
+Put OK.
+
+367
+00:31:38,420 --> 00:31:42,260
+Now when the candle came, 22nd June itself the timing candle came.
+
+368
+00:31:43,140 --> 00:31:44,660
+But we need to trade July.
+
+369
+00:31:44,660 --> 00:31:49,540
+You can even trade this and you can enjoy the trend.
+
+370
+00:31:49,540 --> 00:31:55,860
+But normally what I will tell my people is try to take the low of the previous month
+
+371
+00:31:55,860 --> 00:32:01,220
+and the high of the previous month, put it in the indicator and trade.
+
+372
+00:32:01,220 --> 00:32:02,900
+Now in this case what happened?
+
+373
+00:32:02,900 --> 00:32:04,100
+This is the timing candle.
+
+374
+00:32:06,640 --> 00:32:08,400
+This is the support and resistance candle.
+
+375
+00:32:09,840 --> 00:32:10,560
+Now watch this.
+
+376
+00:32:12,320 --> 00:32:16,980
+After the timing candle, the market closed below.
+
+377
+00:32:20,390 --> 00:32:22,230
+Now we need to wait for the retracement.
+
+378
+00:32:22,230 --> 00:32:23,910
+But again the retracement has not happened.
+
+379
+00:32:23,910 --> 00:32:24,870
+No problem.
+
+380
+00:32:24,870 --> 00:32:28,950
+But the support and resistance candle will give lot of support here.
+
+381
+00:32:32,400 --> 00:32:35,120
+Once it breaks that, it will be a free fall.
+
+382
+00:32:37,700 --> 00:32:39,220
+Now again how to get the targets?
+
+383
+00:32:39,940 --> 00:32:41,060
+Now it closed below.
+
+384
+00:32:41,780 --> 00:32:43,620
+First we can go to the POB.
+
+385
+00:32:44,420 --> 00:32:46,500
+Put the timing candle low first.
+
+386
+00:32:46,500 --> 00:32:47,460
+3982.
+
+387
+00:32:49,870 --> 00:32:51,230
+Then the recent high.
+
+388
+00:32:51,230 --> 00:32:52,190
+Where is the recent high?
+
+389
+00:32:52,190 --> 00:32:53,630
+You can take even this high.
+
+390
+00:32:53,630 --> 00:32:55,070
+You can take even this high.
+
+391
+00:32:55,070 --> 00:32:59,310
+But from year to year it is more than 5% to move.
+
+392
+00:32:59,310 --> 00:33:01,310
+So we can go to the recent high.
+
+393
+00:33:01,310 --> 00:33:04,270
+You can take this high which is 4079.
+
+394
+00:33:07,490 --> 00:33:08,770
+4079.
+
+395
+00:33:09,410 --> 00:33:09,970
+Put OK.
+
+396
+00:33:10,960 --> 00:33:11,680
+Open POB.
+
+397
+00:33:15,750 --> 00:33:16,630
+Five targets done.
+
+398
+00:33:19,470 --> 00:33:23,390
+Sir, when it is retracing after breaking low of timing candle.
+
+399
+00:33:23,950 --> 00:33:29,310
+Then sir we are seeing when it is retracing after breaking the low of timing candle, sir.
+
+400
+00:33:29,310 --> 00:33:29,790
+Yeah.
+
+401
+00:33:29,790 --> 00:33:34,430
+Then we are seeing that below there is support line.
+
+402
+00:33:34,430 --> 00:33:38,750
+Then should we be cautious that it may take that point?
+
+403
+00:33:38,750 --> 00:33:41,630
+You can be cautious otherwise you have no fortune signals.
+
+404
+00:33:41,630 --> 00:33:43,230
+If it is in cell, be in cell only, no?
+
+405
+00:33:43,950 --> 00:33:44,670
+OK sir, no.
+
+406
+00:33:46,100 --> 00:33:51,060
+Now this timing candle is valid till you get the next zigzag.
+
+407
+00:33:52,020 --> 00:33:53,780
+Now if I open the zigzag now.
+
+408
+00:34:00,590 --> 00:34:01,870
+You got the new zigzag here?
+
+409
+00:34:04,880 --> 00:34:05,120
+Yes.
+
+410
+00:34:06,160 --> 00:34:07,040
+Now what we can do?
+
+411
+00:34:07,680 --> 00:34:11,920
+From this high to this low to get the new one over price time square.
+
+412
+00:34:12,630 --> 00:34:14,310
+So now I will show you how to do that.
+
+413
+00:34:16,900 --> 00:34:18,260
+Now I am going to take this high.
+
+414
+00:34:21,120 --> 00:34:27,760
+The high was 17th June, 915 candle.
+
+415
+00:34:28,480 --> 00:34:37,950
+And the low was 7th July, 915 candle.
+
+416
+00:34:37,950 --> 00:34:38,830
+So now put OK.
+
+417
+00:34:40,960 --> 00:34:43,840
+Now we got only the support and resistance candle here.
+
+418
+00:34:43,840 --> 00:34:44,400
+Yes or no?
+
+419
+00:34:49,200 --> 00:34:51,520
+The timing candle is coming only when?
+
+420
+00:34:51,520 --> 00:34:53,280
+23rd July.
+
+421
+00:34:55,780 --> 00:34:59,860
+Now you know which candle is going to be the price time square for BSE
+
+422
+00:35:00,580 --> 00:35:04,900
+in the month of July which is happening on 23rd of July.
+
+423
+00:35:04,900 --> 00:35:07,780
+So you can mark that candle high and low and take the trade.
+
+424
+00:35:07,780 --> 00:35:08,340
+Understood.
+
+425
+00:35:10,100 --> 00:35:13,540
+Now this support and resistance till you get the timing candle
+
+426
+00:35:13,540 --> 00:35:15,700
+which is going to happen on 23rd.
+
+427
+00:35:15,700 --> 00:35:21,220
+This support and resistance candle will give lot of resistance for the market.
+
+428
+00:35:24,180 --> 00:35:24,660
+Understood.
+
+429
+00:35:26,870 --> 00:35:27,830
+Yes sir.
+
+430
+00:35:27,830 --> 00:35:30,710
+But the trading we need to trade only on the timing candle.
+
+431
+00:35:32,450 --> 00:35:33,730
+Now we need to understand.
+
+432
+00:35:33,730 --> 00:35:35,490
+OK, now what is happening to the market?
+
+433
+00:35:35,490 --> 00:35:38,690
+Whether it is not able to break the support and resistance candle, go short.
+
+434
+00:35:40,210 --> 00:35:40,770
+No problem.
+
+435
+00:35:42,720 --> 00:35:43,280
+Understood.
+
+436
+00:35:44,450 --> 00:35:47,810
+Now let us go and trade this in gold.
+
+437
+00:35:49,230 --> 00:35:51,390
+Sir, just one doubt if I may.
+
+438
+00:35:51,390 --> 00:35:52,190
+Yeah.
+
+439
+00:35:52,190 --> 00:35:56,110
+Sir, in the zigzag you had put the standard deviation as 50 instead of 100.
+
+440
+00:35:56,110 --> 00:35:57,870
+Any particular reason for that, sir?
+
+441
+00:35:57,870 --> 00:36:00,350
+Normally I go with 100 because I do not want to trade
+
+442
+00:36:00,350 --> 00:36:01,950
+because this is actually 50-50.
+
+443
+00:36:01,950 --> 00:36:03,070
+Can you trade all these stocks?
+
+444
+00:36:04,320 --> 00:36:06,820
+OK, got it.
+
+445
+00:36:07,860 --> 00:36:09,220
+So I always keep 100.
+
+446
+00:36:10,370 --> 00:36:11,970
+Sometimes I keep 150 also.
+
+447
+00:36:13,220 --> 00:36:15,780
+See once in a month if you get one entry that is enough.
+
+448
+00:36:18,790 --> 00:36:19,590
+Understood sir.
+
+449
+00:36:19,590 --> 00:36:20,230
+Yeah.
+
+450
+00:36:20,230 --> 00:36:28,080
+Sir, how many times you trade?
+
+451
+00:36:28,080 --> 00:36:29,120
+How many times you trade?
+
+452
+00:36:29,120 --> 00:36:29,280
+No.
+
+453
+00:36:31,540 --> 00:36:36,740
+For example, you decided to trade only Dixen and you need only one one hour candle for the month.
+
+454
+00:36:36,740 --> 00:36:37,300
+Yes or no?
+
+455
+00:36:38,260 --> 00:36:39,220
+Right, yeah.
+
+456
+00:36:39,220 --> 00:36:40,020
+Great.
+
+457
+00:36:40,020 --> 00:36:41,380
+So one candle is enough.
+
+458
+00:36:41,380 --> 00:36:46,370
+You can even put 100-100 and then find out the candle and whenever the candle comes, come and trade.
+
+459
+00:36:46,370 --> 00:36:47,010
+Understood sir.
+
+460
+00:36:47,010 --> 00:36:50,050
+But why I am telling you should get within the first seven days
+
+461
+00:36:50,050 --> 00:36:53,970
+because you are going to give the entire 23 days to be with the market.
+
+462
+00:36:53,970 --> 00:36:54,850
+Yes or no?
+
+463
+00:36:54,850 --> 00:36:55,970
+Yeah, yeah.
+
+464
+00:36:55,970 --> 00:37:01,490
+That is why I am telling you try to get the timing candle within the first week of the month.
+
+465
+00:37:04,310 --> 00:37:08,470
+If the candle is going to be very small, it's a jackpot trade.
+
+466
+00:37:09,890 --> 00:37:10,370
+Got it.
+
+467
+00:37:10,370 --> 00:37:11,170
+Right sir.
+
+468
+00:37:11,170 --> 00:37:12,530
+It's a jackpot trade.
+
+469
+00:37:13,790 --> 00:37:14,030
+OK.
+
+470
+00:37:14,830 --> 00:37:16,830
+Now let's go and check XAEOS BT.
+
+471
+00:37:17,700 --> 00:37:23,060
+Sir, in this bank Nifty you have given this timing 13-15 on 15th July.
+
+472
+00:37:23,620 --> 00:37:30,900
+But during the previous class, you said that till 17th July, the combo timing is valid.
+
+473
+00:37:30,900 --> 00:37:31,860
+So what is this?
+
+474
+00:37:31,860 --> 00:37:33,220
+Madam, that is five minutes.
+
+475
+00:37:33,220 --> 00:37:34,260
+This is one hour, madam.
+
+476
+00:37:36,150 --> 00:37:40,150
+But then this timing we have to think or we have to think about that timing only?
+
+477
+00:37:40,150 --> 00:37:41,750
+Madam, that is five minutes candle.
+
+478
+00:37:41,750 --> 00:37:43,750
+This is one hour price time square candle, madam.
+
+479
+00:37:43,750 --> 00:37:45,350
+Both are different completely.
+
+480
+00:37:46,190 --> 00:37:47,710
+Whichever you want to trade, you trade.
+
+481
+00:37:48,430 --> 00:37:48,830
+OK.
+
+482
+00:37:50,050 --> 00:37:50,290
+OK.
+
+483
+00:37:50,290 --> 00:37:51,410
+This is a separate system.
+
+484
+00:37:51,410 --> 00:37:52,530
+That is a separate system.
+
+485
+00:37:52,530 --> 00:37:56,130
+That bank Nifty five minutes candle is based on the cyclic line.
+
+486
+00:37:56,130 --> 00:37:57,330
+This is not cyclic line.
+
+487
+00:37:58,530 --> 00:37:59,250
+OK.
+
+488
+00:37:59,250 --> 00:38:00,370
+This is not cyclic line.
+
+489
+00:38:01,070 --> 00:38:01,710
+So now let's go and check it.
+
+490
+00:38:01,710 --> 00:38:06,990
+And sir, do we have to adjust the numbers there, levels?
+
+491
+00:38:06,990 --> 00:38:08,910
+No need to adjust.
+
+492
+00:38:09,710 --> 00:38:10,910
+Stay with 50-50.
+
+493
+00:38:11,860 --> 00:38:12,980
+50-50.
+
+494
+00:38:12,980 --> 00:38:13,940
+OK.
+
+495
+00:38:13,940 --> 00:38:14,740
+Thank you.
+
+496
+00:38:14,740 --> 00:38:16,260
+Now let's go to XAEOS BT.
+
+497
+00:38:20,900 --> 00:38:25,890
+Now we got an high, we got a low.
+
+498
+00:38:25,890 --> 00:38:26,290
+Correct.
+
+499
+00:38:30,150 --> 00:38:32,550
+Now we are going to do the one hour price time square.
+
+500
+00:38:32,550 --> 00:38:33,670
+Now open the indicator.
+
+501
+00:38:45,470 --> 00:38:48,110
+Now we got the price time square candle here.
+
+502
+00:38:48,110 --> 00:38:50,190
+Sorry, the timing candle here.
+
+503
+00:38:53,870 --> 00:38:55,630
+And see the support and resistance candle.
+
+504
+00:38:55,630 --> 00:38:59,790
+How that market is rejecting exactly at the support and resistance candle.
+
+505
+00:38:59,790 --> 00:39:00,590
+Are you able to see it?
+
+506
+00:39:01,230 --> 00:39:01,790
+Yes, sir.
+
+507
+00:39:02,950 --> 00:39:03,910
+Now what happened here?
+
+508
+00:39:04,550 --> 00:39:08,950
+It closed above, got rejected at the support and resistance candle,
+
+509
+00:39:08,950 --> 00:39:13,750
+again came back, gave the entry here, and the retracement happened here.
+
+510
+00:39:16,210 --> 00:39:16,530
+Right.
+
+511
+00:39:17,680 --> 00:39:19,600
+You need to take the entry and be in long.
+
+512
+00:39:20,670 --> 00:39:23,630
+If it breaks this support and resistance candle on the higher side,
+
+513
+00:39:23,630 --> 00:39:25,920
+it is going to give momentum.
+
+514
+00:39:25,920 --> 00:39:26,400
+Understood?
+
+515
+00:39:29,110 --> 00:39:30,980
+Yes, sir.
+
+516
+00:39:30,980 --> 00:39:32,340
+But what you need to do is,
+
+517
+00:39:34,910 --> 00:39:39,920
+at least you need to keep 2-3 counters and trade.
+
+518
+00:39:40,830 --> 00:39:42,270
+Now this is in spotted.
+
+519
+00:39:43,790 --> 00:39:45,790
+And you think the stop loss will be a little high.
+
+520
+00:39:45,790 --> 00:39:46,350
+Yes or no?
+
+521
+00:39:49,230 --> 00:39:50,110
+Yes or no?
+
+522
+00:39:50,110 --> 00:39:50,910
+Yes, sir.
+
+523
+00:39:50,910 --> 00:39:53,710
+You want only small stop loss for big profit.
+
+524
+00:39:53,710 --> 00:39:54,670
+Yes or no?
+
+525
+00:39:54,670 --> 00:39:55,710
+Yes, sir.
+
+526
+00:39:56,430 --> 00:39:57,070
+Everyone is.
+
+527
+00:39:57,070 --> 00:39:57,710
+Always.
+
+528
+00:39:57,710 --> 00:39:58,750
+Always.
+
+529
+00:39:58,750 --> 00:39:59,550
+Always.
+
+530
+00:39:59,550 --> 00:39:59,870
+Yes.
+
+531
+00:40:01,550 --> 00:40:03,070
+That's why we come to you.
+
+532
+00:40:03,070 --> 00:40:05,470
+Our face will be looking like Vadivelu,
+
+533
+00:40:05,470 --> 00:40:06,830
+but we want only Aishwarya Rai.
+
+534
+00:40:06,830 --> 00:40:17,710
+Yes or no?
+
+535
+00:40:10,590 --> 00:40:19,090
+Yes sir, yes sir, yes sir. Human mentality. At least think positive, at least think bigger.
+
+536
+00:40:19,090 --> 00:40:26,830
+This is too much, too much, okay. Right, now let's go and check that, how to do that.
+
+537
+00:40:26,830 --> 00:40:36,390
+First what you do is, go to Nifty. Now, check the closing price of the Nifty of the
+
+538
+00:40:36,390 --> 00:40:45,880
+last month. For example, if I go to daily, now watch this very carefully, go to the
+
+539
+00:40:45,960 --> 00:40:51,240
+last day of the month, which was July, sorry, which was June. So now, what was the June
+
+540
+00:40:53,210 --> 00:41:06,880
+closing price? What was the June closing price? 23865. Which is near to 23900?
+
+541
+00:41:07,900 --> 00:41:22,350
+Yes sir. Yes. Now, let's go to 23900 call. Done. I have taken, but you need to take
+
+542
+00:41:22,350 --> 00:41:28,560
+monthly only, because we are going to trade the entire month. Yes or no? Yes sir.
+
+543
+00:41:28,560 --> 00:41:40,890
+Yes sir. So, we need to take monthly 23900 call. Now, change it to 1 hour. Now, mark,
+
+544
+00:41:40,890 --> 00:41:56,480
+now mark the predominant high in June, the predominant low in June. This is the
+
+545
+00:41:56,480 --> 00:42:01,960
+predominant high and predominant low of June month. Now, we are going to mark the 1 hour
+
+546
+00:42:01,960 --> 00:42:18,160
+price time square. The high was, happened on 25th June. The predominant means maximum of all.
+
+547
+00:42:18,400 --> 00:42:21,920
+Not the recent high and low, you can take that also, but normally I will go with
+
+548
+00:42:21,920 --> 00:42:40,970
+predominant high and low. Okay, 1115 candle. This one is this candle. Now, watch this.
+
+549
+00:42:42,570 --> 00:42:46,570
+The timing candle and the support and resistance candle are merging together,
+
+550
+00:42:46,570 --> 00:42:57,980
+yes or no? Yes sir. Were you able to see the merging here? Yes. Now, possibility that
+
+551
+00:42:57,980 --> 00:43:01,980
+it is going to give a bigger momentum on the upper side or on the lower side. Now, let's
+
+552
+00:43:01,980 --> 00:43:14,520
+go to the first timing candle. The timing candle was here. Yes or no? Yes sir. It closed above,
+
+553
+00:43:14,520 --> 00:43:19,080
+you got a retracement. Now, in this case, the stop loss is only 40 points or even if you take
+
+554
+00:43:19,080 --> 00:43:26,440
+the recent low also or even this low also, it is only roughly around 100 points. For 100 points,
+
+555
+00:43:26,440 --> 00:43:35,120
+it gave you 300 points on the higher side. Now, it closed below. Now, this candle will
+
+556
+00:43:35,120 --> 00:43:45,770
+give lot of resistance. This candle will give lot of resistance. But now, you got the new
+
+557
+00:43:47,480 --> 00:44:04,330
+zigzag, yes or no? Yes. Now, mark that new zigzag. Now, you got the timing candle.
+
+558
+00:44:07,360 --> 00:44:11,920
+It closed above, wait for the retracement, take the trade. But where is the resistance?
+
+559
+00:44:11,920 --> 00:44:20,780
+The resistance is here. Understood? Yes sir. So now, instead of doing this in spot,
+
+560
+00:44:20,780 --> 00:44:28,510
+you can do this in option itself. Faster it will be that line. Stop loss is very small
+
+561
+00:44:28,510 --> 00:44:37,160
+and you can enjoy the profit. Faster it will be that line. Huh? Faster it will be that
+
+562
+00:44:37,160 --> 00:44:44,300
+line, red line. This is the resistance level. Okay. Now, let's take BSE. Let's take BSE.
+
+563
+00:44:45,310 --> 00:44:53,680
+Now, let's go to daily. Now, check the closing price of the last month.
+
+564
+00:44:53,680 --> 00:45:04,460
+The closing price of the last month was 3865. You can take 3850 or 3900 or 3800. But always
+
+565
+00:45:04,460 --> 00:45:14,600
+try to trade the rounding number. Don't trade the intermediary numbers. Never.
+
+566
+00:45:17,600 --> 00:45:25,680
+Always go for the rounding number. So now, in this case, it was 3865. So, which one is
+
+567
+00:45:25,680 --> 00:45:41,820
+near to 3865? 3900. 3900. So now, first we will go to 3900 call. Now, one hour,
+
+568
+00:45:45,080 --> 00:45:52,360
+go to the previous I which happened in June. This is 15 and now you are getting here 7th July.
+
+569
+00:45:52,360 --> 00:45:59,580
+But we need to trade. We need to trade in July. Yes or no? Yes sir. So now, what we
+
+570
+00:45:59,580 --> 00:46:10,360
+can do, little bit common sense. This is the I and in the June month, this was somewhere around,
+
+571
+00:46:10,360 --> 00:46:20,380
+the low was somewhere here. Yes or no? Yes. Okay. Now, what you can do, simply go and
+
+572
+00:46:20,380 --> 00:46:52,190
+take that candle I, 15th June, 215 candle. Sir, here we are not following that low and low
+
+573
+00:46:52,910 --> 00:47:15,230
+of generated figure. Okay, current one. Now, you got the candle to trade. That candle is coming on
+
+574
+00:47:15,230 --> 00:47:27,200
+7th of July. Are you able to see it? Yes sir. Yes sir. The candle high was 63.5, low was 57.8.
+
+575
+00:47:27,200 --> 00:47:35,050
+Now, what is the stop loss here? 5 rupees? Yes sir. Now, now let's watch that.
+
+576
+00:47:36,380 --> 00:47:42,750
+First, it closed below the timing candle. You went short. This is the timing candle.
+
+577
+00:47:43,310 --> 00:47:49,070
+It closed below. You went short, but stop loss got triggered. Yes or no? Yes sir. Yes sir.
+
+578
+00:47:49,070 --> 00:47:54,540
+Now, again what you can do, wait for the retracement. Take the entry here. Stop loss
+
+579
+00:47:54,540 --> 00:48:04,880
+this low and you can trade the entire month. Stop loss is only 5 rupees. Right. Now,
+
+580
+00:48:04,880 --> 00:48:08,400
+let's take, don't trade this in reliance, reliance and all. You will be wasting your time.
+
+581
+00:48:09,930 --> 00:48:22,750
+Now, let's go to ABB. Go to the first spot chart. Why we are going to spot chart?
+
+582
+00:48:24,030 --> 00:48:28,830
+Price to get. Which type price we need to select. For that only we are going to
+
+583
+00:48:28,830 --> 00:48:36,510
+spot chart. Otherwise, nothing. Understood? Yes sir. Now, 30th June, the price was,
+
+584
+00:48:36,510 --> 00:48:43,150
+closing price was 7031. So, we can straight away go to 7000 call or 7000 put. Okay.
+
+585
+00:48:44,120 --> 00:48:59,230
+Now, let's take the put. Now, go to one hour time frame. Now, this is a high 11th June and this is
+
+586
+00:48:59,230 --> 00:49:22,400
+the low 23rd June. So, now mark it. So, why we choose put chart? No, no. You can do this in
+
+587
+00:49:22,400 --> 00:49:30,600
+call also. Now, this is the timing candle. Yes. Every time rejection, it closed below.
+
+588
+00:49:31,160 --> 00:49:37,770
+Till now, it is not able to cross. So, now again when it closed below this support and
+
+589
+00:49:37,770 --> 00:49:46,270
+resistance candle, it will go to 0 also. Option writer. Now, the same thing we will go to the
+
+590
+00:49:46,270 --> 00:49:48,830
+call. We will go to the call.
+
+591
+00:49:55,830 --> 00:50:03,660
+Now, the call here, if you take the, this is the high and this is the low. Now, let's
+
+592
+00:50:03,660 --> 00:50:17,150
+go and mark the high and low. This is the low and this is the, this is the timing handle.
+
+593
+00:50:17,150 --> 00:50:25,620
+Close to below, retracement done, game over. What is the stop loss here? The stop
+
+594
+00:50:25,620 --> 00:50:30,730
+loss is roughly around 19 points. If you take the recent high also, the stop loss
+
+595
+00:50:31,170 --> 00:50:36,170
+is roughly around mostly 35 points. For 35 points, how much it has given as of now?
+
+596
+00:50:36,170 --> 00:50:45,980
+From 360 to 120. The low retracement here. No, no, the retracement happened here.
+
+597
+00:50:45,980 --> 00:50:53,320
+Sir, but this happened in June, sir. Yeah, 22nd June it happened. So, we can
+
+598
+00:50:53,320 --> 00:50:58,320
+avoid this. But we marked the levels only at the end of June.
+
+599
+00:50:58,320 --> 00:51:03,180
+Yeah, yeah. Now, what you can do? You can take this low also. If you want to
+
+600
+00:51:03,620 --> 00:51:12,150
+trade in July, this high, because this is the 29th June, where it made the low. So,
+
+601
+00:51:12,150 --> 00:51:25,180
+now you can take this also. Now, let's take that to trade the July. Got it?
+
+602
+00:51:25,180 --> 00:51:30,810
+Now, we are going to trade July. When the candle happened, it came, the candle
+
+603
+00:51:30,810 --> 00:51:37,160
+happened on 6th of July. This is the timing candle. It went up, again gave the
+
+604
+00:51:37,160 --> 00:51:42,160
+retracement, close to below, stop loss triggered. Now, when it goes again here,
+
+605
+00:51:42,600 --> 00:51:51,890
+you can go short. Understood? You can sell the call or you can go and buy the put.
+
+606
+00:51:51,890 --> 00:51:56,890
+That means we can change the lower values and higher values according to chart?
+
+607
+00:51:56,890 --> 00:52:01,890
+No. If you want to trade the first week of July, then you need to go to the
+
+608
+00:52:01,890 --> 00:52:09,110
+lower low. With the low which happened recently, before the month connected.
+
+609
+00:52:09,110 --> 00:52:11,810
+Yes. Understood?
+
+610
+00:52:11,810 --> 00:52:22,460
+Yes. Now, let's go to Bitcoin.
+
+611
+00:52:22,900 --> 00:52:39,370
+Now, let's go and take July. It's already here. Now, let's go to June.
+
+612
+00:52:39,370 --> 00:53:09,600
+June is here. The high is here and you can take this low.
+
+613
+00:53:09,600 --> 00:53:12,600
+Now, let's go to the timing candle. The timing candle was here.
+
+614
+00:53:12,600 --> 00:53:21,210
+It closed above, retracement done, but your stop loss got triggered.
+
+615
+00:53:21,210 --> 00:53:25,210
+Again, you went short on the retracement, your stop loss got triggered.
+
+616
+00:53:25,650 --> 00:53:32,000
+Again, it gave the entry on the long side. Now, we are here. Understood?
+
+617
+00:53:32,000 --> 00:53:33,860
+Yes, sir.
+
+618
+00:53:33,860 --> 00:53:38,440
+Full month you can trade. Full month only that particular candle.
+
+619
+00:53:38,440 --> 00:53:43,440
+You don't need to use other zigzag candles. One full month only this candle is enough.
+
+620
+00:53:43,440 --> 00:53:53,930
+If it is going to be very small, be happy. But this is again 1000 points range. Yes or no?
+
+621
+00:53:53,930 --> 00:53:54,930
+Yes.
+
+622
+00:53:54,930 --> 00:54:00,730
+Once it hits that 2 stop loss...
+
+623
+00:54:01,170 --> 00:54:04,930
+As of now, it has given 4000 points.
+
+624
+00:54:04,930 --> 00:54:07,930
+As of now, it has given more than 4000 points.
+
+625
+00:54:07,930 --> 00:54:11,500
+Roughly around 4700 points it has given till now.
+
+626
+00:54:11,500 --> 00:54:16,000
+One candle is enough.
+
+627
+00:54:16,000 --> 00:54:20,190
+You can also do this in Dow Jones. You can also do this in XI USD.
+
+628
+00:54:20,190 --> 00:54:25,110
+Now, let's go to Euro USD. Anybody trades Forex here?
+
+629
+00:54:25,110 --> 00:54:27,680
+Anybody?
+
+630
+00:54:27,680 --> 00:54:29,680
+In demo?
+
+631
+00:54:29,680 --> 00:54:31,680
+Yes, sir.
+
+632
+00:54:31,680 --> 00:54:35,810
+That is all okay. But will you trade is what I am asking.
+
+633
+00:54:35,810 --> 00:54:37,810
+Yes, sir.
+
+634
+00:54:38,250 --> 00:54:41,140
+Let's go to June month.
+
+635
+00:54:47,130 --> 00:54:58,330
+Now, June month I was here and June month low was here.
+
+636
+00:54:58,330 --> 00:55:08,370
+Watch this very carefully.
+
+637
+00:55:08,370 --> 00:55:18,010
+June month low was here and June month I was here.
+
+638
+00:55:37,770 --> 00:55:40,790
+Now, watch this.
+
+639
+00:55:40,790 --> 00:55:42,820
+When is the timing candle?
+
+640
+00:55:42,820 --> 00:55:44,820
+The timing candle has come just now.
+
+641
+00:55:44,820 --> 00:55:47,850
+Yes.
+
+642
+00:55:48,290 --> 00:55:52,290
+But you want to trade, no. First week is not there.
+
+643
+00:55:52,290 --> 00:55:57,930
+So, you need to find the support and resistance candle for the first week to trade the entire month.
+
+644
+00:55:57,930 --> 00:55:58,930
+Yes or no?
+
+645
+00:55:58,930 --> 00:56:00,210
+Yes, sir.
+
+646
+00:56:00,210 --> 00:56:01,210
+Now, what you can do?
+
+647
+00:56:01,210 --> 00:56:05,210
+Ignore the predominant high and low.
+
+648
+00:56:05,210 --> 00:56:10,210
+Now, go to the high and low which happened recently before July.
+
+649
+00:56:10,210 --> 00:56:14,660
+Before the July month start, take the recent high and low.
+
+650
+00:56:14,660 --> 00:56:22,620
+Now, let's go to July 1st. This is July starting.
+
+651
+00:56:23,060 --> 00:56:25,130
+So, now what we can do?
+
+652
+00:56:25,130 --> 00:56:30,820
+This is the low and this is the high before the July starting.
+
+653
+00:56:30,820 --> 00:56:32,820
+Yes or no?
+
+654
+00:56:32,820 --> 00:56:33,820
+Yes.
+
+655
+00:56:33,820 --> 00:56:34,820
+Yes, sir.
+
+656
+00:56:34,820 --> 00:56:37,650
+Now, mark that candle high and low.
+
+657
+00:56:37,650 --> 00:56:46,550
+Sir, we are adjusting that high and low in good terms, right?
+
+658
+00:56:46,550 --> 00:56:51,550
+Because you want to get that trade within July 7th, no?
+
+659
+00:56:51,550 --> 00:56:53,550
+Right, sir.
+
+660
+00:56:53,550 --> 00:56:56,550
+For that we are adjusting. But normally I won't adjust.
+
+661
+00:56:57,440 --> 00:57:01,440
+I stay with that predominant high and low only, then I will trade.
+
+662
+00:57:01,440 --> 00:57:05,440
+But the monkey mind will not allow, no?
+
+663
+00:57:05,440 --> 00:57:06,440
+Yes, sir.
+
+664
+00:57:06,440 --> 00:57:09,440
+Sir, we need to blindly follow that zigzag values.
+
+665
+00:57:09,440 --> 00:57:13,080
+Yes, yes. Blindly follow the zigzag.
+
+666
+00:57:13,910 --> 00:57:16,910
+Otherwise, little bit common sense. That's all.
+
+667
+00:57:16,910 --> 00:57:21,890
+Okay, I marked the high and low.
+
+668
+00:57:21,890 --> 00:57:23,890
+Now, let's go and check the timing candle.
+
+669
+00:57:23,890 --> 00:57:27,330
+Now, watch this.
+
+670
+00:57:27,330 --> 00:57:32,330
+The timing candle and the support and resistance candle are within the convergence, yes or no?
+
+671
+00:57:32,770 --> 00:57:33,770
+Yes, sir.
+
+672
+00:57:33,770 --> 00:57:34,770
+They are merged.
+
+673
+00:57:34,770 --> 00:57:39,210
+Both merged. No possibility of a bigger momentum.
+
+674
+00:57:39,210 --> 00:57:41,890
+Are you able to see it now?
+
+675
+00:57:41,890 --> 00:57:43,890
+Sir, but there is no retracement.
+
+676
+00:57:43,890 --> 00:57:51,050
+Wait, no. It closed above?
+
+677
+00:57:51,050 --> 00:57:52,050
+Yes.
+
+678
+00:57:52,050 --> 00:57:53,050
+But no retracement?
+
+679
+00:57:53,050 --> 00:57:54,050
+Yes.
+
+680
+00:57:54,050 --> 00:57:57,050
+Again, it came down here. Here also no retracement. Now it is there.
+
+681
+00:57:57,050 --> 00:58:00,050
+So, now what you can do? How to take the entry?
+
+682
+00:58:00,050 --> 00:58:01,050
+Fortune signal, sir.
+
+683
+00:58:01,050 --> 00:58:02,050
+That's all.
+
+684
+00:58:02,050 --> 00:58:03,490
+Fortune signal?
+
+685
+00:58:03,930 --> 00:58:06,450
+Go to 5 minutes time frame.
+
+686
+00:58:06,450 --> 00:58:10,640
+Open the fortune signals and take the entry.
+
+687
+00:58:10,640 --> 00:58:15,260
+I don't know when I gave the entry.
+
+688
+00:58:15,260 --> 00:58:17,260
+It gave a buy here.
+
+689
+00:58:17,260 --> 00:58:21,770
+You can take the entry or you got a magical candle also.
+
+690
+00:58:21,770 --> 00:58:23,770
+After the buy, you got a magical candle also.
+
+691
+00:58:23,770 --> 00:58:27,770
+You can keep this as a small stop loss and you can trade.
+
+692
+00:58:27,770 --> 00:58:28,770
+Otherwise, fake sell here.
+
+693
+00:58:28,770 --> 00:58:32,770
+That also you can trade and you can enjoy the entire momentum for the month.
+
+694
+00:58:32,770 --> 00:58:33,840
+Understood?
+
+695
+00:58:34,280 --> 00:58:35,280
+Put the POB.
+
+696
+00:58:35,280 --> 00:58:40,280
+Once you get the sixth target, close the system and enjoy for the next one month.
+
+697
+00:58:40,280 --> 00:58:43,050
+No need to trade.
+
+698
+00:58:43,050 --> 00:58:47,380
+No need to trade.
+
+699
+00:58:47,380 --> 00:58:53,380
+So, you can take three stocks and put this one hour price time square system in the
+
+700
+00:58:53,380 --> 00:58:58,530
+option chart and trade.
+
+701
+00:58:58,530 --> 00:59:03,560
+And you know the price time square very well when it is going to come in the first
+
+702
+00:59:03,560 --> 00:59:05,560
+week of July or first week of August.
+
+703
+00:59:05,560 --> 00:59:07,720
+So, you don't need to worry about it.
+
+704
+00:59:08,160 --> 00:59:11,160
+No need to trade on 1st of August, 2nd of August, 3rd of August.
+
+705
+00:59:11,160 --> 00:59:13,050
+Sleep.
+
+706
+00:59:13,050 --> 00:59:17,000
+Sleep.
+
+707
+00:59:17,000 --> 00:59:18,000
+Take rest.
+
+708
+00:59:18,000 --> 00:59:19,540
+No problem.
+
+709
+00:59:19,540 --> 00:59:21,540
+When the candle comes, take the trade.
+
+710
+00:59:21,540 --> 00:59:25,850
+Full month is there.
+
+711
+00:59:25,850 --> 00:59:35,850
+Sir, there must be several instances where retracement is done and we need to off
+
+712
+00:59:35,850 --> 00:59:39,970
+from FS signal.
+
+713
+00:59:39,970 --> 00:59:42,970
+Without using FS signal, sir, while…
+
+714
+00:59:43,410 --> 00:59:46,410
+Then you need to wait for the retracement only.
+
+715
+00:59:46,410 --> 00:59:49,410
+So, there must be several instances.
+
+716
+00:59:50,950 --> 01:00:29,940
+50-50 is default, but you also suggested 100, so what is your suggestion?
+
+717
+01:00:29,940 --> 01:00:33,940
+I use 100, I use 150, you use 50, no, what is the problem?
+
+718
+01:00:34,940 --> 01:00:45,340
+I don't want, see based on the 50, I got this many counters. Can I trade all this? Impossible.
+
+719
+01:00:46,500 --> 01:00:52,880
+But if I put 100-100, I will be getting only one or two. That I will focus.
+
+720
+01:00:54,300 --> 01:00:55,490
+Thank you.
+
+721
+01:00:56,490 --> 01:00:57,490
+Ram Kumar.
+
+722
+01:00:59,290 --> 01:01:09,290
+Sir, you told that we can do it in options for stocks, but what happens is when I do it in options, I don't see the price going like profit and loss, it is showing delay actually, is that a matter?
+
+723
+01:01:10,290 --> 01:01:25,760
+Only in Sensex boss, nothing else, rest everything is paka. Only Sensex, there is a delay of 15 minutes, if you pay 2500 rupees, that also you will get like, that is only in Sensex.
+
+724
+01:01:28,660 --> 01:01:30,200
+Pranav.
+
+725
+01:01:32,420 --> 01:01:34,420
+Sir, how do you find those stocks and all like in the XC sheet?
+
+726
+01:01:36,150 --> 01:01:38,150
+How do I find that stocks? Which stocks?
+
+727
+01:01:39,220 --> 01:01:48,750
+I am just, I mean, you just said before like, if you put like 100 zigzag, you will have like those stocks and all like.
+
+728
+01:01:49,750 --> 01:01:54,820
+No, no, that and all I will not do boss. I have my own stock, I will trade, I will watch only in that stock.
+
+729
+01:01:55,820 --> 01:01:58,820
+Which stock you selected for the timing candle? Which stock you selected?
+
+730
+01:01:59,820 --> 01:02:01,040
+M&M.
+
+731
+01:02:02,040 --> 01:02:03,040
+Same M&M you do know.
+
+732
+01:02:04,040 --> 01:02:05,100
+Okay.
+
+733
+01:02:06,100 --> 01:02:09,260
+Don't look out for stocks, if you want to make money. Jairam.
+
+734
+01:02:11,540 --> 01:02:13,920
+Jairam.
+
+735
+01:02:14,920 --> 01:02:17,920
+Guruji, namaskar Guruji. Please give me the gist of today's.
+
+736
+01:02:21,100 --> 01:02:22,860
+What?
+
+737
+01:02:23,860 --> 01:02:26,990
+Gist of today's teaching Guruji. You have told so many things.
+
+738
+01:02:27,990 --> 01:02:54,000
+Not so many things, very clear. I will send you, whatever I send you for POB, I will send you the same thing for that one hour TPS also. For example, if I put these three, I will send you, you can use.
+
+739
+01:02:54,000 --> 01:02:55,000
+Thank you, thank you Guruji.
+
+740
+01:02:56,000 --> 01:02:59,000
+This is what I have talked about today, okay. Right, Sunil.
+
+741
+01:03:00,000 --> 01:03:04,000
+Sir, could you please show one example in Sensex options, like how will be.
+
+742
+01:03:05,000 --> 01:03:06,000
+Yeah, why not. Let's go to Sensex.
+
+743
+01:03:10,100 --> 01:03:11,100
+Thank you sir.
+
+744
+01:03:12,100 --> 01:03:13,100
+First what I need to do, tell me that first.
+
+745
+01:03:14,680 --> 01:03:16,680
+First we will mark the high and low over here.
+
+746
+01:03:19,600 --> 01:03:20,600
+First what I need to do.
+
+747
+01:03:21,600 --> 01:03:22,600
+No, the last days are candle.
+
+748
+01:03:22,600 --> 01:03:36,860
+First go to the daily and take the last month closing price. What is the last month closing price of 30th, June, it was 76,478.
+
+749
+01:03:37,860 --> 01:03:42,430
+So can we take 76,500 call or 76,500 put?
+
+750
+01:03:43,430 --> 01:03:44,460
+Yes.
+
+751
+01:03:44,460 --> 01:03:45,460
+Yes or no?
+
+752
+01:03:45,460 --> 01:03:46,460
+Yes.
+
+753
+01:03:46,460 --> 01:03:58,930
+Now let's go to 76,500 put. Monthly, monthly 76,500 put or 76,500 call, whatever you want, you can take.
+
+754
+01:04:00,380 --> 01:04:13,860
+Now one hour. Now you need to go and check where the high made in June and where the low made in June.
+
+755
+01:04:14,860 --> 01:04:18,860
+So the high made in June was here and the low made in June was here. Yes or no?
+
+756
+01:04:19,860 --> 01:04:21,750
+Yes.
+
+757
+01:04:21,750 --> 01:04:32,560
+This one and this one. So now we will mark that candle.
+
+758
+01:04:38,490 --> 01:04:43,490
+Now we are going to use the POV, sorry, one hour price time square.
+
+759
+01:04:44,490 --> 01:04:54,260
+This is the previous one. So we are going to take the previous one, 9th, June, 10, 15 and the high made was here.
+
+760
+01:04:56,440 --> 01:04:57,440
+Now let's see what happened.
+
+761
+01:04:58,440 --> 01:05:02,860
+Now this is the timing candle. It closed above, gave the retracement.
+
+762
+01:05:03,860 --> 01:05:04,860
+You entered. But next day what happened?
+
+763
+01:05:05,860 --> 01:05:07,560
+Gap down.
+
+764
+01:05:08,560 --> 01:05:09,820
+Gap down.
+
+765
+01:05:09,820 --> 01:05:10,820
+Gap down.
+
+766
+01:05:11,820 --> 01:05:15,010
+It's a loss. Now what is happening? Again it is going and touching where?
+
+767
+01:05:16,010 --> 01:05:19,540
+The support and resistance line.
+
+768
+01:05:20,540 --> 01:05:27,560
+Understood. Now if you want to trade from next week, what you can do now?
+
+769
+01:05:28,560 --> 01:05:34,900
+Now mark this candle high and low. Now let's go and mark that candle high and low.
+
+770
+01:05:35,900 --> 01:05:43,520
+Okay.
+
+771
+01:05:44,520 --> 01:05:47,790
+Now you got the timing candle closed above.
+
+772
+01:05:48,790 --> 01:05:50,370
+Yes.
+
+773
+01:05:50,370 --> 01:05:52,370
+This is your stop loss. As of now stop loss not triggered.
+
+774
+01:05:53,370 --> 01:05:56,370
+Now you are in the long. And now where is the resistance?
+
+775
+01:05:57,370 --> 01:05:59,360
+Resistance?
+
+776
+01:06:00,360 --> 01:06:01,360
+Yes.
+
+777
+01:06:02,360 --> 01:06:03,420
+Are you able to see it?
+
+778
+01:06:04,420 --> 01:06:05,420
+Yes.
+
+779
+01:06:08,600 --> 01:06:12,600
+Got it? Very easy. But the result is 95% accuracy.
+
+780
+01:06:13,600 --> 01:06:15,270
+Okay.
+
+781
+01:06:16,270 --> 01:06:22,270
+If you are a positional player, if you are a swing trader, this one system combined with the POV, your life is set.
+
+782
+01:06:22,270 --> 01:06:25,900
+You don't need any more statistics.
+
+783
+01:06:26,940 --> 01:06:30,940
+Sir, we can choose any of the chart. Either call or output.
+
+784
+01:06:31,940 --> 01:06:32,940
+Anything sir.
+
+785
+01:06:34,030 --> 01:06:35,030
+Okay sir.
+
+786
+01:06:36,030 --> 01:06:37,030
+Thank you sir.
+
+787
+01:06:38,030 --> 01:06:40,030
+Please sit in the coaching shipyard.
+
+788
+01:06:42,790 --> 01:06:43,790
+Okay.
+
+789
+01:06:49,180 --> 01:06:50,590
+Okay sir.
+
+790
+01:06:52,550 --> 01:06:53,550
+Raise your hand first.
+
+791
+01:07:00,660 --> 01:07:06,690
+Now coaching shipyard, this is the closing price of June.
+
+792
+01:07:06,690 --> 01:07:07,690
+Now what is the closing price?
+
+793
+01:07:10,190 --> 01:07:11,190
+1500.
+
+794
+01:07:12,420 --> 01:07:15,420
+Right. So now let's go to, let's go to 1500 call.
+
+795
+01:07:20,610 --> 01:07:21,610
+Go to 1 hour.
+
+796
+01:07:46,670 --> 01:07:47,670
+This is the timing candle.
+
+797
+01:07:51,040 --> 01:07:52,040
+Closed below but no retracement.
+
+798
+01:07:53,040 --> 01:07:54,040
+And it was below the support line also.
+
+799
+01:07:55,040 --> 01:07:56,040
+Game over.
+
+800
+01:07:58,260 --> 01:08:01,180
+Got it?
+
+801
+01:08:02,180 --> 01:08:03,400
+Manthan Sharma.
+
+802
+01:08:05,710 --> 01:08:06,710
+Sure.
+
+803
+01:08:07,710 --> 01:08:08,710
+Manthan Sharma.
+
+804
+01:08:08,710 --> 01:08:12,710
+Now, previous high and low basis zigzag and one hour high and low.
+
+805
+01:08:13,710 --> 01:08:14,710
+This is that without using a tool we can trade.
+
+806
+01:08:15,710 --> 01:08:16,710
+Right.
+
+807
+01:08:18,420 --> 01:08:25,420
+Sir, the strategy you taught today, the last high and low basis is zigzag and the one hour high and low.
+
+808
+01:08:26,420 --> 01:08:30,420
+Through this we can trade without using a tool, indicator.
+
+809
+01:08:31,420 --> 01:08:32,420
+Yeah, you don't need that.
+
+810
+01:08:33,830 --> 01:08:34,830
+And the basis those high and low we can trade.
+
+811
+01:08:35,830 --> 01:08:37,280
+Yes.
+
+812
+01:08:38,280 --> 01:08:39,280
+Okay sir. Thank you.
+
+813
+01:08:43,060 --> 01:08:44,860
+Okay.
+
+814
+01:08:45,860 --> 01:08:46,860
+Sir, can you explain it in XAU?
+
+815
+01:08:48,440 --> 01:08:49,440
+I told, I already showed you, no?
+
+816
+01:08:51,560 --> 01:08:52,560
+I already showed in XAU STG boss.
+
+817
+01:08:56,920 --> 01:08:57,920
+Sir, no sir.
+
+818
+01:08:59,820 --> 01:09:00,820
+Sir, can you please move?
+
+819
+01:09:01,820 --> 01:09:03,820
+Sir, please can you show me in MCX stock?
+
+820
+01:09:04,820 --> 01:09:05,820
+I am trading in only stock sir.
+
+821
+01:09:06,820 --> 01:09:07,820
+MCX.
+
+822
+01:09:08,820 --> 01:09:10,820
+Whatever I showed in coaching shipyard, the same thing in MCX.
+
+823
+01:09:11,820 --> 01:09:12,820
+Now whether it is trading in Jupiter, same India only, no?
+
+824
+01:09:13,820 --> 01:09:14,980
+Earth only, no?
+
+825
+01:09:15,980 --> 01:09:16,980
+What is the rule you tell me?
+
+826
+01:09:17,980 --> 01:09:20,670
+Now what to do in MCX you tell me?
+
+827
+01:09:22,380 --> 01:09:29,380
+Sir, I have marked for the month of July, 6th July.
+
+828
+01:09:30,380 --> 01:09:33,380
+I have marked for 30 minutes high and low for POB.
+
+829
+01:09:34,380 --> 01:09:36,380
+That time they have shown the target.
+
+830
+01:09:37,380 --> 01:09:40,380
+After fourth or fifth target, that retrace and…
+
+831
+01:09:40,850 --> 01:09:48,850
+Stop loss hit. So, can we use that 30 instead of 30 minutes this one hour also, sir?
+
+832
+01:09:48,850 --> 01:09:58,150
+That is separate system, this is separate system. Why you are mingling both? Why you are mingling both?
+
+833
+01:09:59,330 --> 01:10:05,330
+That system you want to trade weekly, you are marking the first 30 minutes iron load, taking the trade, putting the POB, correct?
+
+834
+01:10:05,330 --> 01:10:06,550
+Yes, sir.
+
+835
+01:10:06,550 --> 01:10:14,630
+This is one hour price time square, Baba. This is in one hour time frame. Why you are comparing one hour and 30 minutes?
+
+836
+01:10:14,630 --> 01:10:15,630
+Okay.
+
+837
+01:10:15,630 --> 01:10:23,630
+This is a separate system. That is just you are marking the first 30 minutes candle and you are trading. But this is much, much powerful than that.
+
+838
+01:10:23,630 --> 01:10:30,050
+Means this we can use for sir more than weekly means positional monthly, not for weekly.
+
+839
+01:10:30,050 --> 01:10:31,050
+No weekly.
+
+840
+01:10:31,050 --> 01:10:35,230
+Okay, sir. Thank you.
+
+841
+01:10:35,230 --> 01:10:36,230
+Full month.
+
+842
+01:10:36,230 --> 01:10:37,230
+Okay.
+
+843
+01:10:37,230 --> 01:10:39,440
+Tiyasampath.
+
+844
+01:10:39,440 --> 01:10:41,110
+Tiyasampath.
+
+845
+01:10:41,110 --> 01:10:43,010
+Yes.
+
+846
+01:10:43,010 --> 01:10:44,010
+Manik, sir.
+
+847
+01:10:44,010 --> 01:10:45,010
+Yes.
+
+848
+01:10:45,010 --> 01:10:53,070
+In the last period, we have done homework in POB, sir. Approximately, sir, 6 stop losses and 6000 point profit, sir.
+
+849
+01:10:53,070 --> 01:10:55,290
+Okay.
+
+850
+01:10:55,290 --> 01:10:56,290
+Next person, sir.
+
+851
+01:10:56,290 --> 01:10:57,290
+Raghavan.
+
+852
+01:10:57,290 --> 01:10:58,290
+Raghavan.
+
+853
+01:10:58,290 --> 01:11:12,600
+Yes, sir. Sorry, sir. Just I would like to add one point on option. Like you, for example, you take Sensex and show one input, right?
+
+854
+01:11:12,600 --> 01:11:26,700
+So, before taking trade, we have to compare the same strike in call also. Okay. Suppose which premium is less, better and also we need to correlate with the index also, right?
+
+855
+01:11:26,700 --> 01:11:34,700
+So, which one is low price, so that will be give move faster, sir.
+
+856
+01:11:34,700 --> 01:11:36,700
+Don't apply the monkey.
+
+857
+01:11:36,700 --> 01:11:38,400
+Okay.
+
+858
+01:11:38,400 --> 01:11:41,400
+Simply mark the candle iron low, take the trade.
+
+859
+01:11:41,400 --> 01:11:42,530
+Okay.
+
+860
+01:11:42,530 --> 01:11:43,530
+No, no.
+
+861
+01:11:43,530 --> 01:11:47,530
+No need to do all that. Simply mark the candle iron low, take the trade.
+
+862
+01:11:47,530 --> 01:11:57,530
+No, no. Because you take, for example, you take putt, right? That time, the price is already high. That is 2000.
+
+863
+01:11:57,530 --> 01:12:01,530
+That is what I am telling you. That is what I am telling you. That is monkey.
+
+864
+01:12:01,530 --> 01:12:02,750
+Okay.
+
+865
+01:12:02,750 --> 01:12:06,070
+Forget that. Mark the iron low, take the trade.
+
+866
+01:12:06,070 --> 01:12:07,070
+Okay.
+
+867
+01:12:07,070 --> 01:12:11,250
+Seelakshmi. Seelakshmi.
+
+868
+01:12:11,250 --> 01:12:13,440
+Good morning, sir.
+
+869
+01:12:13,440 --> 01:12:18,440
+Sir, I don't know whether I can ask it sir. I am very new to trading.
+
+870
+01:12:18,440 --> 01:12:25,440
+I don't know how to trade in broker platform. I don't know how to sell.
+
+871
+01:12:25,440 --> 01:12:28,700
+Oh, you don't know how to buy and how to sell?
+
+872
+01:12:28,700 --> 01:12:35,950
+In options. I know the basics of trading, but I have not taken a single trade also.
+
+873
+01:12:35,950 --> 01:12:37,950
+Who is your broker?
+
+874
+01:12:37,950 --> 01:12:39,240
+Triers.
+
+875
+01:12:39,240 --> 01:12:42,240
+Triers, no. Kindly go to YouTube channel.
+
+876
+01:12:42,240 --> 01:12:43,240
+Okay, sir.
+
+877
+01:12:43,240 --> 01:12:47,240
+Then put how to place order in flyers. It will give you video.
+
+878
+01:12:47,240 --> 01:12:48,240
+Okay, sir.
+
+879
+01:12:48,240 --> 01:12:56,240
+How to put the stop-loss order, how to buy the call, how to sell the call, how to put the stop-loss order, how to put the target, everything it will teach you.
+
+880
+01:12:56,240 --> 01:12:57,240
+Okay, okay.
+
+881
+01:12:57,240 --> 01:12:59,240
+Watch the video first. If there is any doubt, ask me.
+
+882
+01:12:59,240 --> 01:13:00,240
+Okay, sir. Thank you, sir.
+
+883
+01:13:00,240 --> 01:13:09,140
+Tejas. Tejas. Tejas.
+
+884
+01:13:09,140 --> 01:13:16,270
+Sir, can you, how can we manually calculate this 1 over 10?
+
+885
+01:13:16,270 --> 01:13:19,270
+There is no manual calculation. You can use this calculator. It will come automatically.
+
+886
+01:13:19,270 --> 01:13:20,270
+Okay, okay.
+
+887
+01:13:20,270 --> 01:13:29,450
+You put the high and low, sorry, high, time, sorry, date, time, date, time you will put. For example, I will show you.
+
+888
+01:13:29,450 --> 01:13:36,570
+Now let's take this one and the same thing you will take. Now just take this one.
+
+889
+01:13:36,570 --> 01:13:55,080
+Okay? So now we got the timing candle here. Now I am going to put the same thing in the website.
+
+890
+01:13:55,080 --> 01:14:38,290
+30th June, 9.15. Then 3rd July, 10.15.
+
+891
+01:14:38,290 --> 01:14:44,470
+Sir, previous date is always high or always low. Is there any mandatory condition?
+
+892
+01:14:44,470 --> 01:14:47,990
+Yeah. So the previous will be the first one.
+
+893
+01:14:47,990 --> 01:14:51,110
+First one means always high one.
+
+894
+01:14:51,110 --> 01:14:54,110
+High or low, anything. It should be previous one.
+
+895
+01:14:54,110 --> 01:14:55,110
+Okay.
+
+896
+01:14:55,110 --> 01:15:14,270
+9.15. So now I got this. Then calculate. That's all.
+
+897
+01:15:14,270 --> 01:15:20,800
+It will give you the timing candle. It will give you the support and resistance candle. Got it?
+
+898
+01:15:20,800 --> 01:15:22,440
+Okay.
+
+899
+01:15:22,440 --> 01:15:27,640
+Right. Pranav.
+
+900
+01:15:27,640 --> 01:15:30,640
+Sir, what about the indicator after the close?
+
+901
+01:15:30,640 --> 01:15:35,640
+No, if you want. Right now we are not giving this indicator to anyone. But anyway, Bagesh is planning for it.
+
+902
+01:15:35,640 --> 01:15:40,900
+So before you finish the thing, this will come for circulation.
+
+903
+01:15:40,900 --> 01:15:41,900
+Thank you.
+
+904
+01:15:41,900 --> 01:15:42,900
+Madhav.
+
+905
+01:15:42,900 --> 01:15:49,920
+Good morning, sir. Just I need to understand the, I understood the last month closing price.
+
+906
+01:15:49,920 --> 01:15:55,920
+Then coming to options, selecting the same strike price and then going to the call or whatever the put you choose.
+
+907
+01:15:55,920 --> 01:16:00,920
+Can you explain again after selecting the call price how to do the zigzag and this one hour?
+
+908
+01:16:00,920 --> 01:16:05,920
+First you take the call and then put the first zigzag first.
+
+909
+01:16:05,920 --> 01:16:06,920
+Okay.
+
+910
+01:16:06,920 --> 01:16:09,920
+Then you use the one hour price time square indicator.
+
+911
+01:16:09,920 --> 01:16:18,000
+Okay. Can you just do one more time for any of this coaching?
+
+912
+01:16:18,000 --> 01:16:21,000
+One hour I was teaching that only.
+
+913
+01:16:21,000 --> 01:16:23,000
+Just because.
+
+914
+01:16:23,000 --> 01:16:25,000
+Tell me one stop, which you like.
+
+915
+01:16:25,000 --> 01:16:27,000
+Okay, Dixon, Dixon.
+
+916
+01:16:27,000 --> 01:16:29,000
+Dixon, over. Tell me any other stop.
+
+917
+01:16:29,000 --> 01:16:32,000
+Okay, then MCX.
+
+918
+01:16:32,000 --> 01:16:34,000
+That also done, anything?
+
+919
+01:16:34,000 --> 01:16:35,510
+Maruthi Suzuki.
+
+920
+01:16:35,510 --> 01:16:37,510
+ABB, ABB.
+
+921
+01:16:37,510 --> 01:16:40,510
+ABB also done. Let's go to Maruthi.
+
+922
+01:16:40,510 --> 01:16:46,260
+Okay, fine.
+
+923
+01:16:46,260 --> 01:16:51,390
+First we need to go and take the daily candle.
+
+924
+01:16:51,390 --> 01:16:53,390
+Yeah, this is clear.
+
+925
+01:16:53,390 --> 01:16:59,390
+To check the closing price of the month. The closing price of the month was 14,115.
+
+926
+01:16:59,390 --> 01:17:00,390
+Okay.
+
+927
+01:17:00,390 --> 01:17:05,390
+So now we are going for 14,000 call or 14,000 put.
+
+928
+01:17:05,390 --> 01:17:06,390
+Okay.
+
+929
+01:17:06,390 --> 01:17:08,390
+Now let's go to 14,000 call.
+
+930
+01:17:08,390 --> 01:17:16,060
+Now change it to one hour.
+
+931
+01:17:16,060 --> 01:17:20,460
+Now mark the zigzag.
+
+932
+01:17:20,460 --> 01:17:27,710
+Now in that zigzag for June month, this was the high and this was the low.
+
+933
+01:17:27,710 --> 01:17:28,710
+Yes.
+
+934
+01:17:28,710 --> 01:17:31,030
+Now mark that high and low.
+
+935
+01:17:31,030 --> 01:17:32,160
+Got it.
+
+936
+01:17:32,160 --> 01:17:41,110
+You got the timing candle. Both are more or less same.
+
+937
+01:17:41,110 --> 01:17:45,110
+First time stop loss got it, but the next time it was a rocker.
+
+938
+01:17:45,110 --> 01:17:47,110
+Yes, got it.
+
+939
+01:17:47,110 --> 01:17:49,110
+One more question about this.
+
+940
+01:17:49,110 --> 01:17:53,110
+How to now combine this, if there is no retracement as you told, there are two things.
+
+941
+01:17:53,110 --> 01:17:56,110
+One, the FS we can use in five minutes and then you can trade.
+
+942
+01:17:56,110 --> 01:18:02,270
+But the POB, how to now combine this TPS and the POB for one hour?
+
+943
+01:18:02,270 --> 01:18:05,270
+POB you need to put in this timing candle.
+
+944
+01:18:05,270 --> 01:18:07,850
+So now it closed below.
+
+945
+01:18:07,850 --> 01:18:10,850
+So the timing candle low and the recent high.
+
+946
+01:18:10,850 --> 01:18:13,200
+Now it closed above.
+
+947
+01:18:13,200 --> 01:18:17,200
+So the timing candle high and the recent low use the POB.
+
+948
+01:18:17,200 --> 01:18:19,200
+Put the values and then you get it.
+
+949
+01:18:19,200 --> 01:18:20,200
+Yeah.
+
+950
+01:18:20,200 --> 01:18:21,620
+Thank you.
+
+951
+01:18:21,620 --> 01:18:22,620
+Very simple system.
+
+952
+01:18:22,620 --> 01:18:25,620
+No complication, but it will do wonders.
+
+953
+01:18:25,620 --> 01:18:28,030
+Chaiti Raj.
+
+954
+01:18:28,030 --> 01:18:30,160
+Chaiti Raj.
+
+955
+01:18:30,160 --> 01:18:36,820
+This is related to yesterday's strategy POB.
+
+956
+01:18:36,820 --> 01:18:38,820
+I was doing the homework.
+
+957
+01:18:38,820 --> 01:18:42,820
+So I want to know, once we get the first target, we need to exit one lot.
+
+958
+01:18:42,820 --> 01:18:47,820
+And then the second means after that, if two lots are still remaining.
+
+959
+01:18:47,820 --> 01:18:50,820
+So when it hit the stop loss, I should consider it as a stop loss.
+
+960
+01:18:50,820 --> 01:18:51,820
+Yeah.
+
+961
+01:18:51,820 --> 01:18:53,820
+Am I correct in understanding?
+
+962
+01:18:53,820 --> 01:18:56,820
+See normally how I will trade, I will tell you.
+
+963
+01:18:56,820 --> 01:18:57,820
+Yes, sir.
+
+964
+01:18:57,820 --> 01:19:03,750
+Let's take POB here itself.
+
+965
+01:19:03,750 --> 01:19:21,830
+Okay.
+
+966
+01:19:21,830 --> 01:19:23,830
+Now this is my entry price.
+
+967
+01:19:23,830 --> 01:19:26,150
+It closed above.
+
+968
+01:19:26,150 --> 01:19:28,150
+The next candle gave the retracement.
+
+969
+01:19:28,150 --> 01:19:29,150
+First target done.
+
+970
+01:19:29,150 --> 01:19:30,150
+I will exit one.
+
+971
+01:19:30,150 --> 01:19:31,150
+Second target done.
+
+972
+01:19:31,150 --> 01:19:32,150
+I will exit one.
+
+973
+01:19:32,150 --> 01:19:33,150
+Third target done.
+
+974
+01:19:33,150 --> 01:19:35,660
+I will exit one.
+
+975
+01:19:35,660 --> 01:19:40,660
+Suppose if it goes and achieves the second target and it is coming down.
+
+976
+01:19:42,750 --> 01:19:51,000
+Now, my stop loss is here. Once I get the first target done, I will move my stop loss to the
+
+977
+01:19:51,000 --> 01:19:58,300
+cost. Then I will trial. Based on that, you can do.
+
+978
+01:19:58,300 --> 01:20:00,300
+Yes, sir. Yes, sir.
+
+979
+01:20:00,300 --> 01:20:07,410
+But try to buy three lots. Chaitanya Rai, Chaitanya Reddy.
+
+980
+01:20:07,410 --> 01:20:13,410
+Can you show me an example in MCX Gold or MCX Crude?
+
+981
+01:20:13,410 --> 01:20:17,410
+MCX Crude and MCR Gold, I don't consider at all.
+
+982
+01:20:17,410 --> 01:20:24,660
+If you want, tell me. I will do it for you. I don't care. I don't worry about it. I will show for you.
+
+983
+01:20:24,660 --> 01:20:32,170
+But I won't trade. I trade based on the XIUSDT. I will trade, you know, MCX.
+
+984
+01:20:32,170 --> 01:20:35,170
+Now, tell me. MCX Silver, which one you want?
+
+985
+01:20:35,170 --> 01:20:36,170
+Gold, Gold.
+
+986
+01:20:36,170 --> 01:20:39,960
+Which one you want me to select?
+
+987
+01:20:39,960 --> 01:20:46,860
+Now, tell me, which one you want me to select?
+
+988
+01:20:46,860 --> 01:20:50,390
+Current month, like July.
+
+989
+01:20:50,390 --> 01:20:51,390
+This one?
+
+990
+01:20:51,390 --> 01:20:53,130
+Yeah.
+
+991
+01:20:53,130 --> 01:20:55,190
+Futures, no?
+
+992
+01:20:55,190 --> 01:20:59,190
+Sorry, like July futures contract of Gold.
+
+993
+01:20:59,190 --> 01:21:06,180
+Correct.
+
+994
+01:21:06,180 --> 01:21:13,870
+What was the closing price of 30th?
+
+995
+01:21:13,870 --> 01:21:24,460
+See here, like the monthly contract expiry is around in between 19th, 16th to 19th.
+
+996
+01:21:24,460 --> 01:21:26,460
+Will that impacts the...
+
+997
+01:21:26,460 --> 01:21:32,260
+Forget boss. Forget boss. You go from month to month.
+
+998
+01:21:32,260 --> 01:21:37,220
+Okay. Now, no problem. Tell me when the expiry is over.
+
+999
+01:21:37,220 --> 01:21:39,220
+19th of June.
+
+1000
+01:21:39,220 --> 01:21:44,980
+Correct.
+
+1001
+01:21:44,980 --> 01:21:46,270
+Yes.
+
+1002
+01:21:46,270 --> 01:21:48,270
+What is the closing price?
+
+1003
+01:21:48,270 --> 01:21:53,200
+Closing price is 147203.
+
+1004
+01:21:53,200 --> 01:21:59,680
+So, if you are taking 1 lakh and all, you can go to 1 lakh 45,000 or 1 lakh 50,000. Correct?
+
+1005
+01:21:59,680 --> 01:22:00,680
+Correct.
+
+1006
+01:22:00,680 --> 01:22:03,680
+Instead of taking this 1 lakh 47,000 and all.
+
+1007
+01:22:03,680 --> 01:22:08,130
+Now, let's go to call or let's go to put. Whichever you want, you take.
+
+1008
+01:22:08,130 --> 01:22:16,100
+Options. Which thing you want? July, August, which one you want?
+
+1009
+01:22:16,100 --> 01:22:18,100
+July, June.
+
+1010
+01:22:18,100 --> 01:22:20,260
+Okay. Now, let's go to?
+
+1011
+01:22:20,260 --> 01:22:24,280
+147.
+
+1012
+01:22:24,280 --> 01:22:28,280
+No, 147. You can go to 150 also.
+
+1013
+01:22:28,280 --> 01:22:31,410
+Okay, like round figure numbers.
+
+1014
+01:22:31,410 --> 01:22:38,630
+Okay, 147. Okay, 147.
+
+1015
+01:22:38,630 --> 01:22:44,220
+This is why I don't trade this. Where is the volume?
+
+1016
+01:22:44,220 --> 01:22:48,210
+Where is the volume?
+
+1017
+01:22:48,210 --> 01:22:55,550
+That is why I don't trade this.
+
+1018
+01:22:55,550 --> 01:22:56,870
+Okay.
+
+1019
+01:22:56,870 --> 01:22:57,870
+Okay?
+
+1020
+01:22:57,870 --> 01:22:59,000
+Okay, thanks.
+
+1021
+01:22:59,000 --> 01:23:01,000
+You can do it in spot. No problem at all.
+
+1022
+01:23:01,000 --> 01:23:09,980
+This you can do.
+
+1023
+01:23:09,980 --> 01:23:10,980
+Okay.
+
+1024
+01:23:10,980 --> 01:23:11,980
+Now, watch this.
+
+1025
+01:23:11,980 --> 01:23:13,980
+So, let's go to first 19th.
+
+1026
+01:23:13,980 --> 01:23:14,980
+19th is where it is.
+
+1027
+01:23:14,980 --> 01:23:21,900
+Yes.
+
+1028
+01:23:21,900 --> 01:23:23,900
+Okay, 19th is yet to come.
+
+1029
+01:23:23,900 --> 01:23:30,540
+So, now let's take the previous high and the previous low before the 19th.
+
+1030
+01:23:30,540 --> 01:23:36,810
+And now we can trade the next expiry.
+
+1031
+01:23:36,810 --> 01:23:39,870
+Now, open the zigzag. Sorry.
+
+1032
+01:23:39,870 --> 01:23:42,220
+Open this thing.
+
+1033
+01:23:42,220 --> 01:23:44,610
+Put this low.
+
+1034
+01:23:44,610 --> 01:23:50,100
+Put this high.
+
+1035
+01:23:50,100 --> 01:23:52,100
+Support and resistance candle broke.
+
+1036
+01:23:52,100 --> 01:23:54,100
+Now, this is the timing candle broke.
+
+1037
+01:23:54,100 --> 01:23:58,100
+Maybe you can keep this as a, because this is a gap down, so you can keep this as a stop-loss.
+
+1038
+01:23:58,100 --> 01:24:05,580
+And you can enjoy fully anything and everything it will work.
+
+1039
+01:24:05,580 --> 01:24:08,640
+Okay, thank you.
+
+1040
+01:24:08,640 --> 01:24:09,670
+Ram Kumar.
+
+1041
+01:24:09,670 --> 01:24:12,670
+Sir, this website calculator, is it for lifetime or it's for one month?
+
+1042
+01:24:12,670 --> 01:24:13,670
+Lifetime.
+

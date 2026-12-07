@@ -1,0 +1,276 @@
+{
+  "video": "session_10_Astro.mp4",
+  "model": "qwen2.5vl:7b",
+  "total_extracted_frames": 60,
+  "frames_analyzed": 18,
+  "frames": [
+    {
+      "index": 4,
+      "filename": "frame_004_00-01-00.jpg",
+      "timestamp_sec": 60.0,
+      "timestamp_hms": "00:01:00",
+      "frame_number": 3600,
+      "reasons": [
+        "scene_change(diff=84.8)",
+        "transcript_trigger:hour,square"
+      ],
+      "transcript_context": "Then what happens to 1 hour price time square?",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 48.31,
+      "analysis": "1. Screen Type: Not visible.\n2. Instrument & Timeframe: Not visible.\n3. Indicators & Settings: Not visible.\n4. Key Price Levels / Drawings / SL / Targets: Not visible.\n5. Trade Setup / Pattern / On-Screen Text: Not visible."
+    },
+    {
+      "index": 5,
+      "filename": "frame_005_00-01-16.jpg",
+      "timestamp_sec": 76.0,
+      "timestamp_hms": "00:01:16",
+      "frame_number": 4560,
+      "reasons": [
+        "scene_change(diff=85.1)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "Intraday players simply follow guard candle and guru candle, that is more than enough",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 8.53,
+      "analysis": "1. Screen Type: Video call\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Not visible"
+    },
+    {
+      "index": 8,
+      "filename": "frame_008_00-02-08.jpg",
+      "timestamp_sec": 128.0,
+      "timestamp_hms": "00:02:08",
+      "frame_number": 7680,
+      "reasons": [
+        "scene_change(diff=85.5)",
+        "transcript_trigger:pob"
+      ],
+      "transcript_context": "My question is, in POB intraday, what is the relevance of this O&M?",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 8.03,
+      "analysis": "1. Screen Type: Other\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Kumaravel D"
+    },
+    {
+      "index": 11,
+      "filename": "frame_011_00-03-04.jpg",
+      "timestamp_sec": 184.0,
+      "timestamp_hms": "00:03:04",
+      "frame_number": 11040,
+      "reasons": [
+        "scene_change(diff=20.3)",
+        "transcript_trigger:astro"
+      ],
+      "transcript_context": "Now, anybody in learnt astro before financial astrology?",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 8.23,
+      "analysis": "1. Screen Type: Video call\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Not visible"
+    },
+    {
+      "index": 16,
+      "filename": "frame_016_00-15-24.jpg",
+      "timestamp_sec": 924.0,
+      "timestamp_hms": "00:15:24",
+      "frame_number": 55440,
+      "reasons": [
+        "scene_change(diff=32.1)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "Sir, after finding the candle, on which date we should trade sir?",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 19.05,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY IT Index - 1D (Daily)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: A descending trend line is drawn from a high point, and a horizontal support level is marked around 29,441.90. There are no visible stop-loss (SL) or take-profit (Target) levels.\n5. Trade Setup / Pattern / On-Screen Text: The chart shows a descending trend line and a horizontal support level. There are no visible buy or sell signals, arrows, or annotations indicating specific trade setups. The on-screen text includes the instrument name \"NIFTY IT Index\" and the current price and change percentage."
+    },
+    {
+      "index": 18,
+      "filename": "frame_018_00-17-16.jpg",
+      "timestamp_sec": 1036.0,
+      "timestamp_hms": "00:17:16",
+      "frame_number": 62160,
+      "reasons": [
+        "scene_change(diff=34.6)",
+        "transcript_trigger:example"
+      ],
+      "transcript_context": "One of us is not a software company, you can take even. For example, you take TCS.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 14.22,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: Nifty IT Index, 15m\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the screenshot.\n5. Trade Setup / Pattern / On-Screen Text: The chart shows a sell signal with a price level of 29,441.90. There is a red arrow pointing to this price level, indicating a sell signal. The text \"Sell\" is also visible near this price level."
+    },
+    {
+      "index": 24,
+      "filename": "frame_024_00-21-48.jpg",
+      "timestamp_sec": 1308.0,
+      "timestamp_hms": "00:21:48",
+      "frame_number": 78480,
+      "reasons": [
+        "scene_change(diff=111.8)",
+        "transcript_trigger:example"
+      ],
+      "transcript_context": "Now for example in case the next Solar Eclipse is happening on 12th of August.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 10.29,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY 50 Index, 1D (Daily)\n3. Indicators & Settings: Not visible in the image.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the image.\n5. Trade Setup / Pattern / On-Screen Text: Not visible in the image."
+    },
+    {
+      "index": 25,
+      "filename": "frame_025_00-23-16.jpg",
+      "timestamp_sec": 1396.0,
+      "timestamp_hms": "00:23:16",
+      "frame_number": 83760,
+      "reasons": [
+        "scene_change(diff=20.0)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 12.14,
+      "analysis": "1. Screen Type: Excel\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: The screenshot shows a table with dates and celestial events for 2025, including eclipses, retrograde and direct dates of planets, and other astronomical events. The text is related to astrology and not trading."
+    },
+    {
+      "index": 28,
+      "filename": "frame_028_00-26-16.jpg",
+      "timestamp_sec": 1576.0,
+      "timestamp_hms": "00:26:16",
+      "frame_number": 94560,
+      "reasons": [
+        "scene_change(diff=17.6)",
+        "transcript_trigger:astro,minute"
+      ],
+      "transcript_context": "See, there are many astro aspects are happening in the world every minute.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 17.48,
+      "analysis": "1. Screen Type: Excel\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: The screenshot shows a table with dates of eclipses and retrograde and direct dates for various planets in 2026. The text includes references to websites like cafeastrology.com and astrologyking.com. There are also columns for the names of the planets (SUN, MOON, MERCURY, VENUS, MARS, JUPITER, SATURN, URANUS, NEPTUNE, PLUTO). The text is related to astrology and not trading."
+    },
+    {
+      "index": 31,
+      "filename": "frame_031_00-30-16.jpg",
+      "timestamp_sec": 1816.0,
+      "timestamp_hms": "00:30:16",
+      "frame_number": 108960,
+      "reasons": [
+        "scene_change(diff=18.7)",
+        "transcript_trigger:nifty"
+      ],
+      "transcript_context": "So, now let's go to 26th February, Nifty, 26th February, finished, okay.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 14.43,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: CNXIT, 1D (Daily)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the screenshot.\n5. Trade Setup / Pattern / On-Screen Text: The screen shows a search bar with \"CNXIT\" entered, and a loading symbol indicating that the search results are still processing. There are no visible buy/sell signals, arrows, annotations, or slide/table text related to a trade setup or pattern."
+    },
+    {
+      "index": 35,
+      "filename": "frame_035_00-35-08.jpg",
+      "timestamp_sec": 2108.0,
+      "timestamp_hms": "00:35:08",
+      "frame_number": 126480,
+      "reasons": [
+        "scene_change(diff=18.1)",
+        "transcript_trigger:candle,nifty"
+      ],
+      "transcript_context": "So now if you go to Nifty and if you go to Monthly, this candle is going to clearly give the direction for the market.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 23.07,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY 50 Index - 1D - NSE\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - 23,995.95 (current price)\n   - 24,305 (red horizontal line)\n   - 24,624.85 (blue horizontal line)\n   - 25,000 (horizontal line)\n5. Trade Setup / Pattern / On-Screen Text: \n   - The chart shows a downtrend with a potential support level at 23,995.95.\n   - There are annotations and labels indicating price levels and potential support/resistance areas.\n   - The text \"Fortune Advisorz\" is visible in the top-right corner, indicating the name of the trading advisor or platform."
+    },
+    {
+      "index": 38,
+      "filename": "frame_038_00-46-44.jpg",
+      "timestamp_sec": 2804.0,
+      "timestamp_hms": "00:46:44",
+      "frame_number": 168240,
+      "reasons": [
+        "scene_change(diff=26.9)",
+        "transcript_trigger:nifty"
+      ],
+      "transcript_context": "What I did was I took the major eye of Nifty, which is my birthday.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 15.85,
+      "analysis": "1. Screen Type: Excel\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: The screenshot shows a table with columns labeled \"H/L,\" \"DATE,\" and \"STOCK NAME.\" The rows contain numerical data and dates. The top row of each section is highlighted in yellow, and the dates are marked in red. The text \"NIFTY\" is visible in the first row of the first section. The table appears to be related to stock market data, possibly for trading analysis."
+    },
+    {
+      "index": 41,
+      "filename": "frame_041_00-49-36.jpg",
+      "timestamp_sec": 2976.0,
+      "timestamp_hms": "00:49:36",
+      "frame_number": 178560,
+      "reasons": [
+        "scene_change(diff=48.1)",
+        "transcript_trigger:excel"
+      ],
+      "transcript_context": "All these dates are taken only from the excel sheet, I am not searching anything outside.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 17.27,
+      "analysis": "1. Screen Type: Slide\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: The slide contains a table with dates and corresponding stock prices for Nifty and Bank Nifty. The text includes important dates in July 2026, such as 28th June (MA I), 29th June (M R), and 7th July (N R), along with their respective stock prices. The slide is titled \"Nifty & Bank Nifty Spot – Important dates in July 2026.\""
+    },
+    {
+      "index": 45,
+      "filename": "frame_045_00-54-40.jpg",
+      "timestamp_sec": 3280.0,
+      "timestamp_hms": "00:54:40",
+      "frame_number": 196800,
+      "reasons": [
+        "scene_change(diff=19.1)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 25.86,
+      "analysis": "1. Screen Type: Excel\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: The screenshot shows a table with columns labeled \"SUN,\" \"MOON,\" \"SENTIMENTS,\" \"VOLATILE,\" \"BASED ON WHERE IT STANDS,\" and \"DELICATE / CREATOR / DESTROYER.\" The rows contain various terms such as \"VENUS,\" \"EARTH,\" \"MARS,\" \"JUPITER,\" \"SATURN,\" \"URANUS,\" \"NEPTUNE,\" and \"PLUTO,\" along with numerical values and text in other columns. The table appears to be related to astrology and its application in trading, with references to sectors like \"INSURANCE,\" \"TELECOM,\" \"OIL,\" \"FMCG,\" and \"INSURANCE.\" The top-left corner mentions \"Astro dates for 2026.\""
+    },
+    {
+      "index": 50,
+      "filename": "frame_050_01-09-16.jpg",
+      "timestamp_sec": 4156.0,
+      "timestamp_hms": "01:09:16",
+      "frame_number": 249360,
+      "reasons": [
+        "scene_change(diff=16.3)",
+        "transcript_trigger:target"
+      ],
+      "transcript_context": "The second target was 23877. Now, let us go and take the fourth target 24156.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 22.74,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY 50 Index - 1D - NSE\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - Horizontal lines at 23,955.95 and 23,438.05\n   - A horizontal line at 23,056.65\n   - A horizontal line at 24,558.60\n5. Trade Setup / Pattern / On-Screen Text: \n   - \"BUY\" and \"SELL\" signals are visible.\n   - The chart shows a candlestick pattern.\n   - There is a highlighted area with a pink line, possibly indicating a trend or pattern.\n   - The text \"Fortune Advisor\" is visible in the top-right corner."
+    },
+    {
+      "index": 51,
+      "filename": "frame_051_01-09-40.jpg",
+      "timestamp_sec": 4180.0,
+      "timestamp_hms": "01:09:40",
+      "frame_number": 250800,
+      "reasons": [
+        "scene_change(diff=16.9)",
+        "transcript_trigger:target"
+      ],
+      "transcript_context": "The last target was 24,354.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 14.01,
+      "analysis": "1. Screen Type: Excel\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: The text \"PANCHAK DAYS\" and \"DIFF\" are visible in the table. There are annotations and highlighted cells, but no specific trade setup or pattern is clearly indicated. The table also shows \"NIFTY\" and \"BANKNIFTY\" with high and low values and differences."
+    },
+    {
+      "index": 56,
+      "filename": "frame_056_01-17-48.jpg",
+      "timestamp_sec": 4668.0,
+      "timestamp_hms": "01:17:48",
+      "frame_number": 280080,
+      "reasons": [
+        "scene_change(diff=26.5)",
+        "transcript_trigger:bank nifty,square,timing"
+      ],
+      "transcript_context": "how to calculate that the time price square for Bank Nifty.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 9.58,
+      "analysis": "1. Screen Type: Slide\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: \"Nifty & Bank Nifty Spot – Important dates in July 2026\""
+    },
+    {
+      "index": 58,
+      "filename": "frame_058_01-25-32.jpg",
+      "timestamp_sec": 5132.0,
+      "timestamp_hms": "01:25:32",
+      "frame_number": 307920,
+      "reasons": [
+        "scene_change(diff=35.6)",
+        "transcript_trigger:nifty"
+      ],
+      "transcript_context": "Nifty you can trade weekly expiry. Nifty you can trade monthly expiry. Nifty you can trade next month expiry. Nifty you can trade third month expiry.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 13.34,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: USOIL (Commodity CFD) - 1D (Daily)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the screenshot.\n5. Trade Setup / Pattern / On-Screen Text: USOIL is selected in the symbol search box. The chart shows a daily candlestick chart with some annotations and indicators, but specific trade setups or patterns are not clearly visible."
+    }
+  ]
+}

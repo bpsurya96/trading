@@ -1,0 +1,1152 @@
+# Transcript: session_10_Astro.mp4
+# Detected Language: en (prob=0.6240234375)
+# Model: faster-whisper medium (cuda, int8_float16)
+
+[00:00:00 -> 00:00:01] Any doubt?
+[00:00:01 -> 00:00:08] Very good.
+[00:00:08 -> 00:00:33] So, how you are going to trade the next month?
+[00:00:33 -> 00:00:34] Anybody?
+[00:00:34 -> 00:00:46] Mark the previous month, I mean closing basis of the previous month.
+[00:00:46 -> 00:00:52] Then first day 1 hour candle, just see which direction it is going and based on that
+[00:00:52 -> 00:00:53] we take a trade.
+[00:00:53 -> 00:00:56] So, this is based on the first 1 hour candle.
+[00:00:56 -> 00:00:57] Okay.
+[00:00:57 -> 00:01:04] Then what happens to 1 hour price time square?
+[00:01:04 -> 00:01:06] Even 1 hour time square is the same.
+[00:01:06 -> 00:01:13] So, we just marked the zigzag of the previous month and mark the TP score accordingly and
+[00:01:13 -> 00:01:14] take a trade.
+[00:01:14 -> 00:01:15] Good.
+[00:01:15 -> 00:01:16] Right.
+[00:01:16 -> 00:01:21] Intraday players simply follow guard candle and guru candle, that is more than enough
+[00:01:21 -> 00:01:22] for you.
+[00:01:22 -> 00:01:27] Positional players, you can follow this system which Mr. Ram has told now.
+[00:01:27 -> 00:01:28] Okay.
+[00:01:28 -> 00:01:29] Right.
+[00:01:29 -> 00:01:30] So, now, yeah, Kumaravel.
+[00:01:30 -> 00:01:34] Kumaravel.
+[00:01:34 -> 00:01:36] Hello.
+[00:01:36 -> 00:01:37] Sir, can you come here please?
+[00:01:37 -> 00:01:38] Yeah.
+[00:01:38 -> 00:01:39] Sir, good evening.
+[00:01:40 -> 00:01:45] In time price square, sometimes on that candle is not coming, sir, when we are doing, oh,
+[00:01:45 -> 00:01:50] that day is skipping actually, maybe it comes like Saturday or Sunday, is there any mistake
+[00:01:50 -> 00:01:51] of?
+[00:01:51 -> 00:01:53] The next day.
+[00:01:53 -> 00:01:54] Okay.
+[00:01:54 -> 00:01:59] See, again saying, many people are asking if the 1 hour price time square, if it
+[00:01:59 -> 00:02:04] happens after 3.30, then you need to take the next day first 1 hour candle.
+[00:02:04 -> 00:02:05] Okay, sir.
+[00:02:05 -> 00:02:06] Okay.
+[00:02:06 -> 00:02:07] Yeah.
+[00:02:07 -> 00:02:08] Pranav.
+[00:02:08 -> 00:02:09] Hi, sir.
+[00:02:09 -> 00:02:16] My question is, in POB intraday, what is the relevance of this O&M?
+[00:02:16 -> 00:02:21] Because generally we need to take trade at decider, right?
+[00:02:21 -> 00:02:22] Of course, yes.
+[00:02:22 -> 00:02:25] So, what is the relevance of O&M?
+[00:02:25 -> 00:02:29] The O&M and the decider number will act as a strong resistance, only if it crosses
+[00:02:29 -> 00:02:31] above decider, it is bullish.
+[00:02:31 -> 00:02:35] Otherwise, the area which it will get rejected is O&M and the decider range.
+[00:02:35 -> 00:02:36] Understood.
+[00:02:36 -> 00:02:37] Understood.
+[00:02:37 -> 00:02:38] Yes, sir.
+[00:02:38 -> 00:02:39] I am following the POB for intraday.
+[00:02:39 -> 00:02:40] That is fine.
+[00:02:40 -> 00:02:41] Enough.
+[00:02:41 -> 00:02:42] Enough.
+[00:02:42 -> 00:02:47] Because I think it is giving fabulous results in intraday as well.
+[00:02:47 -> 00:02:48] In five minutes.
+[00:02:48 -> 00:02:49] Finally followed.
+[00:02:49 -> 00:02:52] Good evening, sir.
+[00:02:52 -> 00:02:54] Yeah.
+[00:02:54 -> 00:02:55] Anybody?
+[00:02:55 -> 00:02:59] Siddheesh, any doubt?
+[00:02:59 -> 00:03:02] Okay.
+[00:03:02 -> 00:03:03] Right.
+[00:03:03 -> 00:03:09] Now, anybody in learnt astro before financial astrology?
+[00:03:09 -> 00:03:10] Anyone here?
+[00:03:10 -> 00:03:11] Yes, sir.
+[00:03:11 -> 00:03:12] No, sir.
+[00:03:12 -> 00:03:13] No.
+[00:03:13 -> 00:03:14] No problem.
+[00:03:14 -> 00:03:15] No, sir.
+[00:03:15 -> 00:03:16] No, sir.
+[00:03:16 -> 00:03:17] Okay.
+[00:03:17 -> 00:03:23] Now, let us go to that astro subject today.
+[00:03:23 -> 00:03:30] See, today there is one webinar and again most probably, Tuesday one, sorry, Friday
+[00:03:30 -> 00:03:35] one webinar and then Sunday one webinar, most, I think mostly we will finish the
+[00:03:35 -> 00:03:36] complete chapter.
+[00:03:36 -> 00:03:37] Okay.
+[00:03:37 -> 00:03:43] Now, let us take, you know, astro, again saying astro is just an edge.
+[00:03:43 -> 00:03:47] If you follow blindly, you will be screwed.
+[00:03:47 -> 00:03:48] Okay.
+[00:03:48 -> 00:03:51] So, in that, we need to add little bit of price action, little bit of fortune signals
+[00:03:51 -> 00:03:54] or little bit of any other indicator.
+[00:03:54 -> 00:03:55] Astro is just an edge.
+[00:03:55 -> 00:03:56] Yeah.
+[00:03:56 -> 00:03:57] Okay.
+[00:03:57 -> 00:03:58] So, we are going to see that.
+[00:03:58 -> 00:04:01] Now, let us go to that first page.
+[00:04:01 -> 00:04:03] There are more than seven pages today.
+[00:04:03 -> 00:04:06] So, first we will go to the planets.
+[00:04:06 -> 00:04:13] So, now, these are all the planets which we are going to focus today.
+[00:04:13 -> 00:04:18] Okay.
+[00:04:18 -> 00:04:20] Right.
+[00:04:20 -> 00:04:22] First, what we need to know.
+[00:04:22 -> 00:04:26] For example, Sun, it takes nearly 132 days, you know, rotation.
+[00:04:26 -> 00:04:28] Moon, it takes 30 days.
+[00:04:28 -> 00:04:32] Nakkuri will take 38 days, you know, 88 days to revolve the Sun.
+[00:04:32 -> 00:04:34] Venus will take 225 days.
+[00:04:34 -> 00:04:36] Earth will take 365 days.
+[00:04:36 -> 00:04:38] So, blah, blah, blah, blah is here.
+[00:04:38 -> 00:04:40] So, now, how to use this?
+[00:04:40 -> 00:04:46] Before coming to this, you need to know which planets are powerful, which planets
+[00:04:46 -> 00:04:48] are less powerful.
+[00:04:48 -> 00:04:53] The inner planets are less powerful than the outer planets.
+[00:04:53 -> 00:05:00] It means the inner planet trend will not be strong or will not be leading the entire
+[00:05:00 -> 00:05:03] market for a longer period of time.
+[00:05:03 -> 00:05:10] But the outer planet will play a major role for the determination of a longer period
+[00:05:10 -> 00:05:11] of a trend.
+[00:05:11 -> 00:05:19] So, always the outer planet combination will have a major impact than the inner planet
+[00:05:19 -> 00:05:20] combination.
+[00:05:20 -> 00:05:26] So, now, first we need to understand which planet represents which sector.
+[00:05:26 -> 00:05:28] Then we can go and do the homework.
+[00:05:28 -> 00:05:35] Now, for example, when it comes to Sun, it has an impact on two major sectors.
+[00:05:35 -> 00:05:39] First one is PSE and second one is PSU banks.
+[00:05:39 -> 00:05:46] Then, for example, if it is Moon, so more or less, it will go with watery.
+[00:05:46 -> 00:05:49] So, hotels, fishery, shipping.
+[00:05:49 -> 00:05:54] Then, when it comes to Mercury, it is telecom and oil.
+[00:05:54 -> 00:05:57] And maybe you can take insurance also.
+[00:05:57 -> 00:06:01] So, now, if you take telecom and oil, which stock you will think?
+[00:06:01 -> 00:06:04] Airtel ingredients.
+[00:06:04 -> 00:06:05] Huh?
+[00:06:05 -> 00:06:06] Airtel ingredients.
+[00:06:06 -> 00:06:07] Airtel?
+[00:06:07 -> 00:06:08] Airtel.
+[00:06:08 -> 00:06:09] Airtel.
+[00:06:09 -> 00:06:12] Airtel.
+[00:06:12 -> 00:06:13] Airtel.
+[00:06:13 -> 00:06:14] Airtel.
+[00:06:14 -> 00:06:15] That's all.
+[00:06:15 -> 00:06:16] Airtel.
+[00:06:16 -> 00:06:17] Airtel.
+[00:06:17 -> 00:06:18] Airtel.
+[00:06:18 -> 00:06:19] Finished.
+[00:06:19 -> 00:06:20] First is Airtel.
+[00:06:20 -> 00:06:22] After that, you can add, you know, Airtel, Idea, Indus Tower and then,
+[00:06:22 -> 00:06:25] the ONGC, HBCL, BBCL and all that.
+[00:06:25 -> 00:06:29] But predominantly, these two are combined with one company.
+[00:06:29 -> 00:06:31] SRM.
+[00:06:31 -> 00:06:39] So, whenever the Mercury aspect happens, it will change the sentiment of the market.
+[00:06:39 -> 00:06:43] It will change the sentiment of the market. For example, if the market is bull,
+[00:06:46 -> 00:06:56] if any mercury aspect happens, possibility of a reversal. If the market is downside
+[00:06:57 -> 00:07:02] and any mercury aspect is happening on the downside, possibility of a reverse.
+[00:07:03 -> 00:07:09] So it changes the sentiment and it has a major impact in nifty and reliance. Then later on you
+[00:07:09 -> 00:07:19] can add other stocks also. So mercury means it is nifty and in nifty we have a major weightage
+[00:07:20 -> 00:07:26] based on reliance is having a major weightage. So reliance and nifty will have a major impact by
+[00:07:26 -> 00:07:35] mercury. Then when it comes to Venus, all the fancy items, costly items, gold, liquor,
+[00:07:35 -> 00:07:42] tata motor, all these comes under Venus cycle. Luxury items all will come under Venus cycle.
+[00:07:42 -> 00:07:49] Then when it comes to Mars, any Mars aspect happens, the market will be very volatile.
+[00:07:52 -> 00:07:57] It's better not to trade on that day intraday. It will be very volatile. Then later on you can
+[00:07:57 -> 00:08:02] mark the high and low of the candle and you can take the trade. So when it comes to Mars,
+[00:08:02 -> 00:08:09] which are the important sector which will have an impact? First is metals and second one is
+[00:08:09 -> 00:08:15] gold. I will talk about this gold little later. So as of now, Mars means represents metals.
+[00:08:15 -> 00:08:22] So you can concentrate on sale, tata steel, JSW steel, indalco, all that stocks.
+[00:08:23 -> 00:08:28] Now let's come to Jupiter. Jupiter will have a major impact on banking.
+[00:08:29 -> 00:08:37] So any aspect happens in Jupiter, it will have a major impact on banking sector.
+[00:08:38 -> 00:08:43] Why on July 7th I came and said try to concentrate only on bank nifty.
+[00:08:44 -> 00:08:50] It is based on Astra only because the Jupiter aspect happens. So I told very clearly that
+[00:08:50 -> 00:08:55] concentrate on banking only. Based on that candle high and low, you can take the trade,
+[00:08:55 -> 00:08:59] mark the high and low. Same how will you trade the timing candle thing? The same thing
+[00:08:59 -> 00:09:04] you are going to apply here. So anything comes to Jupiter, it will have a major impact in
+[00:09:04 -> 00:09:13] banking. Then Saturn, coal and cement, infra. So right now try to concentrate only on these three
+[00:09:14 -> 00:09:21] sectors. In case if you want extra, you can go all this. Now let's come to Uranus. Uranus
+[00:09:21 -> 00:09:29] will have a major impact on IT and technology and the cryptocurrency. The bitcoin, all the
+[00:09:29 -> 00:09:35] bitcoin will have a major impact to buy the Uranus. Then when it comes to Neptune, it is drugs
+[00:09:36 -> 00:09:45] and tobacco. ITC, Godrape, Philips and all that. And when it comes to Pluto,
+[00:09:45 -> 00:09:52] this is the creator, destroyer and the delicate planet. It will really, I can say it will screw
+[00:09:52 -> 00:09:56] your happiness. But if you are able to understand the trend, then this will give
+[00:09:56 -> 00:10:02] you phenomenal money and Pluto will have an impact on rubber and leather shares.
+[00:10:02 -> 00:10:08] So first we need to understand which planets represent which sector.
+[00:10:11 -> 00:10:19] Now let us go and see how to apply this. For example, let us say Mercury. So we can apply
+[00:10:19 -> 00:10:28] in Nifty, apply in Reliance, apply in Bharati, apply in Idea, apply in ONGC, HPCL, VPCL,
+[00:10:28 -> 00:10:35] Oil India, blah blah blah. So now what to do? The Mercury, it takes 88 days to revolve
+[00:10:41 -> 00:10:48] so you take any stock for that matter. For example, we will go here and take Nifty itself.
+[00:10:49 -> 00:11:05] Now let us first start with Daily. Now what to do? Simply open Zig Zag. So from any high
+[00:11:07 -> 00:11:15] or any low, you can mark 88 days. So now how to mark the 88 days? Take this
+[00:11:16 -> 00:11:38] date range, put here and connect 88 days. So now mark the high and low and take the
+[00:11:39 -> 00:11:51] trade. Right like that you can also put from here. So now the next Mercury date
+[00:11:51 -> 00:12:02] for Nifty is happening on 11th of August. Like that you can go back and from here also
+[00:12:02 -> 00:12:16] you can do from here mark the 88 days, mark the high, mark the low, take the trade.
+[00:12:18 -> 00:12:22] So the stop loss is the recent low, from there it has given roughly around
+[00:12:22 -> 00:12:27] 2000 points on the upside. So this is how you need to trade. For example, if it is Venus,
+[00:12:28 -> 00:12:33] what you can do? Venus will have an impact on fancy items. So you can take even Tata
+[00:12:33 -> 00:12:50] Motor. Why Tata Motor is fancy? Because of Jaguar. So what we can do? We can go to the,
+[00:12:50 -> 00:12:55] because this is taking 225 days. So you can start from here. So let us go here,
+[00:12:57 -> 00:13:06] mark the high and calculate 225 days around this candle.
+[00:13:07 -> 00:13:39] Very small candle. It is a 5 rupees candle actually on that day. I think not even 5 rupees. It is
+[00:13:39 -> 00:13:47] roughly around 2 rupees candle. I think 2-3 times stop loss got hit and again it came back
+[00:13:47 -> 00:13:59] exactly and got rejected there only. So this is how you need to use it. For example,
+[00:13:59 -> 00:14:17] if it is Uranus. Now let us go to Bitcoin. Now Bitcoin is, if you go here, it says it takes 84
+[00:14:17 -> 00:14:24] years. It takes 84 years to revolve the Sun. Can we wait for 84 years to trade in Bitcoin?
+[00:14:27 -> 00:14:31] No sir, we shouldn't wait. No, no. So what we can do? Convert this into days.
+[00:14:32 -> 00:14:39] So you can take, I think there is some problem in my mouse. Okay no problem.
+[00:14:39 -> 00:14:59] Now let us take from this top 88 days. Mark the high and low and take the trade.
+[00:15:07 -> 00:15:11] Now you can take from here also on the downside also from here. You can take 84 days and you
+[00:15:11 -> 00:15:16] will know when the date is going to come. Like that you can even try Nifty IT also or
+[00:15:17 -> 00:15:23] all the software stocks, Infosys, anything you can try. So now from here 84 days.
+[00:15:24 -> 00:15:33] Sir, after finding the candle, on which date we should trade sir?
+[00:15:34 -> 00:15:38] How will you trade the timing candle? Yes sir on retracement.
+[00:15:40 -> 00:15:48] And it is valid it is one day. Till the next low is forming. For example, now
+[00:15:48 -> 00:15:52] this is valid. So now once another zigzag is formed, from here you can take.
+[00:15:54 -> 00:16:00] Okay, so now if it closes above this candle, then the stop loss got 8.
+[00:16:02 -> 00:16:06] Now what you can do? Again wait for the retracement of that candle and take the entry.
+[00:16:06 -> 00:16:12] Understood or not? Till that low and low point to next day, 84 words.
+[00:16:14 -> 00:16:19] Sir, I mean to say how far we can continue this.
+[00:16:19 -> 00:16:23] How will you trade the timing candle? After marking the timing candle, you will use PoB
+[00:16:23 -> 00:16:32] to capture the target. Same here. Okay. Same.
+[00:16:35 -> 00:16:42] So like that you can use whichever stocks you want. For example, sir I cannot use all this.
+[00:16:42 -> 00:16:48] I am trading only in Dixit and how can I use my Astor? I don't want Bank Nifty,
+[00:16:48 -> 00:16:53] I don't want Nifty, I don't want Tata Motors, I don't want anything. I am trading only in Dixit.
+[00:16:54 -> 00:17:00] Now how to use it in daily, weekly, hourly, 15 minutes, 5 minutes, 1 minute,
+[00:17:00 -> 00:17:05] it's up to you. If you are an intraday trader, use 84th candle from the beginning of the day
+[00:17:05 -> 00:17:11] in 1 minute. Mark the high and low, take that rate. For example, let's go to Dixit today.
+[00:17:18 -> 00:17:23] One of us is not a software company, you can take even. For example, you take TCS.
+[00:17:23 -> 00:18:01] Okay, 1 minute candle, first candle of the day. So from here 84th candle. Okay. So now mark the
+[00:18:01 -> 00:18:09] high and low and take the trade. Again, sir I want to trade this in positional. Go to 5 minutes,
+[00:18:09 -> 00:18:20] now use zigzag. For example, the recent high was, the recent low was somewhere here. From
+[00:18:20 -> 00:18:34] here try to use 84th candle, mark the high and low and take the trade. Understood? In 15
+[00:18:34 -> 00:18:39] minutes also you can try, 1 hour also you can try, daily also you can try, weekly also you can try.
+[00:18:39 -> 00:18:47] But if you want the higher positional stuff, then go to weekly. For example, from year to
+[00:18:47 -> 00:18:58] year now 84 days we need to draw. So the next major cycle is going to come in TCS on this
+[00:18:58 -> 00:19:13] particular week. Now let's go back and check. It's 108 bars now. Oh sorry, 84 days. Okay,
+[00:19:13 -> 00:19:24] so now mark the high and low and take the trade and use the POP to capture the moment.
+[00:19:25 -> 00:19:34] This is plain vanilla of the planets revolving the sun. This is vanilla, plain,
+[00:19:34 -> 00:19:44] nothing major in this. Now let's go little deeper. Now if you want to trade the entire index
+[00:19:44 -> 00:19:58] for next one year, highly positional bet, then you are going to use
+[00:19:56 -> 00:20:07] This one. Enough. No more as so. Simple Solar Eclipse Rulantips. Only 4 days in a year.
+[00:20:07 -> 00:20:14] Mark the higher low and take the trade and trade Nifty further. Every 3 months also you can trade.
+[00:20:14 -> 00:20:18] For example, if you want to trade only Solar Eclipse, you can also trade only Solar Eclipse.
+[00:20:18 -> 00:20:24] For example, 17th February higher low and 12th August higher low, which is going to come.
+[00:20:24 -> 00:20:28] So now let's go to 17th February. Let's see what happened in Nifty.
+[00:20:28 -> 00:20:32] Because this Solar Eclipse will have an impact.
+[00:20:32 -> 00:20:38] Solar Eclipse can happen in US.
+[00:20:38 -> 00:20:42] That will not forget. Wherever it happens.
+[00:20:42 -> 00:20:46] So on those dates also can we do it?
+[00:20:46 -> 00:20:52] Yes. If that is going to impact in Dow Jones, the Dow Jones will not have an impact here?
+[00:20:52 -> 00:20:55] Yes.
+[00:20:55 -> 00:20:58] Simply follow this. Yes.
+[00:20:58 -> 00:21:03] Now let's go to Nifty because this Solar Eclipse you can use only pertaining to index.
+[00:21:03 -> 00:21:10] You can also use in stock but I don't use in stock. Kindly try to use only in index.
+[00:21:10 -> 00:21:27] Now 17th February. Let's go to 17th February.
+[00:21:27 -> 00:21:35] So now mark the higher low. Next day it topped out. Plus or minus 1 day always.
+[00:21:35 -> 00:21:39] Astro always plus or minus 1 day. Next day it topped out.
+[00:21:39 -> 00:21:46] It has given roughly around 3000 points.
+[00:21:46 -> 00:21:52] Now for example in case the next Solar Eclipse is happening on 12th of August.
+[00:21:52 -> 00:21:58] For example 12th of August. If any candle is going to come.
+[00:21:58 -> 00:22:03] Somewhere here and it is going to mark the previous Solar Eclipse candle.
+[00:22:03 -> 00:22:09] Then this is called time price?
+[00:22:09 -> 00:22:11] Time price.
+[00:22:11 -> 00:22:18] So if you are a 3 months kind of a player you can simply mark this candle ILO and trade the position.
+[00:22:18 -> 00:22:25] Or 6 months also no problem. Every 6 months most probably you will get a Solar Eclipse.
+[00:22:25 -> 00:22:28] Now let's go to the previous year Solar Eclipse.
+[00:22:28 -> 00:22:33] The previous year Solar Eclipse I have already given data for the last 3 years. You can go and do the back testing.
+[00:22:33 -> 00:22:39] So now the partial Solar Eclipse happened on 21st of September 2025.
+[00:22:39 -> 00:22:51] Now let's go to 21st of September 2025.
+[00:22:51 -> 00:23:06] 21st is not there so you can take 22nd. So now more or less it actually missed the price time square.
+[00:23:06 -> 00:23:09] So it is below the Solar Eclipse of last year also.
+[00:23:09 -> 00:23:17] Now let's go to one more which happened on 29th of March.
+[00:23:17 -> 00:23:30] 29th of March last year.
+[00:23:30 -> 00:23:42] 29th is not there already. So we can take this particular high and this particular low.
+[00:23:42 -> 00:23:47] Use the POB to capture the entire trend.
+[00:23:47 -> 00:23:51] And maximum try to use only the previous 3 Solar Eclipse ILO.
+[00:23:51 -> 00:23:55] Don't try to mark all the Solar Eclipse ILO for the support and resistance.
+[00:23:55 -> 00:23:58] Always try to use only last 3.
+[00:23:58 -> 00:24:08] Because if you are going to get one more at August 12, then remove this. You don't need this.
+[00:24:08 -> 00:24:16] You mark that particular candle ILO and keep only 3 previous ILOs for your support and resistance candle.
+[00:24:16 -> 00:24:19] And use the POB to capture the entire movement.
+[00:24:19 -> 00:24:22] Same like Lunar Eclipse also.
+[00:24:22 -> 00:24:26] And if you go to Lunar Eclipse.
+[00:24:26 -> 00:24:30] Now let's go to Lunar Eclipse.
+[00:24:32 -> 00:24:35] 3rd March or 2nd March.
+[00:24:35 -> 00:24:42] 3rd March is not there.
+[00:24:42 -> 00:24:52] You can take 4th March also.
+[00:24:52 -> 00:24:54] Sir, always mark on daily.
+[00:24:54 -> 00:24:57] Always because Solar Eclipse will come weekly.
+[00:24:57 -> 00:25:00] Daily only, no?
+[00:25:00 -> 00:25:04] Yes.
+[00:25:04 -> 00:25:08] So this is how it is respecting the Lunar Eclipse data.
+[00:25:08 -> 00:25:14] And believe me, my people have already done the homework in this Solar Eclipse and Lunar Eclipse for the last 20 years.
+[00:25:14 -> 00:25:17] It has beaten all the fund managers across the world.
+[00:25:17 -> 00:25:20] They cannot come near this.
+[00:25:20 -> 00:25:24] For them they will think this is stupidity.
+[00:25:24 -> 00:25:30] Even after doing lot of research, going to the company, doing the research.
+[00:25:30 -> 00:25:34] 20 people are working behind to get the fundamental analysis and all that.
+[00:25:34 -> 00:25:36] They are not able to beat this.
+[00:25:36 -> 00:25:41] One candle ILO is beating them left, right and centre.
+[00:25:41 -> 00:25:45] Sir, possibility move within 1 to 2 days immediately, right?
+[00:25:45 -> 00:25:47] That and all we don't know.
+[00:25:47 -> 00:25:49] This is 3 months.
+[00:25:49 -> 00:25:53] See, if you want to trade intraday on that day, then apply the intraday.
+[00:25:53 -> 00:25:57] How to trade the intraday timing candle which I taught you.
+[00:25:57 -> 00:25:59] Open is equal to low, open is equal to high.
+[00:25:59 -> 00:26:00] You follow that.
+[00:26:00 -> 00:26:02] This is 100% positional.
+[00:26:02 -> 00:26:04] You can also do intraday.
+[00:26:04 -> 00:26:08] But if you trade positional based on Solar Eclipse, it will do one time.
+[00:26:08 -> 00:26:10] Yes.
+[00:26:10 -> 00:26:12] It will do one time.
+[00:26:12 -> 00:26:13] Okay.
+[00:26:13 -> 00:26:15] Now let's go to the next important.
+[00:26:15 -> 00:26:20] See, there are many astro aspects are happening in the world every minute.
+[00:26:20 -> 00:26:22] And you cannot apply everything.
+[00:26:22 -> 00:26:24] It's very very difficult.
+[00:26:24 -> 00:26:28] See, we are going to come out with the advanced astro course.
+[00:26:28 -> 00:26:30] Most probably that will be launched in September.
+[00:26:30 -> 00:26:36] In case if you are really interested to know how advanced astro works in the stock market.
+[00:26:36 -> 00:26:38] You know, you can join that course.
+[00:26:38 -> 00:26:42] This is actually preliminary but this itself is advanced for you.
+[00:26:42 -> 00:26:43] Okay.
+[00:26:43 -> 00:26:54] Now, after the Solar Eclipse and Lunar Eclipse, the next one which I concentrate is retrograde and direct.
+[00:26:54 -> 00:26:55] Okay.
+[00:26:55 -> 00:26:56] Now what is retrograde?
+[00:26:56 -> 00:26:58] I will send you one video.
+[00:26:58 -> 00:26:59] Then you will understand retrograde.
+[00:26:59 -> 00:27:01] Retrograde is nothing but an illusion.
+[00:27:01 -> 00:27:02] Okay.
+[00:27:02 -> 00:27:03] Now let's come to retrograde.
+[00:27:03 -> 00:27:12] Now for example, on 4th February, Uranus had a direct.
+[00:27:12 -> 00:27:15] Okay.
+[00:27:15 -> 00:27:16] It's an aspect.
+[00:27:16 -> 00:27:17] You know.
+[00:27:17 -> 00:27:22] Now when it comes to Uranus, which stock we need to, which index we need to concentrate?
+[00:27:22 -> 00:27:24] Finance.
+[00:27:24 -> 00:27:26] Bitcoin, crypto and software.
+[00:27:26 -> 00:27:28] When it comes to Uranus.
+[00:27:28 -> 00:27:29] IT, IT.
+[00:27:29 -> 00:27:30] Now what is this?
+[00:27:30 -> 00:27:32] IT.
+[00:27:32 -> 00:27:35] When it comes to Uranus, which one you will concentrate?
+[00:27:35 -> 00:27:36] IT.
+[00:27:36 -> 00:27:37] Crypto, sir.
+[00:27:37 -> 00:27:38] Crypto.
+[00:27:38 -> 00:27:39] IT and crypto.
+[00:27:39 -> 00:27:40] IT and crypto.
+[00:27:40 -> 00:27:41] IT and crypto.
+[00:27:41 -> 00:27:42] IT and crypto.
+[00:27:42 -> 00:27:43] Right?
+[00:27:43 -> 00:27:48] Yeah.
+[00:27:48 -> 00:27:50] Just a minute.
+[00:27:50 -> 00:27:52] So now IT and crypto.
+[00:27:52 -> 00:27:59] So, go to that particular date.
+[00:27:59 -> 00:28:01] For example, 4th February.
+[00:28:01 -> 00:28:06] Now go here.
+[00:28:06 -> 00:28:07] Bitcoin.
+[00:28:07 -> 00:28:10] Okay.
+[00:28:10 -> 00:28:13] I have already made my indicator for this.
+[00:28:13 -> 00:28:18] This is actually for my reference.
+[00:28:18 -> 00:28:24] Uranus direct.
+[00:28:24 -> 00:28:32] Got it?
+[00:28:32 -> 00:28:33] 4th February.
+[00:28:33 -> 00:28:47] But till it is below that level, this is bearish complete.
+[00:28:47 -> 00:28:50] Now let's go to the previous Uranus direct.
+[00:28:50 -> 00:28:52] Again it came here.
+[00:28:52 -> 00:29:06] Now you can include.
+[00:29:06 -> 00:29:11] You can include retrogate and direct.
+[00:29:11 -> 00:29:13] Both.
+[00:29:13 -> 00:29:16] So now you can play based on this retrogate and direct.
+[00:29:16 -> 00:29:19] Again saying retrogate and direct are very very powerful.
+[00:29:19 -> 00:29:24] And most of the tops and bottoms will happen in that particular area when it comes to
+[00:29:24 -> 00:29:28] Bitcoin or even when it comes to Nifty ID.
+[00:29:28 -> 00:29:30] So now you can take even Nifty ID here.
+[00:29:30 -> 00:29:33] Or okay Nifty ID itself will go.
+[00:29:33 -> 00:29:39] Okay.
+[00:29:39 -> 00:29:41] So the predominant high again it made here.
+[00:29:41 -> 00:29:43] One more high it made here.
+[00:29:43 -> 00:29:48] Now the recent one also more or less this was the date 4th February.
+[00:29:48 -> 00:29:51] And 4th February it had a phenomenal form.
+[00:29:54 -> 00:29:55] Okay.
+[00:29:55 -> 00:29:59] Now, let's go to the next one, which is Mercury Retro.
+[00:29:59 -> 00:30:03] Now which stock we need to concentrate?
+[00:30:03 -> 00:30:04] Reliance.
+[00:30:04 -> 00:30:05] Reliance.
+[00:30:05 -> 00:30:06] Nifty.
+[00:30:06 -> 00:30:07] Nifty.
+[00:30:07 -> 00:30:09] Telecom.
+[00:30:09 -> 00:30:10] Telecom and Oil.
+[00:30:10 -> 00:30:11] Reliance.
+[00:30:11 -> 00:30:12] Reliance.
+[00:30:12 -> 00:30:13] And the oil marketing companies are all there.
+[00:30:13 -> 00:30:42] So, now let's go to 26th February, Nifty, 26th February, finished, okay.
+[00:30:42 -> 00:30:46] Like that each and every, for example, Jubilee Direct.
+[00:30:46 -> 00:30:52] Now let's go to Jupiter Direct because now Jupiter means which one we need to focus?
+[00:30:52 -> 00:30:53] Banking.
+[00:30:53 -> 00:31:02] Banking.
+[00:31:02 -> 00:31:03] Now let's go to Jupiter.
+[00:31:03 -> 00:31:22] I don't know why this mouse is doing lot of trouble.
+[00:31:22 -> 00:31:23] Okay.
+[00:31:23 -> 00:31:27] So, last time it came here and more or less it achieved all the targets in POB
+[00:31:27 -> 00:31:31] and this time it came here, more or less it achieved all the targets in POB and
+[00:31:31 -> 00:31:34] now it is remaining, it is struggling here.
+[00:31:34 -> 00:31:40] Sir, after marketing high and low, we need to treat this as timing candle, right?
+[00:31:41 -> 00:31:42] Okay, sir.
+[00:31:42 -> 00:31:49] Yesterday did you take any class, sir?
+[00:31:49 -> 00:31:50] No.
+[00:31:50 -> 00:31:51] Okay.
+[00:31:51 -> 00:31:56] The confusion was because I mean like this should have been the 10th session, today
+[00:31:56 -> 00:31:58] it's marked as 11th session, sir.
+[00:31:58 -> 00:31:59] No, no.
+[00:31:59 -> 00:32:00] Okay.
+[00:32:00 -> 00:32:01] Okay, sir.
+[00:32:01 -> 00:32:02] Right.
+[00:32:02 -> 00:32:05] So, use the POB to capture the moment.
+[00:32:05 -> 00:32:09] Now again, if you see Merpuri Direct again, 20th March.
+[00:32:09 -> 00:32:17] So now if you want to trade only Nifty and you need minimum three months gap, you can
+[00:32:17 -> 00:32:24] follow Eclipse or you can follow only Merpuri Retrogate and Direct.
+[00:32:24 -> 00:32:26] So now we are in Direct.
+[00:32:26 -> 00:32:28] Now when is the next Merpuri Retrogate?
+[00:32:28 -> 00:32:29] 29th of June.
+[00:32:29 -> 00:32:31] Then when is the Merpuri Direct?
+[00:32:31 -> 00:32:32] Day before.
+[00:32:32 -> 00:32:36] Then when is the Merpuri Direct?
+[00:32:36 -> 00:32:38] 24th October.
+[00:32:38 -> 00:32:41] So from this date to this date you can trade.
+[00:32:41 -> 00:32:42] Understood?
+[00:32:42 -> 00:32:43] Position only.
+[00:32:43 -> 00:32:45] 100% position only.
+[00:32:45 -> 00:32:49] Don't ask the doubt again.
+[00:32:49 -> 00:32:51] Okay?
+[00:32:51 -> 00:32:52] Right.
+[00:32:52 -> 00:32:58] For example Pluto Retrogate which is very very crucial which is 6th May because this
+[00:32:58 -> 00:33:01] outer planet you will not get easily.
+[00:33:01 -> 00:33:04] For example, 6th May is the Pluto Retrogate.
+[00:33:04 -> 00:33:10] The next Pluto Direct is happening on 16th of October.
+[00:33:10 -> 00:33:17] So you can play this Pluto for around 6 months by marking that particular candle I and low
+[00:33:17 -> 00:33:20] in indices.
+[00:33:20 -> 00:33:22] In indices.
+[00:33:22 -> 00:33:27] But only since the Merpuri is very close to the Sun, you will get many Retrogate
+[00:33:27 -> 00:33:28] Direct.
+[00:33:28 -> 00:33:32] But outer planets will have a very less Retrogate and Direct.
+[00:33:32 -> 00:33:37] Now when it comes to Venus, which one you will consider?
+[00:33:37 -> 00:33:39] Tata Motors.
+[00:33:39 -> 00:33:42] Titan.
+[00:33:42 -> 00:33:43] McDonalds.
+[00:33:43 -> 00:33:44] United Spitz.
+[00:33:44 -> 00:33:46] I am not talking about the local liquor and all.
+[00:33:46 -> 00:33:48] I am talking about 2 lakhs, 3 lakhs liquor and all available.
+[00:33:48 -> 00:33:50] 10 lakhs, 20 lakhs liquor and all available.
+[00:33:50 -> 00:33:56] So all those are costly which will come under Venus Direct.
+[00:33:56 -> 00:34:07] Then Saturn which is very crucial which is today because 26th July was already.
+[00:34:07 -> 00:34:09] So today is Saturn Retrogate.
+[00:34:09 -> 00:34:12] This candle is very very powerful.
+[00:34:12 -> 00:34:19] Because if you see here, Mercury Direct and Saturn Retrogate happened very close.
+[00:34:19 -> 00:34:30] And if you take July, see how many major planets having the important major events.
+[00:34:30 -> 00:34:37] Neptune Retrogate, Mercury Retrogate, Saturn Retrogate, Mercury Direct.
+[00:34:37 -> 00:34:43] So this month is very very powerful because 2 major outer planets is having the event
+[00:34:43 -> 00:34:47] and 1 minor planet which is Mercury is having a direct moment.
+[00:34:47 -> 00:34:51] So this month, high and low is very very crucial.
+[00:34:51 -> 00:34:55] And more or less this is the third quarter beginning.
+[00:34:55 -> 00:34:59] So July to September is the third quarter beginning.
+[00:34:59 -> 00:35:04] So this month candle high and low is very very crucial for the market.
+[00:35:04 -> 00:35:17] So now if you go to Nifty and if you go to Monthly, this candle is going to clearly give the direction for the market.
+[00:35:17 -> 00:35:22] And more or less it is trading inside the bar.
+[00:35:22 -> 00:35:28] The mother candle is here and one more candle inside, one more candle inside, one more candle inside, one more candle inside.
+[00:35:28 -> 00:35:35] So 4 candle inside the mother candle, possibility of a bigger breakout in the month of August
+[00:35:35 -> 00:35:38] or possibility of a major downside here.
+[00:35:38 -> 00:35:41] And more or less I think we will end up in a little bit of doji only.
+[00:35:41 -> 00:35:45] And we have another 3 more days to go.
+[00:35:46 -> 00:35:49] So now this is how you need to use the retrograde and direct.
+[00:35:49 -> 00:35:51] And now let us go to the next one.
+[00:35:51 -> 00:35:55] There are other aspects which are happening in the market.
+[00:35:55 -> 00:35:58] These are all the other aspects.
+[00:35:58 -> 00:36:03] For example 20th June, Saturn, textile, Uranus.
+[00:36:03 -> 00:36:05] These are all nothing but the degree.
+[00:36:05 -> 00:36:09] 60 degree, 0 degree, 180 degree, 360 degree and all that.
+[00:36:09 -> 00:36:15] But normally I try to concentrate more on conjunction and opposition.
+[00:36:15 -> 00:36:19] Opposition means 180 degree, conjunction means together.
+[00:36:19 -> 00:36:25] So whenever two planets are coming near together, possibility that our emotions will be triggered.
+[00:36:25 -> 00:36:28] That emotion will have a major impact in stock market.
+[00:36:28 -> 00:36:29] That's all.
+[00:36:29 -> 00:36:34] So for example if it is 20th February, Saturn conjunct Neptune.
+[00:36:34 -> 00:36:37] There are two outer planet conjunctions.
+[00:36:37 -> 00:36:40] Two outer planet conjunctions which is 20th February.
+[00:36:40 -> 00:36:45] So now in these two, which sector we need to concentrate?
+[00:36:45 -> 00:36:50] For Saturn, we need to concentrate on coal, infra, all that.
+[00:36:50 -> 00:36:55] And when it comes to Neptune, we need to concentrate on Tobacco which is nothing but ITC.
+[00:36:55 -> 00:37:03] So these two stocks which you need to consider when this particular event is appended on 20th February.
+[00:37:03 -> 00:37:05] So now let's go to July.
+[00:37:05 -> 00:37:09] And July, Uranus, Trane, Pluto.
+[00:37:09 -> 00:37:12] Jupiter, Trane, Neptune.
+[00:37:12 -> 00:37:14] Jupiter, Opposition, Pluto.
+[00:37:14 -> 00:37:19] That is why I said this month concentrate only on Banupti.
+[00:37:19 -> 00:37:29] When major outer planet having aspect with the outer planet and it is two continuous days.
+[00:37:29 -> 00:37:34] That is why I said concentrate on Jupiter which is nothing but Banupti.
+[00:37:34 -> 00:37:37] So Nifty has given a small range on the downside.
+[00:37:37 -> 00:37:41] But Banupti has given roughly around 2500 rupees on the downside.
+[00:37:41 -> 00:37:46] So now next one which is 25th July which is actually day before.
+[00:37:46 -> 00:37:49] Which combined with this.
+[00:37:49 -> 00:37:56] So now again 31st August we have Jupiter.
+[00:37:56 -> 00:37:58] 15th September we have Neptune.
+[00:37:58 -> 00:38:00] And 29th we have Uranus.
+[00:38:00 -> 00:38:05] Again go to that particular sector, mark the high and low and take the trade.
+[00:38:06 -> 00:38:08] Now let's come to the next part.
+[00:38:08 -> 00:38:12] Which is Conjunction.
+[00:38:12 -> 00:38:16] Conjunction with the Sun.
+[00:38:16 -> 00:38:18] Opposition with the Sun.
+[00:38:20 -> 00:38:23] Now what you can do all this, you cannot trade all these dates.
+[00:38:23 -> 00:38:27] So what you need to understand, you need to keep two things as a major one.
+[00:38:27 -> 00:38:28] First one is Eclipse.
+[00:38:28 -> 00:38:30] Second one is Retrograde and Direct.
+[00:38:30 -> 00:38:36] All these dates, check whether there is any addition to that particular date.
+[00:38:36 -> 00:38:40] Whether any solar eclipse date is matching with any of these dates.
+[00:38:42 -> 00:38:47] Then two major aspects are combining together.
+[00:38:47 -> 00:38:53] For example if you go and see December 1st where market made the top in 2025.
+[00:38:53 -> 00:38:55] If you go here.
+[00:38:55 -> 00:39:01] Three major planets had a major impact on that particular day.
+[00:39:01 -> 00:39:09] Saturn Direct and Valkyrie Direct.
+[00:39:09 -> 00:39:14] Plus there was two more planets also combining together.
+[00:39:14 -> 00:39:16] And more or less price was at the top.
+[00:39:16 -> 00:39:19] And that is why I said market is going to make a top.
+[00:39:19 -> 00:39:21] And actually it happened with my birthday.
+[00:39:21 -> 00:39:26] So whenever this kind of aspect happens.
+[00:39:26 -> 00:39:32] The outer planet and the inner planet and both are direct possibility of a top.
+[00:39:32 -> 00:39:36] And exactly the market made the top on 1st of December.
+[00:39:36 -> 00:39:43] All these years dates I have given you for your reference.
+[00:39:43 -> 00:39:45] You can go and do the Oman.
+[00:39:46 -> 00:39:51] Ok, so now again coming to Sun Conjunction, so Sun means you all know that we are going
+[00:39:51 -> 00:39:55] to concentrate more on PSU banks and PSE enterprises.
+[00:39:55 -> 00:40:01] So now Sun conjunct Venus, then you can concentrate on Venus related sector.
+[00:40:01 -> 00:40:05] Sun conjunct Mars, you can concentrate on you know metal sector.
+[00:40:05 -> 00:40:10] But normally what I will do, I will try to mix this with the major date which
+[00:40:10 -> 00:40:16] is for example, retrograde or direct, whether it is combining to that particular date or
+[00:40:16 -> 00:40:21] whether it is conjuncting with that particular date so that it will have a better weightage
+[00:40:21 -> 00:40:22] to go long or go short.
+[00:40:22 -> 00:40:27] Now next one is called Ingress.
+[00:40:27 -> 00:40:34] Ingress means one planet changing its sign to another, no changing its sign to the
+[00:40:34 -> 00:40:35] another sign.
+[00:40:35 -> 00:40:41] For example Aquarius to Aries or Aries to Pisces, like that ok.
+[00:40:41 -> 00:40:48] So now when you go here, there are lot of dates when it comes to Ingress.
+[00:40:48 -> 00:40:52] Can you trade all these dates?
+[00:40:52 -> 00:40:55] Can you trade all these dates?
+[00:40:55 -> 00:40:56] Not possible.
+[00:40:56 -> 00:41:03] So what you can do, if you are concentrating only on Nifty, concentrate only on Mercury
+[00:41:03 -> 00:41:04] Ingress dates.
+[00:41:04 -> 00:41:18] If you are concentrating only on Bank Nifty, then concentrate only on Jupiter, you know
+[00:41:18 -> 00:41:19] changing its sign.
+[00:41:19 -> 00:41:24] Very rarely you get Jupiter but monthly you get minimum 2 Mercury or 3 Mercury changing
+[00:41:24 -> 00:41:25] its sign.
+[00:41:25 -> 00:41:44] So for example, let us go to July, to see the example, July you have 9th and 22nd
+[00:41:44 -> 00:41:46] but there is no Mercury.
+[00:41:46 -> 00:41:54] So before that when you had Mercury, you had Mercury on June 1st.
+[00:41:54 -> 00:42:31] When you had Mercury on 17th of May, so now let us go Nifty, Nifty, Mercury, Ingress.
+[00:42:31 -> 00:42:36] So this is how you need to trade the Mercury Ingress date.
+[00:42:36 -> 00:42:41] This is monthly positional, not you know, it is not even monthly positional, from
+[00:42:41 -> 00:42:47] one Ingress to another Ingress, from one Ingress to another Ingress, from one Ingress
+[00:42:47 -> 00:42:48] to another Ingress.
+[00:42:49 -> 00:42:50] Like that you can trade.
+[00:42:50 -> 00:42:56] But when it comes to Ingress, there is something very powerful which is called double Ingress
+[00:42:56 -> 00:43:03] or triple Ingress.
+[00:43:03 -> 00:43:04] What is this double Ingress?
+[00:43:04 -> 00:43:11] When two planets are changing the sign on the same day, it is more powerful.
+[00:43:11 -> 00:43:18] If three planets are changing the sign on the same day, it is more and more powerful.
+[00:43:18 -> 00:43:27] The COVID top, the COVID top, 12,430.5 is happened exactly on double Ingress date.
+[00:43:27 -> 00:43:35] Open is equal to high on that day, market game over.
+[00:43:35 -> 00:43:37] So what is the double Ingress day?
+[00:43:37 -> 00:43:43] For example, if you go to September, you got two dates combining together, are
+[00:43:43 -> 00:43:44] able to see it.
+[00:43:44 -> 00:43:55] Two planets are changing their sign on the same day, understood or not?
+[00:43:55 -> 00:43:59] Yes sir.
+[00:44:00 -> 00:44:01] So this is called double Ingress.
+[00:44:01 -> 00:44:10] But here also you can see triple Ingress, 17, 18 and 19.
+[00:44:10 -> 00:44:13] But these are all not on the same day.
+[00:44:13 -> 00:44:16] Correct?
+[00:44:16 -> 00:44:17] Different, different dates?
+[00:44:17 -> 00:44:18] That's right.
+[00:44:18 -> 00:44:19] Thunday, Monday and Tuesday.
+[00:44:19 -> 00:44:23] But here it is both are Thursday.
+[00:44:23 -> 00:44:25] This is perfect double Ingress.
+[00:44:25 -> 00:44:28] But this is not triple Ingress.
+[00:44:28 -> 00:44:29] But you can take it.
+[00:44:29 -> 00:44:33] Many people will try to follow this, you know triple Ingress are happening in continuous
+[00:44:33 -> 00:44:34] three days.
+[00:44:34 -> 00:44:35] So that's going to be a vital.
+[00:44:35 -> 00:44:36] No problem.
+[00:44:36 -> 00:44:37] What to do?
+[00:44:37 -> 00:44:40] In this Sunday is there, so forget Sunday.
+[00:44:40 -> 00:44:42] So 18th and 19th.
+[00:44:42 -> 00:44:48] And the 18th is where our mother candle came.
+[00:44:48 -> 00:44:51] The mother candle came on 18th of May.
+[00:44:51 -> 00:44:54] So it combined with the mother candle also.
+[00:44:54 -> 00:45:00] So what we can do, we can mark the 18th high and 19th low.
+[00:45:00 -> 00:45:06] Or in this two days, whichever is the high, whichever is the low, mark that particular
+[00:45:06 -> 00:45:09] candle and trade for the next one year.
+[00:45:09 -> 00:45:16] So like that, double Ingress are very famous rather than a normal Ingress.
+[00:45:16 -> 00:45:23] I think after that, I think we don't get any double Ingress for the year 2026.
+[00:45:23 -> 00:45:25] Only two double Ingress gets.
+[00:45:25 -> 00:45:34] The next one, Amavasya and Poornima.
+[00:45:34 -> 00:45:35] I don't trade this.
+[00:45:35 -> 00:45:39] In case if you want, you go to that Learn Astrology course, the bigger course.
+[00:45:39 -> 00:45:43] There you know you will be getting lot of details about how to trade the moon cycle
+[00:45:43 -> 00:45:45] and all that including intraday also.
+[00:45:45 -> 00:45:47] I am not going to concentrate in this.
+[00:45:47 -> 00:45:52] But I will try to concentrate on the harmonic date of Nifty.
+[00:45:52 -> 00:45:58] The harmonic date of Nifty.
+[00:45:58 -> 00:46:03] So now how I am getting these dates.
+[00:46:03 -> 00:46:05] So now let's go and do the example.
+[00:46:05 -> 00:46:12] For example, if you go to moon cycle, the moon cycle is how many days?
+[00:46:12 -> 00:46:22] It is 26, 54, whatever it is.
+[00:46:22 -> 00:46:26] But this is if you see from the earth.
+[00:46:26 -> 00:46:33] But if you see from the moon, it is 27.3 days.
+[00:46:33 -> 00:46:42] So now I have taken some example here, especially Nifty.
+[00:46:42 -> 00:46:48] What I did was I took the major eye of Nifty, which is my birthday.
+[00:46:48 -> 00:46:51] And after that I took the major law of Nifty.
+[00:46:51 -> 00:47:01] Then I started computing the moon cycle with 27.3 days.
+[00:47:01 -> 00:47:08] So now 27.3 divided by 5, which is 0.5 is 13.7.
+[00:47:08 -> 00:47:13] So 27.3 into 1, which is 27.3.
+[00:47:13 -> 00:47:15] So like that I derived this.
+[00:47:15 -> 00:47:22] Then I added this 13.17 with this date.
+[00:47:22 -> 00:47:26] So I got my first trend change date based on moon.
+[00:47:26 -> 00:47:29] So like that I have done for till 2030.
+[00:47:29 -> 00:47:34] This excel sheet is having 2030 and you can keep on dragging it till you leave.
+[00:47:34 -> 00:47:37] Then I did the same thing for the major bottom.
+[00:47:37 -> 00:47:41] The same formula I did.
+[00:47:41 -> 00:47:43] Then I got the dates.
+[00:47:43 -> 00:47:50] But if you see here, there is some correlation happening between these two dates.
+[00:47:51 -> 00:48:04] For example, if I go to July month or if I go to 2025 or 2026, the dates which are happening here is matching here.
+[00:48:04 -> 00:48:12] Are you able to see it? Are you able to see it or not?
+[00:48:12 -> 00:48:14] Yes sir.
+[00:48:14 -> 00:48:17] The same dates are matching in both.
+[00:48:17 -> 00:48:19] For example, 61, 61.
+[00:48:19 -> 00:48:21] 20, 20.
+[00:48:21 -> 00:48:23] 3, 3.
+[00:48:23 -> 00:48:25] 16, 16.
+[00:48:25 -> 00:48:27] 2, 3.
+[00:48:27 -> 00:48:28] 16, 3.
+[00:48:28 -> 00:48:30] 29, 3.
+[00:48:30 -> 00:48:31] 12, 4.
+[00:48:31 -> 00:48:32] Is that all?
+[00:48:32 -> 00:48:33] Yes sir.
+[00:48:33 -> 00:48:39] So there is a correlation between the top which happened in nifty and bottom which happened in nifty.
+[00:48:39 -> 00:48:46] And whenever these both are coordinating together or harmonic together or synchronizing together,
+[00:48:46 -> 00:48:49] it is called moon combination date.
+[00:48:49 -> 00:48:52] Monthly you get twice.
+[00:48:52 -> 00:48:54] For example, if you take the July month,
+[00:48:54 -> 00:49:07] you have 3, 7, 37.
+[00:49:07 -> 00:49:09] Correct.
+[00:49:09 -> 00:49:16] So these two dates are, you know, moon combination date for the month of July.
+[00:49:16 -> 00:49:23] And whatever I am writing in my PPT, I think you are observing my PPT every day.
+[00:49:34 -> 00:49:41] All these dates are taken only from the excel sheet, I am not searching anything outside.
+[00:49:41 -> 00:49:49] All these dates are there from the excel sheet. I will copy there, I will paste it here.
+[00:49:49 -> 00:50:00] For example, 2020 August, you know next month, if you go down, I have already created my 27 astro dates.
+[00:50:00 -> 00:50:07] So this is for August, where I am taking everything from the excel sheet.
+[00:50:07 -> 00:50:13] The excel sheet, I am going to give it to you. From there, I am copying and pasting it here.
+[00:50:13 -> 00:50:15] So what's this number sir?
+[00:50:15 -> 00:50:23] What number? No, this was the high date because I always keep one reference date to concentrate for the entire month.
+[00:50:23 -> 00:50:31] So for me, the major date which was happened for Nifty is 23rd July, which is nothing but Mercury Direct.
+[00:50:32 -> 00:50:47] VI means Venus Ingress, MI means Mercury Ingress, MAI means Mars Ingress, then Solar Eclipse, Moon combination date, Sun Ingress, Mercury Ingress.
+[00:50:47 -> 00:50:56] Then these two dates are combining together. What is that? Sun conjunct Mercury, then Lunar Eclipse.
+[00:50:56 -> 00:51:03] Then on 31st August, Jupiter, Train, Saturn, everything is from the excel sheet only.
+[00:51:03 -> 00:51:11] Now the next question, Sir, 2026 is okay, Sir, 2027 what I will do? Yes or no?
+[00:51:11 -> 00:51:25] See, this excel sheet has only about 2026, but 2027 what you will do? What you will do?
+[00:51:25 -> 00:51:32] I have already given from where I am taking these details.
+[00:51:33 -> 00:51:42] Just go to this particular website, copy the dates, put it in the excel sheet, that's all. Understood?
+[00:51:42 -> 00:51:47] Understood.
+[00:51:47 -> 00:51:54] So whatever details I am giving in this excel sheet, as derived, taken from these websites only.
+[00:51:54 -> 00:52:04] So go to the website, put Solar Eclipse 2026 or Eclipse in 2027, it will give you the date, come and mark here.
+[00:52:04 -> 00:52:13] Then Retrogate and direct dates 2027, go here, go to this particular page, just give or go to the Google and write,
+[00:52:13 -> 00:52:20] Retrogate and direct dates 2027, it will give you all the dates. Copy that, paste it here. Understood?
+[00:52:20 -> 00:52:23] Yes Sir.
+[00:52:23 -> 00:52:27] Okay, you don't need to worry about it. But I have already given till 2026.
+[00:52:27 -> 00:52:35] So maybe December end you can do that, otherwise you ask me December end, I will give you the sheet for 2027, no need to worry about it.
+[00:52:35 -> 00:52:40] Correct. Now, let's go and check.
+[00:52:40 -> 00:52:55] I was supposed to talk about this one which is very very crucial, Mars Retrogate for gold.
+[00:52:55 -> 00:53:04] If you want to buy gold and if you want to keep it for your investment or if you want to sell gold and run away from the gold,
+[00:53:04 -> 00:53:09] this one particular Mars Retrogate will do the wonder.
+[00:53:09 -> 00:53:17] And most of my gold merchants, they ask me Partha, what is your view on gold?
+[00:53:17 -> 00:53:21] I simply take this date, I will say mark that candle high and low and take the print.
+[00:53:21 -> 00:53:24] Actually it is giving phenomenal return.
+[00:53:24 -> 00:53:32] Now let's go to gold, daily and go here.
+[00:53:32 -> 00:53:36] Take that. I don't know who is talking, please.
+[00:53:36 -> 00:53:47] Go to Mars, then come to Retrogate. Just put okay.
+[00:53:47 -> 00:53:51] Now let's go and check where the Mars Retrogate happened previously.
+[00:53:51 -> 00:53:59] It was here 2631. From there it was a phenomenal rally.
+[00:53:59 -> 00:54:05] Now let's go and check before that where it came.
+[00:54:05 -> 00:54:11] It came at 1645, phenomenal rally. That was the bottom actually.
+[00:54:11 -> 00:54:16] From that bottom, it went like mad till the next Retrogate.
+[00:54:16 -> 00:54:20] From again after it closed above, it gave a phenomenal rally.
+[00:54:20 -> 00:54:29] Simple one astro. You don't need 10,000 things in gold.
+[00:54:29 -> 00:54:32] Only Mars Retrogate game over.
+[00:54:32 -> 00:54:36] And whenever Mars Retrogate happens, the gold will become bullish.
+[00:54:36 -> 00:54:40] That is the inference which we are going to see here.
+[00:54:40 -> 00:54:46] When the market will be bullish, when the market will be bearish based on the planets.
+[00:54:46 -> 00:54:54] For example, if you go to gold bullish dates, it says whenever Mars Retrogate happens, it is bullish.
+[00:54:54 -> 00:55:02] Whenever lunar eclipse happens on Wednesday only, then major bullish.
+[00:55:02 -> 00:55:08] Then when it comes to gold bearish dates, Jupiter in Aries.
+[00:55:08 -> 00:55:14] Jupiter staying in Aries sign, it says market is bearish. That is gold is bearish.
+[00:55:14 -> 00:55:20] Then Saturn or Mercury in Gemini is bearish.
+[00:55:20 -> 00:55:26] But these things we are going to talk more in detail in the advanced course.
+[00:55:26 -> 00:55:29] But this is just a preliminary thing. But this is itself is enough.
+[00:55:29 -> 00:55:33] Now let's come to the major market. The overall market itself.
+[00:55:33 -> 00:55:37] Including Nifty, Bank Nifty, Fit Nifty, Dow Jones, all crap and all that.
+[00:55:37 -> 00:55:40] This actually for intraday.
+[00:55:40 -> 00:55:46] Amavasya on Tuesday it is bullish.
+[00:55:46 -> 00:55:49] Amavasya on Friday it is bearish.
+[00:55:49 -> 00:55:52] Ekadasi on Friday it is bearish.
+[00:55:52 -> 00:55:56] Ekadasi on Tuesday it is bullish.
+[00:55:56 -> 00:55:59] So now sir, Amavasya on Tuesday you bullish.
+[00:56:00 -> 00:56:03] So Monday evening I will take every long.
+[00:56:03 -> 00:56:07] Because Tuesday Amavasya bullish now.
+[00:56:07 -> 00:56:10] Let's say tomorrow is Amavasya.
+[00:56:10 -> 00:56:12] Let's say tomorrow is Amavasya.
+[00:56:12 -> 00:56:15] And tomorrow is the expiry.
+[00:56:15 -> 00:56:20] So I will take enough and more position. Huge long.
+[00:56:20 -> 00:56:23] You will be screwed.
+[00:56:23 -> 00:56:29] Again saying all these are edge only. It doesn't mean it will work 100%.
+[00:56:29 -> 00:56:31] My idiots are writing in my YouTube channel.
+[00:56:31 -> 00:56:35] Sir you said market is bearish based on Mercurian. I get it is bullish.
+[00:56:35 -> 00:56:38] Useless people. Please understand one thing.
+[00:56:38 -> 00:56:41] If Astro is going to be the 100% prediction thing.
+[00:56:41 -> 00:56:46] Then all the Astrologers in the world, including India, they will be billionaires. Yes or no?
+[00:56:46 -> 00:56:48] Yes sir.
+[00:56:48 -> 00:56:52] And most of the Astrologers are begging only. Yes or no?
+[00:56:52 -> 00:56:56] 200 rupees, 300 rupees they are seeing your Astro.
+[00:56:56 -> 00:56:59] So these idiots doesn't understand anything. They will write.
+[00:56:59 -> 00:57:01] I don't care about all that nonsense.
+[00:57:01 -> 00:57:03] Now what you need to understand here is.
+[00:57:03 -> 00:57:07] If Amavasya is on Tuesday which is bullish means.
+[00:57:07 -> 00:57:10] First mark the first 15 minutes iron.
+[00:57:10 -> 00:57:13] If it is going to close above.
+[00:57:13 -> 00:57:17] Then you know based on the Astro also it is bullish.
+[00:57:17 -> 00:57:19] So double confirmation double long.
+[00:57:19 -> 00:57:22] Yes sir.
+[00:57:22 -> 00:57:26] This is what you need to use.
+[00:57:26 -> 00:57:28] Idiots I told very clearly.
+[00:57:28 -> 00:57:31] Till market is holding 22,760.
+[00:57:31 -> 00:57:34] The market will go to 36,123.
+[00:57:34 -> 00:57:39] The monkey mind doesn't want to read properly.
+[00:57:39 -> 00:57:41] Doesn't want to understand the video properly.
+[00:57:41 -> 00:57:43] They are writing nonsense.
+[00:57:43 -> 00:57:45] So they are all dogs only.
+[00:57:45 -> 00:57:47] Let them shout.
+[00:57:47 -> 00:57:51] Let them shout. What can I do?
+[00:57:51 -> 00:57:54] Now let's say.
+[00:57:54 -> 00:57:57] Mars retrogate is bullish. Correct?
+[00:57:57 -> 00:58:00] So now market has to go bullish.
+[00:58:00 -> 00:58:02] Yes or no? This is based on the past.
+[00:58:02 -> 00:58:04] Everything is based on the past.
+[00:58:04 -> 00:58:06] Yes sir.
+[00:58:06 -> 00:58:10] If you take Mars retrogate bullish.
+[00:58:10 -> 00:58:14] Out of 10 instance at least 7 would have given you money.
+[00:58:14 -> 00:58:17] And that is why they are saying Mars retrogate is bullish.
+[00:58:17 -> 00:58:22] Sir Mars retrogate bullish and Mars replacing metals.
+[00:58:22 -> 00:58:24] So I will go big time in metals.
+[00:58:24 -> 00:58:27] Crude.
+[00:58:27 -> 00:58:29] So now let's go and check first instance.
+[00:58:29 -> 00:58:31] Mars retrogate is bullish.
+[00:58:31 -> 00:58:33] Now let's go.
+[00:58:33 -> 00:58:36] Mars means what? Which index?
+[00:58:36 -> 00:58:38] Mars means which index?
+[00:58:38 -> 00:58:41] Metal.
+[00:58:41 -> 00:58:43] Now first we will see.
+[00:58:43 -> 00:58:45] First we will see nifty.
+[00:58:45 -> 00:58:49] Mars retrogate.
+[00:58:49 -> 00:58:55] From here it is bullish.
+[00:58:55 -> 00:59:00] Where it is bullish?
+[00:59:00 -> 00:59:06] No.
+[00:59:06 -> 00:59:08] So simply mark the higher low and take the trade.
+[00:59:08 -> 00:59:10] But if you go back and check
+[00:59:10 -> 00:59:12] most of the instance it would have given you phenomenal money.
+[00:59:12 -> 00:59:14] That is what it is saying.
+[00:59:14 -> 00:59:16] Out of 10 instance if you see
+[00:59:16 -> 00:59:18] 7 would have given major profit.
+[00:59:18 -> 00:59:20] Suddenly because of it failed last time
+[00:59:20 -> 00:59:22] you should not say no no no sir
+[00:59:22 -> 00:59:24] Mars retrogate is not bullish.
+[00:59:24 -> 00:59:26] It is not like that.
+[00:59:26 -> 00:59:30] Suddenly because of your wife is fighting for one day
+[00:59:30 -> 00:59:32] you cannot divorce her.
+[00:59:32 -> 00:59:35] You need to live with her.
+[00:59:35 -> 00:59:37] Same here also.
+[00:59:37 -> 00:59:43] So, what we need to do, mark the higher low, take the trade. Both side we can trade. That's all.
+[00:59:43 -> 00:59:54] What is the problem here? Both side we can trade. Both side we would have given you targets. Game over.
+[00:59:54 -> 01:00:01] Who cares whether Mars is retrogate or bullish bearish. We will mark the higher low and take the trade. Finish.
+[01:00:01 -> 01:00:06] Now, Jupiter retrogate is bullish. Now, Jupiter retrogate, let's go Jupiter retrogate.
+[01:00:06 -> 01:00:28] Jupiter retrogate, bank nifty, especially bank nifty. More or less bullish. Both side it gave a target.
+[01:00:28 -> 01:00:40] Both side it is giving target and where it is getting rejected? Exactly at the retrogate date only. Correct?
+[01:00:40 -> 01:00:46] Now, let's go to the next one. Mercury retrogate is bearish. So, when is Mercury retrogate?
+[01:00:57 -> 01:01:03] So, the Mercury retrogate happened here. From there it was bearish. Collapsed actually.
+[01:01:03 -> 01:01:07] And again you got the next Mercury retrogate here. More or less it is doing daily daily.
+[01:01:07 -> 01:01:20] Okay. Again if you go to the last one, this is more or less price time square. Correct? Yes or no?
+[01:01:20 -> 01:01:29] Last three cycles you can take. One, two, three. So, more or less price time square.
+[01:01:29 -> 01:01:36] So, possibility of a bigger move on the upside. This is bank nifty. Anything. You can take even nifty also.
+[01:01:36 -> 01:01:53] So, now this was the last. This is more or less price time square. Phenomenal fall after that.
+[01:01:53 -> 01:02:01] So, now this is the Mercury retrogate date. Little bit of daily daily. Okay.
+[01:02:01 -> 01:02:07] Again Saturn retrogate is bearish. So, now when it will become bullish? That is the question.
+[01:02:09 -> 01:02:17] When Saturn and Mars both are retrogate together bullish. And all these are happened very rarely.
+[01:02:17 -> 01:02:24] Because one will be in retrogate. For example, Saturn will be in retrogate. Then Neptune will come into the retrogate.
+[01:02:24 -> 01:02:36] But after two days Saturn will go out. So, like that the extreme bullishness will come when Saturn, Mars, Mercury, Jupiter all in retrogate.
+[01:02:39 -> 01:02:47] Very rarely. Now as of now two in retrogate. What are those two? Saturn in retrogate and Neptune in retrogate.
+[01:02:47 -> 01:03:07] If you go and check 2026 data, two planets are in retrogate now. Even you can take Mercury. No, Mercury is over.
+[01:03:07 -> 01:03:14] Mercury is over. Maybe Pluto in retrogate. So, now three planets are in retrogate.
+[01:03:14 -> 01:03:19] Which are those? Pluto in retrogate, Neptune in retrogate, Saturn in retrogate.
+[01:03:19 -> 01:03:34] Now after 10th September Uranus also will come into the retrogate. Then by 3rd of October Venus also will come into the retrogate.
+[01:03:34 -> 01:03:45] So, five planets will be in retrogate in the month of October 3rd. 3rd is holiday. So, the effect is going to be on 6th of October.
+[01:03:47 -> 01:03:53] When all the planets are in retrogate, which is not moving to the direct now and all in retrogate.
+[01:03:53 -> 01:04:01] Possibility that from August 3rd, sorry October 3rd the market will take a clear cut direction.
+[01:04:01 -> 01:04:08] And these kind of retrogates are happening together. Possibility that it may have a major impact on the economy.
+[01:04:08 -> 01:04:16] It will have a major impact on the countries itself. It will have a major impact on the countries itself.
+[01:04:16 -> 01:04:22] So, now this is what you need to understand when it comes to inferences.
+[01:04:22 -> 01:04:31] Now this is gold bullish and bearish days. Then again silver bullish and bearish days.
+[01:04:31 -> 01:04:42] If you are trading commodity. So, very deep astrology. Maybe that course will definitely will help you.
+[01:04:42 -> 01:04:49] But I am not going to take that course. It was going to take by somebody who is there in astrology for a very long period of time.
+[01:04:49 -> 01:05:01] And she was my 33rd batch member. So, she joined me and since I interacted with her, we understood the deep astrology chapters.
+[01:05:01 -> 01:05:07] And how long she, most of the predictions are done by her only in the recent time based on astrology.
+[01:05:07 -> 01:05:14] And vast knowledge in astrology. So, we are going to start the advanced astrology course plus the consultation.
+[01:05:14 -> 01:05:20] The consultation means, any consultation for that matter you can ask whether you are fit to be in stock market or not.
+[01:05:20 -> 01:05:24] And what is your life? What is your, you know the entire horoscope of your family.
+[01:05:24 -> 01:05:32] So, all that can be answered by her. And she is very good at astrology. That is what I can bet you.
+[01:05:32 -> 01:05:37] But the chapter, the module which we created, nobody in India can match that module.
+[01:05:37 -> 01:05:43] We have seen enough or more in the last three days, three months, who is teaching what.
+[01:05:43 -> 01:05:51] And most of the astrology course, maximum duration, three hours. Maximum duration.
+[01:05:51 -> 01:05:56] The videos, they are not teaching anything. They are only giving videos. You go and watch, you go to hell.
+[01:05:56 -> 01:06:08] Nobody is teaching life. All recording only. And for three hours, total three hours they are charging 35,000.
+[01:06:08 -> 01:06:18] And in that one and a half hour only talking. Nothing about astrology. Only blabbering.
+[01:06:18 -> 01:06:21] The remaining one and a half hour they will talk chapters.
+[01:06:21 -> 01:06:27] But we have designed a beautiful model and it is going to be like what I am teaching, how I am teaching. It is going to be like that.
+[01:06:27 -> 01:06:31] Most probably we are going with seminar. We will be coming out with seminar also.
+[01:06:31 -> 01:06:38] So, two things we are starting. One is major astrological course, advanced astro course and advanced astro consultation.
+[01:06:38 -> 01:06:44] So, both most probably will be starting in the month of September, in case if you want to go deep dive into astrology.
+[01:06:44 -> 01:06:48] The last one when it comes to astrology was panchak.
+[01:06:48 -> 01:06:58] So, panchak is nothing but the last five days of the moon from where the moon is in Addis to species.
+[01:06:58 -> 01:07:04] So, this five days, normally our ancient people think it is not...
+[01:07:04 -> 01:07:13] It is an experience and then no need to do any major good things on these five days because it is not auspicious days.
+[01:07:13 -> 01:07:18] So, normally these five days they will neglect. They will not start anything new.
+[01:07:18 -> 01:07:26] So, they will wait for the first five days to go, then they will start any good things to happen in their life.
+[01:07:26 -> 01:07:31] So, like that when it comes to market also, that five days people will not trade.
+[01:07:31 -> 01:07:37] They will mark that five days high and low. Whichever side it breaks, they will take the trade.
+[01:07:37 -> 01:07:40] Now, let us go and see one example for that.
+[01:07:40 -> 01:07:46] Now, let us take the current month. So, the current month is here.
+[01:07:46 -> 01:07:54] So, the date starts from July 31st to August 4th.
+[01:07:54 -> 01:08:05] So, now we will go one month before. In June, it started on 6th of June and ended on 11th of June.
+[01:08:05 -> 01:08:19] Now, let us go to Nifty. 6th of June.
+[01:08:19 -> 01:08:34] 6th is not there. So, you take 8th of June to 11th of June.
+[01:08:34 -> 01:08:42] So, now I mark the high and low of the candle. That five days overall high and low.
+[01:08:42 -> 01:08:49] So, now once it close above, you can take the entry and the targets how to calculate.
+[01:08:49 -> 01:09:07] Now, let us go to the low of that candle 23070 and the high of that five days was 23425.
+[01:09:07 -> 01:09:14] So, now these are all the targets. So, first target is 23780.
+[01:09:14 -> 01:09:35] The second target was 23877. Now, let us go and take the fourth target 24156.
+[01:09:38 -> 01:09:46] The last target was 24,354.
+[01:09:46 -> 01:09:49] So all the targets achieved.
+[01:09:49 -> 01:09:51] So that five days, no trade.
+[01:09:51 -> 01:10:00] Wait for the candle to break out or break down, you will get the targets.
+[01:10:00 -> 01:10:03] So now let us go to the next panchak dates.
+[01:10:03 -> 01:10:08] The next panchak was happened on July 4th to July 8th.
+[01:10:08 -> 01:10:19] So now let us go to July 4th, July 4th is not there, so you can take July 6th.
+[01:10:19 -> 01:10:26] So July 6th to July 8th.
+[01:10:26 -> 01:10:32] So now I mark the high and low, very big difference.
+[01:10:32 -> 01:10:42] So now we need to put 24,530 and 23,796.
+[01:10:42 -> 01:10:46] So now these are all the targets on the upside and these are all the targets on the
+[01:10:46 -> 01:10:47] downside.
+[01:10:47 -> 01:10:56] So till it is below the panchak dates, it says that downside only.
+[01:10:56 -> 01:11:01] So now today it closed more or less there only, we need to see from tomorrow how it
+[01:11:01 -> 01:11:02] is going to do.
+[01:11:02 -> 01:11:06] But this panchak high and low is valid till the next two panchak dates.
+[01:11:06 -> 01:11:11] For example, the target has to be achieved or it should not be achieved till the next
+[01:11:11 -> 01:11:15] one is happening on 31st of July.
+[01:11:15 -> 01:11:20] So what you need to do, 31st of July to 4th of August, you need to mark the high
+[01:11:20 -> 01:11:25] and low of that five candles and you need to take the trade till when this panchak
+[01:11:25 -> 01:11:31] is valid till the next panchak comes.
+[01:11:31 -> 01:11:33] Understood?
+[01:11:33 -> 01:11:35] Yes sir.
+[01:11:35 -> 01:11:36] This is great.
+[01:11:36 -> 01:11:37] It is not great.
+[01:11:37 -> 01:11:41] If you take the retrograde and direct, it will be much, much great.
+[01:11:41 -> 01:11:44] If you take solar eclipse, that will be much, much better.
+[01:11:44 -> 01:11:49] But you need to understand which one you are going to form.
+[01:11:49 -> 01:11:58] I predominantly use Astro for my index trading, not for stars.
+[01:11:58 -> 01:11:59] All these for index trading.
+[01:12:00 -> 01:12:05] What that advance course says, the advance course will give you much more edge towards
+[01:12:05 -> 01:12:08] whether the market is going to be bullish or bearish.
+[01:12:08 -> 01:12:09] This it will not tell.
+[01:12:09 -> 01:12:13] Normally it tells mark the high and low and take the trade and predominantly I will
+[01:12:13 -> 01:12:14] go with the seasonality.
+[01:12:14 -> 01:12:18] I will go with the seasonality and I will say based on the seasonality, the market
+[01:12:18 -> 01:12:21] will come down by 10.35 percent.
+[01:12:21 -> 01:12:25] So I have said in the last weekly forecast webinar, if the market is not going to
+[01:12:25 -> 01:12:32] break 25,130, the target for NIFTE is 18,888.
+[01:12:32 -> 01:12:33] How I said that?
+[01:12:33 -> 01:12:38] It is because of the past of Saturn retrograde.
+[01:12:38 -> 01:12:43] So how I predicted 10.35 percent, for example, if you go here, if you go to NIFTE, I predicted
+[01:12:43 -> 01:12:55] 10.35 percent from here.
+[01:12:55 -> 01:13:03] So how I predicted this, more or less 10.35 percent, whatever.
+[01:13:03 -> 01:13:06] So how I predicted this fall from the date?
+[01:13:06 -> 01:13:16] If you go to 2022, if I go to 2022, the exact top happened on December 1st.
+[01:13:16 -> 01:13:18] Correct?
+[01:13:18 -> 01:13:19] Yes, sir.
+[01:13:19 -> 01:13:20] So from there, correct?
+[01:13:20 -> 01:13:21] 10.28 percent.
+[01:13:21 -> 01:13:30] This is what I mentioned there.
+[01:13:30 -> 01:13:31] This is based on seasonality.
+[01:13:31 -> 01:13:35] This is nothing to do with Astro.
+[01:13:35 -> 01:13:40] I strongly go with seasonality rather than Astro.
+[01:13:40 -> 01:13:44] Because something happened in the past, it has to reflect in the future.
+[01:13:44 -> 01:13:46] It doesn't mean that every time it will happen.
+[01:13:46 -> 01:13:49] There is some working which is going behind this.
+[01:13:49 -> 01:13:53] So based on that, I said 10.35 percent will happen in 2025.
+[01:13:53 -> 01:13:56] If December 1st make the top, this is what will happen.
+[01:13:56 -> 01:14:00] There are also planet combined, here also planet combined.
+[01:14:00 -> 01:14:04] So I combined both and gave the stuff.
+[01:14:04 -> 01:14:08] But advanced Astro course will tell you whether it is bullish or bearish.
+[01:14:08 -> 01:14:13] So based on that also, you can take a entry, again saying everything is only
+[01:14:13 -> 01:14:14] 70 percent.
+[01:14:14 -> 01:14:15] I will not give anything 100 percent.
+[01:14:15 -> 01:14:16] Market is 100 percent.
+[01:14:16 -> 01:14:20] But that will give intraday also, no sir?
+[01:14:20 -> 01:14:31] Intraday also, the course address intraday as well as positional everything.
+[01:14:31 -> 01:14:33] So that is what when it comes to Astrology.
+[01:14:33 -> 01:14:38] So don't try to put everything into that and then try to combine Ingress, Conjunction,
+[01:14:38 -> 01:14:42] Inno, Declination, Apogi, Perigi, Moon Cycle, Amavasya, Purnima.
+[01:14:42 -> 01:14:45] 100 percent you will not make money.
+[01:14:45 -> 01:14:49] Take any one or two and try to stick with that.
+[01:14:49 -> 01:14:54] Otherwise, try to follow this for your index understanding.
+[01:14:54 -> 01:14:57] That's all over.
+[01:14:57 -> 01:15:00] And keep the inferences with you.
+[01:15:00 -> 01:15:07] If the inferences is matching, inferences is matching your Astro and if the price also
+[01:15:07 -> 01:15:13] confirms it, then trade more.
+[01:15:13 -> 01:15:18] For example, Varkuri Direct is, Varkuri Retrogate is bullish.
+[01:15:18 -> 01:15:21] But if it bearish, go short.
+[01:15:22 -> 01:15:26] Now Saturn Retrogate bearish.
+[01:15:26 -> 01:15:29] But today market bullish, no?
+[01:15:29 -> 01:15:30] Yes or no?
+[01:15:30 -> 01:15:32] Yes sir.
+[01:15:32 -> 01:15:37] So Saturn Retrogate bearish, I think Saturday night, Friday night we need to take a reposition
+[01:15:37 -> 01:15:38] screwed today money.
+[01:15:38 -> 01:15:39] Yes or no?
+[01:15:39 -> 01:15:44] Everybody was expecting 100 points down.
+[01:15:44 -> 01:15:45] Easily sir.
+[01:15:45 -> 01:15:49] But open 200 points up.
+[01:15:49 -> 01:15:50] Okay.
+[01:15:50 -> 01:15:51] So you need to understand.
+[01:15:51 -> 01:15:52] First 15 minutes iron low.
+[01:15:52 -> 01:15:54] Now it is gap up today.
+[01:15:54 -> 01:15:55] 30 minutes iron low.
+[01:15:57 -> 01:16:00] So if you mark the 30 minutes iron low in Nifty, in Bank Nifty today, nothing has happened.
+[01:16:00 -> 01:16:02] It is only went on the upside.
+[01:16:02 -> 01:16:06] It has not broken the windham and the decider on the lawyer side.
+[01:16:06 -> 01:16:10] That is what you need to understand.
+[01:16:10 -> 01:16:12] Okay?
+[01:16:12 -> 01:16:13] Yes sir.
+[01:16:13 -> 01:16:14] Right.
+[01:16:14 -> 01:16:17] Any doubt in this chapter or anything on the previous chapter?
+[01:16:17 -> 01:16:23] And one more thing I want to tell you, try to attend Sunday webinar because there
+[01:16:23 -> 01:16:26] is one intraday timing candle which I am going to teach.
+[01:16:26 -> 01:16:29] That is a must attend session.
+[01:16:30 -> 01:16:32] Must attend means must attend.
+[01:16:32 -> 01:16:40] So I need to cover GAN, FAN and Ichi Moko and intraday timing cycle.
+[01:16:40 -> 01:16:43] The intraday timing cycle I want to teach you on Sunday.
+[01:16:43 -> 01:16:45] Must attend the session.
+[01:16:45 -> 01:16:48] But most probably I will be in hospital.
+[01:16:48 -> 01:16:49] I will try to rush from the hospital.
+[01:16:49 -> 01:16:52] I will try to take this session.
+[01:16:52 -> 01:16:53] Okay?
+[01:16:53 -> 01:16:59] So I will try to finish these two sessions on Friday and on Sunday I will try to
+[01:16:59 -> 01:17:00] finish the intraday session.
+[01:17:00 -> 01:17:04] Meanwhile again Monday, sorry Wednesday again I think they are going to start
+[01:17:04 -> 01:17:08] the major thing in hospital.
+[01:17:08 -> 01:17:09] So I need to rush again.
+[01:17:09 -> 01:17:13] So tomorrow most probably I will be here for your live trading session.
+[01:17:13 -> 01:17:15] Tomorrow we will have a live trading session 100%.
+[01:17:15 -> 01:17:17] Okay?
+[01:17:17 -> 01:17:19] So I will send this sheet.
+[01:17:19 -> 01:17:20] Keep it with you.
+[01:17:20 -> 01:17:22] And if you have any doubt you can ask me now.
+[01:17:22 -> 01:17:23] Prasanta.
+[01:17:23 -> 01:17:25] Sir one question sir.
+[01:17:26 -> 01:17:32] Last time you said that in Bank Nifty you know we get a time trend cycle thrice in
+[01:17:32 -> 01:17:33] a month and you will teach that.
+[01:17:33 -> 01:17:36] Is it something to do with this Astro or you will be covering it later?
+[01:17:36 -> 01:17:39] Which one boss?
+[01:17:39 -> 01:17:44] Sir the 17th July, 9th July Bank Nifty you said that you know I will teach you
+[01:17:44 -> 01:17:49] how to calculate that the time price square for Bank Nifty.
+[01:17:49 -> 01:17:53] Combo sir, combo timing.
+[01:17:53 -> 01:17:56] Combo timing that I will teach you on Sunday.
+[01:17:58 -> 01:17:59] Okay sir.
+[01:17:59 -> 01:18:02] Thank you.
+[01:18:02 -> 01:18:03] Grish.
+[01:18:03 -> 01:18:06] Sir crude is nearing 81.
+[01:18:06 -> 01:18:16] Will you take support with it sir?
+[01:18:16 -> 01:18:20] Which date you will consider?
+[01:18:20 -> 01:18:24] First of all crude oil which planet?
+[01:18:24 -> 01:18:25] Saturn.
+[01:18:25 -> 01:18:30] Crude oil Saturn?
+[01:18:30 -> 01:18:31] Mars.
+[01:18:31 -> 01:18:32] Mars?
+[01:18:32 -> 01:18:33] Mercury.
+[01:18:33 -> 01:18:36] Mercury boss.
+[01:18:36 -> 01:18:38] Mercury boss.
+[01:18:39 -> 01:18:42] Telecom and oil no?
+[01:18:42 -> 01:18:55] So now let's go and do that first.
+[01:18:55 -> 01:19:00] Till it is going to hold this candle it is bullish.
+[01:19:00 -> 01:19:01] Yes sir.
+[01:19:01 -> 01:19:07] Now let's go to more or less a magical candle.
+[01:19:07 -> 01:19:12] More or less a magical candle.
+[01:19:12 -> 01:19:15] The possibility that it will take a support here.
+[01:19:15 -> 01:19:18] In fact the breakout will happen only after the magical candle.
+[01:19:18 -> 01:19:22] And more or less it is a fake sale.
+[01:19:25 -> 01:19:41] If you want to trade intraday, 1 minute. If you want to trade positional, 15 minutes, finished.
+[01:19:41 -> 01:19:44] In this position, now it is in sell?
+[01:19:44 -> 01:19:59] Yeah, of course. In 15 minutes, it is in sell. 100% it is in sell. G sell, candle close to below, went and touched here, go short.
+[01:19:59 -> 01:20:03] So, from 90 dollars, now it is 80 dollars. Big money, no?
+[01:20:03 -> 01:20:07] Sir, this pink line, as per concept, will make it support, right?
+[01:20:07 -> 01:20:11] It is already broken here, so little bit difficult.
+[01:20:11 -> 01:20:22] Sir, if it bounces back and goes above that pivot, then it will be...
+[01:20:22 -> 01:20:29] Go short. Go short. Okay, Nanda.
+[01:20:29 -> 01:20:43] Sir, Namaste. Sir, you have given yesterday 4 stocks now, sir. Bharat Forge, Chola Finance, Rahim Zig and Maxell. How to trade them, sir?
+[01:20:43 -> 01:20:48] For example, if you are trading weekly, how will you trade the weekly stock?
+[01:20:48 -> 01:20:51] First 30 minutes.
+[01:20:51 -> 01:20:52] That's all?
+[01:20:52 -> 01:20:53] First 30 minutes.
+[01:20:53 -> 01:20:57] That's all. All remains the same. See, Lakshmi.
+[01:20:57 -> 01:20:58] Okay, sir.
+[01:20:58 -> 01:21:07] One more thing, sir. If you see that 4-hour FS, it is exactly on that 81.
+[01:21:07 -> 01:21:16] Yes. All are at 4-hour support, you know that. And this is a fake sell as of now.
+[01:21:16 -> 01:21:22] So, now mark this candle high and low and take the trade. High positional.
+[01:21:22 -> 01:21:24] Okay.
+[01:21:24 -> 01:21:27] See, Lakshmi.
+[01:21:27 -> 01:21:32] Good evening, sir. Sir, can I ask a doubt which is not relevant to Astral also?
+[01:21:32 -> 01:21:34] No problem.
+[01:21:34 -> 01:21:37] Sir, what is a fractal candle, sir?
+[01:21:37 -> 01:21:38] Huh?
+[01:21:38 -> 01:21:39] Fractal candle.
+[01:21:39 -> 01:21:45] Fractal candle nowadays we are not using. It is based on 5 candles in a row.
+[01:21:45 -> 01:21:46] Okay.
+[01:21:46 -> 01:21:48] Right now I am not using. Forget it.
+[01:21:48 -> 01:21:50] Okay.
+[01:21:50 -> 01:21:52] It was there in my previous videos.
+[01:21:52 -> 01:21:55] Yes, sir. Pre-requisite videos. So, I saw that.
+[01:21:55 -> 01:21:57] But we won't get it henceforth. Right, sir?
+[01:21:57 -> 01:21:58] Huh?
+[01:21:58 -> 01:22:00] Henceforth we won't get that fractal candle.
+[01:22:00 -> 01:22:07] No, no. See, I will show you if you want fractal. Nothing big in this. Okay, Williams fractal.
+[01:22:07 -> 01:22:21] Now, what I will understand here is, now watch this very carefully. So, this candle has one fractal on the down.
+[01:22:21 -> 01:22:24] It is actually based on the 5 candle rule. Okay.
+[01:22:24 -> 01:22:32] This is 1, 2. If the third candle is exactly on the bottom, then the bottom fractal will come.
+[01:22:32 -> 01:22:37] Again, if you take this 3 candle, the 3 candle at the top happened here. So, you got one fractal.
+[01:22:37 -> 01:22:44] But I don't believe in this fractal. What I believe is, I will show you. Okay.
+[01:22:44 -> 01:22:56] Now watch this. Now watch this very carefully. This is one fractal here and another fractal here. Yes or no?
+[01:22:56 -> 01:22:57] Yes, sir.
+[01:22:58 -> 01:23:02] This fractal doesn't have one more fractal on the downside, correct?
+[01:23:02 -> 01:23:03] Yes, sir.
+[01:23:03 -> 01:23:05] It is not there. But if you see, it is here, no?
+[01:23:05 -> 01:23:06] Yes.
+[01:23:06 -> 01:23:09] This is the bottom. Okay.
+[01:23:09 -> 01:23:14] See, from there, our market moved. Understood?
+[01:23:14 -> 01:23:15] Yeah. Yes.
+[01:23:15 -> 01:23:25] If one candle, one candle coming with both fractal, it is a powerful candle.
+[01:23:25 -> 01:23:42] Now, let's go and check in 15 minutes. You don't see any candle is having two fractal in the same candle, correct?
+[01:23:42 -> 01:23:44] Sir, only one is there.
+[01:23:44 -> 01:23:45] Where, madam?
+[01:23:45 -> 01:23:48] Sir, only one is there.
+[01:23:48 -> 01:23:49] Where?
+[01:23:49 -> 01:23:50] Here.
+[01:23:50 -> 01:23:52] Where?
+[01:23:52 -> 01:23:56] Sir, no. Only one is there. Not two candles.
+[01:23:56 -> 01:23:57] Not two candles are there, no?
+[01:23:57 -> 01:23:58] Yes.
+[01:23:58 -> 01:24:03] So, now let's go on back and check. Let's go back and check. Yeah. You got a candle here?
+[01:24:03 -> 01:24:05] Yes. Yes.
+[01:24:05 -> 01:24:14] Now mark the high and low of the candle and take that. This is what fractal is all about.
+[01:24:14 -> 01:24:15] Okay, sir.
+[01:24:15 -> 01:24:16] Okay.
+[01:24:16 -> 01:24:53] And very rarely you will get it. But it will definitely do wonder. But if you use it in a major time frame, it really, really rocks. For example, yeah. Okay. Right.
+[01:24:55 -> 01:24:56] Prasenta.
+[01:24:56 -> 01:24:58] Sir, one more doubt, sir.
+[01:24:58 -> 01:24:59] Yeah.
+[01:24:59 -> 01:25:03] Sir, maybe it is very silly. So, please don't mistake that.
+[01:25:03 -> 01:25:04] No problem.
+[01:25:04 -> 01:25:11] So, you take positional, no sir. So, positional you will not be able to take options. So, how do we take it in?
+[01:25:11 -> 01:25:14] Who told you positional you will not take options? Who told you?
+[01:25:14 -> 01:25:18] Only monthly experiment will be there.
+[01:25:18 -> 01:25:22] Weekly also you can take, no?
+[01:25:22 -> 01:25:29] Okay. Because today's astral thing which you taught it is like you know for three months we will have to hold the position.
+[01:25:29 -> 01:25:31] No, no, no. Who told you that?
+[01:25:31 -> 01:25:34] Sir, when you...
+[01:25:34 -> 01:25:41] Nifty you can trade weekly expiry. Nifty you can trade monthly expiry. Nifty you can trade next month expiry. Nifty you can trade third month expiry.
+[01:25:41 -> 01:25:44] Okay.
+[01:25:44 -> 01:25:52] Positional. So, now let's go to Nifty. First fractal, forget it.
+[01:25:52 -> 01:25:58] Now, if you want to trade Nifty this week, what you will do? First mark the 30 minutes ILO, correct?
+[01:25:58 -> 01:25:59] Yes, sir.
+[01:25:59 -> 01:26:12] Now, what was because this was a gap up. So, what you can do? Which is the nearest take price?
+[01:26:12 -> 01:26:17] 24,000.
+[01:26:17 -> 01:26:19] The market closed above.
+[01:26:19 -> 01:26:22] 23,900.
+[01:26:22 -> 01:26:25] 24,000, boss. It is 23,960.
+[01:26:25 -> 01:26:26] 24,000, sir.
+[01:26:26 -> 01:26:28] 24,000. Okay.
+[01:26:28 -> 01:26:58] Now, let's go to Nifty. Option 24,000. Go to 30 minutes. Mark the ILO. Now, watch this very carefully.
+[01:26:58 -> 01:27:02] Exactly it opened at 81 only. That was the weekly number which we need to see.
+[01:27:02 -> 01:27:03] Yes, sir.
+[01:27:03 -> 01:27:06] 81 is there. But here it closed below, correct?
+[01:27:06 -> 01:27:09] Yes, sir.
+[01:27:09 -> 01:27:10] Can I go short?
+[01:27:10 -> 01:27:14] Yes, sir.
+[01:27:14 -> 01:27:15] No.
+[01:27:15 -> 01:27:16] Big no.
+[01:27:16 -> 01:27:21] No. Because here, whether it closed below 30 minutes candle?
+[01:27:21 -> 01:27:22] No.
+[01:27:22 -> 01:27:23] No, sir.
+[01:27:23 -> 01:27:24] You need to follow only spot only, no?
+[01:27:24 -> 01:27:25] Yes, sir.
+[01:27:25 -> 01:27:31] So, we should not go short here. We need to go long. But based on this, whether it is given a long?
+[01:27:31 -> 01:27:32] No.
+[01:27:32 -> 01:27:33] Based on the option chart?
+[01:27:33 -> 01:27:34] No.
+[01:27:34 -> 01:27:35] No.
+[01:27:35 -> 01:27:36] But here it is given a long?
+[01:27:36 -> 01:27:37] Yes.
+[01:27:37 -> 01:27:39] You can take a call at 81.
+[01:27:39 -> 01:27:40] Okay.
+[01:27:40 -> 01:27:42] By keeping a stop loss of 50.
+[01:27:42 -> 01:27:45] Okay.
+[01:27:45 -> 01:27:46] Yes or no?
+[01:27:46 -> 01:27:47] 50 or 60.
+[01:27:48 -> 01:27:53] Right. Suppose, let us say, we are at 23968, correct?
+[01:27:53 -> 01:27:54] Yes.
+[01:27:54 -> 01:27:56] We have only two days to expire.
+[01:27:56 -> 01:27:57] Yes, sir.
+[01:27:57 -> 01:28:03] So, we can even take 23950.
+[01:28:03 -> 01:28:04] Okay.
+[01:28:04 -> 01:28:26] Now mark the iron low. What is the number here? 110. Okay, it closed above here. You can even try it at 81 or even at 121.
+[01:28:26 -> 01:28:27] Yes.
+[01:28:28 -> 01:28:48] If you are going to trade positional for the whole week or at least for two days, if not, if you are going to trade positional for the week, you can go and buy next week, next week, 24,000 call. Now mark the iron low.
+[01:28:48 -> 01:28:55] 187.
+[01:28:55 -> 01:29:07] 187. You can buy above 186. Now if you buy above 186, what is the stop loss? If you buy above 186, what is the stop loss?
+[01:29:07 -> 01:29:08] 169.
+[01:29:08 -> 01:29:09] 144.
+[01:29:09 -> 01:29:10] 144.
+[01:29:10 -> 01:29:11] 144.
+[01:29:11 -> 01:29:12] 144.
+[01:29:12 -> 01:29:23] All wrong. If you buy at 225, my stop loss is 144 weekly.
+[01:29:23 -> 01:29:24] 144.
+[01:29:24 -> 01:29:28] If I buy it at 196, where is my stop loss?
+[01:29:28 -> 01:29:29] 81.
+[01:29:29 -> 01:29:30] 81.
+[01:29:30 -> 01:29:31] 121.
+[01:29:31 -> 01:29:32] 121.
+[01:29:32 -> 01:29:38] Because you are buying one number below, the stop loss moves one number below.
+[01:29:38 -> 01:29:41] Yes.
+[01:29:41 -> 01:30:00] If I am doing intraday, if I am buying at 196, then my stop loss is 196 plus 69 divided by 2 or 196 plus 121 divided by 2 intraday.
+[01:30:00 -> 01:30:01] Yes sir.
+[01:30:01 -> 01:30:02] Yes or no?
+[01:30:02 -> 01:30:03] Yes sir.
+[01:30:03 -> 01:30:05] This is all you need to follow.
+[01:30:05 -> 01:30:06] Madhav.
+[01:30:06 -> 01:30:07] Thank you sir.
+[01:30:07 -> 01:30:11] Madhav.
+[01:30:11 -> 01:30:12] Madhav.
+[01:30:12 -> 01:30:13] Okay, iPad.
+[01:30:13 -> 01:30:14] Good evening sir.
+[01:30:14 -> 01:30:15] Good evening sir.
+[01:30:15 -> 01:30:16] Sorry.
+[01:30:16 -> 01:30:17] I was taking a mute.
+[01:30:17 -> 01:30:20] Last time I think you taught us about the option numbers.

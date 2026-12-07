@@ -1,0 +1,271 @@
+{
+  "video": "Session_9_options_part1.mp4",
+  "model": "qwen2.5vl:7b",
+  "total_extracted_frames": 60,
+  "frames_analyzed": 18,
+  "frames": [
+    {
+      "index": 3,
+      "filename": "frame_003_00-00-32.jpg",
+      "timestamp_sec": 32.0,
+      "timestamp_hms": "00:00:32",
+      "frame_number": 1920,
+      "reasons": [
+        "scene_change(diff=19.5)",
+        "transcript_trigger:option chain"
+      ],
+      "transcript_context": "I never seen option chain analysis in my life.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 45.92,
+      "analysis": "1. Screen Type: Not visible.\n2. Instrument & Timeframe: Not visible.\n3. Indicators & Settings: Not visible.\n4. Key Price Levels / Drawings / SL / Targets: Not visible.\n5. Trade Setup / Pattern / On-Screen Text: Not visible."
+    },
+    {
+      "index": 5,
+      "filename": "frame_005_00-05-24.jpg",
+      "timestamp_sec": 324.0,
+      "timestamp_hms": "00:05:24",
+      "frame_number": 19440,
+      "reasons": [
+        "scene_change(diff=15.6)",
+        "transcript_trigger:chart",
+        "periodic_interval"
+      ],
+      "transcript_context": "Now, let us go to the chart and we will see this.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 13.2,
+      "analysis": "1. Screen Type: Excel\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: \"NIFTY VOLATILITY CALCULATOR\", \"BANK NIFTY VOLATILITY CALCULATOR\", \"FINNIFTY VOLATILITY CALCULATOR\", \"DAILY RANGE(MULTIPLY (D & CLOSING))\""
+    },
+    {
+      "index": 8,
+      "filename": "frame_008_00-18-16.jpg",
+      "timestamp_sec": 1096.0,
+      "timestamp_hms": "00:18:16",
+      "frame_number": 65760,
+      "reasons": [
+        "scene_change(diff=31.1)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 13.32,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: BANKNIFTY 1D (Daily)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the screenshot.\n5. Trade Setup / Pattern / On-Screen Text: NIFTY Options, Calls, Puts, Strike prices, and corresponding Put/Call symbols are visible. The text \"FS: FREE FROM EMOTIONS\" is also visible."
+    },
+    {
+      "index": 11,
+      "filename": "frame_011_00-19-24.jpg",
+      "timestamp_sec": 1164.0,
+      "timestamp_hms": "00:19:24",
+      "frame_number": 69840,
+      "reasons": [
+        "scene_change(diff=30.9)",
+        "transcript_trigger:hour"
+      ],
+      "transcript_context": "Now, once you have kept this, go to one hour time.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 16.46,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY260728P23900 (1D - NSE)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the screenshot.\n5. Trade Setup / Pattern / On-Screen Text: NIFTY260728P23900, D, 76.40 SELL, 77.95 BUY, Watchlist 1, Fortune Advisorz, FS: FREE FROM EMOTIONS."
+    },
+    {
+      "index": 17,
+      "filename": "frame_017_00-43-20.jpg",
+      "timestamp_sec": 2600.0,
+      "timestamp_hms": "00:43:20",
+      "frame_number": 156000,
+      "reasons": [
+        "scene_change(diff=24.0)",
+        "transcript_trigger:strike"
+      ],
+      "transcript_context": "Now, let's go to the aggressive strike price.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 22.84,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY260728P23900 (1h)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - Horizontal support/resistance levels: 75.70, 81.00, 144.00, 225.00, 260.00, 324.00\n   - Notable price levels: 76.40, 77.95\n5. Trade Setup / Pattern / On-Screen Text: \n   - Buy/Sell signals: 76.40 (SELL), 77.95 (BUY)\n   - On-Screen Text: \"Fortune Advisorz\" (in the top-right corner)"
+    },
+    {
+      "index": 18,
+      "filename": "frame_018_00-50-12.jpg",
+      "timestamp_sec": 3012.0,
+      "timestamp_hms": "00:50:12",
+      "frame_number": 180720,
+      "reasons": [
+        "scene_change(diff=20.0)",
+        "transcript_trigger:strike"
+      ],
+      "transcript_context": "So 25059, so which strike price we can take?",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 8.36,
+      "analysis": "1. Screen Type: Excel\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Not visible"
+    },
+    {
+      "index": 21,
+      "filename": "frame_021_00-59-00.jpg",
+      "timestamp_sec": 3540.0,
+      "timestamp_hms": "00:59:00",
+      "frame_number": 212400,
+      "reasons": [
+        "scene_change(diff=23.1)",
+        "transcript_trigger:strike"
+      ],
+      "transcript_context": "Then you will get all your strike price to trade.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 8.15,
+      "analysis": "1. Screen Type: Excel\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Not visible"
+    },
+    {
+      "index": 25,
+      "filename": "frame_025_01-04-20.jpg",
+      "timestamp_sec": 3860.0,
+      "timestamp_hms": "01:04:20",
+      "frame_number": 231600,
+      "reasons": [
+        "scene_change(diff=30.0)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 16.78,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY 50 Index - 1h\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - High Range: 24648\n   - Low Range: 23909\n   - Blue Line: 23828.05\n5. Trade Setup / Pattern / On-Screen Text: \n   - Buy/Sell signals: NIFTY 24,334.30 Sell\n   - On-Screen Text: Fortune Advisorz"
+    },
+    {
+      "index": 28,
+      "filename": "frame_028_01-05-36.jpg",
+      "timestamp_sec": 3936.0,
+      "timestamp_hms": "01:05:36",
+      "frame_number": 236160,
+      "reasons": [
+        "scene_change(diff=15.0)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 24.95,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY 50 Index - 1W (Weekly)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - Horizontal lines at 24,200.95, 23,909.00, and 23,828.05.\n   - Dashed vertical lines at 24,334.30.\n5. Trade Setup / Pattern / On-Screen Text: \n   - Buy/Sell signals: \"24,334.30 BUY\" and \"24,334.30 SELL\".\n   - On-Screen Text: \"Fortune Advisorz\", \"NIFTY 24,334.30 ▲ -1.09%\", and other technical analysis indicators."
+    },
+    {
+      "index": 31,
+      "filename": "frame_031_01-09-52.jpg",
+      "timestamp_sec": 4192.0,
+      "timestamp_hms": "01:09:52",
+      "frame_number": 251520,
+      "reasons": [
+        "scene_change(diff=25.7)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 20.9,
+      "analysis": "1. Screen Type: Slide\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Weekly forecast from 20th July to 24th July. Notable points include:\n   - Mega combination astro events colliding with Mother candle.\n   - Focus on Bank Nifty based on Astro analysis.\n   - Convergence of major astro combination on 18th July.\n   - Must watch BTCUSD from 15th July.\n   - Timings for Monday: NIFTY: 11:55 to 12, BANKNIFTY: 1:05 to 1:10 (combo time of Friday)."
+    },
+    {
+      "index": 35,
+      "filename": "frame_035_01-12-08.jpg",
+      "timestamp_sec": 4328.0,
+      "timestamp_hms": "01:12:08",
+      "frame_number": 259680,
+      "reasons": [
+        "scene_change(diff=53.5)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 11.76,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY50 28 JUL 2026 CALL 24300 1h - NSE\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: NIFTY Options table showing Call and Put strike prices."
+    },
+    {
+      "index": 38,
+      "filename": "frame_038_01-16-12.jpg",
+      "timestamp_sec": 4572.0,
+      "timestamp_hms": "01:16:12",
+      "frame_number": 274320,
+      "reasons": [
+        "scene_change(diff=33.2)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 16.57,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY 50 21 JUL 2026 PUT 24300 - 1h\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: A horizontal line at 576.00 is visible.\n5. Trade Setup / Pattern / On-Screen Text: The chart shows a sell signal at 110.05 and a buy signal at 110.65. There are no annotations or on-screen text indicating specific trade setups or patterns."
+    },
+    {
+      "index": 42,
+      "filename": "frame_042_01-24-08.jpg",
+      "timestamp_sec": 5048.0,
+      "timestamp_hms": "01:24:08",
+      "frame_number": 302880,
+      "reasons": [
+        "scene_change(diff=11.5)",
+        "transcript_trigger:candle,magical"
+      ],
+      "transcript_context": "I am just giving the number. Magical candle.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 33.84,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY260721P24300, 15M (15-minute timeframe)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - Horizontal lines at 395.70, 350, 300, 250, 200, 150, 100, 50, 0\n   - Boxes labeled \"S-MGC\" and \"S-MGC\" at 350 and 300 levels\n   - Boxes labeled \"S-MGC\" and \"S-MGC\" at 250 and 200 levels\n   - Boxes labeled \"S-MGC\" and \"S-MGC\" at 150 and 100 levels\n   - Boxes labeled \"S-MGC\" and \"S-MGC\" at 50 and 0 levels\n5. Trade Setup / Pattern / On-Screen Text: \n   - \"Buy\" signal at 110.05\n   - \"Sell\" signal at 110.65\n   - \"FS: FREE FROM EMOTIONS\" text at the bottom left\n   - \"15M NIFTY260721P"
+    },
+    {
+      "index": 46,
+      "filename": "frame_046_01-29-56.jpg",
+      "timestamp_sec": 5396.0,
+      "timestamp_hms": "01:29:56",
+      "frame_number": 323760,
+      "reasons": [
+        "scene_change(diff=11.4)",
+        "transcript_trigger:lot"
+      ],
+      "transcript_context": "Right. Sir, the lot size will be 3? Of course,",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 33.32,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY260728P23900 - 15M (15-minute timeframe)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - Horizontal lines at 100.00, 144.00, 175.00, 200.00, 225.00, 260.00, 324.00, 466.00\n   - Boxes with labels \"G Sell\" and \"G Buy\"\n5. Trade Setup / Pattern / On-Screen Text: \n   - \"G Sell\" and \"G Buy\" annotations\n   - \"FS: FREE FROM EMOTIONS\" text at the bottom left\n   - \"NIFTY260728P23900\" label at the bottom right\n   - \"15M\" label at the top of the chart\n   - \"NIFTY260728P23900\" label at the top center of the chart\n   - \"13.55\" and \"123.50\" labels at the top left and top center of the chart, respectively"
+    },
+    {
+      "index": 48,
+      "filename": "frame_048_01-31-28.jpg",
+      "timestamp_sec": 5488.0,
+      "timestamp_hms": "01:31:28",
+      "frame_number": 329280,
+      "reasons": [
+        "scene_change(diff=84.4)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 12.89,
+      "analysis": "1. Screen Type: Slide\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: The slide text reads \"TIME TRADING\" and \"A Seminar on the importance of Time in Stock Market and How to use it effectively to achieve positive results?\". There is also a button labeled \"Let's start Your Journey\"."
+    },
+    {
+      "index": 52,
+      "filename": "frame_052_01-35-44.jpg",
+      "timestamp_sec": 5744.0,
+      "timestamp_hms": "01:35:44",
+      "frame_number": 344640,
+      "reasons": [
+        "scene_change(diff=20.1)",
+        "transcript_trigger:stop loss"
+      ],
+      "transcript_context": "If you buy at 1296, where is my stop loss?",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 18.89,
+      "analysis": "1. Screen Type: Excel\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: The text \"VOLATILITY CALCULATOR FOR BATCH STUDENTS\" is visible at the top of the Excel sheet. The sheet contains various columns and rows with numbers and labels such as \"INDEX,\" \"WEEKLY,\" \"MONTHLY,\" \"NIFTY,\" \"SENSEX,\" and \"CLOSING PRICE.\" There are also sections labeled \"AGGRESSIVE STRIKE PRICE\" and \"CONSERVATIVE STRIKE PRICE.\" The text \"STOCKS\" is visible in one cell."
+    },
+    {
+      "index": 55,
+      "filename": "frame_055_01-40-28.jpg",
+      "timestamp_sec": 6028.0,
+      "timestamp_hms": "01:40:28",
+      "frame_number": 361680,
+      "reasons": [
+        "scene_change(diff=29.7)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 34.11,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: BANKNIFTY260728C57500, 1H (1 Hour)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - 1,331.50 (Buy)\n   - 1,343.85 (Buy)\n   - 1,321.35 (G-Sell)\n   - 1,325.60 (G-Sell)\n   - 1,321.35 (G-Sell)\n   - 1,325.60 (G-Sell)\n   - 1,321.35 (G-Sell)\n   - 1,325.60 (G-Sell)\n   - 1,321.35 (G-Sell)\n   - 1,325.60 (G-Sell)\n   - 1,321.35 (G-Sell)\n   - 1,325.60 (G-Sell)\n   - 1,321.35 (G-Sell)\n   - 1,325.60 (G-Sell)\n   - 1,321.35 (G"
+    },
+    {
+      "index": 58,
+      "filename": "frame_058_01-42-24.jpg",
+      "timestamp_sec": 6144.0,
+      "timestamp_hms": "01:42:24",
+      "frame_number": 368640,
+      "reasons": [
+        "scene_change(diff=32.8)",
+        "transcript_trigger:vix"
+      ],
+      "transcript_context": "Let it go to the VIX actually.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 23.91,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY Bank Index - 1M - NSE\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - Bullish Target 1: 66215\n   - Bullish Target 2: 64047\n   - Bullish Target 3: 61879\n   - High Range: 59711\n   - Low Range: 55375\n   - Break Below: 51840\n   - Break Above: 64046\n5. Trade Setup / Pattern / On-Screen Text: \n   - Buy/Sell signals: Not visible in the screenshot.\n   - Arrows: Not visible in the screenshot.\n   - Annotations: Not visible in the screenshot.\n   - On-Screen Text: Fortune Advisorz"
+    }
+  ]
+}

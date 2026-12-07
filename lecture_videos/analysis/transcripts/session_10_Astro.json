@@ -1,0 +1,5752 @@
+{
+  "video": "session_10_Astro.mp4",
+  "language": "English",
+  "language_code": "en",
+  "language_probability": 0.6240234375,
+  "model": "medium",
+  "device": "cuda",
+  "compute_type": "int8_float16",
+  "segments_count": 1148,
+  "segments": [
+    {
+      "start": 0.05,
+      "end": 1.05,
+      "text": "Any doubt?"
+    },
+    {
+      "start": 1.05,
+      "end": 8.83,
+      "text": "Very good."
+    },
+    {
+      "start": 8.83,
+      "end": 33.53,
+      "text": "So, how you are going to trade the next month?"
+    },
+    {
+      "start": 33.53,
+      "end": 34.53,
+      "text": "Anybody?"
+    },
+    {
+      "start": 34.53,
+      "end": 46.01,
+      "text": "Mark the previous month, I mean closing basis of the previous month."
+    },
+    {
+      "start": 46.01,
+      "end": 52.78,
+      "text": "Then first day 1 hour candle, just see which direction it is going and based on that"
+    },
+    {
+      "start": 52.78,
+      "end": 53.78,
+      "text": "we take a trade."
+    },
+    {
+      "start": 53.78,
+      "end": 56.94,
+      "text": "So, this is based on the first 1 hour candle."
+    },
+    {
+      "start": 56.94,
+      "end": 57.94,
+      "text": "Okay."
+    },
+    {
+      "start": 57.94,
+      "end": 64.21,
+      "text": "Then what happens to 1 hour price time square?"
+    },
+    {
+      "start": 64.21,
+      "end": 66.89,
+      "text": "Even 1 hour time square is the same."
+    },
+    {
+      "start": 66.89,
+      "end": 73.37,
+      "text": "So, we just marked the zigzag of the previous month and mark the TP score accordingly and"
+    },
+    {
+      "start": 73.37,
+      "end": 74.37,
+      "text": "take a trade."
+    },
+    {
+      "start": 74.37,
+      "end": 75.37,
+      "text": "Good."
+    },
+    {
+      "start": 75.37,
+      "end": 76.43,
+      "text": "Right."
+    },
+    {
+      "start": 76.43,
+      "end": 81.47,
+      "text": "Intraday players simply follow guard candle and guru candle, that is more than enough"
+    },
+    {
+      "start": 81.47,
+      "end": 82.47,
+      "text": "for you."
+    },
+    {
+      "start": 82.47,
+      "end": 87.35,
+      "text": "Positional players, you can follow this system which Mr. Ram has told now."
+    },
+    {
+      "start": 87.35,
+      "end": 88.35,
+      "text": "Okay."
+    },
+    {
+      "start": 88.35,
+      "end": 89.35,
+      "text": "Right."
+    },
+    {
+      "start": 89.35,
+      "end": 90.35,
+      "text": "So, now, yeah, Kumaravel."
+    },
+    {
+      "start": 90.35,
+      "end": 94.3,
+      "text": "Kumaravel."
+    },
+    {
+      "start": 94.3,
+      "end": 96.67,
+      "text": "Hello."
+    },
+    {
+      "start": 96.67,
+      "end": 97.67,
+      "text": "Sir, can you come here please?"
+    },
+    {
+      "start": 97.67,
+      "end": 98.67,
+      "text": "Yeah."
+    },
+    {
+      "start": 98.67,
+      "end": 99.67,
+      "text": "Sir, good evening."
+    },
+    {
+      "start": 100.07,
+      "end": 105.47,
+      "text": "In time price square, sometimes on that candle is not coming, sir, when we are doing, oh,"
+    },
+    {
+      "start": 105.47,
+      "end": 110.75,
+      "text": "that day is skipping actually, maybe it comes like Saturday or Sunday, is there any mistake"
+    },
+    {
+      "start": 110.75,
+      "end": 111.75,
+      "text": "of?"
+    },
+    {
+      "start": 111.75,
+      "end": 113.01,
+      "text": "The next day."
+    },
+    {
+      "start": 113.01,
+      "end": 114.01,
+      "text": "Okay."
+    },
+    {
+      "start": 114.01,
+      "end": 119.69,
+      "text": "See, again saying, many people are asking if the 1 hour price time square, if it"
+    },
+    {
+      "start": 119.69,
+      "end": 124.69,
+      "text": "happens after 3.30, then you need to take the next day first 1 hour candle."
+    },
+    {
+      "start": 124.69,
+      "end": 125.98,
+      "text": "Okay, sir."
+    },
+    {
+      "start": 125.98,
+      "end": 126.98,
+      "text": "Okay."
+    },
+    {
+      "start": 126.98,
+      "end": 127.98,
+      "text": "Yeah."
+    },
+    {
+      "start": 127.98,
+      "end": 128.98,
+      "text": "Pranav."
+    },
+    {
+      "start": 128.98,
+      "end": 129.98,
+      "text": "Hi, sir."
+    },
+    {
+      "start": 129.98,
+      "end": 136.82,
+      "text": "My question is, in POB intraday, what is the relevance of this O&M?"
+    },
+    {
+      "start": 136.82,
+      "end": 141.14,
+      "text": "Because generally we need to take trade at decider, right?"
+    },
+    {
+      "start": 141.14,
+      "end": 142.14,
+      "text": "Of course, yes."
+    },
+    {
+      "start": 142.14,
+      "end": 145.1,
+      "text": "So, what is the relevance of O&M?"
+    },
+    {
+      "start": 145.1,
+      "end": 149.74,
+      "text": "The O&M and the decider number will act as a strong resistance, only if it crosses"
+    },
+    {
+      "start": 149.74,
+      "end": 151.74,
+      "text": "above decider, it is bullish."
+    },
+    {
+      "start": 151.74,
+      "end": 155.86,
+      "text": "Otherwise, the area which it will get rejected is O&M and the decider range."
+    },
+    {
+      "start": 155.86,
+      "end": 156.86,
+      "text": "Understood."
+    },
+    {
+      "start": 156.86,
+      "end": 157.86,
+      "text": "Understood."
+    },
+    {
+      "start": 157.86,
+      "end": 158.86,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 158.86,
+      "end": 159.86,
+      "text": "I am following the POB for intraday."
+    },
+    {
+      "start": 159.86,
+      "end": 160.86,
+      "text": "That is fine."
+    },
+    {
+      "start": 160.86,
+      "end": 161.86,
+      "text": "Enough."
+    },
+    {
+      "start": 161.86,
+      "end": 162.86,
+      "text": "Enough."
+    },
+    {
+      "start": 162.86,
+      "end": 167.78,
+      "text": "Because I think it is giving fabulous results in intraday as well."
+    },
+    {
+      "start": 167.78,
+      "end": 168.78,
+      "text": "In five minutes."
+    },
+    {
+      "start": 168.78,
+      "end": 169.78,
+      "text": "Finally followed."
+    },
+    {
+      "start": 169.78,
+      "end": 172.25,
+      "text": "Good evening, sir."
+    },
+    {
+      "start": 172.25,
+      "end": 174.88,
+      "text": "Yeah."
+    },
+    {
+      "start": 174.88,
+      "end": 175.88,
+      "text": "Anybody?"
+    },
+    {
+      "start": 175.88,
+      "end": 179.41,
+      "text": "Siddheesh, any doubt?"
+    },
+    {
+      "start": 179.41,
+      "end": 182.14,
+      "text": "Okay."
+    },
+    {
+      "start": 182.14,
+      "end": 183.14,
+      "text": "Right."
+    },
+    {
+      "start": 183.14,
+      "end": 189.9,
+      "text": "Now, anybody in learnt astro before financial astrology?"
+    },
+    {
+      "start": 189.9,
+      "end": 190.99,
+      "text": "Anyone here?"
+    },
+    {
+      "start": 190.99,
+      "end": 191.99,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 191.99,
+      "end": 192.99,
+      "text": "No, sir."
+    },
+    {
+      "start": 192.99,
+      "end": 193.99,
+      "text": "No."
+    },
+    {
+      "start": 193.99,
+      "end": 194.99,
+      "text": "No problem."
+    },
+    {
+      "start": 194.99,
+      "end": 195.99,
+      "text": "No, sir."
+    },
+    {
+      "start": 195.99,
+      "end": 196.99,
+      "text": "No, sir."
+    },
+    {
+      "start": 196.99,
+      "end": 197.99,
+      "text": "Okay."
+    },
+    {
+      "start": 197.99,
+      "end": 203.22,
+      "text": "Now, let us go to that astro subject today."
+    },
+    {
+      "start": 203.22,
+      "end": 210.29,
+      "text": "See, today there is one webinar and again most probably, Tuesday one, sorry, Friday"
+    },
+    {
+      "start": 210.29,
+      "end": 215.21,
+      "text": "one webinar and then Sunday one webinar, most, I think mostly we will finish the"
+    },
+    {
+      "start": 215.21,
+      "end": 216.21,
+      "text": "complete chapter."
+    },
+    {
+      "start": 216.21,
+      "end": 217.21,
+      "text": "Okay."
+    },
+    {
+      "start": 217.21,
+      "end": 223.7,
+      "text": "Now, let us take, you know, astro, again saying astro is just an edge."
+    },
+    {
+      "start": 223.7,
+      "end": 227.17,
+      "text": "If you follow blindly, you will be screwed."
+    },
+    {
+      "start": 227.17,
+      "end": 228.17,
+      "text": "Okay."
+    },
+    {
+      "start": 228.17,
+      "end": 231.65,
+      "text": "So, in that, we need to add little bit of price action, little bit of fortune signals"
+    },
+    {
+      "start": 231.65,
+      "end": 234.17,
+      "text": "or little bit of any other indicator."
+    },
+    {
+      "start": 234.17,
+      "end": 235.17,
+      "text": "Astro is just an edge."
+    },
+    {
+      "start": 235.17,
+      "end": 236.17,
+      "text": "Yeah."
+    },
+    {
+      "start": 236.17,
+      "end": 237.17,
+      "text": "Okay."
+    },
+    {
+      "start": 237.17,
+      "end": 238.17,
+      "text": "So, we are going to see that."
+    },
+    {
+      "start": 238.17,
+      "end": 241.17,
+      "text": "Now, let us go to that first page."
+    },
+    {
+      "start": 241.17,
+      "end": 243.17,
+      "text": "There are more than seven pages today."
+    },
+    {
+      "start": 243.17,
+      "end": 246.17,
+      "text": "So, first we will go to the planets."
+    },
+    {
+      "start": 246.17,
+      "end": 253.82,
+      "text": "So, now, these are all the planets which we are going to focus today."
+    },
+    {
+      "start": 253.82,
+      "end": 258.7,
+      "text": "Okay."
+    },
+    {
+      "start": 258.7,
+      "end": 260.05,
+      "text": "Right."
+    },
+    {
+      "start": 260.05,
+      "end": 262.3,
+      "text": "First, what we need to know."
+    },
+    {
+      "start": 262.3,
+      "end": 266.3,
+      "text": "For example, Sun, it takes nearly 132 days, you know, rotation."
+    },
+    {
+      "start": 266.3,
+      "end": 268.3,
+      "text": "Moon, it takes 30 days."
+    },
+    {
+      "start": 268.3,
+      "end": 272.3,
+      "text": "Nakkuri will take 38 days, you know, 88 days to revolve the Sun."
+    },
+    {
+      "start": 272.3,
+      "end": 274.3,
+      "text": "Venus will take 225 days."
+    },
+    {
+      "start": 274.3,
+      "end": 276.3,
+      "text": "Earth will take 365 days."
+    },
+    {
+      "start": 276.3,
+      "end": 278.4,
+      "text": "So, blah, blah, blah, blah is here."
+    },
+    {
+      "start": 278.4,
+      "end": 280.53,
+      "text": "So, now, how to use this?"
+    },
+    {
+      "start": 280.53,
+      "end": 286.53,
+      "text": "Before coming to this, you need to know which planets are powerful, which planets"
+    },
+    {
+      "start": 286.53,
+      "end": 288.72,
+      "text": "are less powerful."
+    },
+    {
+      "start": 288.72,
+      "end": 293.72,
+      "text": "The inner planets are less powerful than the outer planets."
+    },
+    {
+      "start": 293.72,
+      "end": 300.72,
+      "text": "It means the inner planet trend will not be strong or will not be leading the entire"
+    },
+    {
+      "start": 300.72,
+      "end": 303.72,
+      "text": "market for a longer period of time."
+    },
+    {
+      "start": 303.72,
+      "end": 310.72,
+      "text": "But the outer planet will play a major role for the determination of a longer period"
+    },
+    {
+      "start": 310.72,
+      "end": 311.72,
+      "text": "of a trend."
+    },
+    {
+      "start": 311.72,
+      "end": 319.72,
+      "text": "So, always the outer planet combination will have a major impact than the inner planet"
+    },
+    {
+      "start": 319.72,
+      "end": 320.72,
+      "text": "combination."
+    },
+    {
+      "start": 320.72,
+      "end": 326.72,
+      "text": "So, now, first we need to understand which planet represents which sector."
+    },
+    {
+      "start": 326.72,
+      "end": 328.72,
+      "text": "Then we can go and do the homework."
+    },
+    {
+      "start": 328.72,
+      "end": 335.68,
+      "text": "Now, for example, when it comes to Sun, it has an impact on two major sectors."
+    },
+    {
+      "start": 335.68,
+      "end": 339.81,
+      "text": "First one is PSE and second one is PSU banks."
+    },
+    {
+      "start": 339.81,
+      "end": 346.61,
+      "text": "Then, for example, if it is Moon, so more or less, it will go with watery."
+    },
+    {
+      "start": 346.61,
+      "end": 349.61,
+      "text": "So, hotels, fishery, shipping."
+    },
+    {
+      "start": 349.61,
+      "end": 354.74,
+      "text": "Then, when it comes to Mercury, it is telecom and oil."
+    },
+    {
+      "start": 354.74,
+      "end": 357.74,
+      "text": "And maybe you can take insurance also."
+    },
+    {
+      "start": 357.74,
+      "end": 361.74,
+      "text": "So, now, if you take telecom and oil, which stock you will think?"
+    },
+    {
+      "start": 361.74,
+      "end": 364.54,
+      "text": "Airtel ingredients."
+    },
+    {
+      "start": 364.54,
+      "end": 365.54,
+      "text": "Huh?"
+    },
+    {
+      "start": 365.54,
+      "end": 366.54,
+      "text": "Airtel ingredients."
+    },
+    {
+      "start": 366.54,
+      "end": 367.54,
+      "text": "Airtel?"
+    },
+    {
+      "start": 367.54,
+      "end": 368.54,
+      "text": "Airtel."
+    },
+    {
+      "start": 368.54,
+      "end": 369.54,
+      "text": "Airtel."
+    },
+    {
+      "start": 369.54,
+      "end": 372.07,
+      "text": "Airtel."
+    },
+    {
+      "start": 372.07,
+      "end": 373.07,
+      "text": "Airtel."
+    },
+    {
+      "start": 373.07,
+      "end": 374.07,
+      "text": "Airtel."
+    },
+    {
+      "start": 374.07,
+      "end": 375.07,
+      "text": "That's all."
+    },
+    {
+      "start": 375.07,
+      "end": 376.2,
+      "text": "Airtel."
+    },
+    {
+      "start": 376.2,
+      "end": 377.2,
+      "text": "Airtel."
+    },
+    {
+      "start": 377.2,
+      "end": 378.2,
+      "text": "Airtel."
+    },
+    {
+      "start": 378.2,
+      "end": 379.2,
+      "text": "Finished."
+    },
+    {
+      "start": 379.2,
+      "end": 380.2,
+      "text": "First is Airtel."
+    },
+    {
+      "start": 380.2,
+      "end": 382.2,
+      "text": "After that, you can add, you know, Airtel, Idea, Indus Tower and then,"
+    },
+    {
+      "start": 382.2,
+      "end": 385.2,
+      "text": "the ONGC, HBCL, BBCL and all that."
+    },
+    {
+      "start": 385.2,
+      "end": 389.2,
+      "text": "But predominantly, these two are combined with one company."
+    },
+    {
+      "start": 389.2,
+      "end": 391.77,
+      "text": "SRM."
+    },
+    {
+      "start": 391.77,
+      "end": 399.54,
+      "text": "So, whenever the Mercury aspect happens, it will change the sentiment of the market."
+    },
+    {
+      "start": 399.54,
+      "end": 403.7,
+      "text": "It will change the sentiment of the market. For example, if the market is bull,"
+    },
+    {
+      "start": 406.72,
+      "end": 416.59,
+      "text": "if any mercury aspect happens, possibility of a reversal. If the market is downside"
+    },
+    {
+      "start": 417.31,
+      "end": 422.11,
+      "text": "and any mercury aspect is happening on the downside, possibility of a reverse."
+    },
+    {
+      "start": 423.15,
+      "end": 429.87,
+      "text": "So it changes the sentiment and it has a major impact in nifty and reliance. Then later on you"
+    },
+    {
+      "start": 429.87,
+      "end": 439.84,
+      "text": "can add other stocks also. So mercury means it is nifty and in nifty we have a major weightage"
+    },
+    {
+      "start": 440.56,
+      "end": 446.32,
+      "text": "based on reliance is having a major weightage. So reliance and nifty will have a major impact by"
+    },
+    {
+      "start": 446.88,
+      "end": 455.28,
+      "text": "mercury. Then when it comes to Venus, all the fancy items, costly items, gold, liquor,"
+    },
+    {
+      "start": 455.28,
+      "end": 462.8,
+      "text": "tata motor, all these comes under Venus cycle. Luxury items all will come under Venus cycle."
+    },
+    {
+      "start": 462.8,
+      "end": 469.36,
+      "text": "Then when it comes to Mars, any Mars aspect happens, the market will be very volatile."
+    },
+    {
+      "start": 472.22,
+      "end": 477.98,
+      "text": "It's better not to trade on that day intraday. It will be very volatile. Then later on you can"
+    },
+    {
+      "start": 477.98,
+      "end": 482.78,
+      "text": "mark the high and low of the candle and you can take the trade. So when it comes to Mars,"
+    },
+    {
+      "start": 482.78,
+      "end": 489.58,
+      "text": "which are the important sector which will have an impact? First is metals and second one is"
+    },
+    {
+      "start": 489.58,
+      "end": 495.9,
+      "text": "gold. I will talk about this gold little later. So as of now, Mars means represents metals."
+    },
+    {
+      "start": 495.9,
+      "end": 502.22,
+      "text": "So you can concentrate on sale, tata steel, JSW steel, indalco, all that stocks."
+    },
+    {
+      "start": 503.1,
+      "end": 508.62,
+      "text": "Now let's come to Jupiter. Jupiter will have a major impact on banking."
+    },
+    {
+      "start": 509.97,
+      "end": 517.92,
+      "text": "So any aspect happens in Jupiter, it will have a major impact on banking sector."
+    },
+    {
+      "start": 518.0,
+      "end": 523.6,
+      "text": "Why on July 7th I came and said try to concentrate only on bank nifty."
+    },
+    {
+      "start": 524.3,
+      "end": 530.54,
+      "text": "It is based on Astra only because the Jupiter aspect happens. So I told very clearly that"
+    },
+    {
+      "start": 530.54,
+      "end": 535.26,
+      "text": "concentrate on banking only. Based on that candle high and low, you can take the trade,"
+    },
+    {
+      "start": 535.26,
+      "end": 539.26,
+      "text": "mark the high and low. Same how will you trade the timing candle thing? The same thing"
+    },
+    {
+      "start": 539.26,
+      "end": 544.54,
+      "text": "you are going to apply here. So anything comes to Jupiter, it will have a major impact in"
+    },
+    {
+      "start": 544.54,
+      "end": 553.22,
+      "text": "banking. Then Saturn, coal and cement, infra. So right now try to concentrate only on these three"
+    },
+    {
+      "start": 554.74,
+      "end": 561.06,
+      "text": "sectors. In case if you want extra, you can go all this. Now let's come to Uranus. Uranus"
+    },
+    {
+      "start": 561.06,
+      "end": 569.04,
+      "text": "will have a major impact on IT and technology and the cryptocurrency. The bitcoin, all the"
+    },
+    {
+      "start": 569.04,
+      "end": 575.68,
+      "text": "bitcoin will have a major impact to buy the Uranus. Then when it comes to Neptune, it is drugs"
+    },
+    {
+      "start": 576.24,
+      "end": 585.47,
+      "text": "and tobacco. ITC, Godrape, Philips and all that. And when it comes to Pluto,"
+    },
+    {
+      "start": 585.47,
+      "end": 592.43,
+      "text": "this is the creator, destroyer and the delicate planet. It will really, I can say it will screw"
+    },
+    {
+      "start": 592.43,
+      "end": 596.75,
+      "text": "your happiness. But if you are able to understand the trend, then this will give"
+    },
+    {
+      "start": 596.75,
+      "end": 602.99,
+      "text": "you phenomenal money and Pluto will have an impact on rubber and leather shares."
+    },
+    {
+      "start": 602.99,
+      "end": 608.59,
+      "text": "So first we need to understand which planets represent which sector."
+    },
+    {
+      "start": 611.23,
+      "end": 619.66,
+      "text": "Now let us go and see how to apply this. For example, let us say Mercury. So we can apply"
+    },
+    {
+      "start": 619.66,
+      "end": 628.3,
+      "text": "in Nifty, apply in Reliance, apply in Bharati, apply in Idea, apply in ONGC, HPCL, VPCL,"
+    },
+    {
+      "start": 628.3,
+      "end": 635.45,
+      "text": "Oil India, blah blah blah. So now what to do? The Mercury, it takes 88 days to revolve"
+    },
+    {
+      "start": 641.91,
+      "end": 648.33,
+      "text": "so you take any stock for that matter. For example, we will go here and take Nifty itself."
+    },
+    {
+      "start": 649.22,
+      "end": 665.83,
+      "text": "Now let us first start with Daily. Now what to do? Simply open Zig Zag. So from any high"
+    },
+    {
+      "start": 667.56,
+      "end": 675.59,
+      "text": "or any low, you can mark 88 days. So now how to mark the 88 days? Take this"
+    },
+    {
+      "start": 676.47,
+      "end": 698.9,
+      "text": "date range, put here and connect 88 days. So now mark the high and low and take the"
+    },
+    {
+      "start": 699.7,
+      "end": 711.22,
+      "text": "trade. Right like that you can also put from here. So now the next Mercury date"
+    },
+    {
+      "start": 711.22,
+      "end": 722.58,
+      "text": "for Nifty is happening on 11th of August. Like that you can go back and from here also"
+    },
+    {
+      "start": 722.58,
+      "end": 736.68,
+      "text": "you can do from here mark the 88 days, mark the high, mark the low, take the trade."
+    },
+    {
+      "start": 738.39,
+      "end": 742.07,
+      "text": "So the stop loss is the recent low, from there it has given roughly around"
+    },
+    {
+      "start": 742.07,
+      "end": 747.35,
+      "text": "2000 points on the upside. So this is how you need to trade. For example, if it is Venus,"
+    },
+    {
+      "start": 748.15,
+      "end": 753.59,
+      "text": "what you can do? Venus will have an impact on fancy items. So you can take even Tata"
+    },
+    {
+      "start": 753.59,
+      "end": 770.58,
+      "text": "Motor. Why Tata Motor is fancy? Because of Jaguar. So what we can do? We can go to the,"
+    },
+    {
+      "start": 770.58,
+      "end": 775.78,
+      "text": "because this is taking 225 days. So you can start from here. So let us go here,"
+    },
+    {
+      "start": 777.57,
+      "end": 786.97,
+      "text": "mark the high and calculate 225 days around this candle."
+    },
+    {
+      "start": 787.45,
+      "end": 819.73,
+      "text": "Very small candle. It is a 5 rupees candle actually on that day. I think not even 5 rupees. It is"
+    },
+    {
+      "start": 819.73,
+      "end": 827.38,
+      "text": "roughly around 2 rupees candle. I think 2-3 times stop loss got hit and again it came back"
+    },
+    {
+      "start": 827.38,
+      "end": 839.97,
+      "text": "exactly and got rejected there only. So this is how you need to use it. For example,"
+    },
+    {
+      "start": 839.97,
+      "end": 857.21,
+      "text": "if it is Uranus. Now let us go to Bitcoin. Now Bitcoin is, if you go here, it says it takes 84"
+    },
+    {
+      "start": 857.21,
+      "end": 864.49,
+      "text": "years. It takes 84 years to revolve the Sun. Can we wait for 84 years to trade in Bitcoin?"
+    },
+    {
+      "start": 867.14,
+      "end": 871.38,
+      "text": "No sir, we shouldn't wait. No, no. So what we can do? Convert this into days."
+    },
+    {
+      "start": 872.02,
+      "end": 879.96,
+      "text": "So you can take, I think there is some problem in my mouse. Okay no problem."
+    },
+    {
+      "start": 879.96,
+      "end": 899.48,
+      "text": "Now let us take from this top 88 days. Mark the high and low and take the trade."
+    },
+    {
+      "start": 907.78,
+      "end": 911.94,
+      "text": "Now you can take from here also on the downside also from here. You can take 84 days and you"
+    },
+    {
+      "start": 911.94,
+      "end": 916.98,
+      "text": "will know when the date is going to come. Like that you can even try Nifty IT also or"
+    },
+    {
+      "start": 917.06,
+      "end": 923.22,
+      "text": "all the software stocks, Infosys, anything you can try. So now from here 84 days."
+    },
+    {
+      "start": 924.1,
+      "end": 933.08,
+      "text": "Sir, after finding the candle, on which date we should trade sir?"
+    },
+    {
+      "start": 934.21,
+      "end": 938.12,
+      "text": "How will you trade the timing candle? Yes sir on retracement."
+    },
+    {
+      "start": 940.84,
+      "end": 948.53,
+      "text": "And it is valid it is one day. Till the next low is forming. For example, now"
+    },
+    {
+      "start": 948.53,
+      "end": 952.61,
+      "text": "this is valid. So now once another zigzag is formed, from here you can take."
+    },
+    {
+      "start": 954.53,
+      "end": 960.9,
+      "text": "Okay, so now if it closes above this candle, then the stop loss got 8."
+    },
+    {
+      "start": 962.41,
+      "end": 966.25,
+      "text": "Now what you can do? Again wait for the retracement of that candle and take the entry."
+    },
+    {
+      "start": 966.25,
+      "end": 972.74,
+      "text": "Understood or not? Till that low and low point to next day, 84 words."
+    },
+    {
+      "start": 974.66,
+      "end": 979.73,
+      "text": "Sir, I mean to say how far we can continue this."
+    },
+    {
+      "start": 979.73,
+      "end": 983.81,
+      "text": "How will you trade the timing candle? After marking the timing candle, you will use PoB"
+    },
+    {
+      "start": 983.81,
+      "end": 992.33,
+      "text": "to capture the target. Same here. Okay. Same."
+    },
+    {
+      "start": 995.24,
+      "end": 1002.52,
+      "text": "So like that you can use whichever stocks you want. For example, sir I cannot use all this."
+    },
+    {
+      "start": 1002.52,
+      "end": 1008.31,
+      "text": "I am trading only in Dixit and how can I use my Astor? I don't want Bank Nifty,"
+    },
+    {
+      "start": 1008.31,
+      "end": 1013.19,
+      "text": "I don't want Nifty, I don't want Tata Motors, I don't want anything. I am trading only in Dixit."
+    },
+    {
+      "start": 1014.34,
+      "end": 1020.34,
+      "text": "Now how to use it in daily, weekly, hourly, 15 minutes, 5 minutes, 1 minute,"
+    },
+    {
+      "start": 1020.34,
+      "end": 1025.78,
+      "text": "it's up to you. If you are an intraday trader, use 84th candle from the beginning of the day"
+    },
+    {
+      "start": 1025.78,
+      "end": 1031.67,
+      "text": "in 1 minute. Mark the high and low, take that rate. For example, let's go to Dixit today."
+    },
+    {
+      "start": 1038.39,
+      "end": 1043.03,
+      "text": "One of us is not a software company, you can take even. For example, you take TCS."
+    },
+    {
+      "start": 1043.67,
+      "end": 1081.86,
+      "text": "Okay, 1 minute candle, first candle of the day. So from here 84th candle. Okay. So now mark the"
+    },
+    {
+      "start": 1081.86,
+      "end": 1089.54,
+      "text": "high and low and take the trade. Again, sir I want to trade this in positional. Go to 5 minutes,"
+    },
+    {
+      "start": 1089.54,
+      "end": 1100.23,
+      "text": "now use zigzag. For example, the recent high was, the recent low was somewhere here. From"
+    },
+    {
+      "start": 1100.23,
+      "end": 1114.21,
+      "text": "here try to use 84th candle, mark the high and low and take the trade. Understood? In 15"
+    },
+    {
+      "start": 1114.21,
+      "end": 1119.65,
+      "text": "minutes also you can try, 1 hour also you can try, daily also you can try, weekly also you can try."
+    },
+    {
+      "start": 1119.65,
+      "end": 1127.96,
+      "text": "But if you want the higher positional stuff, then go to weekly. For example, from year to"
+    },
+    {
+      "start": 1127.96,
+      "end": 1138.41,
+      "text": "year now 84 days we need to draw. So the next major cycle is going to come in TCS on this"
+    },
+    {
+      "start": 1138.41,
+      "end": 1153.8,
+      "text": "particular week. Now let's go back and check. It's 108 bars now. Oh sorry, 84 days. Okay,"
+    },
+    {
+      "start": 1153.8,
+      "end": 1164.37,
+      "text": "so now mark the high and low and take the trade and use the POP to capture the moment."
+    },
+    {
+      "start": 1165.17,
+      "end": 1174.87,
+      "text": "This is plain vanilla of the planets revolving the sun. This is vanilla, plain,"
+    },
+    {
+      "start": 1174.87,
+      "end": 1184.05,
+      "text": "nothing major in this. Now let's go little deeper. Now if you want to trade the entire index"
+    },
+    {
+      "start": 1184.95,
+      "end": 1198.15,
+      "text": "for next one year, highly positional bet, then you are going to use"
+    },
+    {
+      "start": 1196.43,
+      "end": 1207.85,
+      "text": "This one. Enough. No more as so. Simple Solar Eclipse Rulantips. Only 4 days in a year."
+    },
+    {
+      "start": 1207.85,
+      "end": 1214.24,
+      "text": "Mark the higher low and take the trade and trade Nifty further. Every 3 months also you can trade."
+    },
+    {
+      "start": 1214.24,
+      "end": 1218.24,
+      "text": "For example, if you want to trade only Solar Eclipse, you can also trade only Solar Eclipse."
+    },
+    {
+      "start": 1218.24,
+      "end": 1224.24,
+      "text": "For example, 17th February higher low and 12th August higher low, which is going to come."
+    },
+    {
+      "start": 1224.24,
+      "end": 1228.24,
+      "text": "So now let's go to 17th February. Let's see what happened in Nifty."
+    },
+    {
+      "start": 1228.24,
+      "end": 1232.24,
+      "text": "Because this Solar Eclipse will have an impact."
+    },
+    {
+      "start": 1232.24,
+      "end": 1238.16,
+      "text": "Solar Eclipse can happen in US."
+    },
+    {
+      "start": 1238.16,
+      "end": 1242.19,
+      "text": "That will not forget. Wherever it happens."
+    },
+    {
+      "start": 1242.19,
+      "end": 1246.19,
+      "text": "So on those dates also can we do it?"
+    },
+    {
+      "start": 1246.19,
+      "end": 1252.85,
+      "text": "Yes. If that is going to impact in Dow Jones, the Dow Jones will not have an impact here?"
+    },
+    {
+      "start": 1252.85,
+      "end": 1255.52,
+      "text": "Yes."
+    },
+    {
+      "start": 1255.52,
+      "end": 1258.52,
+      "text": "Simply follow this. Yes."
+    },
+    {
+      "start": 1258.52,
+      "end": 1263.62,
+      "text": "Now let's go to Nifty because this Solar Eclipse you can use only pertaining to index."
+    },
+    {
+      "start": 1263.62,
+      "end": 1270.62,
+      "text": "You can also use in stock but I don't use in stock. Kindly try to use only in index."
+    },
+    {
+      "start": 1270.62,
+      "end": 1287.72,
+      "text": "Now 17th February. Let's go to 17th February."
+    },
+    {
+      "start": 1287.72,
+      "end": 1295.66,
+      "text": "So now mark the higher low. Next day it topped out. Plus or minus 1 day always."
+    },
+    {
+      "start": 1295.66,
+      "end": 1299.66,
+      "text": "Astro always plus or minus 1 day. Next day it topped out."
+    },
+    {
+      "start": 1299.66,
+      "end": 1306.09,
+      "text": "It has given roughly around 3000 points."
+    },
+    {
+      "start": 1306.09,
+      "end": 1312.09,
+      "text": "Now for example in case the next Solar Eclipse is happening on 12th of August."
+    },
+    {
+      "start": 1312.09,
+      "end": 1318.82,
+      "text": "For example 12th of August. If any candle is going to come."
+    },
+    {
+      "start": 1318.82,
+      "end": 1323.82,
+      "text": "Somewhere here and it is going to mark the previous Solar Eclipse candle."
+    },
+    {
+      "start": 1323.82,
+      "end": 1329.51,
+      "text": "Then this is called time price?"
+    },
+    {
+      "start": 1329.51,
+      "end": 1331.51,
+      "text": "Time price."
+    },
+    {
+      "start": 1331.51,
+      "end": 1338.51,
+      "text": "So if you are a 3 months kind of a player you can simply mark this candle ILO and trade the position."
+    },
+    {
+      "start": 1338.51,
+      "end": 1345.43,
+      "text": "Or 6 months also no problem. Every 6 months most probably you will get a Solar Eclipse."
+    },
+    {
+      "start": 1345.43,
+      "end": 1348.43,
+      "text": "Now let's go to the previous year Solar Eclipse."
+    },
+    {
+      "start": 1348.43,
+      "end": 1353.43,
+      "text": "The previous year Solar Eclipse I have already given data for the last 3 years. You can go and do the back testing."
+    },
+    {
+      "start": 1353.43,
+      "end": 1359.43,
+      "text": "So now the partial Solar Eclipse happened on 21st of September 2025."
+    },
+    {
+      "start": 1359.43,
+      "end": 1371.3,
+      "text": "Now let's go to 21st of September 2025."
+    },
+    {
+      "start": 1371.3,
+      "end": 1386.28,
+      "text": "21st is not there so you can take 22nd. So now more or less it actually missed the price time square."
+    },
+    {
+      "start": 1386.28,
+      "end": 1389.63,
+      "text": "So it is below the Solar Eclipse of last year also."
+    },
+    {
+      "start": 1389.63,
+      "end": 1397.98,
+      "text": "Now let's go to one more which happened on 29th of March."
+    },
+    {
+      "start": 1397.98,
+      "end": 1410.58,
+      "text": "29th of March last year."
+    },
+    {
+      "start": 1410.58,
+      "end": 1422.64,
+      "text": "29th is not there already. So we can take this particular high and this particular low."
+    },
+    {
+      "start": 1422.64,
+      "end": 1427.48,
+      "text": "Use the POB to capture the entire trend."
+    },
+    {
+      "start": 1427.48,
+      "end": 1431.48,
+      "text": "And maximum try to use only the previous 3 Solar Eclipse ILO."
+    },
+    {
+      "start": 1431.48,
+      "end": 1435.48,
+      "text": "Don't try to mark all the Solar Eclipse ILO for the support and resistance."
+    },
+    {
+      "start": 1435.48,
+      "end": 1438.48,
+      "text": "Always try to use only last 3."
+    },
+    {
+      "start": 1438.48,
+      "end": 1448.78,
+      "text": "Because if you are going to get one more at August 12, then remove this. You don't need this."
+    },
+    {
+      "start": 1448.78,
+      "end": 1456.78,
+      "text": "You mark that particular candle ILO and keep only 3 previous ILOs for your support and resistance candle."
+    },
+    {
+      "start": 1456.78,
+      "end": 1459.84,
+      "text": "And use the POB to capture the entire movement."
+    },
+    {
+      "start": 1459.84,
+      "end": 1462.84,
+      "text": "Same like Lunar Eclipse also."
+    },
+    {
+      "start": 1462.84,
+      "end": 1466.44,
+      "text": "And if you go to Lunar Eclipse."
+    },
+    {
+      "start": 1466.44,
+      "end": 1470.66,
+      "text": "Now let's go to Lunar Eclipse."
+    },
+    {
+      "start": 1472.27,
+      "end": 1475.27,
+      "text": "3rd March or 2nd March."
+    },
+    {
+      "start": 1475.27,
+      "end": 1482.97,
+      "text": "3rd March is not there."
+    },
+    {
+      "start": 1482.97,
+      "end": 1492.24,
+      "text": "You can take 4th March also."
+    },
+    {
+      "start": 1492.24,
+      "end": 1494.24,
+      "text": "Sir, always mark on daily."
+    },
+    {
+      "start": 1494.24,
+      "end": 1497.68,
+      "text": "Always because Solar Eclipse will come weekly."
+    },
+    {
+      "start": 1497.68,
+      "end": 1500.74,
+      "text": "Daily only, no?"
+    },
+    {
+      "start": 1500.74,
+      "end": 1504.4,
+      "text": "Yes."
+    },
+    {
+      "start": 1504.4,
+      "end": 1508.4,
+      "text": "So this is how it is respecting the Lunar Eclipse data."
+    },
+    {
+      "start": 1508.4,
+      "end": 1514.68,
+      "text": "And believe me, my people have already done the homework in this Solar Eclipse and Lunar Eclipse for the last 20 years."
+    },
+    {
+      "start": 1514.68,
+      "end": 1517.68,
+      "text": "It has beaten all the fund managers across the world."
+    },
+    {
+      "start": 1517.68,
+      "end": 1520.84,
+      "text": "They cannot come near this."
+    },
+    {
+      "start": 1520.84,
+      "end": 1524.55,
+      "text": "For them they will think this is stupidity."
+    },
+    {
+      "start": 1524.55,
+      "end": 1530.55,
+      "text": "Even after doing lot of research, going to the company, doing the research."
+    },
+    {
+      "start": 1530.55,
+      "end": 1534.55,
+      "text": "20 people are working behind to get the fundamental analysis and all that."
+    },
+    {
+      "start": 1534.55,
+      "end": 1536.55,
+      "text": "They are not able to beat this."
+    },
+    {
+      "start": 1536.55,
+      "end": 1541.28,
+      "text": "One candle ILO is beating them left, right and centre."
+    },
+    {
+      "start": 1541.28,
+      "end": 1545.57,
+      "text": "Sir, possibility move within 1 to 2 days immediately, right?"
+    },
+    {
+      "start": 1545.57,
+      "end": 1547.57,
+      "text": "That and all we don't know."
+    },
+    {
+      "start": 1547.57,
+      "end": 1549.76,
+      "text": "This is 3 months."
+    },
+    {
+      "start": 1549.76,
+      "end": 1553.76,
+      "text": "See, if you want to trade intraday on that day, then apply the intraday."
+    },
+    {
+      "start": 1553.76,
+      "end": 1557.76,
+      "text": "How to trade the intraday timing candle which I taught you."
+    },
+    {
+      "start": 1557.76,
+      "end": 1559.76,
+      "text": "Open is equal to low, open is equal to high."
+    },
+    {
+      "start": 1559.76,
+      "end": 1560.76,
+      "text": "You follow that."
+    },
+    {
+      "start": 1560.76,
+      "end": 1562.76,
+      "text": "This is 100% positional."
+    },
+    {
+      "start": 1562.76,
+      "end": 1564.76,
+      "text": "You can also do intraday."
+    },
+    {
+      "start": 1564.76,
+      "end": 1568.76,
+      "text": "But if you trade positional based on Solar Eclipse, it will do one time."
+    },
+    {
+      "start": 1568.76,
+      "end": 1570.02,
+      "text": "Yes."
+    },
+    {
+      "start": 1570.02,
+      "end": 1572.02,
+      "text": "It will do one time."
+    },
+    {
+      "start": 1572.02,
+      "end": 1573.02,
+      "text": "Okay."
+    },
+    {
+      "start": 1573.02,
+      "end": 1575.02,
+      "text": "Now let's go to the next important."
+    },
+    {
+      "start": 1575.02,
+      "end": 1580.15,
+      "text": "See, there are many astro aspects are happening in the world every minute."
+    },
+    {
+      "start": 1580.15,
+      "end": 1582.66,
+      "text": "And you cannot apply everything."
+    },
+    {
+      "start": 1582.66,
+      "end": 1584.76,
+      "text": "It's very very difficult."
+    },
+    {
+      "start": 1584.76,
+      "end": 1588.76,
+      "text": "See, we are going to come out with the advanced astro course."
+    },
+    {
+      "start": 1588.76,
+      "end": 1590.76,
+      "text": "Most probably that will be launched in September."
+    },
+    {
+      "start": 1590.76,
+      "end": 1596.76,
+      "text": "In case if you are really interested to know how advanced astro works in the stock market."
+    },
+    {
+      "start": 1596.76,
+      "end": 1598.76,
+      "text": "You know, you can join that course."
+    },
+    {
+      "start": 1598.76,
+      "end": 1602.62,
+      "text": "This is actually preliminary but this itself is advanced for you."
+    },
+    {
+      "start": 1602.62,
+      "end": 1603.62,
+      "text": "Okay."
+    },
+    {
+      "start": 1603.62,
+      "end": 1614.05,
+      "text": "Now, after the Solar Eclipse and Lunar Eclipse, the next one which I concentrate is retrograde and direct."
+    },
+    {
+      "start": 1614.05,
+      "end": 1615.05,
+      "text": "Okay."
+    },
+    {
+      "start": 1615.05,
+      "end": 1616.76,
+      "text": "Now what is retrograde?"
+    },
+    {
+      "start": 1616.76,
+      "end": 1618.76,
+      "text": "I will send you one video."
+    },
+    {
+      "start": 1618.76,
+      "end": 1619.76,
+      "text": "Then you will understand retrograde."
+    },
+    {
+      "start": 1619.76,
+      "end": 1621.76,
+      "text": "Retrograde is nothing but an illusion."
+    },
+    {
+      "start": 1621.76,
+      "end": 1622.76,
+      "text": "Okay."
+    },
+    {
+      "start": 1622.76,
+      "end": 1623.76,
+      "text": "Now let's come to retrograde."
+    },
+    {
+      "start": 1623.76,
+      "end": 1632.72,
+      "text": "Now for example, on 4th February, Uranus had a direct."
+    },
+    {
+      "start": 1632.72,
+      "end": 1635.0,
+      "text": "Okay."
+    },
+    {
+      "start": 1635.0,
+      "end": 1636.0,
+      "text": "It's an aspect."
+    },
+    {
+      "start": 1636.0,
+      "end": 1637.0,
+      "text": "You know."
+    },
+    {
+      "start": 1637.0,
+      "end": 1642.0,
+      "text": "Now when it comes to Uranus, which stock we need to, which index we need to concentrate?"
+    },
+    {
+      "start": 1642.0,
+      "end": 1644.88,
+      "text": "Finance."
+    },
+    {
+      "start": 1644.88,
+      "end": 1646.88,
+      "text": "Bitcoin, crypto and software."
+    },
+    {
+      "start": 1646.88,
+      "end": 1648.88,
+      "text": "When it comes to Uranus."
+    },
+    {
+      "start": 1648.88,
+      "end": 1649.88,
+      "text": "IT, IT."
+    },
+    {
+      "start": 1649.88,
+      "end": 1650.88,
+      "text": "Now what is this?"
+    },
+    {
+      "start": 1650.88,
+      "end": 1652.49,
+      "text": "IT."
+    },
+    {
+      "start": 1652.49,
+      "end": 1655.49,
+      "text": "When it comes to Uranus, which one you will concentrate?"
+    },
+    {
+      "start": 1655.49,
+      "end": 1656.49,
+      "text": "IT."
+    },
+    {
+      "start": 1656.49,
+      "end": 1657.49,
+      "text": "Crypto, sir."
+    },
+    {
+      "start": 1657.49,
+      "end": 1658.52,
+      "text": "Crypto."
+    },
+    {
+      "start": 1658.52,
+      "end": 1659.52,
+      "text": "IT and crypto."
+    },
+    {
+      "start": 1659.52,
+      "end": 1660.52,
+      "text": "IT and crypto."
+    },
+    {
+      "start": 1660.52,
+      "end": 1661.52,
+      "text": "IT and crypto."
+    },
+    {
+      "start": 1661.52,
+      "end": 1662.52,
+      "text": "IT and crypto."
+    },
+    {
+      "start": 1662.52,
+      "end": 1663.52,
+      "text": "Right?"
+    },
+    {
+      "start": 1663.52,
+      "end": 1668.36,
+      "text": "Yeah."
+    },
+    {
+      "start": 1668.36,
+      "end": 1670.71,
+      "text": "Just a minute."
+    },
+    {
+      "start": 1670.71,
+      "end": 1672.71,
+      "text": "So now IT and crypto."
+    },
+    {
+      "start": 1672.71,
+      "end": 1679.32,
+      "text": "So, go to that particular date."
+    },
+    {
+      "start": 1679.32,
+      "end": 1681.32,
+      "text": "For example, 4th February."
+    },
+    {
+      "start": 1681.32,
+      "end": 1686.02,
+      "text": "Now go here."
+    },
+    {
+      "start": 1686.02,
+      "end": 1687.02,
+      "text": "Bitcoin."
+    },
+    {
+      "start": 1687.02,
+      "end": 1690.39,
+      "text": "Okay."
+    },
+    {
+      "start": 1690.39,
+      "end": 1693.39,
+      "text": "I have already made my indicator for this."
+    },
+    {
+      "start": 1693.39,
+      "end": 1698.08,
+      "text": "This is actually for my reference."
+    },
+    {
+      "start": 1698.08,
+      "end": 1704.56,
+      "text": "Uranus direct."
+    },
+    {
+      "start": 1704.56,
+      "end": 1712.85,
+      "text": "Got it?"
+    },
+    {
+      "start": 1712.85,
+      "end": 1713.85,
+      "text": "4th February."
+    },
+    {
+      "start": 1713.85,
+      "end": 1727.25,
+      "text": "But till it is below that level, this is bearish complete."
+    },
+    {
+      "start": 1727.25,
+      "end": 1730.67,
+      "text": "Now let's go to the previous Uranus direct."
+    },
+    {
+      "start": 1730.67,
+      "end": 1732.67,
+      "text": "Again it came here."
+    },
+    {
+      "start": 1732.67,
+      "end": 1746.28,
+      "text": "Now you can include."
+    },
+    {
+      "start": 1746.28,
+      "end": 1751.59,
+      "text": "You can include retrogate and direct."
+    },
+    {
+      "start": 1751.59,
+      "end": 1753.0,
+      "text": "Both."
+    },
+    {
+      "start": 1753.0,
+      "end": 1756.0,
+      "text": "So now you can play based on this retrogate and direct."
+    },
+    {
+      "start": 1756.0,
+      "end": 1759.0,
+      "text": "Again saying retrogate and direct are very very powerful."
+    },
+    {
+      "start": 1759.0,
+      "end": 1764.0,
+      "text": "And most of the tops and bottoms will happen in that particular area when it comes to"
+    },
+    {
+      "start": 1764.0,
+      "end": 1768.0,
+      "text": "Bitcoin or even when it comes to Nifty ID."
+    },
+    {
+      "start": 1768.0,
+      "end": 1770.0,
+      "text": "So now you can take even Nifty ID here."
+    },
+    {
+      "start": 1770.0,
+      "end": 1773.0,
+      "text": "Or okay Nifty ID itself will go."
+    },
+    {
+      "start": 1773.0,
+      "end": 1779.38,
+      "text": "Okay."
+    },
+    {
+      "start": 1779.38,
+      "end": 1781.38,
+      "text": "So the predominant high again it made here."
+    },
+    {
+      "start": 1781.38,
+      "end": 1783.38,
+      "text": "One more high it made here."
+    },
+    {
+      "start": 1783.38,
+      "end": 1788.38,
+      "text": "Now the recent one also more or less this was the date 4th February."
+    },
+    {
+      "start": 1788.38,
+      "end": 1791.38,
+      "text": "And 4th February it had a phenomenal form."
+    },
+    {
+      "start": 1794.37,
+      "end": 1795.37,
+      "text": "Okay."
+    },
+    {
+      "start": 1795.37,
+      "end": 1799.37,
+      "text": "Now, let's go to the next one, which is Mercury Retro."
+    },
+    {
+      "start": 1799.37,
+      "end": 1803.9,
+      "text": "Now which stock we need to concentrate?"
+    },
+    {
+      "start": 1803.9,
+      "end": 1804.9,
+      "text": "Reliance."
+    },
+    {
+      "start": 1804.9,
+      "end": 1805.9,
+      "text": "Reliance."
+    },
+    {
+      "start": 1805.9,
+      "end": 1806.9,
+      "text": "Nifty."
+    },
+    {
+      "start": 1806.9,
+      "end": 1807.9,
+      "text": "Nifty."
+    },
+    {
+      "start": 1807.9,
+      "end": 1809.13,
+      "text": "Telecom."
+    },
+    {
+      "start": 1809.13,
+      "end": 1810.13,
+      "text": "Telecom and Oil."
+    },
+    {
+      "start": 1810.13,
+      "end": 1811.13,
+      "text": "Reliance."
+    },
+    {
+      "start": 1811.13,
+      "end": 1812.13,
+      "text": "Reliance."
+    },
+    {
+      "start": 1812.13,
+      "end": 1813.13,
+      "text": "And the oil marketing companies are all there."
+    },
+    {
+      "start": 1813.13,
+      "end": 1842.67,
+      "text": "So, now let's go to 26th February, Nifty, 26th February, finished, okay."
+    },
+    {
+      "start": 1842.67,
+      "end": 1846.23,
+      "text": "Like that each and every, for example, Jubilee Direct."
+    },
+    {
+      "start": 1846.23,
+      "end": 1852.29,
+      "text": "Now let's go to Jupiter Direct because now Jupiter means which one we need to focus?"
+    },
+    {
+      "start": 1852.29,
+      "end": 1853.29,
+      "text": "Banking."
+    },
+    {
+      "start": 1853.29,
+      "end": 1862.41,
+      "text": "Banking."
+    },
+    {
+      "start": 1862.41,
+      "end": 1863.41,
+      "text": "Now let's go to Jupiter."
+    },
+    {
+      "start": 1863.41,
+      "end": 1882.39,
+      "text": "I don't know why this mouse is doing lot of trouble."
+    },
+    {
+      "start": 1882.39,
+      "end": 1883.39,
+      "text": "Okay."
+    },
+    {
+      "start": 1883.39,
+      "end": 1887.39,
+      "text": "So, last time it came here and more or less it achieved all the targets in POB"
+    },
+    {
+      "start": 1887.39,
+      "end": 1891.39,
+      "text": "and this time it came here, more or less it achieved all the targets in POB and"
+    },
+    {
+      "start": 1891.39,
+      "end": 1894.39,
+      "text": "now it is remaining, it is struggling here."
+    },
+    {
+      "start": 1894.39,
+      "end": 1900.73,
+      "text": "Sir, after marketing high and low, we need to treat this as timing candle, right?"
+    },
+    {
+      "start": 1901.73,
+      "end": 1902.73,
+      "text": "Okay, sir."
+    },
+    {
+      "start": 1902.73,
+      "end": 1909.08,
+      "text": "Yesterday did you take any class, sir?"
+    },
+    {
+      "start": 1909.08,
+      "end": 1910.08,
+      "text": "No."
+    },
+    {
+      "start": 1910.08,
+      "end": 1911.08,
+      "text": "Okay."
+    },
+    {
+      "start": 1911.08,
+      "end": 1916.21,
+      "text": "The confusion was because I mean like this should have been the 10th session, today"
+    },
+    {
+      "start": 1916.21,
+      "end": 1918.21,
+      "text": "it's marked as 11th session, sir."
+    },
+    {
+      "start": 1918.21,
+      "end": 1919.21,
+      "text": "No, no."
+    },
+    {
+      "start": 1919.21,
+      "end": 1920.21,
+      "text": "Okay."
+    },
+    {
+      "start": 1920.21,
+      "end": 1921.21,
+      "text": "Okay, sir."
+    },
+    {
+      "start": 1921.21,
+      "end": 1922.21,
+      "text": "Right."
+    },
+    {
+      "start": 1922.21,
+      "end": 1925.21,
+      "text": "So, use the POB to capture the moment."
+    },
+    {
+      "start": 1925.21,
+      "end": 1929.21,
+      "text": "Now again, if you see Merpuri Direct again, 20th March."
+    },
+    {
+      "start": 1929.21,
+      "end": 1937.17,
+      "text": "So now if you want to trade only Nifty and you need minimum three months gap, you can"
+    },
+    {
+      "start": 1937.17,
+      "end": 1944.52,
+      "text": "follow Eclipse or you can follow only Merpuri Retrogate and Direct."
+    },
+    {
+      "start": 1944.52,
+      "end": 1946.81,
+      "text": "So now we are in Direct."
+    },
+    {
+      "start": 1946.81,
+      "end": 1948.81,
+      "text": "Now when is the next Merpuri Retrogate?"
+    },
+    {
+      "start": 1948.81,
+      "end": 1949.81,
+      "text": "29th of June."
+    },
+    {
+      "start": 1949.81,
+      "end": 1951.81,
+      "text": "Then when is the Merpuri Direct?"
+    },
+    {
+      "start": 1951.81,
+      "end": 1952.81,
+      "text": "Day before."
+    },
+    {
+      "start": 1952.81,
+      "end": 1956.05,
+      "text": "Then when is the Merpuri Direct?"
+    },
+    {
+      "start": 1956.05,
+      "end": 1958.05,
+      "text": "24th October."
+    },
+    {
+      "start": 1958.05,
+      "end": 1961.66,
+      "text": "So from this date to this date you can trade."
+    },
+    {
+      "start": 1961.66,
+      "end": 1962.66,
+      "text": "Understood?"
+    },
+    {
+      "start": 1962.66,
+      "end": 1963.76,
+      "text": "Position only."
+    },
+    {
+      "start": 1963.76,
+      "end": 1965.76,
+      "text": "100% position only."
+    },
+    {
+      "start": 1965.76,
+      "end": 1969.01,
+      "text": "Don't ask the doubt again."
+    },
+    {
+      "start": 1969.01,
+      "end": 1971.06,
+      "text": "Okay?"
+    },
+    {
+      "start": 1971.06,
+      "end": 1972.09,
+      "text": "Right."
+    },
+    {
+      "start": 1972.09,
+      "end": 1978.09,
+      "text": "For example Pluto Retrogate which is very very crucial which is 6th May because this"
+    },
+    {
+      "start": 1978.09,
+      "end": 1981.19,
+      "text": "outer planet you will not get easily."
+    },
+    {
+      "start": 1981.19,
+      "end": 1984.19,
+      "text": "For example, 6th May is the Pluto Retrogate."
+    },
+    {
+      "start": 1984.19,
+      "end": 1990.19,
+      "text": "The next Pluto Direct is happening on 16th of October."
+    },
+    {
+      "start": 1990.19,
+      "end": 1997.19,
+      "text": "So you can play this Pluto for around 6 months by marking that particular candle I and low"
+    },
+    {
+      "start": 1997.19,
+      "end": 2000.57,
+      "text": "in indices."
+    },
+    {
+      "start": 2000.57,
+      "end": 2002.57,
+      "text": "In indices."
+    },
+    {
+      "start": 2002.57,
+      "end": 2007.57,
+      "text": "But only since the Merpuri is very close to the Sun, you will get many Retrogate"
+    },
+    {
+      "start": 2007.57,
+      "end": 2008.57,
+      "text": "Direct."
+    },
+    {
+      "start": 2008.57,
+      "end": 2012.57,
+      "text": "But outer planets will have a very less Retrogate and Direct."
+    },
+    {
+      "start": 2012.57,
+      "end": 2017.87,
+      "text": "Now when it comes to Venus, which one you will consider?"
+    },
+    {
+      "start": 2017.87,
+      "end": 2019.87,
+      "text": "Tata Motors."
+    },
+    {
+      "start": 2019.87,
+      "end": 2022.89,
+      "text": "Titan."
+    },
+    {
+      "start": 2022.89,
+      "end": 2023.89,
+      "text": "McDonalds."
+    },
+    {
+      "start": 2023.89,
+      "end": 2024.89,
+      "text": "United Spitz."
+    },
+    {
+      "start": 2024.89,
+      "end": 2026.89,
+      "text": "I am not talking about the local liquor and all."
+    },
+    {
+      "start": 2026.89,
+      "end": 2028.89,
+      "text": "I am talking about 2 lakhs, 3 lakhs liquor and all available."
+    },
+    {
+      "start": 2028.89,
+      "end": 2030.89,
+      "text": "10 lakhs, 20 lakhs liquor and all available."
+    },
+    {
+      "start": 2030.89,
+      "end": 2036.89,
+      "text": "So all those are costly which will come under Venus Direct."
+    },
+    {
+      "start": 2036.89,
+      "end": 2047.85,
+      "text": "Then Saturn which is very crucial which is today because 26th July was already."
+    },
+    {
+      "start": 2047.85,
+      "end": 2049.85,
+      "text": "So today is Saturn Retrogate."
+    },
+    {
+      "start": 2049.85,
+      "end": 2052.85,
+      "text": "This candle is very very powerful."
+    },
+    {
+      "start": 2052.85,
+      "end": 2059.29,
+      "text": "Because if you see here, Mercury Direct and Saturn Retrogate happened very close."
+    },
+    {
+      "start": 2059.29,
+      "end": 2070.52,
+      "text": "And if you take July, see how many major planets having the important major events."
+    },
+    {
+      "start": 2070.52,
+      "end": 2077.06,
+      "text": "Neptune Retrogate, Mercury Retrogate, Saturn Retrogate, Mercury Direct."
+    },
+    {
+      "start": 2077.06,
+      "end": 2083.06,
+      "text": "So this month is very very powerful because 2 major outer planets is having the event"
+    },
+    {
+      "start": 2083.06,
+      "end": 2087.06,
+      "text": "and 1 minor planet which is Mercury is having a direct moment."
+    },
+    {
+      "start": 2087.06,
+      "end": 2091.22,
+      "text": "So this month, high and low is very very crucial."
+    },
+    {
+      "start": 2091.22,
+      "end": 2095.22,
+      "text": "And more or less this is the third quarter beginning."
+    },
+    {
+      "start": 2095.22,
+      "end": 2099.25,
+      "text": "So July to September is the third quarter beginning."
+    },
+    {
+      "start": 2099.25,
+      "end": 2104.25,
+      "text": "So this month candle high and low is very very crucial for the market."
+    },
+    {
+      "start": 2104.25,
+      "end": 2117.51,
+      "text": "So now if you go to Nifty and if you go to Monthly, this candle is going to clearly give the direction for the market."
+    },
+    {
+      "start": 2117.51,
+      "end": 2122.37,
+      "text": "And more or less it is trading inside the bar."
+    },
+    {
+      "start": 2122.37,
+      "end": 2128.37,
+      "text": "The mother candle is here and one more candle inside, one more candle inside, one more candle inside, one more candle inside."
+    },
+    {
+      "start": 2128.37,
+      "end": 2135.37,
+      "text": "So 4 candle inside the mother candle, possibility of a bigger breakout in the month of August"
+    },
+    {
+      "start": 2135.37,
+      "end": 2138.37,
+      "text": "or possibility of a major downside here."
+    },
+    {
+      "start": 2138.37,
+      "end": 2141.37,
+      "text": "And more or less I think we will end up in a little bit of doji only."
+    },
+    {
+      "start": 2141.37,
+      "end": 2145.37,
+      "text": "And we have another 3 more days to go."
+    },
+    {
+      "start": 2146.37,
+      "end": 2149.37,
+      "text": "So now this is how you need to use the retrograde and direct."
+    },
+    {
+      "start": 2149.37,
+      "end": 2151.37,
+      "text": "And now let us go to the next one."
+    },
+    {
+      "start": 2151.37,
+      "end": 2155.37,
+      "text": "There are other aspects which are happening in the market."
+    },
+    {
+      "start": 2155.37,
+      "end": 2158.37,
+      "text": "These are all the other aspects."
+    },
+    {
+      "start": 2158.37,
+      "end": 2163.37,
+      "text": "For example 20th June, Saturn, textile, Uranus."
+    },
+    {
+      "start": 2163.37,
+      "end": 2165.37,
+      "text": "These are all nothing but the degree."
+    },
+    {
+      "start": 2165.37,
+      "end": 2169.37,
+      "text": "60 degree, 0 degree, 180 degree, 360 degree and all that."
+    },
+    {
+      "start": 2169.37,
+      "end": 2175.37,
+      "text": "But normally I try to concentrate more on conjunction and opposition."
+    },
+    {
+      "start": 2175.37,
+      "end": 2179.37,
+      "text": "Opposition means 180 degree, conjunction means together."
+    },
+    {
+      "start": 2179.37,
+      "end": 2185.37,
+      "text": "So whenever two planets are coming near together, possibility that our emotions will be triggered."
+    },
+    {
+      "start": 2185.37,
+      "end": 2188.37,
+      "text": "That emotion will have a major impact in stock market."
+    },
+    {
+      "start": 2188.37,
+      "end": 2189.37,
+      "text": "That's all."
+    },
+    {
+      "start": 2189.37,
+      "end": 2194.37,
+      "text": "So for example if it is 20th February, Saturn conjunct Neptune."
+    },
+    {
+      "start": 2194.37,
+      "end": 2197.63,
+      "text": "There are two outer planet conjunctions."
+    },
+    {
+      "start": 2197.63,
+      "end": 2200.63,
+      "text": "Two outer planet conjunctions which is 20th February."
+    },
+    {
+      "start": 2200.63,
+      "end": 2205.14,
+      "text": "So now in these two, which sector we need to concentrate?"
+    },
+    {
+      "start": 2205.14,
+      "end": 2210.14,
+      "text": "For Saturn, we need to concentrate on coal, infra, all that."
+    },
+    {
+      "start": 2210.14,
+      "end": 2215.14,
+      "text": "And when it comes to Neptune, we need to concentrate on Tobacco which is nothing but ITC."
+    },
+    {
+      "start": 2215.14,
+      "end": 2223.14,
+      "text": "So these two stocks which you need to consider when this particular event is appended on 20th February."
+    },
+    {
+      "start": 2223.14,
+      "end": 2225.14,
+      "text": "So now let's go to July."
+    },
+    {
+      "start": 2225.14,
+      "end": 2229.17,
+      "text": "And July, Uranus, Trane, Pluto."
+    },
+    {
+      "start": 2229.17,
+      "end": 2232.4,
+      "text": "Jupiter, Trane, Neptune."
+    },
+    {
+      "start": 2232.4,
+      "end": 2234.4,
+      "text": "Jupiter, Opposition, Pluto."
+    },
+    {
+      "start": 2234.4,
+      "end": 2239.4,
+      "text": "That is why I said this month concentrate only on Banupti."
+    },
+    {
+      "start": 2239.4,
+      "end": 2249.45,
+      "text": "When major outer planet having aspect with the outer planet and it is two continuous days."
+    },
+    {
+      "start": 2249.45,
+      "end": 2254.45,
+      "text": "That is why I said concentrate on Jupiter which is nothing but Banupti."
+    },
+    {
+      "start": 2254.45,
+      "end": 2257.45,
+      "text": "So Nifty has given a small range on the downside."
+    },
+    {
+      "start": 2257.45,
+      "end": 2261.45,
+      "text": "But Banupti has given roughly around 2500 rupees on the downside."
+    },
+    {
+      "start": 2261.45,
+      "end": 2266.45,
+      "text": "So now next one which is 25th July which is actually day before."
+    },
+    {
+      "start": 2266.45,
+      "end": 2269.45,
+      "text": "Which combined with this."
+    },
+    {
+      "start": 2269.45,
+      "end": 2276.03,
+      "text": "So now again 31st August we have Jupiter."
+    },
+    {
+      "start": 2276.03,
+      "end": 2278.03,
+      "text": "15th September we have Neptune."
+    },
+    {
+      "start": 2278.03,
+      "end": 2280.03,
+      "text": "And 29th we have Uranus."
+    },
+    {
+      "start": 2280.03,
+      "end": 2285.38,
+      "text": "Again go to that particular sector, mark the high and low and take the trade."
+    },
+    {
+      "start": 2286.38,
+      "end": 2288.51,
+      "text": "Now let's come to the next part."
+    },
+    {
+      "start": 2288.51,
+      "end": 2292.81,
+      "text": "Which is Conjunction."
+    },
+    {
+      "start": 2292.81,
+      "end": 2296.36,
+      "text": "Conjunction with the Sun."
+    },
+    {
+      "start": 2296.36,
+      "end": 2298.36,
+      "text": "Opposition with the Sun."
+    },
+    {
+      "start": 2300.36,
+      "end": 2303.36,
+      "text": "Now what you can do all this, you cannot trade all these dates."
+    },
+    {
+      "start": 2303.36,
+      "end": 2307.36,
+      "text": "So what you need to understand, you need to keep two things as a major one."
+    },
+    {
+      "start": 2307.36,
+      "end": 2308.36,
+      "text": "First one is Eclipse."
+    },
+    {
+      "start": 2308.36,
+      "end": 2310.36,
+      "text": "Second one is Retrograde and Direct."
+    },
+    {
+      "start": 2310.36,
+      "end": 2316.36,
+      "text": "All these dates, check whether there is any addition to that particular date."
+    },
+    {
+      "start": 2316.36,
+      "end": 2320.36,
+      "text": "Whether any solar eclipse date is matching with any of these dates."
+    },
+    {
+      "start": 2322.42,
+      "end": 2327.42,
+      "text": "Then two major aspects are combining together."
+    },
+    {
+      "start": 2327.42,
+      "end": 2333.42,
+      "text": "For example if you go and see December 1st where market made the top in 2025."
+    },
+    {
+      "start": 2333.42,
+      "end": 2335.42,
+      "text": "If you go here."
+    },
+    {
+      "start": 2335.42,
+      "end": 2341.0,
+      "text": "Three major planets had a major impact on that particular day."
+    },
+    {
+      "start": 2341.0,
+      "end": 2349.15,
+      "text": "Saturn Direct and Valkyrie Direct."
+    },
+    {
+      "start": 2349.15,
+      "end": 2354.65,
+      "text": "Plus there was two more planets also combining together."
+    },
+    {
+      "start": 2354.65,
+      "end": 2356.65,
+      "text": "And more or less price was at the top."
+    },
+    {
+      "start": 2356.65,
+      "end": 2359.65,
+      "text": "And that is why I said market is going to make a top."
+    },
+    {
+      "start": 2359.65,
+      "end": 2361.65,
+      "text": "And actually it happened with my birthday."
+    },
+    {
+      "start": 2361.65,
+      "end": 2366.17,
+      "text": "So whenever this kind of aspect happens."
+    },
+    {
+      "start": 2366.17,
+      "end": 2372.17,
+      "text": "The outer planet and the inner planet and both are direct possibility of a top."
+    },
+    {
+      "start": 2372.17,
+      "end": 2376.42,
+      "text": "And exactly the market made the top on 1st of December."
+    },
+    {
+      "start": 2376.42,
+      "end": 2383.44,
+      "text": "All these years dates I have given you for your reference."
+    },
+    {
+      "start": 2383.44,
+      "end": 2385.44,
+      "text": "You can go and do the Oman."
+    },
+    {
+      "start": 2386.44,
+      "end": 2391.7,
+      "text": "Ok, so now again coming to Sun Conjunction, so Sun means you all know that we are going"
+    },
+    {
+      "start": 2391.7,
+      "end": 2395.72,
+      "text": "to concentrate more on PSU banks and PSE enterprises."
+    },
+    {
+      "start": 2395.72,
+      "end": 2401.68,
+      "text": "So now Sun conjunct Venus, then you can concentrate on Venus related sector."
+    },
+    {
+      "start": 2401.68,
+      "end": 2405.96,
+      "text": "Sun conjunct Mars, you can concentrate on you know metal sector."
+    },
+    {
+      "start": 2405.96,
+      "end": 2410.86,
+      "text": "But normally what I will do, I will try to mix this with the major date which"
+    },
+    {
+      "start": 2410.86,
+      "end": 2416.9,
+      "text": "is for example, retrograde or direct, whether it is combining to that particular date or"
+    },
+    {
+      "start": 2416.9,
+      "end": 2421.18,
+      "text": "whether it is conjuncting with that particular date so that it will have a better weightage"
+    },
+    {
+      "start": 2421.18,
+      "end": 2422.94,
+      "text": "to go long or go short."
+    },
+    {
+      "start": 2422.94,
+      "end": 2427.14,
+      "text": "Now next one is called Ingress."
+    },
+    {
+      "start": 2427.14,
+      "end": 2434.57,
+      "text": "Ingress means one planet changing its sign to another, no changing its sign to the"
+    },
+    {
+      "start": 2434.57,
+      "end": 2435.57,
+      "text": "another sign."
+    },
+    {
+      "start": 2435.57,
+      "end": 2441.05,
+      "text": "For example Aquarius to Aries or Aries to Pisces, like that ok."
+    },
+    {
+      "start": 2441.05,
+      "end": 2448.53,
+      "text": "So now when you go here, there are lot of dates when it comes to Ingress."
+    },
+    {
+      "start": 2448.53,
+      "end": 2452.54,
+      "text": "Can you trade all these dates?"
+    },
+    {
+      "start": 2452.54,
+      "end": 2455.54,
+      "text": "Can you trade all these dates?"
+    },
+    {
+      "start": 2455.54,
+      "end": 2456.82,
+      "text": "Not possible."
+    },
+    {
+      "start": 2456.82,
+      "end": 2463.74,
+      "text": "So what you can do, if you are concentrating only on Nifty, concentrate only on Mercury"
+    },
+    {
+      "start": 2463.74,
+      "end": 2464.74,
+      "text": "Ingress dates."
+    },
+    {
+      "start": 2464.74,
+      "end": 2478.43,
+      "text": "If you are concentrating only on Bank Nifty, then concentrate only on Jupiter, you know"
+    },
+    {
+      "start": 2478.43,
+      "end": 2479.43,
+      "text": "changing its sign."
+    },
+    {
+      "start": 2479.43,
+      "end": 2484.75,
+      "text": "Very rarely you get Jupiter but monthly you get minimum 2 Mercury or 3 Mercury changing"
+    },
+    {
+      "start": 2484.75,
+      "end": 2485.75,
+      "text": "its sign."
+    },
+    {
+      "start": 2485.75,
+      "end": 2504.66,
+      "text": "So for example, let us go to July, to see the example, July you have 9th and 22nd"
+    },
+    {
+      "start": 2504.66,
+      "end": 2506.16,
+      "text": "but there is no Mercury."
+    },
+    {
+      "start": 2506.16,
+      "end": 2514.71,
+      "text": "So before that when you had Mercury, you had Mercury on June 1st."
+    },
+    {
+      "start": 2514.71,
+      "end": 2551.55,
+      "text": "When you had Mercury on 17th of May, so now let us go Nifty, Nifty, Mercury, Ingress."
+    },
+    {
+      "start": 2551.55,
+      "end": 2556.03,
+      "text": "So this is how you need to trade the Mercury Ingress date."
+    },
+    {
+      "start": 2556.03,
+      "end": 2561.15,
+      "text": "This is monthly positional, not you know, it is not even monthly positional, from"
+    },
+    {
+      "start": 2561.15,
+      "end": 2567.82,
+      "text": "one Ingress to another Ingress, from one Ingress to another Ingress, from one Ingress"
+    },
+    {
+      "start": 2567.82,
+      "end": 2568.82,
+      "text": "to another Ingress."
+    },
+    {
+      "start": 2569.62,
+      "end": 2570.62,
+      "text": "Like that you can trade."
+    },
+    {
+      "start": 2570.62,
+      "end": 2576.34,
+      "text": "But when it comes to Ingress, there is something very powerful which is called double Ingress"
+    },
+    {
+      "start": 2576.34,
+      "end": 2583.2,
+      "text": "or triple Ingress."
+    },
+    {
+      "start": 2583.2,
+      "end": 2584.2,
+      "text": "What is this double Ingress?"
+    },
+    {
+      "start": 2584.2,
+      "end": 2591.73,
+      "text": "When two planets are changing the sign on the same day, it is more powerful."
+    },
+    {
+      "start": 2591.73,
+      "end": 2598.47,
+      "text": "If three planets are changing the sign on the same day, it is more and more powerful."
+    },
+    {
+      "start": 2598.47,
+      "end": 2607.59,
+      "text": "The COVID top, the COVID top, 12,430.5 is happened exactly on double Ingress date."
+    },
+    {
+      "start": 2607.59,
+      "end": 2615.77,
+      "text": "Open is equal to high on that day, market game over."
+    },
+    {
+      "start": 2615.77,
+      "end": 2617.41,
+      "text": "So what is the double Ingress day?"
+    },
+    {
+      "start": 2617.41,
+      "end": 2623.17,
+      "text": "For example, if you go to September, you got two dates combining together, are"
+    },
+    {
+      "start": 2623.17,
+      "end": 2624.17,
+      "text": "able to see it."
+    },
+    {
+      "start": 2624.17,
+      "end": 2635.43,
+      "text": "Two planets are changing their sign on the same day, understood or not?"
+    },
+    {
+      "start": 2635.43,
+      "end": 2639.18,
+      "text": "Yes sir."
+    },
+    {
+      "start": 2640.18,
+      "end": 2641.18,
+      "text": "So this is called double Ingress."
+    },
+    {
+      "start": 2641.18,
+      "end": 2650.7,
+      "text": "But here also you can see triple Ingress, 17, 18 and 19."
+    },
+    {
+      "start": 2650.7,
+      "end": 2653.7,
+      "text": "But these are all not on the same day."
+    },
+    {
+      "start": 2653.7,
+      "end": 2656.24,
+      "text": "Correct?"
+    },
+    {
+      "start": 2656.24,
+      "end": 2657.4,
+      "text": "Different, different dates?"
+    },
+    {
+      "start": 2657.4,
+      "end": 2658.4,
+      "text": "That's right."
+    },
+    {
+      "start": 2658.4,
+      "end": 2659.4,
+      "text": "Thunday, Monday and Tuesday."
+    },
+    {
+      "start": 2659.4,
+      "end": 2663.97,
+      "text": "But here it is both are Thursday."
+    },
+    {
+      "start": 2663.97,
+      "end": 2665.97,
+      "text": "This is perfect double Ingress."
+    },
+    {
+      "start": 2665.97,
+      "end": 2668.19,
+      "text": "But this is not triple Ingress."
+    },
+    {
+      "start": 2668.19,
+      "end": 2669.19,
+      "text": "But you can take it."
+    },
+    {
+      "start": 2669.19,
+      "end": 2673.19,
+      "text": "Many people will try to follow this, you know triple Ingress are happening in continuous"
+    },
+    {
+      "start": 2673.19,
+      "end": 2674.19,
+      "text": "three days."
+    },
+    {
+      "start": 2674.19,
+      "end": 2675.19,
+      "text": "So that's going to be a vital."
+    },
+    {
+      "start": 2675.19,
+      "end": 2676.19,
+      "text": "No problem."
+    },
+    {
+      "start": 2676.19,
+      "end": 2677.19,
+      "text": "What to do?"
+    },
+    {
+      "start": 2677.19,
+      "end": 2680.19,
+      "text": "In this Sunday is there, so forget Sunday."
+    },
+    {
+      "start": 2680.19,
+      "end": 2682.19,
+      "text": "So 18th and 19th."
+    },
+    {
+      "start": 2682.19,
+      "end": 2688.37,
+      "text": "And the 18th is where our mother candle came."
+    },
+    {
+      "start": 2688.37,
+      "end": 2691.37,
+      "text": "The mother candle came on 18th of May."
+    },
+    {
+      "start": 2691.37,
+      "end": 2694.37,
+      "text": "So it combined with the mother candle also."
+    },
+    {
+      "start": 2694.37,
+      "end": 2700.4,
+      "text": "So what we can do, we can mark the 18th high and 19th low."
+    },
+    {
+      "start": 2700.4,
+      "end": 2706.4,
+      "text": "Or in this two days, whichever is the high, whichever is the low, mark that particular"
+    },
+    {
+      "start": 2706.4,
+      "end": 2709.4,
+      "text": "candle and trade for the next one year."
+    },
+    {
+      "start": 2709.4,
+      "end": 2716.45,
+      "text": "So like that, double Ingress are very famous rather than a normal Ingress."
+    },
+    {
+      "start": 2716.45,
+      "end": 2723.45,
+      "text": "I think after that, I think we don't get any double Ingress for the year 2026."
+    },
+    {
+      "start": 2723.45,
+      "end": 2725.45,
+      "text": "Only two double Ingress gets."
+    },
+    {
+      "start": 2725.45,
+      "end": 2734.24,
+      "text": "The next one, Amavasya and Poornima."
+    },
+    {
+      "start": 2734.24,
+      "end": 2735.24,
+      "text": "I don't trade this."
+    },
+    {
+      "start": 2735.24,
+      "end": 2739.24,
+      "text": "In case if you want, you go to that Learn Astrology course, the bigger course."
+    },
+    {
+      "start": 2739.24,
+      "end": 2743.24,
+      "text": "There you know you will be getting lot of details about how to trade the moon cycle"
+    },
+    {
+      "start": 2743.24,
+      "end": 2745.24,
+      "text": "and all that including intraday also."
+    },
+    {
+      "start": 2745.24,
+      "end": 2747.24,
+      "text": "I am not going to concentrate in this."
+    },
+    {
+      "start": 2747.24,
+      "end": 2752.5,
+      "text": "But I will try to concentrate on the harmonic date of Nifty."
+    },
+    {
+      "start": 2752.5,
+      "end": 2758.72,
+      "text": "The harmonic date of Nifty."
+    },
+    {
+      "start": 2758.72,
+      "end": 2763.03,
+      "text": "So now how I am getting these dates."
+    },
+    {
+      "start": 2763.03,
+      "end": 2765.19,
+      "text": "So now let's go and do the example."
+    },
+    {
+      "start": 2765.19,
+      "end": 2772.18,
+      "text": "For example, if you go to moon cycle, the moon cycle is how many days?"
+    },
+    {
+      "start": 2772.18,
+      "end": 2782.18,
+      "text": "It is 26, 54, whatever it is."
+    },
+    {
+      "start": 2782.18,
+      "end": 2786.07,
+      "text": "But this is if you see from the earth."
+    },
+    {
+      "start": 2786.07,
+      "end": 2793.7,
+      "text": "But if you see from the moon, it is 27.3 days."
+    },
+    {
+      "start": 2793.7,
+      "end": 2802.31,
+      "text": "So now I have taken some example here, especially Nifty."
+    },
+    {
+      "start": 2802.31,
+      "end": 2808.31,
+      "text": "What I did was I took the major eye of Nifty, which is my birthday."
+    },
+    {
+      "start": 2808.31,
+      "end": 2811.31,
+      "text": "And after that I took the major law of Nifty."
+    },
+    {
+      "start": 2811.31,
+      "end": 2821.02,
+      "text": "Then I started computing the moon cycle with 27.3 days."
+    },
+    {
+      "start": 2821.02,
+      "end": 2828.09,
+      "text": "So now 27.3 divided by 5, which is 0.5 is 13.7."
+    },
+    {
+      "start": 2828.09,
+      "end": 2833.5,
+      "text": "So 27.3 into 1, which is 27.3."
+    },
+    {
+      "start": 2833.5,
+      "end": 2835.5,
+      "text": "So like that I derived this."
+    },
+    {
+      "start": 2835.5,
+      "end": 2842.37,
+      "text": "Then I added this 13.17 with this date."
+    },
+    {
+      "start": 2842.37,
+      "end": 2846.78,
+      "text": "So I got my first trend change date based on moon."
+    },
+    {
+      "start": 2846.78,
+      "end": 2849.94,
+      "text": "So like that I have done for till 2030."
+    },
+    {
+      "start": 2849.94,
+      "end": 2854.94,
+      "text": "This excel sheet is having 2030 and you can keep on dragging it till you leave."
+    },
+    {
+      "start": 2854.94,
+      "end": 2857.94,
+      "text": "Then I did the same thing for the major bottom."
+    },
+    {
+      "start": 2857.94,
+      "end": 2861.7,
+      "text": "The same formula I did."
+    },
+    {
+      "start": 2861.7,
+      "end": 2863.7,
+      "text": "Then I got the dates."
+    },
+    {
+      "start": 2863.7,
+      "end": 2870.98,
+      "text": "But if you see here, there is some correlation happening between these two dates."
+    },
+    {
+      "start": 2871.98,
+      "end": 2884.93,
+      "text": "For example, if I go to July month or if I go to 2025 or 2026, the dates which are happening here is matching here."
+    },
+    {
+      "start": 2884.93,
+      "end": 2892.38,
+      "text": "Are you able to see it? Are you able to see it or not?"
+    },
+    {
+      "start": 2892.38,
+      "end": 2894.43,
+      "text": "Yes sir."
+    },
+    {
+      "start": 2894.43,
+      "end": 2897.43,
+      "text": "The same dates are matching in both."
+    },
+    {
+      "start": 2897.43,
+      "end": 2899.43,
+      "text": "For example, 61, 61."
+    },
+    {
+      "start": 2899.43,
+      "end": 2901.43,
+      "text": "20, 20."
+    },
+    {
+      "start": 2901.43,
+      "end": 2903.43,
+      "text": "3, 3."
+    },
+    {
+      "start": 2903.43,
+      "end": 2905.43,
+      "text": "16, 16."
+    },
+    {
+      "start": 2905.43,
+      "end": 2907.43,
+      "text": "2, 3."
+    },
+    {
+      "start": 2907.43,
+      "end": 2908.43,
+      "text": "16, 3."
+    },
+    {
+      "start": 2908.43,
+      "end": 2910.56,
+      "text": "29, 3."
+    },
+    {
+      "start": 2910.56,
+      "end": 2911.56,
+      "text": "12, 4."
+    },
+    {
+      "start": 2911.56,
+      "end": 2912.56,
+      "text": "Is that all?"
+    },
+    {
+      "start": 2912.56,
+      "end": 2913.69,
+      "text": "Yes sir."
+    },
+    {
+      "start": 2913.69,
+      "end": 2919.69,
+      "text": "So there is a correlation between the top which happened in nifty and bottom which happened in nifty."
+    },
+    {
+      "start": 2919.69,
+      "end": 2926.69,
+      "text": "And whenever these both are coordinating together or harmonic together or synchronizing together,"
+    },
+    {
+      "start": 2926.69,
+      "end": 2929.69,
+      "text": "it is called moon combination date."
+    },
+    {
+      "start": 2929.69,
+      "end": 2932.55,
+      "text": "Monthly you get twice."
+    },
+    {
+      "start": 2932.55,
+      "end": 2934.55,
+      "text": "For example, if you take the July month,"
+    },
+    {
+      "start": 2934.55,
+      "end": 2947.84,
+      "text": "you have 3, 7, 37."
+    },
+    {
+      "start": 2947.84,
+      "end": 2949.48,
+      "text": "Correct."
+    },
+    {
+      "start": 2949.48,
+      "end": 2956.63,
+      "text": "So these two dates are, you know, moon combination date for the month of July."
+    },
+    {
+      "start": 2956.63,
+      "end": 2963.63,
+      "text": "And whatever I am writing in my PPT, I think you are observing my PPT every day."
+    },
+    {
+      "start": 2974.55,
+      "end": 2981.8,
+      "text": "All these dates are taken only from the excel sheet, I am not searching anything outside."
+    },
+    {
+      "start": 2981.8,
+      "end": 2989.24,
+      "text": "All these dates are there from the excel sheet. I will copy there, I will paste it here."
+    },
+    {
+      "start": 2989.24,
+      "end": 3000.88,
+      "text": "For example, 2020 August, you know next month, if you go down, I have already created my 27 astro dates."
+    },
+    {
+      "start": 3000.88,
+      "end": 3007.35,
+      "text": "So this is for August, where I am taking everything from the excel sheet."
+    },
+    {
+      "start": 3007.35,
+      "end": 3013.28,
+      "text": "The excel sheet, I am going to give it to you. From there, I am copying and pasting it here."
+    },
+    {
+      "start": 3013.28,
+      "end": 3015.41,
+      "text": "So what's this number sir?"
+    },
+    {
+      "start": 3015.41,
+      "end": 3023.17,
+      "text": "What number? No, this was the high date because I always keep one reference date to concentrate for the entire month."
+    },
+    {
+      "start": 3023.17,
+      "end": 3031.17,
+      "text": "So for me, the major date which was happened for Nifty is 23rd July, which is nothing but Mercury Direct."
+    },
+    {
+      "start": 3032.17,
+      "end": 3047.71,
+      "text": "VI means Venus Ingress, MI means Mercury Ingress, MAI means Mars Ingress, then Solar Eclipse, Moon combination date, Sun Ingress, Mercury Ingress."
+    },
+    {
+      "start": 3047.71,
+      "end": 3056.81,
+      "text": "Then these two dates are combining together. What is that? Sun conjunct Mercury, then Lunar Eclipse."
+    },
+    {
+      "start": 3056.81,
+      "end": 3063.81,
+      "text": "Then on 31st August, Jupiter, Train, Saturn, everything is from the excel sheet only."
+    },
+    {
+      "start": 3063.81,
+      "end": 3071.21,
+      "text": "Now the next question, Sir, 2026 is okay, Sir, 2027 what I will do? Yes or no?"
+    },
+    {
+      "start": 3071.21,
+      "end": 3085.26,
+      "text": "See, this excel sheet has only about 2026, but 2027 what you will do? What you will do?"
+    },
+    {
+      "start": 3085.26,
+      "end": 3092.73,
+      "text": "I have already given from where I am taking these details."
+    },
+    {
+      "start": 3093.93,
+      "end": 3102.75,
+      "text": "Just go to this particular website, copy the dates, put it in the excel sheet, that's all. Understood?"
+    },
+    {
+      "start": 3102.75,
+      "end": 3107.18,
+      "text": "Understood."
+    },
+    {
+      "start": 3107.18,
+      "end": 3114.41,
+      "text": "So whatever details I am giving in this excel sheet, as derived, taken from these websites only."
+    },
+    {
+      "start": 3114.41,
+      "end": 3124.53,
+      "text": "So go to the website, put Solar Eclipse 2026 or Eclipse in 2027, it will give you the date, come and mark here."
+    },
+    {
+      "start": 3124.53,
+      "end": 3133.74,
+      "text": "Then Retrogate and direct dates 2027, go here, go to this particular page, just give or go to the Google and write,"
+    },
+    {
+      "start": 3133.74,
+      "end": 3140.74,
+      "text": "Retrogate and direct dates 2027, it will give you all the dates. Copy that, paste it here. Understood?"
+    },
+    {
+      "start": 3140.74,
+      "end": 3143.32,
+      "text": "Yes Sir."
+    },
+    {
+      "start": 3143.32,
+      "end": 3147.51,
+      "text": "Okay, you don't need to worry about it. But I have already given till 2026."
+    },
+    {
+      "start": 3147.51,
+      "end": 3155.8,
+      "text": "So maybe December end you can do that, otherwise you ask me December end, I will give you the sheet for 2027, no need to worry about it."
+    },
+    {
+      "start": 3155.8,
+      "end": 3160.8,
+      "text": "Correct. Now, let's go and check."
+    },
+    {
+      "start": 3160.8,
+      "end": 3175.93,
+      "text": "I was supposed to talk about this one which is very very crucial, Mars Retrogate for gold."
+    },
+    {
+      "start": 3175.93,
+      "end": 3184.93,
+      "text": "If you want to buy gold and if you want to keep it for your investment or if you want to sell gold and run away from the gold,"
+    },
+    {
+      "start": 3184.93,
+      "end": 3189.93,
+      "text": "this one particular Mars Retrogate will do the wonder."
+    },
+    {
+      "start": 3189.93,
+      "end": 3197.93,
+      "text": "And most of my gold merchants, they ask me Partha, what is your view on gold?"
+    },
+    {
+      "start": 3197.93,
+      "end": 3201.93,
+      "text": "I simply take this date, I will say mark that candle high and low and take the print."
+    },
+    {
+      "start": 3201.93,
+      "end": 3204.93,
+      "text": "Actually it is giving phenomenal return."
+    },
+    {
+      "start": 3204.93,
+      "end": 3212.66,
+      "text": "Now let's go to gold, daily and go here."
+    },
+    {
+      "start": 3212.66,
+      "end": 3216.85,
+      "text": "Take that. I don't know who is talking, please."
+    },
+    {
+      "start": 3216.85,
+      "end": 3227.63,
+      "text": "Go to Mars, then come to Retrogate. Just put okay."
+    },
+    {
+      "start": 3227.63,
+      "end": 3231.79,
+      "text": "Now let's go and check where the Mars Retrogate happened previously."
+    },
+    {
+      "start": 3231.79,
+      "end": 3239.01,
+      "text": "It was here 2631. From there it was a phenomenal rally."
+    },
+    {
+      "start": 3239.01,
+      "end": 3245.86,
+      "text": "Now let's go and check before that where it came."
+    },
+    {
+      "start": 3245.86,
+      "end": 3251.44,
+      "text": "It came at 1645, phenomenal rally. That was the bottom actually."
+    },
+    {
+      "start": 3251.44,
+      "end": 3256.95,
+      "text": "From that bottom, it went like mad till the next Retrogate."
+    },
+    {
+      "start": 3256.95,
+      "end": 3260.95,
+      "text": "From again after it closed above, it gave a phenomenal rally."
+    },
+    {
+      "start": 3260.95,
+      "end": 3269.64,
+      "text": "Simple one astro. You don't need 10,000 things in gold."
+    },
+    {
+      "start": 3269.64,
+      "end": 3272.93,
+      "text": "Only Mars Retrogate game over."
+    },
+    {
+      "start": 3272.93,
+      "end": 3276.93,
+      "text": "And whenever Mars Retrogate happens, the gold will become bullish."
+    },
+    {
+      "start": 3276.93,
+      "end": 3280.09,
+      "text": "That is the inference which we are going to see here."
+    },
+    {
+      "start": 3280.09,
+      "end": 3286.89,
+      "text": "When the market will be bullish, when the market will be bearish based on the planets."
+    },
+    {
+      "start": 3286.89,
+      "end": 3294.4,
+      "text": "For example, if you go to gold bullish dates, it says whenever Mars Retrogate happens, it is bullish."
+    },
+    {
+      "start": 3294.4,
+      "end": 3302.07,
+      "text": "Whenever lunar eclipse happens on Wednesday only, then major bullish."
+    },
+    {
+      "start": 3302.07,
+      "end": 3308.77,
+      "text": "Then when it comes to gold bearish dates, Jupiter in Aries."
+    },
+    {
+      "start": 3308.77,
+      "end": 3314.77,
+      "text": "Jupiter staying in Aries sign, it says market is bearish. That is gold is bearish."
+    },
+    {
+      "start": 3314.77,
+      "end": 3320.37,
+      "text": "Then Saturn or Mercury in Gemini is bearish."
+    },
+    {
+      "start": 3320.37,
+      "end": 3326.63,
+      "text": "But these things we are going to talk more in detail in the advanced course."
+    },
+    {
+      "start": 3326.63,
+      "end": 3329.63,
+      "text": "But this is just a preliminary thing. But this is itself is enough."
+    },
+    {
+      "start": 3329.63,
+      "end": 3333.63,
+      "text": "Now let's come to the major market. The overall market itself."
+    },
+    {
+      "start": 3333.63,
+      "end": 3337.63,
+      "text": "Including Nifty, Bank Nifty, Fit Nifty, Dow Jones, all crap and all that."
+    },
+    {
+      "start": 3337.63,
+      "end": 3340.63,
+      "text": "This actually for intraday."
+    },
+    {
+      "start": 3340.63,
+      "end": 3346.23,
+      "text": "Amavasya on Tuesday it is bullish."
+    },
+    {
+      "start": 3346.23,
+      "end": 3349.58,
+      "text": "Amavasya on Friday it is bearish."
+    },
+    {
+      "start": 3349.58,
+      "end": 3352.58,
+      "text": "Ekadasi on Friday it is bearish."
+    },
+    {
+      "start": 3352.58,
+      "end": 3356.19,
+      "text": "Ekadasi on Tuesday it is bullish."
+    },
+    {
+      "start": 3356.19,
+      "end": 3359.19,
+      "text": "So now sir, Amavasya on Tuesday you bullish."
+    },
+    {
+      "start": 3360.19,
+      "end": 3363.32,
+      "text": "So Monday evening I will take every long."
+    },
+    {
+      "start": 3363.32,
+      "end": 3367.32,
+      "text": "Because Tuesday Amavasya bullish now."
+    },
+    {
+      "start": 3367.32,
+      "end": 3370.32,
+      "text": "Let's say tomorrow is Amavasya."
+    },
+    {
+      "start": 3370.32,
+      "end": 3372.32,
+      "text": "Let's say tomorrow is Amavasya."
+    },
+    {
+      "start": 3372.32,
+      "end": 3375.31,
+      "text": "And tomorrow is the expiry."
+    },
+    {
+      "start": 3375.31,
+      "end": 3380.91,
+      "text": "So I will take enough and more position. Huge long."
+    },
+    {
+      "start": 3380.91,
+      "end": 3383.91,
+      "text": "You will be screwed."
+    },
+    {
+      "start": 3383.91,
+      "end": 3389.36,
+      "text": "Again saying all these are edge only. It doesn't mean it will work 100%."
+    },
+    {
+      "start": 3389.36,
+      "end": 3391.36,
+      "text": "My idiots are writing in my YouTube channel."
+    },
+    {
+      "start": 3391.36,
+      "end": 3395.36,
+      "text": "Sir you said market is bearish based on Mercurian. I get it is bullish."
+    },
+    {
+      "start": 3395.36,
+      "end": 3398.42,
+      "text": "Useless people. Please understand one thing."
+    },
+    {
+      "start": 3398.42,
+      "end": 3401.42,
+      "text": "If Astro is going to be the 100% prediction thing."
+    },
+    {
+      "start": 3401.42,
+      "end": 3406.49,
+      "text": "Then all the Astrologers in the world, including India, they will be billionaires. Yes or no?"
+    },
+    {
+      "start": 3406.49,
+      "end": 3408.49,
+      "text": "Yes sir."
+    },
+    {
+      "start": 3408.49,
+      "end": 3412.84,
+      "text": "And most of the Astrologers are begging only. Yes or no?"
+    },
+    {
+      "start": 3412.84,
+      "end": 3416.57,
+      "text": "200 rupees, 300 rupees they are seeing your Astro."
+    },
+    {
+      "start": 3416.57,
+      "end": 3419.57,
+      "text": "So these idiots doesn't understand anything. They will write."
+    },
+    {
+      "start": 3419.57,
+      "end": 3421.57,
+      "text": "I don't care about all that nonsense."
+    },
+    {
+      "start": 3421.57,
+      "end": 3423.57,
+      "text": "Now what you need to understand here is."
+    },
+    {
+      "start": 3423.57,
+      "end": 3427.57,
+      "text": "If Amavasya is on Tuesday which is bullish means."
+    },
+    {
+      "start": 3427.57,
+      "end": 3430.57,
+      "text": "First mark the first 15 minutes iron."
+    },
+    {
+      "start": 3430.57,
+      "end": 3433.89,
+      "text": "If it is going to close above."
+    },
+    {
+      "start": 3433.89,
+      "end": 3437.89,
+      "text": "Then you know based on the Astro also it is bullish."
+    },
+    {
+      "start": 3437.89,
+      "end": 3439.89,
+      "text": "So double confirmation double long."
+    },
+    {
+      "start": 3439.89,
+      "end": 3442.82,
+      "text": "Yes sir."
+    },
+    {
+      "start": 3442.82,
+      "end": 3446.9,
+      "text": "This is what you need to use."
+    },
+    {
+      "start": 3446.9,
+      "end": 3448.9,
+      "text": "Idiots I told very clearly."
+    },
+    {
+      "start": 3448.9,
+      "end": 3451.9,
+      "text": "Till market is holding 22,760."
+    },
+    {
+      "start": 3451.9,
+      "end": 3454.9,
+      "text": "The market will go to 36,123."
+    },
+    {
+      "start": 3454.9,
+      "end": 3459.34,
+      "text": "The monkey mind doesn't want to read properly."
+    },
+    {
+      "start": 3459.34,
+      "end": 3461.34,
+      "text": "Doesn't want to understand the video properly."
+    },
+    {
+      "start": 3461.34,
+      "end": 3463.34,
+      "text": "They are writing nonsense."
+    },
+    {
+      "start": 3463.34,
+      "end": 3465.34,
+      "text": "So they are all dogs only."
+    },
+    {
+      "start": 3465.34,
+      "end": 3467.89,
+      "text": "Let them shout."
+    },
+    {
+      "start": 3467.89,
+      "end": 3471.97,
+      "text": "Let them shout. What can I do?"
+    },
+    {
+      "start": 3471.97,
+      "end": 3474.41,
+      "text": "Now let's say."
+    },
+    {
+      "start": 3474.41,
+      "end": 3477.41,
+      "text": "Mars retrogate is bullish. Correct?"
+    },
+    {
+      "start": 3477.41,
+      "end": 3480.12,
+      "text": "So now market has to go bullish."
+    },
+    {
+      "start": 3480.12,
+      "end": 3482.98,
+      "text": "Yes or no? This is based on the past."
+    },
+    {
+      "start": 3482.98,
+      "end": 3484.98,
+      "text": "Everything is based on the past."
+    },
+    {
+      "start": 3484.98,
+      "end": 3486.98,
+      "text": "Yes sir."
+    },
+    {
+      "start": 3486.98,
+      "end": 3490.98,
+      "text": "If you take Mars retrogate bullish."
+    },
+    {
+      "start": 3490.98,
+      "end": 3494.98,
+      "text": "Out of 10 instance at least 7 would have given you money."
+    },
+    {
+      "start": 3494.98,
+      "end": 3497.98,
+      "text": "And that is why they are saying Mars retrogate is bullish."
+    },
+    {
+      "start": 3497.98,
+      "end": 3502.24,
+      "text": "Sir Mars retrogate bullish and Mars replacing metals."
+    },
+    {
+      "start": 3502.24,
+      "end": 3504.24,
+      "text": "So I will go big time in metals."
+    },
+    {
+      "start": 3504.24,
+      "end": 3507.49,
+      "text": "Crude."
+    },
+    {
+      "start": 3507.49,
+      "end": 3509.49,
+      "text": "So now let's go and check first instance."
+    },
+    {
+      "start": 3509.49,
+      "end": 3511.49,
+      "text": "Mars retrogate is bullish."
+    },
+    {
+      "start": 3511.49,
+      "end": 3513.49,
+      "text": "Now let's go."
+    },
+    {
+      "start": 3513.49,
+      "end": 3516.48,
+      "text": "Mars means what? Which index?"
+    },
+    {
+      "start": 3516.48,
+      "end": 3518.48,
+      "text": "Mars means which index?"
+    },
+    {
+      "start": 3518.48,
+      "end": 3521.53,
+      "text": "Metal."
+    },
+    {
+      "start": 3521.53,
+      "end": 3523.53,
+      "text": "Now first we will see."
+    },
+    {
+      "start": 3523.53,
+      "end": 3525.69,
+      "text": "First we will see nifty."
+    },
+    {
+      "start": 3525.69,
+      "end": 3529.58,
+      "text": "Mars retrogate."
+    },
+    {
+      "start": 3529.58,
+      "end": 3535.1,
+      "text": "From here it is bullish."
+    },
+    {
+      "start": 3535.1,
+      "end": 3540.05,
+      "text": "Where it is bullish?"
+    },
+    {
+      "start": 3540.05,
+      "end": 3546.14,
+      "text": "No."
+    },
+    {
+      "start": 3546.14,
+      "end": 3548.14,
+      "text": "So simply mark the higher low and take the trade."
+    },
+    {
+      "start": 3548.14,
+      "end": 3550.14,
+      "text": "But if you go back and check"
+    },
+    {
+      "start": 3550.14,
+      "end": 3552.14,
+      "text": "most of the instance it would have given you phenomenal money."
+    },
+    {
+      "start": 3552.14,
+      "end": 3554.14,
+      "text": "That is what it is saying."
+    },
+    {
+      "start": 3554.14,
+      "end": 3556.14,
+      "text": "Out of 10 instance if you see"
+    },
+    {
+      "start": 3556.14,
+      "end": 3558.14,
+      "text": "7 would have given major profit."
+    },
+    {
+      "start": 3558.14,
+      "end": 3560.94,
+      "text": "Suddenly because of it failed last time"
+    },
+    {
+      "start": 3560.94,
+      "end": 3562.94,
+      "text": "you should not say no no no sir"
+    },
+    {
+      "start": 3562.94,
+      "end": 3564.94,
+      "text": "Mars retrogate is not bullish."
+    },
+    {
+      "start": 3564.94,
+      "end": 3566.94,
+      "text": "It is not like that."
+    },
+    {
+      "start": 3566.94,
+      "end": 3570.41,
+      "text": "Suddenly because of your wife is fighting for one day"
+    },
+    {
+      "start": 3570.41,
+      "end": 3572.41,
+      "text": "you cannot divorce her."
+    },
+    {
+      "start": 3572.41,
+      "end": 3575.28,
+      "text": "You need to live with her."
+    },
+    {
+      "start": 3575.28,
+      "end": 3577.28,
+      "text": "Same here also."
+    },
+    {
+      "start": 3577.68,
+      "end": 3583.68,
+      "text": "So, what we need to do, mark the higher low, take the trade. Both side we can trade. That's all."
+    },
+    {
+      "start": 3583.68,
+      "end": 3594.58,
+      "text": "What is the problem here? Both side we can trade. Both side we would have given you targets. Game over."
+    },
+    {
+      "start": 3594.58,
+      "end": 3601.12,
+      "text": "Who cares whether Mars is retrogate or bullish bearish. We will mark the higher low and take the trade. Finish."
+    },
+    {
+      "start": 3601.12,
+      "end": 3606.54,
+      "text": "Now, Jupiter retrogate is bullish. Now, Jupiter retrogate, let's go Jupiter retrogate."
+    },
+    {
+      "start": 3606.54,
+      "end": 3628.54,
+      "text": "Jupiter retrogate, bank nifty, especially bank nifty. More or less bullish. Both side it gave a target."
+    },
+    {
+      "start": 3628.54,
+      "end": 3640.98,
+      "text": "Both side it is giving target and where it is getting rejected? Exactly at the retrogate date only. Correct?"
+    },
+    {
+      "start": 3640.98,
+      "end": 3646.98,
+      "text": "Now, let's go to the next one. Mercury retrogate is bearish. So, when is Mercury retrogate?"
+    },
+    {
+      "start": 3657.61,
+      "end": 3663.61,
+      "text": "So, the Mercury retrogate happened here. From there it was bearish. Collapsed actually."
+    },
+    {
+      "start": 3663.61,
+      "end": 3667.61,
+      "text": "And again you got the next Mercury retrogate here. More or less it is doing daily daily."
+    },
+    {
+      "start": 3667.61,
+      "end": 3680.36,
+      "text": "Okay. Again if you go to the last one, this is more or less price time square. Correct? Yes or no?"
+    },
+    {
+      "start": 3680.36,
+      "end": 3689.35,
+      "text": "Last three cycles you can take. One, two, three. So, more or less price time square."
+    },
+    {
+      "start": 3689.35,
+      "end": 3696.89,
+      "text": "So, possibility of a bigger move on the upside. This is bank nifty. Anything. You can take even nifty also."
+    },
+    {
+      "start": 3696.89,
+      "end": 3713.4,
+      "text": "So, now this was the last. This is more or less price time square. Phenomenal fall after that."
+    },
+    {
+      "start": 3713.4,
+      "end": 3721.35,
+      "text": "So, now this is the Mercury retrogate date. Little bit of daily daily. Okay."
+    },
+    {
+      "start": 3721.35,
+      "end": 3727.89,
+      "text": "Again Saturn retrogate is bearish. So, now when it will become bullish? That is the question."
+    },
+    {
+      "start": 3729.18,
+      "end": 3737.44,
+      "text": "When Saturn and Mars both are retrogate together bullish. And all these are happened very rarely."
+    },
+    {
+      "start": 3737.44,
+      "end": 3744.88,
+      "text": "Because one will be in retrogate. For example, Saturn will be in retrogate. Then Neptune will come into the retrogate."
+    },
+    {
+      "start": 3744.88,
+      "end": 3756.48,
+      "text": "But after two days Saturn will go out. So, like that the extreme bullishness will come when Saturn, Mars, Mercury, Jupiter all in retrogate."
+    },
+    {
+      "start": 3759.5,
+      "end": 3767.52,
+      "text": "Very rarely. Now as of now two in retrogate. What are those two? Saturn in retrogate and Neptune in retrogate."
+    },
+    {
+      "start": 3767.52,
+      "end": 3787.25,
+      "text": "If you go and check 2026 data, two planets are in retrogate now. Even you can take Mercury. No, Mercury is over."
+    },
+    {
+      "start": 3787.25,
+      "end": 3794.6,
+      "text": "Mercury is over. Maybe Pluto in retrogate. So, now three planets are in retrogate."
+    },
+    {
+      "start": 3794.6,
+      "end": 3799.6,
+      "text": "Which are those? Pluto in retrogate, Neptune in retrogate, Saturn in retrogate."
+    },
+    {
+      "start": 3799.6,
+      "end": 3814.15,
+      "text": "Now after 10th September Uranus also will come into the retrogate. Then by 3rd of October Venus also will come into the retrogate."
+    },
+    {
+      "start": 3814.15,
+      "end": 3825.52,
+      "text": "So, five planets will be in retrogate in the month of October 3rd. 3rd is holiday. So, the effect is going to be on 6th of October."
+    },
+    {
+      "start": 3827.1,
+      "end": 3833.1,
+      "text": "When all the planets are in retrogate, which is not moving to the direct now and all in retrogate."
+    },
+    {
+      "start": 3833.1,
+      "end": 3841.45,
+      "text": "Possibility that from August 3rd, sorry October 3rd the market will take a clear cut direction."
+    },
+    {
+      "start": 3841.45,
+      "end": 3848.45,
+      "text": "And these kind of retrogates are happening together. Possibility that it may have a major impact on the economy."
+    },
+    {
+      "start": 3848.45,
+      "end": 3856.86,
+      "text": "It will have a major impact on the countries itself. It will have a major impact on the countries itself."
+    },
+    {
+      "start": 3856.86,
+      "end": 3862.92,
+      "text": "So, now this is what you need to understand when it comes to inferences."
+    },
+    {
+      "start": 3862.92,
+      "end": 3871.76,
+      "text": "Now this is gold bullish and bearish days. Then again silver bullish and bearish days."
+    },
+    {
+      "start": 3871.76,
+      "end": 3882.05,
+      "text": "If you are trading commodity. So, very deep astrology. Maybe that course will definitely will help you."
+    },
+    {
+      "start": 3882.05,
+      "end": 3889.05,
+      "text": "But I am not going to take that course. It was going to take by somebody who is there in astrology for a very long period of time."
+    },
+    {
+      "start": 3889.05,
+      "end": 3901.05,
+      "text": "And she was my 33rd batch member. So, she joined me and since I interacted with her, we understood the deep astrology chapters."
+    },
+    {
+      "start": 3901.05,
+      "end": 3907.05,
+      "text": "And how long she, most of the predictions are done by her only in the recent time based on astrology."
+    },
+    {
+      "start": 3907.05,
+      "end": 3914.05,
+      "text": "And vast knowledge in astrology. So, we are going to start the advanced astrology course plus the consultation."
+    },
+    {
+      "start": 3914.05,
+      "end": 3920.05,
+      "text": "The consultation means, any consultation for that matter you can ask whether you are fit to be in stock market or not."
+    },
+    {
+      "start": 3920.05,
+      "end": 3924.05,
+      "text": "And what is your life? What is your, you know the entire horoscope of your family."
+    },
+    {
+      "start": 3924.05,
+      "end": 3932.05,
+      "text": "So, all that can be answered by her. And she is very good at astrology. That is what I can bet you."
+    },
+    {
+      "start": 3932.05,
+      "end": 3937.05,
+      "text": "But the chapter, the module which we created, nobody in India can match that module."
+    },
+    {
+      "start": 3937.05,
+      "end": 3943.11,
+      "text": "We have seen enough or more in the last three days, three months, who is teaching what."
+    },
+    {
+      "start": 3943.11,
+      "end": 3951.84,
+      "text": "And most of the astrology course, maximum duration, three hours. Maximum duration."
+    },
+    {
+      "start": 3951.84,
+      "end": 3956.84,
+      "text": "The videos, they are not teaching anything. They are only giving videos. You go and watch, you go to hell."
+    },
+    {
+      "start": 3956.84,
+      "end": 3968.68,
+      "text": "Nobody is teaching life. All recording only. And for three hours, total three hours they are charging 35,000."
+    },
+    {
+      "start": 3968.68,
+      "end": 3978.2,
+      "text": "And in that one and a half hour only talking. Nothing about astrology. Only blabbering."
+    },
+    {
+      "start": 3978.2,
+      "end": 3981.2,
+      "text": "The remaining one and a half hour they will talk chapters."
+    },
+    {
+      "start": 3981.2,
+      "end": 3987.94,
+      "text": "But we have designed a beautiful model and it is going to be like what I am teaching, how I am teaching. It is going to be like that."
+    },
+    {
+      "start": 3987.94,
+      "end": 3991.94,
+      "text": "Most probably we are going with seminar. We will be coming out with seminar also."
+    },
+    {
+      "start": 3991.94,
+      "end": 3998.94,
+      "text": "So, two things we are starting. One is major astrological course, advanced astro course and advanced astro consultation."
+    },
+    {
+      "start": 3998.94,
+      "end": 4004.94,
+      "text": "So, both most probably will be starting in the month of September, in case if you want to go deep dive into astrology."
+    },
+    {
+      "start": 4004.94,
+      "end": 4008.94,
+      "text": "The last one when it comes to astrology was panchak."
+    },
+    {
+      "start": 4008.94,
+      "end": 4018.1,
+      "text": "So, panchak is nothing but the last five days of the moon from where the moon is in Addis to species."
+    },
+    {
+      "start": 4018.1,
+      "end": 4024.1,
+      "text": "So, this five days, normally our ancient people think it is not..."
+    },
+    {
+      "start": 4024.1,
+      "end": 4033.1,
+      "text": "It is an experience and then no need to do any major good things on these five days because it is not auspicious days."
+    },
+    {
+      "start": 4033.1,
+      "end": 4038.1,
+      "text": "So, normally these five days they will neglect. They will not start anything new."
+    },
+    {
+      "start": 4038.1,
+      "end": 4046.1,
+      "text": "So, they will wait for the first five days to go, then they will start any good things to happen in their life."
+    },
+    {
+      "start": 4046.1,
+      "end": 4051.1,
+      "text": "So, like that when it comes to market also, that five days people will not trade."
+    },
+    {
+      "start": 4051.1,
+      "end": 4057.13,
+      "text": "They will mark that five days high and low. Whichever side it breaks, they will take the trade."
+    },
+    {
+      "start": 4057.13,
+      "end": 4060.13,
+      "text": "Now, let us go and see one example for that."
+    },
+    {
+      "start": 4060.13,
+      "end": 4066.2,
+      "text": "Now, let us take the current month. So, the current month is here."
+    },
+    {
+      "start": 4066.2,
+      "end": 4074.47,
+      "text": "So, the date starts from July 31st to August 4th."
+    },
+    {
+      "start": 4074.47,
+      "end": 4085.92,
+      "text": "So, now we will go one month before. In June, it started on 6th of June and ended on 11th of June."
+    },
+    {
+      "start": 4085.92,
+      "end": 4099.41,
+      "text": "Now, let us go to Nifty. 6th of June."
+    },
+    {
+      "start": 4099.41,
+      "end": 4114.24,
+      "text": "6th is not there. So, you take 8th of June to 11th of June."
+    },
+    {
+      "start": 4114.24,
+      "end": 4122.8,
+      "text": "So, now I mark the high and low of the candle. That five days overall high and low."
+    },
+    {
+      "start": 4122.8,
+      "end": 4129.37,
+      "text": "So, now once it close above, you can take the entry and the targets how to calculate."
+    },
+    {
+      "start": 4129.37,
+      "end": 4147.43,
+      "text": "Now, let us go to the low of that candle 23070 and the high of that five days was 23425."
+    },
+    {
+      "start": 4147.43,
+      "end": 4154.77,
+      "text": "So, now these are all the targets. So, first target is 23780."
+    },
+    {
+      "start": 4154.77,
+      "end": 4175.76,
+      "text": "The second target was 23877. Now, let us go and take the fourth target 24156."
+    },
+    {
+      "start": 4178.51,
+      "end": 4186.92,
+      "text": "The last target was 24,354."
+    },
+    {
+      "start": 4186.92,
+      "end": 4189.47,
+      "text": "So all the targets achieved."
+    },
+    {
+      "start": 4189.47,
+      "end": 4191.35,
+      "text": "So that five days, no trade."
+    },
+    {
+      "start": 4191.35,
+      "end": 4200.57,
+      "text": "Wait for the candle to break out or break down, you will get the targets."
+    },
+    {
+      "start": 4200.57,
+      "end": 4203.25,
+      "text": "So now let us go to the next panchak dates."
+    },
+    {
+      "start": 4203.25,
+      "end": 4208.98,
+      "text": "The next panchak was happened on July 4th to July 8th."
+    },
+    {
+      "start": 4208.98,
+      "end": 4219.45,
+      "text": "So now let us go to July 4th, July 4th is not there, so you can take July 6th."
+    },
+    {
+      "start": 4219.45,
+      "end": 4226.26,
+      "text": "So July 6th to July 8th."
+    },
+    {
+      "start": 4226.26,
+      "end": 4232.53,
+      "text": "So now I mark the high and low, very big difference."
+    },
+    {
+      "start": 4232.53,
+      "end": 4242.42,
+      "text": "So now we need to put 24,530 and 23,796."
+    },
+    {
+      "start": 4242.42,
+      "end": 4246.46,
+      "text": "So now these are all the targets on the upside and these are all the targets on the"
+    },
+    {
+      "start": 4246.46,
+      "end": 4247.8,
+      "text": "downside."
+    },
+    {
+      "start": 4247.8,
+      "end": 4256.15,
+      "text": "So till it is below the panchak dates, it says that downside only."
+    },
+    {
+      "start": 4256.15,
+      "end": 4261.05,
+      "text": "So now today it closed more or less there only, we need to see from tomorrow how it"
+    },
+    {
+      "start": 4261.05,
+      "end": 4262.05,
+      "text": "is going to do."
+    },
+    {
+      "start": 4262.05,
+      "end": 4266.37,
+      "text": "But this panchak high and low is valid till the next two panchak dates."
+    },
+    {
+      "start": 4266.37,
+      "end": 4271.69,
+      "text": "For example, the target has to be achieved or it should not be achieved till the next"
+    },
+    {
+      "start": 4271.69,
+      "end": 4275.13,
+      "text": "one is happening on 31st of July."
+    },
+    {
+      "start": 4275.13,
+      "end": 4280.21,
+      "text": "So what you need to do, 31st of July to 4th of August, you need to mark the high"
+    },
+    {
+      "start": 4280.21,
+      "end": 4285.93,
+      "text": "and low of that five candles and you need to take the trade till when this panchak"
+    },
+    {
+      "start": 4285.93,
+      "end": 4291.77,
+      "text": "is valid till the next panchak comes."
+    },
+    {
+      "start": 4291.77,
+      "end": 4293.32,
+      "text": "Understood?"
+    },
+    {
+      "start": 4293.32,
+      "end": 4295.15,
+      "text": "Yes sir."
+    },
+    {
+      "start": 4295.15,
+      "end": 4296.15,
+      "text": "This is great."
+    },
+    {
+      "start": 4296.15,
+      "end": 4297.15,
+      "text": "It is not great."
+    },
+    {
+      "start": 4297.15,
+      "end": 4301.57,
+      "text": "If you take the retrograde and direct, it will be much, much great."
+    },
+    {
+      "start": 4301.57,
+      "end": 4304.37,
+      "text": "If you take solar eclipse, that will be much, much better."
+    },
+    {
+      "start": 4304.37,
+      "end": 4309.15,
+      "text": "But you need to understand which one you are going to form."
+    },
+    {
+      "start": 4309.15,
+      "end": 4318.23,
+      "text": "I predominantly use Astro for my index trading, not for stars."
+    },
+    {
+      "start": 4318.23,
+      "end": 4319.23,
+      "text": "All these for index trading."
+    },
+    {
+      "start": 4320.69,
+      "end": 4325.61,
+      "text": "What that advance course says, the advance course will give you much more edge towards"
+    },
+    {
+      "start": 4325.61,
+      "end": 4328.13,
+      "text": "whether the market is going to be bullish or bearish."
+    },
+    {
+      "start": 4328.13,
+      "end": 4329.93,
+      "text": "This it will not tell."
+    },
+    {
+      "start": 4329.93,
+      "end": 4333.57,
+      "text": "Normally it tells mark the high and low and take the trade and predominantly I will"
+    },
+    {
+      "start": 4333.57,
+      "end": 4334.57,
+      "text": "go with the seasonality."
+    },
+    {
+      "start": 4334.57,
+      "end": 4338.96,
+      "text": "I will go with the seasonality and I will say based on the seasonality, the market"
+    },
+    {
+      "start": 4338.96,
+      "end": 4341.12,
+      "text": "will come down by 10.35 percent."
+    },
+    {
+      "start": 4341.12,
+      "end": 4345.92,
+      "text": "So I have said in the last weekly forecast webinar, if the market is not going to"
+    },
+    {
+      "start": 4345.92,
+      "end": 4352.4,
+      "text": "break 25,130, the target for NIFTE is 18,888."
+    },
+    {
+      "start": 4352.4,
+      "end": 4353.4,
+      "text": "How I said that?"
+    },
+    {
+      "start": 4353.4,
+      "end": 4358.17,
+      "text": "It is because of the past of Saturn retrograde."
+    },
+    {
+      "start": 4358.17,
+      "end": 4363.89,
+      "text": "So how I predicted 10.35 percent, for example, if you go here, if you go to NIFTE, I predicted"
+    },
+    {
+      "start": 4363.89,
+      "end": 4375.45,
+      "text": "10.35 percent from here."
+    },
+    {
+      "start": 4375.45,
+      "end": 4383.97,
+      "text": "So how I predicted this, more or less 10.35 percent, whatever."
+    },
+    {
+      "start": 4383.97,
+      "end": 4386.37,
+      "text": "So how I predicted this fall from the date?"
+    },
+    {
+      "start": 4386.37,
+      "end": 4396.67,
+      "text": "If you go to 2022, if I go to 2022, the exact top happened on December 1st."
+    },
+    {
+      "start": 4396.67,
+      "end": 4398.73,
+      "text": "Correct?"
+    },
+    {
+      "start": 4398.73,
+      "end": 4399.85,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 4399.85,
+      "end": 4400.85,
+      "text": "So from there, correct?"
+    },
+    {
+      "start": 4400.85,
+      "end": 4401.85,
+      "text": "10.28 percent."
+    },
+    {
+      "start": 4401.85,
+      "end": 4410.74,
+      "text": "This is what I mentioned there."
+    },
+    {
+      "start": 4410.74,
+      "end": 4411.74,
+      "text": "This is based on seasonality."
+    },
+    {
+      "start": 4411.74,
+      "end": 4415.37,
+      "text": "This is nothing to do with Astro."
+    },
+    {
+      "start": 4415.37,
+      "end": 4420.69,
+      "text": "I strongly go with seasonality rather than Astro."
+    },
+    {
+      "start": 4420.69,
+      "end": 4424.53,
+      "text": "Because something happened in the past, it has to reflect in the future."
+    },
+    {
+      "start": 4424.53,
+      "end": 4426.93,
+      "text": "It doesn't mean that every time it will happen."
+    },
+    {
+      "start": 4426.93,
+      "end": 4429.57,
+      "text": "There is some working which is going behind this."
+    },
+    {
+      "start": 4429.57,
+      "end": 4433.53,
+      "text": "So based on that, I said 10.35 percent will happen in 2025."
+    },
+    {
+      "start": 4433.53,
+      "end": 4436.49,
+      "text": "If December 1st make the top, this is what will happen."
+    },
+    {
+      "start": 4436.49,
+      "end": 4440.96,
+      "text": "There are also planet combined, here also planet combined."
+    },
+    {
+      "start": 4440.96,
+      "end": 4444.37,
+      "text": "So I combined both and gave the stuff."
+    },
+    {
+      "start": 4444.37,
+      "end": 4448.22,
+      "text": "But advanced Astro course will tell you whether it is bullish or bearish."
+    },
+    {
+      "start": 4448.22,
+      "end": 4453.28,
+      "text": "So based on that also, you can take a entry, again saying everything is only"
+    },
+    {
+      "start": 4453.28,
+      "end": 4454.28,
+      "text": "70 percent."
+    },
+    {
+      "start": 4454.28,
+      "end": 4455.28,
+      "text": "I will not give anything 100 percent."
+    },
+    {
+      "start": 4455.28,
+      "end": 4456.28,
+      "text": "Market is 100 percent."
+    },
+    {
+      "start": 4456.8,
+      "end": 4460.69,
+      "text": "But that will give intraday also, no sir?"
+    },
+    {
+      "start": 4460.69,
+      "end": 4471.31,
+      "text": "Intraday also, the course address intraday as well as positional everything."
+    },
+    {
+      "start": 4471.31,
+      "end": 4473.71,
+      "text": "So that is what when it comes to Astrology."
+    },
+    {
+      "start": 4473.71,
+      "end": 4478.31,
+      "text": "So don't try to put everything into that and then try to combine Ingress, Conjunction,"
+    },
+    {
+      "start": 4478.31,
+      "end": 4482.53,
+      "text": "Inno, Declination, Apogi, Perigi, Moon Cycle, Amavasya, Purnima."
+    },
+    {
+      "start": 4482.53,
+      "end": 4485.97,
+      "text": "100 percent you will not make money."
+    },
+    {
+      "start": 4485.97,
+      "end": 4489.13,
+      "text": "Take any one or two and try to stick with that."
+    },
+    {
+      "start": 4489.13,
+      "end": 4494.21,
+      "text": "Otherwise, try to follow this for your index understanding."
+    },
+    {
+      "start": 4494.21,
+      "end": 4497.87,
+      "text": "That's all over."
+    },
+    {
+      "start": 4497.87,
+      "end": 4500.99,
+      "text": "And keep the inferences with you."
+    },
+    {
+      "start": 4500.99,
+      "end": 4507.78,
+      "text": "If the inferences is matching, inferences is matching your Astro and if the price also"
+    },
+    {
+      "start": 4507.78,
+      "end": 4513.09,
+      "text": "confirms it, then trade more."
+    },
+    {
+      "start": 4513.09,
+      "end": 4518.17,
+      "text": "For example, Varkuri Direct is, Varkuri Retrogate is bullish."
+    },
+    {
+      "start": 4518.17,
+      "end": 4521.45,
+      "text": "But if it bearish, go short."
+    },
+    {
+      "start": 4522.25,
+      "end": 4526.44,
+      "text": "Now Saturn Retrogate bearish."
+    },
+    {
+      "start": 4526.44,
+      "end": 4529.46,
+      "text": "But today market bullish, no?"
+    },
+    {
+      "start": 4529.46,
+      "end": 4530.46,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 4530.46,
+      "end": 4532.74,
+      "text": "Yes sir."
+    },
+    {
+      "start": 4532.74,
+      "end": 4537.97,
+      "text": "So Saturn Retrogate bearish, I think Saturday night, Friday night we need to take a reposition"
+    },
+    {
+      "start": 4537.97,
+      "end": 4538.97,
+      "text": "screwed today money."
+    },
+    {
+      "start": 4538.97,
+      "end": 4539.97,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 4539.97,
+      "end": 4544.12,
+      "text": "Everybody was expecting 100 points down."
+    },
+    {
+      "start": 4544.12,
+      "end": 4545.12,
+      "text": "Easily sir."
+    },
+    {
+      "start": 4545.12,
+      "end": 4549.74,
+      "text": "But open 200 points up."
+    },
+    {
+      "start": 4549.74,
+      "end": 4550.74,
+      "text": "Okay."
+    },
+    {
+      "start": 4550.74,
+      "end": 4551.74,
+      "text": "So you need to understand."
+    },
+    {
+      "start": 4551.74,
+      "end": 4552.74,
+      "text": "First 15 minutes iron low."
+    },
+    {
+      "start": 4552.74,
+      "end": 4554.74,
+      "text": "Now it is gap up today."
+    },
+    {
+      "start": 4554.74,
+      "end": 4555.74,
+      "text": "30 minutes iron low."
+    },
+    {
+      "start": 4557.28,
+      "end": 4560.28,
+      "text": "So if you mark the 30 minutes iron low in Nifty, in Bank Nifty today, nothing has happened."
+    },
+    {
+      "start": 4560.28,
+      "end": 4562.28,
+      "text": "It is only went on the upside."
+    },
+    {
+      "start": 4562.28,
+      "end": 4566.72,
+      "text": "It has not broken the windham and the decider on the lawyer side."
+    },
+    {
+      "start": 4566.72,
+      "end": 4570.0,
+      "text": "That is what you need to understand."
+    },
+    {
+      "start": 4570.0,
+      "end": 4572.34,
+      "text": "Okay?"
+    },
+    {
+      "start": 4572.34,
+      "end": 4573.53,
+      "text": "Yes sir."
+    },
+    {
+      "start": 4573.53,
+      "end": 4574.53,
+      "text": "Right."
+    },
+    {
+      "start": 4574.53,
+      "end": 4577.53,
+      "text": "Any doubt in this chapter or anything on the previous chapter?"
+    },
+    {
+      "start": 4577.53,
+      "end": 4583.53,
+      "text": "And one more thing I want to tell you, try to attend Sunday webinar because there"
+    },
+    {
+      "start": 4583.53,
+      "end": 4586.53,
+      "text": "is one intraday timing candle which I am going to teach."
+    },
+    {
+      "start": 4586.53,
+      "end": 4589.85,
+      "text": "That is a must attend session."
+    },
+    {
+      "start": 4590.65,
+      "end": 4592.26,
+      "text": "Must attend means must attend."
+    },
+    {
+      "start": 4592.26,
+      "end": 4600.49,
+      "text": "So I need to cover GAN, FAN and Ichi Moko and intraday timing cycle."
+    },
+    {
+      "start": 4600.49,
+      "end": 4603.49,
+      "text": "The intraday timing cycle I want to teach you on Sunday."
+    },
+    {
+      "start": 4603.49,
+      "end": 4605.49,
+      "text": "Must attend the session."
+    },
+    {
+      "start": 4605.49,
+      "end": 4608.09,
+      "text": "But most probably I will be in hospital."
+    },
+    {
+      "start": 4608.09,
+      "end": 4609.09,
+      "text": "I will try to rush from the hospital."
+    },
+    {
+      "start": 4609.09,
+      "end": 4612.09,
+      "text": "I will try to take this session."
+    },
+    {
+      "start": 4612.09,
+      "end": 4613.09,
+      "text": "Okay?"
+    },
+    {
+      "start": 4613.09,
+      "end": 4619.09,
+      "text": "So I will try to finish these two sessions on Friday and on Sunday I will try to"
+    },
+    {
+      "start": 4619.09,
+      "end": 4620.09,
+      "text": "finish the intraday session."
+    },
+    {
+      "start": 4620.89,
+      "end": 4624.89,
+      "text": "Meanwhile again Monday, sorry Wednesday again I think they are going to start"
+    },
+    {
+      "start": 4624.89,
+      "end": 4628.89,
+      "text": "the major thing in hospital."
+    },
+    {
+      "start": 4628.89,
+      "end": 4629.89,
+      "text": "So I need to rush again."
+    },
+    {
+      "start": 4629.89,
+      "end": 4633.89,
+      "text": "So tomorrow most probably I will be here for your live trading session."
+    },
+    {
+      "start": 4633.89,
+      "end": 4635.89,
+      "text": "Tomorrow we will have a live trading session 100%."
+    },
+    {
+      "start": 4635.89,
+      "end": 4637.4,
+      "text": "Okay?"
+    },
+    {
+      "start": 4637.4,
+      "end": 4639.56,
+      "text": "So I will send this sheet."
+    },
+    {
+      "start": 4639.56,
+      "end": 4640.56,
+      "text": "Keep it with you."
+    },
+    {
+      "start": 4640.56,
+      "end": 4642.56,
+      "text": "And if you have any doubt you can ask me now."
+    },
+    {
+      "start": 4642.56,
+      "end": 4643.56,
+      "text": "Prasanta."
+    },
+    {
+      "start": 4643.56,
+      "end": 4645.72,
+      "text": "Sir one question sir."
+    },
+    {
+      "start": 4646.52,
+      "end": 4652.52,
+      "text": "Last time you said that in Bank Nifty you know we get a time trend cycle thrice in"
+    },
+    {
+      "start": 4652.52,
+      "end": 4653.52,
+      "text": "a month and you will teach that."
+    },
+    {
+      "start": 4653.52,
+      "end": 4656.52,
+      "text": "Is it something to do with this Astro or you will be covering it later?"
+    },
+    {
+      "start": 4656.52,
+      "end": 4659.7,
+      "text": "Which one boss?"
+    },
+    {
+      "start": 4659.7,
+      "end": 4664.7,
+      "text": "Sir the 17th July, 9th July Bank Nifty you said that you know I will teach you"
+    },
+    {
+      "start": 4664.7,
+      "end": 4669.7,
+      "text": "how to calculate that the time price square for Bank Nifty."
+    },
+    {
+      "start": 4669.7,
+      "end": 4673.12,
+      "text": "Combo sir, combo timing."
+    },
+    {
+      "start": 4673.12,
+      "end": 4676.12,
+      "text": "Combo timing that I will teach you on Sunday."
+    },
+    {
+      "start": 4678.04,
+      "end": 4679.04,
+      "text": "Okay sir."
+    },
+    {
+      "start": 4679.04,
+      "end": 4682.05,
+      "text": "Thank you."
+    },
+    {
+      "start": 4682.05,
+      "end": 4683.05,
+      "text": "Grish."
+    },
+    {
+      "start": 4683.05,
+      "end": 4686.05,
+      "text": "Sir crude is nearing 81."
+    },
+    {
+      "start": 4686.05,
+      "end": 4696.89,
+      "text": "Will you take support with it sir?"
+    },
+    {
+      "start": 4696.89,
+      "end": 4700.89,
+      "text": "Which date you will consider?"
+    },
+    {
+      "start": 4700.89,
+      "end": 4704.75,
+      "text": "First of all crude oil which planet?"
+    },
+    {
+      "start": 4704.75,
+      "end": 4705.75,
+      "text": "Saturn."
+    },
+    {
+      "start": 4705.75,
+      "end": 4710.96,
+      "text": "Crude oil Saturn?"
+    },
+    {
+      "start": 4710.96,
+      "end": 4711.96,
+      "text": "Mars."
+    },
+    {
+      "start": 4711.96,
+      "end": 4712.96,
+      "text": "Mars?"
+    },
+    {
+      "start": 4712.96,
+      "end": 4713.96,
+      "text": "Mercury."
+    },
+    {
+      "start": 4713.96,
+      "end": 4716.44,
+      "text": "Mercury boss."
+    },
+    {
+      "start": 4716.44,
+      "end": 4718.44,
+      "text": "Mercury boss."
+    },
+    {
+      "start": 4719.24,
+      "end": 4722.24,
+      "text": "Telecom and oil no?"
+    },
+    {
+      "start": 4722.24,
+      "end": 4735.7,
+      "text": "So now let's go and do that first."
+    },
+    {
+      "start": 4735.7,
+      "end": 4740.37,
+      "text": "Till it is going to hold this candle it is bullish."
+    },
+    {
+      "start": 4740.37,
+      "end": 4741.37,
+      "text": "Yes sir."
+    },
+    {
+      "start": 4741.37,
+      "end": 4747.82,
+      "text": "Now let's go to more or less a magical candle."
+    },
+    {
+      "start": 4747.82,
+      "end": 4752.35,
+      "text": "More or less a magical candle."
+    },
+    {
+      "start": 4752.35,
+      "end": 4755.35,
+      "text": "The possibility that it will take a support here."
+    },
+    {
+      "start": 4755.35,
+      "end": 4758.35,
+      "text": "In fact the breakout will happen only after the magical candle."
+    },
+    {
+      "start": 4758.35,
+      "end": 4762.82,
+      "text": "And more or less it is a fake sale."
+    },
+    {
+      "start": 4765.43,
+      "end": 4781.81,
+      "text": "If you want to trade intraday, 1 minute. If you want to trade positional, 15 minutes, finished."
+    },
+    {
+      "start": 4781.81,
+      "end": 4784.81,
+      "text": "In this position, now it is in sell?"
+    },
+    {
+      "start": 4784.81,
+      "end": 4799.07,
+      "text": "Yeah, of course. In 15 minutes, it is in sell. 100% it is in sell. G sell, candle close to below, went and touched here, go short."
+    },
+    {
+      "start": 4799.07,
+      "end": 4803.07,
+      "text": "So, from 90 dollars, now it is 80 dollars. Big money, no?"
+    },
+    {
+      "start": 4803.07,
+      "end": 4807.07,
+      "text": "Sir, this pink line, as per concept, will make it support, right?"
+    },
+    {
+      "start": 4807.07,
+      "end": 4811.07,
+      "text": "It is already broken here, so little bit difficult."
+    },
+    {
+      "start": 4811.07,
+      "end": 4822.4,
+      "text": "Sir, if it bounces back and goes above that pivot, then it will be..."
+    },
+    {
+      "start": 4822.4,
+      "end": 4829.83,
+      "text": "Go short. Go short. Okay, Nanda."
+    },
+    {
+      "start": 4829.83,
+      "end": 4843.4,
+      "text": "Sir, Namaste. Sir, you have given yesterday 4 stocks now, sir. Bharat Forge, Chola Finance, Rahim Zig and Maxell. How to trade them, sir?"
+    },
+    {
+      "start": 4843.4,
+      "end": 4848.4,
+      "text": "For example, if you are trading weekly, how will you trade the weekly stock?"
+    },
+    {
+      "start": 4848.4,
+      "end": 4851.52,
+      "text": "First 30 minutes."
+    },
+    {
+      "start": 4851.52,
+      "end": 4852.52,
+      "text": "That's all?"
+    },
+    {
+      "start": 4852.52,
+      "end": 4853.52,
+      "text": "First 30 minutes."
+    },
+    {
+      "start": 4853.52,
+      "end": 4857.06,
+      "text": "That's all. All remains the same. See, Lakshmi."
+    },
+    {
+      "start": 4857.06,
+      "end": 4858.06,
+      "text": "Okay, sir."
+    },
+    {
+      "start": 4858.06,
+      "end": 4867.06,
+      "text": "One more thing, sir. If you see that 4-hour FS, it is exactly on that 81."
+    },
+    {
+      "start": 4867.06,
+      "end": 4876.82,
+      "text": "Yes. All are at 4-hour support, you know that. And this is a fake sell as of now."
+    },
+    {
+      "start": 4876.82,
+      "end": 4882.11,
+      "text": "So, now mark this candle high and low and take the trade. High positional."
+    },
+    {
+      "start": 4882.11,
+      "end": 4884.53,
+      "text": "Okay."
+    },
+    {
+      "start": 4884.53,
+      "end": 4887.07,
+      "text": "See, Lakshmi."
+    },
+    {
+      "start": 4887.07,
+      "end": 4892.07,
+      "text": "Good evening, sir. Sir, can I ask a doubt which is not relevant to Astral also?"
+    },
+    {
+      "start": 4892.07,
+      "end": 4894.07,
+      "text": "No problem."
+    },
+    {
+      "start": 4894.07,
+      "end": 4897.07,
+      "text": "Sir, what is a fractal candle, sir?"
+    },
+    {
+      "start": 4897.07,
+      "end": 4898.07,
+      "text": "Huh?"
+    },
+    {
+      "start": 4898.07,
+      "end": 4899.07,
+      "text": "Fractal candle."
+    },
+    {
+      "start": 4899.07,
+      "end": 4905.94,
+      "text": "Fractal candle nowadays we are not using. It is based on 5 candles in a row."
+    },
+    {
+      "start": 4905.94,
+      "end": 4906.94,
+      "text": "Okay."
+    },
+    {
+      "start": 4906.94,
+      "end": 4908.94,
+      "text": "Right now I am not using. Forget it."
+    },
+    {
+      "start": 4908.94,
+      "end": 4910.0,
+      "text": "Okay."
+    },
+    {
+      "start": 4910.0,
+      "end": 4912.0,
+      "text": "It was there in my previous videos."
+    },
+    {
+      "start": 4912.0,
+      "end": 4915.0,
+      "text": "Yes, sir. Pre-requisite videos. So, I saw that."
+    },
+    {
+      "start": 4915.0,
+      "end": 4917.0,
+      "text": "But we won't get it henceforth. Right, sir?"
+    },
+    {
+      "start": 4917.0,
+      "end": 4918.0,
+      "text": "Huh?"
+    },
+    {
+      "start": 4918.0,
+      "end": 4920.1,
+      "text": "Henceforth we won't get that fractal candle."
+    },
+    {
+      "start": 4920.1,
+      "end": 4927.45,
+      "text": "No, no. See, I will show you if you want fractal. Nothing big in this. Okay, Williams fractal."
+    },
+    {
+      "start": 4927.45,
+      "end": 4941.33,
+      "text": "Now, what I will understand here is, now watch this very carefully. So, this candle has one fractal on the down."
+    },
+    {
+      "start": 4941.33,
+      "end": 4944.33,
+      "text": "It is actually based on the 5 candle rule. Okay."
+    },
+    {
+      "start": 4944.33,
+      "end": 4952.74,
+      "text": "This is 1, 2. If the third candle is exactly on the bottom, then the bottom fractal will come."
+    },
+    {
+      "start": 4952.74,
+      "end": 4957.74,
+      "text": "Again, if you take this 3 candle, the 3 candle at the top happened here. So, you got one fractal."
+    },
+    {
+      "start": 4957.74,
+      "end": 4964.29,
+      "text": "But I don't believe in this fractal. What I believe is, I will show you. Okay."
+    },
+    {
+      "start": 4964.29,
+      "end": 4976.25,
+      "text": "Now watch this. Now watch this very carefully. This is one fractal here and another fractal here. Yes or no?"
+    },
+    {
+      "start": 4976.25,
+      "end": 4977.25,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 4978.25,
+      "end": 4982.25,
+      "text": "This fractal doesn't have one more fractal on the downside, correct?"
+    },
+    {
+      "start": 4982.25,
+      "end": 4983.31,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 4983.31,
+      "end": 4985.31,
+      "text": "It is not there. But if you see, it is here, no?"
+    },
+    {
+      "start": 4985.31,
+      "end": 4986.31,
+      "text": "Yes."
+    },
+    {
+      "start": 4986.31,
+      "end": 4989.34,
+      "text": "This is the bottom. Okay."
+    },
+    {
+      "start": 4989.34,
+      "end": 4994.22,
+      "text": "See, from there, our market moved. Understood?"
+    },
+    {
+      "start": 4994.22,
+      "end": 4995.22,
+      "text": "Yeah. Yes."
+    },
+    {
+      "start": 4995.22,
+      "end": 5005.38,
+      "text": "If one candle, one candle coming with both fractal, it is a powerful candle."
+    },
+    {
+      "start": 5005.38,
+      "end": 5022.1,
+      "text": "Now, let's go and check in 15 minutes. You don't see any candle is having two fractal in the same candle, correct?"
+    },
+    {
+      "start": 5022.1,
+      "end": 5024.1,
+      "text": "Sir, only one is there."
+    },
+    {
+      "start": 5024.1,
+      "end": 5025.1,
+      "text": "Where, madam?"
+    },
+    {
+      "start": 5025.1,
+      "end": 5028.25,
+      "text": "Sir, only one is there."
+    },
+    {
+      "start": 5028.25,
+      "end": 5029.25,
+      "text": "Where?"
+    },
+    {
+      "start": 5029.25,
+      "end": 5030.25,
+      "text": "Here."
+    },
+    {
+      "start": 5030.25,
+      "end": 5032.14,
+      "text": "Where?"
+    },
+    {
+      "start": 5032.14,
+      "end": 5036.14,
+      "text": "Sir, no. Only one is there. Not two candles."
+    },
+    {
+      "start": 5036.14,
+      "end": 5037.14,
+      "text": "Not two candles are there, no?"
+    },
+    {
+      "start": 5037.14,
+      "end": 5038.14,
+      "text": "Yes."
+    },
+    {
+      "start": 5038.14,
+      "end": 5043.14,
+      "text": "So, now let's go on back and check. Let's go back and check. Yeah. You got a candle here?"
+    },
+    {
+      "start": 5043.14,
+      "end": 5045.98,
+      "text": "Yes. Yes."
+    },
+    {
+      "start": 5045.98,
+      "end": 5054.37,
+      "text": "Now mark the high and low of the candle and take that. This is what fractal is all about."
+    },
+    {
+      "start": 5054.37,
+      "end": 5055.37,
+      "text": "Okay, sir."
+    },
+    {
+      "start": 5055.37,
+      "end": 5056.82,
+      "text": "Okay."
+    },
+    {
+      "start": 5056.82,
+      "end": 5093.44,
+      "text": "And very rarely you will get it. But it will definitely do wonder. But if you use it in a major time frame, it really, really rocks. For example, yeah. Okay. Right."
+    },
+    {
+      "start": 5095.75,
+      "end": 5096.75,
+      "text": "Prasenta."
+    },
+    {
+      "start": 5096.75,
+      "end": 5098.75,
+      "text": "Sir, one more doubt, sir."
+    },
+    {
+      "start": 5098.75,
+      "end": 5099.75,
+      "text": "Yeah."
+    },
+    {
+      "start": 5099.75,
+      "end": 5103.82,
+      "text": "Sir, maybe it is very silly. So, please don't mistake that."
+    },
+    {
+      "start": 5103.82,
+      "end": 5104.82,
+      "text": "No problem."
+    },
+    {
+      "start": 5104.82,
+      "end": 5111.82,
+      "text": "So, you take positional, no sir. So, positional you will not be able to take options. So, how do we take it in?"
+    },
+    {
+      "start": 5111.82,
+      "end": 5114.91,
+      "text": "Who told you positional you will not take options? Who told you?"
+    },
+    {
+      "start": 5114.91,
+      "end": 5118.74,
+      "text": "Only monthly experiment will be there."
+    },
+    {
+      "start": 5118.74,
+      "end": 5122.74,
+      "text": "Weekly also you can take, no?"
+    },
+    {
+      "start": 5122.74,
+      "end": 5129.94,
+      "text": "Okay. Because today's astral thing which you taught it is like you know for three months we will have to hold the position."
+    },
+    {
+      "start": 5129.94,
+      "end": 5131.94,
+      "text": "No, no, no. Who told you that?"
+    },
+    {
+      "start": 5131.94,
+      "end": 5134.86,
+      "text": "Sir, when you..."
+    },
+    {
+      "start": 5134.86,
+      "end": 5141.86,
+      "text": "Nifty you can trade weekly expiry. Nifty you can trade monthly expiry. Nifty you can trade next month expiry. Nifty you can trade third month expiry."
+    },
+    {
+      "start": 5141.86,
+      "end": 5144.41,
+      "text": "Okay."
+    },
+    {
+      "start": 5144.41,
+      "end": 5152.67,
+      "text": "Positional. So, now let's go to Nifty. First fractal, forget it."
+    },
+    {
+      "start": 5152.67,
+      "end": 5158.67,
+      "text": "Now, if you want to trade Nifty this week, what you will do? First mark the 30 minutes ILO, correct?"
+    },
+    {
+      "start": 5158.67,
+      "end": 5159.67,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 5159.67,
+      "end": 5172.82,
+      "text": "Now, what was because this was a gap up. So, what you can do? Which is the nearest take price?"
+    },
+    {
+      "start": 5172.82,
+      "end": 5177.37,
+      "text": "24,000."
+    },
+    {
+      "start": 5177.37,
+      "end": 5179.37,
+      "text": "The market closed above."
+    },
+    {
+      "start": 5179.37,
+      "end": 5182.4,
+      "text": "23,900."
+    },
+    {
+      "start": 5182.4,
+      "end": 5185.4,
+      "text": "24,000, boss. It is 23,960."
+    },
+    {
+      "start": 5185.4,
+      "end": 5186.4,
+      "text": "24,000, sir."
+    },
+    {
+      "start": 5186.4,
+      "end": 5188.4,
+      "text": "24,000. Okay."
+    },
+    {
+      "start": 5188.4,
+      "end": 5218.27,
+      "text": "Now, let's go to Nifty. Option 24,000. Go to 30 minutes. Mark the ILO. Now, watch this very carefully."
+    },
+    {
+      "start": 5218.27,
+      "end": 5222.75,
+      "text": "Exactly it opened at 81 only. That was the weekly number which we need to see."
+    },
+    {
+      "start": 5222.75,
+      "end": 5223.75,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 5223.75,
+      "end": 5226.75,
+      "text": "81 is there. But here it closed below, correct?"
+    },
+    {
+      "start": 5226.75,
+      "end": 5229.04,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 5229.04,
+      "end": 5230.04,
+      "text": "Can I go short?"
+    },
+    {
+      "start": 5230.04,
+      "end": 5234.18,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 5234.18,
+      "end": 5235.18,
+      "text": "No."
+    },
+    {
+      "start": 5235.18,
+      "end": 5236.18,
+      "text": "Big no."
+    },
+    {
+      "start": 5236.18,
+      "end": 5241.21,
+      "text": "No. Because here, whether it closed below 30 minutes candle?"
+    },
+    {
+      "start": 5241.21,
+      "end": 5242.21,
+      "text": "No."
+    },
+    {
+      "start": 5242.21,
+      "end": 5243.21,
+      "text": "No, sir."
+    },
+    {
+      "start": 5243.21,
+      "end": 5244.21,
+      "text": "You need to follow only spot only, no?"
+    },
+    {
+      "start": 5244.21,
+      "end": 5245.21,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 5245.21,
+      "end": 5251.21,
+      "text": "So, we should not go short here. We need to go long. But based on this, whether it is given a long?"
+    },
+    {
+      "start": 5251.21,
+      "end": 5252.21,
+      "text": "No."
+    },
+    {
+      "start": 5252.21,
+      "end": 5253.21,
+      "text": "Based on the option chart?"
+    },
+    {
+      "start": 5253.21,
+      "end": 5254.21,
+      "text": "No."
+    },
+    {
+      "start": 5254.21,
+      "end": 5255.21,
+      "text": "No."
+    },
+    {
+      "start": 5255.21,
+      "end": 5256.21,
+      "text": "But here it is given a long?"
+    },
+    {
+      "start": 5256.21,
+      "end": 5257.21,
+      "text": "Yes."
+    },
+    {
+      "start": 5257.21,
+      "end": 5259.21,
+      "text": "You can take a call at 81."
+    },
+    {
+      "start": 5259.21,
+      "end": 5260.88,
+      "text": "Okay."
+    },
+    {
+      "start": 5260.88,
+      "end": 5262.88,
+      "text": "By keeping a stop loss of 50."
+    },
+    {
+      "start": 5262.88,
+      "end": 5265.32,
+      "text": "Okay."
+    },
+    {
+      "start": 5265.32,
+      "end": 5266.32,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 5266.32,
+      "end": 5267.32,
+      "text": "50 or 60."
+    },
+    {
+      "start": 5268.32,
+      "end": 5273.32,
+      "text": "Right. Suppose, let us say, we are at 23968, correct?"
+    },
+    {
+      "start": 5273.32,
+      "end": 5274.32,
+      "text": "Yes."
+    },
+    {
+      "start": 5274.32,
+      "end": 5276.32,
+      "text": "We have only two days to expire."
+    },
+    {
+      "start": 5276.32,
+      "end": 5277.32,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 5277.32,
+      "end": 5283.66,
+      "text": "So, we can even take 23950."
+    },
+    {
+      "start": 5283.66,
+      "end": 5284.66,
+      "text": "Okay."
+    },
+    {
+      "start": 5284.66,
+      "end": 5306.25,
+      "text": "Now mark the iron low. What is the number here? 110. Okay, it closed above here. You can even try it at 81 or even at 121."
+    },
+    {
+      "start": 5306.25,
+      "end": 5307.7,
+      "text": "Yes."
+    },
+    {
+      "start": 5308.7,
+      "end": 5328.78,
+      "text": "If you are going to trade positional for the whole week or at least for two days, if not, if you are going to trade positional for the week, you can go and buy next week, next week, 24,000 call. Now mark the iron low."
+    },
+    {
+      "start": 5328.78,
+      "end": 5335.38,
+      "text": "187."
+    },
+    {
+      "start": 5335.38,
+      "end": 5347.71,
+      "text": "187. You can buy above 186. Now if you buy above 186, what is the stop loss? If you buy above 186, what is the stop loss?"
+    },
+    {
+      "start": 5347.71,
+      "end": 5348.71,
+      "text": "169."
+    },
+    {
+      "start": 5348.71,
+      "end": 5349.71,
+      "text": "144."
+    },
+    {
+      "start": 5349.71,
+      "end": 5350.71,
+      "text": "144."
+    },
+    {
+      "start": 5350.71,
+      "end": 5351.71,
+      "text": "144."
+    },
+    {
+      "start": 5351.71,
+      "end": 5352.71,
+      "text": "144."
+    },
+    {
+      "start": 5352.71,
+      "end": 5363.02,
+      "text": "All wrong. If you buy at 225, my stop loss is 144 weekly."
+    },
+    {
+      "start": 5363.02,
+      "end": 5364.02,
+      "text": "144."
+    },
+    {
+      "start": 5364.02,
+      "end": 5368.02,
+      "text": "If I buy it at 196, where is my stop loss?"
+    },
+    {
+      "start": 5368.02,
+      "end": 5369.02,
+      "text": "81."
+    },
+    {
+      "start": 5369.02,
+      "end": 5370.02,
+      "text": "81."
+    },
+    {
+      "start": 5370.02,
+      "end": 5371.02,
+      "text": "121."
+    },
+    {
+      "start": 5371.02,
+      "end": 5372.02,
+      "text": "121."
+    },
+    {
+      "start": 5372.02,
+      "end": 5378.81,
+      "text": "Because you are buying one number below, the stop loss moves one number below."
+    },
+    {
+      "start": 5378.81,
+      "end": 5381.6,
+      "text": "Yes."
+    },
+    {
+      "start": 5381.6,
+      "end": 5400.39,
+      "text": "If I am doing intraday, if I am buying at 196, then my stop loss is 196 plus 69 divided by 2 or 196 plus 121 divided by 2 intraday."
+    },
+    {
+      "start": 5400.39,
+      "end": 5401.39,
+      "text": "Yes sir."
+    },
+    {
+      "start": 5401.39,
+      "end": 5402.39,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 5402.39,
+      "end": 5403.52,
+      "text": "Yes sir."
+    },
+    {
+      "start": 5403.52,
+      "end": 5405.52,
+      "text": "This is all you need to follow."
+    },
+    {
+      "start": 5405.52,
+      "end": 5406.55,
+      "text": "Madhav."
+    },
+    {
+      "start": 5406.55,
+      "end": 5407.55,
+      "text": "Thank you sir."
+    },
+    {
+      "start": 5407.55,
+      "end": 5411.28,
+      "text": "Madhav."
+    },
+    {
+      "start": 5411.28,
+      "end": 5412.6,
+      "text": "Madhav."
+    },
+    {
+      "start": 5412.6,
+      "end": 5413.6,
+      "text": "Okay, iPad."
+    },
+    {
+      "start": 5413.6,
+      "end": 5414.6,
+      "text": "Good evening sir."
+    },
+    {
+      "start": 5414.6,
+      "end": 5415.6,
+      "text": "Good evening sir."
+    },
+    {
+      "start": 5415.6,
+      "end": 5416.6,
+      "text": "Sorry."
+    },
+    {
+      "start": 5416.6,
+      "end": 5417.6,
+      "text": "I was taking a mute."
+    },
+    {
+      "start": 5417.6,
+      "end": 5420.6,
+      "text": "Last time I think you taught us about the option numbers."
+    }
+  ]
+}

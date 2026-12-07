@@ -1,0 +1,818 @@
+{
+  "video": "session_10_Astro.mp4",
+  "duration_sec": 5420.816667,
+  "fps": 60.0,
+  "total_candidates": 159,
+  "extracted_count": 60,
+  "frames": [
+    {
+      "index": 1,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_001_00-00-00.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_001_00-00-00.jpg",
+      "timestamp_sec": 0.0,
+      "timestamp_hms": "00:00:00",
+      "frame_number": 0,
+      "reasons": [
+        "lecture_start",
+        "scene_change(diff=999.0)",
+        "periodic_interval"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 2,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_002_00-00-24.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_002_00-00-24.jpg",
+      "timestamp_sec": 24.0,
+      "timestamp_hms": "00:00:24",
+      "frame_number": 1440,
+      "reasons": [
+        "scene_change(diff=14.2)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 3,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_003_00-00-40.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_003_00-00-40.jpg",
+      "timestamp_sec": 40.0,
+      "timestamp_hms": "00:00:40",
+      "frame_number": 2400,
+      "reasons": [
+        "scene_change(diff=81.8)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 4,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_004_00-01-00.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_004_00-01-00.jpg",
+      "timestamp_sec": 60.0,
+      "timestamp_hms": "00:01:00",
+      "frame_number": 3600,
+      "reasons": [
+        "scene_change(diff=84.8)",
+        "transcript_trigger:hour,square"
+      ],
+      "transcript_context": "Then what happens to 1 hour price time square?"
+    },
+    {
+      "index": 5,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_005_00-01-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_005_00-01-16.jpg",
+      "timestamp_sec": 76.0,
+      "timestamp_hms": "00:01:16",
+      "frame_number": 4560,
+      "reasons": [
+        "scene_change(diff=85.1)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "Intraday players simply follow guard candle and guru candle, that is more than enough"
+    },
+    {
+      "index": 6,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_006_00-01-36.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_006_00-01-36.jpg",
+      "timestamp_sec": 96.0,
+      "timestamp_hms": "00:01:36",
+      "frame_number": 5760,
+      "reasons": [
+        "scene_change(diff=85.1)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 7,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_007_00-01-52.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_007_00-01-52.jpg",
+      "timestamp_sec": 112.0,
+      "timestamp_hms": "00:01:52",
+      "frame_number": 6720,
+      "reasons": [
+        "scene_change(diff=85.6)",
+        "transcript_trigger:hour,square"
+      ],
+      "transcript_context": "See, again saying, many people are asking if the 1 hour price time square, if it"
+    },
+    {
+      "index": 8,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_008_00-02-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_008_00-02-08.jpg",
+      "timestamp_sec": 128.0,
+      "timestamp_hms": "00:02:08",
+      "frame_number": 7680,
+      "reasons": [
+        "scene_change(diff=85.5)",
+        "transcript_trigger:pob"
+      ],
+      "transcript_context": "My question is, in POB intraday, what is the relevance of this O&M?"
+    },
+    {
+      "index": 9,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_009_00-02-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_009_00-02-32.jpg",
+      "timestamp_sec": 152.0,
+      "timestamp_hms": "00:02:32",
+      "frame_number": 9120,
+      "reasons": [
+        "scene_change(diff=88.1)",
+        "transcript_trigger:decider"
+      ],
+      "transcript_context": "above decider, it is bullish."
+    },
+    {
+      "index": 10,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_010_00-02-48.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_010_00-02-48.jpg",
+      "timestamp_sec": 168.0,
+      "timestamp_hms": "00:02:48",
+      "frame_number": 10080,
+      "reasons": [
+        "scene_change(diff=84.8)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 11,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_011_00-03-04.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_011_00-03-04.jpg",
+      "timestamp_sec": 184.0,
+      "timestamp_hms": "00:03:04",
+      "frame_number": 11040,
+      "reasons": [
+        "scene_change(diff=20.3)",
+        "transcript_trigger:astro"
+      ],
+      "transcript_context": "Now, anybody in learnt astro before financial astrology?"
+    },
+    {
+      "index": 12,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_012_00-03-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_012_00-03-20.jpg",
+      "timestamp_sec": 200.0,
+      "timestamp_hms": "00:03:20",
+      "frame_number": 12000,
+      "reasons": [
+        "scene_change(diff=29.6)",
+        "transcript_trigger:astro"
+      ],
+      "transcript_context": "Now, let us go to that astro subject today."
+    },
+    {
+      "index": 13,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_013_00-06-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_013_00-06-08.jpg",
+      "timestamp_sec": 368.0,
+      "timestamp_hms": "00:06:08",
+      "frame_number": 22080,
+      "reasons": [
+        "scene_change(diff=14.8)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 14,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_014_00-10-40.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_014_00-10-40.jpg",
+      "timestamp_sec": 640.0,
+      "timestamp_hms": "00:10:40",
+      "frame_number": 38400,
+      "reasons": [
+        "scene_change(diff=18.3)",
+        "transcript_trigger:example,nifty"
+      ],
+      "transcript_context": "so you take any stock for that matter. For example, we will go here and take Nifty itself."
+    },
+    {
+      "index": 15,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_015_00-12-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_015_00-12-32.jpg",
+      "timestamp_sec": 752.0,
+      "timestamp_hms": "00:12:32",
+      "frame_number": 45120,
+      "reasons": [
+        "scene_change(diff=31.8)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 16,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_016_00-15-24.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_016_00-15-24.jpg",
+      "timestamp_sec": 924.0,
+      "timestamp_hms": "00:15:24",
+      "frame_number": 55440,
+      "reasons": [
+        "scene_change(diff=32.1)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "Sir, after finding the candle, on which date we should trade sir?"
+    },
+    {
+      "index": 17,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_017_00-16-36.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_017_00-16-36.jpg",
+      "timestamp_sec": 996.0,
+      "timestamp_hms": "00:16:36",
+      "frame_number": 59760,
+      "reasons": [
+        "scene_change(diff=17.3)",
+        "transcript_trigger:example"
+      ],
+      "transcript_context": "So like that you can use whichever stocks you want. For example, sir I cannot use all this."
+    },
+    {
+      "index": 18,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_018_00-17-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_018_00-17-16.jpg",
+      "timestamp_sec": 1036.0,
+      "timestamp_hms": "00:17:16",
+      "frame_number": 62160,
+      "reasons": [
+        "scene_change(diff=34.6)",
+        "transcript_trigger:example"
+      ],
+      "transcript_context": "One of us is not a software company, you can take even. For example, you take TCS."
+    },
+    {
+      "index": 19,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_019_00-17-40.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_019_00-17-40.jpg",
+      "timestamp_sec": 1060.0,
+      "timestamp_hms": "00:17:40",
+      "frame_number": 63600,
+      "reasons": [
+        "scene_change(diff=24.8)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 20,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_020_00-17-56.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_020_00-17-56.jpg",
+      "timestamp_sec": 1076.0,
+      "timestamp_hms": "00:17:56",
+      "frame_number": 64560,
+      "reasons": [
+        "scene_change(diff=24.3)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 21,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_021_00-19-28.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_021_00-19-28.jpg",
+      "timestamp_sec": 1168.0,
+      "timestamp_hms": "00:19:28",
+      "frame_number": 70080,
+      "reasons": [
+        "scene_change(diff=22.8)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 22,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_022_00-19-56.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_022_00-19-56.jpg",
+      "timestamp_sec": 1196.0,
+      "timestamp_hms": "00:19:56",
+      "frame_number": 71760,
+      "reasons": [
+        "scene_change(diff=18.5)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 23,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_023_00-20-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_023_00-20-32.jpg",
+      "timestamp_sec": 1232.0,
+      "timestamp_hms": "00:20:32",
+      "frame_number": 73920,
+      "reasons": [
+        "scene_change(diff=34.4)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 24,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_024_00-21-48.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_024_00-21-48.jpg",
+      "timestamp_sec": 1308.0,
+      "timestamp_hms": "00:21:48",
+      "frame_number": 78480,
+      "reasons": [
+        "scene_change(diff=111.8)",
+        "transcript_trigger:example"
+      ],
+      "transcript_context": "Now for example in case the next Solar Eclipse is happening on 12th of August."
+    },
+    {
+      "index": 25,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_025_00-23-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_025_00-23-16.jpg",
+      "timestamp_sec": 1396.0,
+      "timestamp_hms": "00:23:16",
+      "frame_number": 83760,
+      "reasons": [
+        "scene_change(diff=20.0)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 26,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_026_00-24-28.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_026_00-24-28.jpg",
+      "timestamp_sec": 1468.0,
+      "timestamp_hms": "00:24:28",
+      "frame_number": 88080,
+      "reasons": [
+        "scene_change(diff=20.2)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 27,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_027_00-25-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_027_00-25-16.jpg",
+      "timestamp_sec": 1516.0,
+      "timestamp_hms": "00:25:16",
+      "frame_number": 90960,
+      "reasons": [
+        "scene_change(diff=51.1)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 28,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_028_00-26-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_028_00-26-16.jpg",
+      "timestamp_sec": 1576.0,
+      "timestamp_hms": "00:26:16",
+      "frame_number": 94560,
+      "reasons": [
+        "scene_change(diff=17.6)",
+        "transcript_trigger:astro,minute"
+      ],
+      "transcript_context": "See, there are many astro aspects are happening in the world every minute."
+    },
+    {
+      "index": 29,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_029_00-27-48.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_029_00-27-48.jpg",
+      "timestamp_sec": 1668.0,
+      "timestamp_hms": "00:27:48",
+      "frame_number": 100080,
+      "reasons": [
+        "scene_change(diff=15.3)",
+        "transcript_trigger:minute"
+      ],
+      "transcript_context": "Just a minute."
+    },
+    {
+      "index": 30,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_030_00-30-00.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_030_00-30-00.jpg",
+      "timestamp_sec": 1800.0,
+      "timestamp_hms": "00:30:00",
+      "frame_number": 108000,
+      "reasons": [
+        "scene_change(diff=18.7)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 31,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_031_00-30-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_031_00-30-16.jpg",
+      "timestamp_sec": 1816.0,
+      "timestamp_hms": "00:30:16",
+      "frame_number": 108960,
+      "reasons": [
+        "scene_change(diff=18.7)",
+        "transcript_trigger:nifty"
+      ],
+      "transcript_context": "So, now let's go to 26th February, Nifty, 26th February, finished, okay."
+    },
+    {
+      "index": 32,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_032_00-31-00.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_032_00-31-00.jpg",
+      "timestamp_sec": 1860.0,
+      "timestamp_hms": "00:31:00",
+      "frame_number": 111600,
+      "reasons": [
+        "scene_change(diff=30.0)",
+        "transcript_trigger:lot"
+      ],
+      "transcript_context": "I don't know why this mouse is doing lot of trouble."
+    },
+    {
+      "index": 33,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_033_00-32-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_033_00-32-08.jpg",
+      "timestamp_sec": 1928.0,
+      "timestamp_hms": "00:32:08",
+      "frame_number": 115680,
+      "reasons": [
+        "scene_change(diff=18.5)",
+        "transcript_trigger:nifty"
+      ],
+      "transcript_context": "So now if you want to trade only Nifty and you need minimum three months gap, you can"
+    },
+    {
+      "index": 34,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_034_00-33-36.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_034_00-33-36.jpg",
+      "timestamp_sec": 2016.0,
+      "timestamp_hms": "00:33:36",
+      "frame_number": 120960,
+      "reasons": [
+        "scene_change(diff=49.8)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 35,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_035_00-35-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_035_00-35-08.jpg",
+      "timestamp_sec": 2108.0,
+      "timestamp_hms": "00:35:08",
+      "frame_number": 126480,
+      "reasons": [
+        "scene_change(diff=18.1)",
+        "transcript_trigger:candle,nifty"
+      ],
+      "transcript_context": "So now if you go to Nifty and if you go to Monthly, this candle is going to clearly give the direction for the market."
+    },
+    {
+      "index": 36,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_036_00-35-48.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_036_00-35-48.jpg",
+      "timestamp_sec": 2148.0,
+      "timestamp_hms": "00:35:48",
+      "frame_number": 128880,
+      "reasons": [
+        "scene_change(diff=18.7)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 37,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_037_00-45-52.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_037_00-45-52.jpg",
+      "timestamp_sec": 2752.0,
+      "timestamp_hms": "00:45:52",
+      "frame_number": 165120,
+      "reasons": [
+        "scene_change(diff=12.4)",
+        "transcript_trigger:nifty"
+      ],
+      "transcript_context": "The harmonic date of Nifty."
+    },
+    {
+      "index": 38,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_038_00-46-44.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_038_00-46-44.jpg",
+      "timestamp_sec": 2804.0,
+      "timestamp_hms": "00:46:44",
+      "frame_number": 168240,
+      "reasons": [
+        "scene_change(diff=26.9)",
+        "transcript_trigger:nifty"
+      ],
+      "transcript_context": "What I did was I took the major eye of Nifty, which is my birthday."
+    },
+    {
+      "index": 39,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_039_00-47-56.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_039_00-47-56.jpg",
+      "timestamp_sec": 2876.0,
+      "timestamp_hms": "00:47:56",
+      "frame_number": 172560,
+      "reasons": [
+        "scene_change(diff=20.7)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 40,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_040_00-49-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_040_00-49-20.jpg",
+      "timestamp_sec": 2960.0,
+      "timestamp_hms": "00:49:20",
+      "frame_number": 177600,
+      "reasons": [
+        "scene_change(diff=122.2)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 41,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_041_00-49-36.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_041_00-49-36.jpg",
+      "timestamp_sec": 2976.0,
+      "timestamp_hms": "00:49:36",
+      "frame_number": 178560,
+      "reasons": [
+        "scene_change(diff=48.1)",
+        "transcript_trigger:excel"
+      ],
+      "transcript_context": "All these dates are taken only from the excel sheet, I am not searching anything outside."
+    },
+    {
+      "index": 42,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_042_00-51-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_042_00-51-20.jpg",
+      "timestamp_sec": 3080.0,
+      "timestamp_hms": "00:51:20",
+      "frame_number": 184800,
+      "reasons": [
+        "scene_change(diff=28.1)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 43,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_043_00-52-40.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_043_00-52-40.jpg",
+      "timestamp_sec": 3160.0,
+      "timestamp_hms": "00:52:40",
+      "frame_number": 189600,
+      "reasons": [
+        "scene_change(diff=15.7)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 44,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_044_00-53-04.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_044_00-53-04.jpg",
+      "timestamp_sec": 3184.0,
+      "timestamp_hms": "00:53:04",
+      "frame_number": 191040,
+      "reasons": [
+        "scene_change(diff=27.5)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 45,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_045_00-54-40.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_045_00-54-40.jpg",
+      "timestamp_sec": 3280.0,
+      "timestamp_hms": "00:54:40",
+      "frame_number": 196800,
+      "reasons": [
+        "scene_change(diff=19.1)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 46,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_046_00-58-36.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_046_00-58-36.jpg",
+      "timestamp_sec": 3516.0,
+      "timestamp_hms": "00:58:36",
+      "frame_number": 210960,
+      "reasons": [
+        "scene_change(diff=31.3)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 47,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_047_00-59-56.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_047_00-59-56.jpg",
+      "timestamp_sec": 3596.0,
+      "timestamp_hms": "00:59:56",
+      "frame_number": 215760,
+      "reasons": [
+        "scene_change(diff=16.4)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 48,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_048_01-04-00.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_048_01-04-00.jpg",
+      "timestamp_sec": 3840.0,
+      "timestamp_hms": "01:04:00",
+      "frame_number": 230400,
+      "reasons": [
+        "scene_change(diff=17.9)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 49,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_049_01-04-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_049_01-04-20.jpg",
+      "timestamp_sec": 3860.0,
+      "timestamp_hms": "01:04:20",
+      "frame_number": 231600,
+      "reasons": [
+        "scene_change(diff=19.0)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 50,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_050_01-09-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_050_01-09-16.jpg",
+      "timestamp_sec": 4156.0,
+      "timestamp_hms": "01:09:16",
+      "frame_number": 249360,
+      "reasons": [
+        "scene_change(diff=16.3)",
+        "transcript_trigger:target"
+      ],
+      "transcript_context": "The second target was 23877. Now, let us go and take the fourth target 24156."
+    },
+    {
+      "index": 51,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_051_01-09-40.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_051_01-09-40.jpg",
+      "timestamp_sec": 4180.0,
+      "timestamp_hms": "01:09:40",
+      "frame_number": 250800,
+      "reasons": [
+        "scene_change(diff=16.9)",
+        "transcript_trigger:target"
+      ],
+      "transcript_context": "The last target was 24,354."
+    },
+    {
+      "index": 52,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_052_01-12-48.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_052_01-12-48.jpg",
+      "timestamp_sec": 4368.0,
+      "timestamp_hms": "01:12:48",
+      "frame_number": 262080,
+      "reasons": [
+        "scene_change(diff=18.8)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 53,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_053_01-14-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_053_01-14-32.jpg",
+      "timestamp_sec": 4472.0,
+      "timestamp_hms": "01:14:32",
+      "frame_number": 268320,
+      "reasons": [
+        "scene_change(diff=18.2)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 54,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_054_01-14-52.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_054_01-14-52.jpg",
+      "timestamp_sec": 4492.0,
+      "timestamp_hms": "01:14:52",
+      "frame_number": 269520,
+      "reasons": [
+        "scene_change(diff=25.4)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 55,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_055_01-15-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_055_01-15-08.jpg",
+      "timestamp_sec": 4508.0,
+      "timestamp_hms": "01:15:08",
+      "frame_number": 270480,
+      "reasons": [
+        "scene_change(diff=24.3)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 56,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_056_01-17-48.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_056_01-17-48.jpg",
+      "timestamp_sec": 4668.0,
+      "timestamp_hms": "01:17:48",
+      "frame_number": 280080,
+      "reasons": [
+        "scene_change(diff=26.5)",
+        "transcript_trigger:bank nifty,square,timing"
+      ],
+      "transcript_context": "how to calculate that the time price square for Bank Nifty."
+    },
+    {
+      "index": 57,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_057_01-18-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_057_01-18-08.jpg",
+      "timestamp_sec": 4688.0,
+      "timestamp_hms": "01:18:08",
+      "frame_number": 281280,
+      "reasons": [
+        "scene_change(diff=28.4)",
+        "transcript_trigger:support"
+      ],
+      "transcript_context": "Will you take support with it sir?"
+    },
+    {
+      "index": 58,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_058_01-25-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_058_01-25-32.jpg",
+      "timestamp_sec": 5132.0,
+      "timestamp_hms": "01:25:32",
+      "frame_number": 307920,
+      "reasons": [
+        "scene_change(diff=35.6)",
+        "transcript_trigger:nifty"
+      ],
+      "transcript_context": "Nifty you can trade weekly expiry. Nifty you can trade monthly expiry. Nifty you can trade next month expiry. Nifty you can trade third month expiry."
+    },
+    {
+      "index": 59,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_059_01-25-48.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_059_01-25-48.jpg",
+      "timestamp_sec": 5148.0,
+      "timestamp_hms": "01:25:48",
+      "frame_number": 308880,
+      "reasons": [
+        "scene_change(diff=48.8)",
+        "transcript_trigger:nifty"
+      ],
+      "transcript_context": "Positional. So, now let's go to Nifty. First fractal, forget it."
+    },
+    {
+      "index": 60,
+      "video": "session_10_Astro.mp4",
+      "filename": "frame_060_01-28-00.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_10_Astro/frame_060_01-28-00.jpg",
+      "timestamp_sec": 5280.0,
+      "timestamp_hms": "01:28:00",
+      "frame_number": 316800,
+      "reasons": [
+        "scene_change(diff=32.1)"
+      ],
+      "transcript_context": ""
+    }
+  ]
+}

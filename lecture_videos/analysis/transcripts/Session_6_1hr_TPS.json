@@ -1,0 +1,5221 @@
+{
+  "video": "Session_6_1hr_TPS.mp4",
+  "language": "English",
+  "language_code": "en",
+  "model": "medium",
+  "device": "cuda",
+  "compute_type": "int8_float16",
+  "segments_count": 1042,
+  "segments": [
+    {
+      "start": 7.76,
+      "end": 41.14,
+      "text": "If 18th is holiday, why 18th? Saturday means straight away Monday morning first 1 hour can."
+    },
+    {
+      "start": 41.14,
+      "end": 46.04,
+      "text": "But if it comes in the market time then you need to mark the market timing candle and"
+    },
+    {
+      "start": 73.02,
+      "end": 77.72,
+      "text": "gold, silver, BTC and all 24 hours market. So more or less you will get the exact timing"
+    },
+    {
+      "start": 103.44,
+      "end": 114.98,
+      "text": "zone we need to consider sir for this. Which time zone? Indian Time. Now let us go and"
+    },
+    {
+      "start": 114.98,
+      "end": 120.0,
+      "text": "check how to trade the timing candle because this is very crucial and mostly Vinayak is"
+    },
+    {
+      "start": 120.0,
+      "end": 131.0,
+      "text": "going take a time cycle session but first of all, I will open that. So now this is"
+    },
+    {
+      "start": 131.0,
+      "end": 138.04,
+      "text": "a simple rule which you can follow even on day-to-day basis. But when it combines with"
+    },
+    {
+      "start": 138.04,
+      "end": 143.66,
+      "text": "the time cycle, any time cycle for that matter whether it is Astro, Cyclic Light or any"
+    },
+    {
+      "start": 143.66,
+      "end": 149.62,
+      "text": "time cycle if we are going to get this formation then its going do under but"
+    },
+    {
+      "start": 149.62,
+      "end": 155.68,
+      "text": "even on a normal day also you can follow this rule. Now let us see the rule, first"
+    },
+    {
+      "start": 187.43,
+      "end": 194.31,
+      "text": "It means what? If open is equal to I, most of the time market will not move above the"
+    },
+    {
+      "start": 194.31,
+      "end": 200.67,
+      "text": "5 minutes candle I. So you need look only for the shorting opportunity it means"
+    },
+    {
+      "start": 200.67,
+      "end": 208.98,
+      "text": "You have to go and buy putt. Unless an until if the market is not crossing"
+    },
+    {
+      "start": 208.98,
+      "end": 214.46,
+      "text": "and closing above the first 5 minutes candle. I will show you in the chart what is open"
+    },
+    {
+      "start": 214.46,
+      "end": 219.86,
+      "text": "equal to I, open equal to low everything but understand the meaning of it. So if"
+    },
+    {
+      "start": 244.29,
+      "end": 254.13,
+      "text": "the retest, go short here stop loss any candle closing above this candle. Now if"
+    },
+    {
+      "start": 254.13,
+      "end": 262.92,
+      "text": "open is equal to I and after 15 minutes time frame If the market breaks the open"
+    },
+    {
+      "start": 262.92,
+      "end": 272.42,
+      "text": "is equal to i then it will flare like this all the short coverings will happen"
+    },
+    {
+      "start": 272.42,
+      "end": 278.59,
+      "text": "Here so that the market will try trend on upper side in a bigger way likewise"
+    },
+    {
+      "start": 278.59,
+      "end": 288.75,
+      "text": "If you come to open is equal to low then no sell. You should not sell the market"
+    },
+    {
+      "start": 288.75,
+      "end": 294.03,
+      "text": "you need wait for the market close above 15 minutes I, then you"
+    },
+    {
+      "start": 294.03,
+      "end": 306.4,
+      "text": "need to buy the call. For example if open is equal"
+    },
+    {
+      "start": 306.4,
+      "end": 314.85,
+      "text": "to low, If market breaks the low after 15 minutes time frame then"
+    },
+    {
+      "start": 314.85,
+      "end": 321.56,
+      "text": "The market will try trend like that on down side. So first 5 minutes candle itself"
+    },
+    {
+      "start": 321.56,
+      "end": 326.32,
+      "text": "is going to tell you whether market is going to trend upside or market"
+    },
+    {
+      "start": 326.32,
+      "end": 333.25,
+      "text": "Is going to trend downside. That 5 minutes candle will decide everything"
+    },
+    {
+      "start": 333.25,
+      "end": 338.53,
+      "text": "In case if there no open equal I and low then normally we are"
+    },
+    {
+      "start": 338.53,
+      "end": 342.09,
+      "text": "Going mark the 15 minutes high and low and take the trade"
+    },
+    {
+      "start": 342.09,
+      "end": 345.57,
+      "text": "But If open is equal to i or open is equal"
+    },
+    {
+      "start": 346.17,
+      "end": 354.89,
+      "text": "If that happens possibility that the market is going to trend one side. Suppose if open"
+    },
+    {
+      "start": 354.89,
+      "end": 356.89,
+      "text": "Is equal to i or open is equal"
+    },
+    {
+      "start": 356.89,
+      "end": 361.81,
+      "text": "To low on a major time cycle date, If open is"
+    },
+    {
+      "start": 361.81,
+      "end": 366.81,
+      "text": "Equal I then it will be high at least for next few days"
+    },
+    {
+      "start": 366.81,
+      "end": 374.64,
+      "text": "Few months For example on August 1st the daily candle"
+    },
+    {
+      "start": 374.64,
+      "end": 380.28,
+      "text": "Is open is equal to i then predominantly the market will be downside for"
+    },
+    {
+      "start": 380.28,
+      "end": 398.81,
+      "text": "The entire month. If open is"
+    },
+    {
+      "start": 398.81,
+      "end": 400.33,
+      "text": "Equal I or open is equal"
+    },
+    {
+      "start": 400.33,
+      "end": 405.21,
+      "text": "To low on 1st day of the month then possibility that if open is"
+    },
+    {
+      "start": 406.17,
+      "end": 411.97,
+      "text": "Equal to i the market will slide full month. For example I'll show you one"
+    },
+    {
+      "start": 411.97,
+      "end": 420.28,
+      "text": "Example if you go to Nifty and if"
+    },
+    {
+      "start": 420.28,
+      "end": 436.98,
+      "text": "You go December this candle is open is equal"
+    },
+    {
+      "start": 436.98,
+      "end": 440.0,
+      "text": "To high for example If I click that"
+    },
+    {
+      "start": 441.05,
+      "end": 449.36,
+      "text": "You will see here watch this here when I click that candle the open and"
+    },
+    {
+      "start": 449.36,
+      "end": 450.84,
+      "text": "The high are same. Yes or no?"
+    },
+    {
+      "start": 453.77,
+      "end": 455.33,
+      "text": "This is called open is equal to i"
+    },
+    {
+      "start": 456.25,
+      "end": 458.33,
+      "text": "We'll be seeing in 5 minutes candle also"
+    },
+    {
+      "start": 458.37,
+      "end": 460.01,
+      "text": "First five minute candle it will show you"
+    },
+    {
+      "start": 460.05,
+      "end": 461.01,
+      "text": "Open Is Equal To I"
+    },
+    {
+      "start": 461.29,
+      "end": 464.45,
+      "text": "If this happens on 1st day of the month"
+    },
+    {
+      "start": 464.69,
+      "end": 466.77,
+      "text": "Or the first day of the week"
+    },
+    {
+      "start": 467.45,
+      "end": 469.09,
+      "text": "That would be top of the week"
+    },
+    {
+      "start": 472.39,
+      "end": 476.91,
+      "text": "Then open is equal to low for example if I click this here"
+    },
+    {
+      "start": 483.72,
+      "end": 485.72,
+      "text": "But it's not open Is Equal To Low"
+    },
+    {
+      "start": 487.74,
+      "end": 492.56,
+      "text": "Maybe more or less"
+    },
+    {
+      "start": 492.6,
+      "end": 493.36,
+      "text": "This is open is equal"
+    },
+    {
+      "start": 493.4,
+      "end": 495.72,
+      "text": "For example, If you take five minutes time frame"
+    },
+    {
+      "start": 503.98,
+      "end": 505.18,
+      "text": "This is more or less open"
+    },
+    {
+      "start": 505.22,
+      "end": 505.5,
+      "text": "Is equal"
+    },
+    {
+      "start": 505.54,
+      "end": 506.02,
+      "text": "To low"
+    },
+    {
+      "start": 506.74,
+      "end": 507.22,
+      "text": "Okay"
+    },
+    {
+      "start": 507.26,
+      "end": 508.18,
+      "text": "Or"
+    },
+    {
+      "start": 511.48,
+      "end": 514.44,
+      "text": "This is open Is Equall"
+    },
+    {
+      "start": 514.48,
+      "end": 516.56,
+      "text": "To i on the 1st 5 minute time frame"
+    },
+    {
+      "start": 516.8,
+      "end": 517.76,
+      "text": "Mark the high and low"
+    },
+    {
+      "start": 517.8,
+      "end": 520.1,
+      "text": "And take the trade. Suppose"
+    },
+    {
+      "start": 520.1,
+      "end": 525.39,
+      "text": "If it is a gap up and open Is Equal To i"
+    },
+    {
+      "start": 526.79,
+      "end": 528.07,
+      "text": "Whenever there is a gap"
+    },
+    {
+      "start": 528.11,
+      "end": 528.87,
+      "text": "Up if open"
+    },
+    {
+      "start": 528.91,
+      "end": 529.75,
+      "text": "Is equal to I"
+    },
+    {
+      "start": 529.99,
+      "end": 532.75,
+      "text": "Possibility that the market will come down drastically"
+    },
+    {
+      "start": 532.79,
+      "end": 533.47,
+      "text": "But in this case"
+    },
+    {
+      "start": 533.51,
+      "end": 534.07,
+      "text": "It has not come"
+    },
+    {
+      "start": 534.11,
+      "end": 534.43,
+      "text": "Down"
+    },
+    {
+      "start": 534.63,
+      "end": 535.31,
+      "text": "but normally"
+    },
+    {
+      "start": 535.35,
+      "end": 535.75,
+      "text": "The"
+    },
+    {
+      "start": 535.79,
+      "end": 536.19,
+      "text": "Market"
+    },
+    {
+      "start": 536.23,
+      "end": 536.39,
+      "text": "Will"
+    },
+    {
+      "start": 536.43,
+      "end": 536.63,
+      "text": "Come"
+    },
+    {
+      "start": 536.67,
+      "end": 536.87,
+      "text": "Down"
+    },
+    {
+      "start": 536.91,
+      "end": 537.35,
+      "text": "Heavily"
+    },
+    {
+      "start": 537.39,
+      "end": 537.55,
+      "text": "On"
+    },
+    {
+      "start": 537.59,
+      "end": 537.67,
+      "text": "The"
+    },
+    {
+      "start": 537.71,
+      "end": 538.19,
+      "text": "Downside"
+    },
+    {
+      "start": 539.64,
+      "end": 539.96,
+      "text": "Okay"
+    },
+    {
+      "start": 540.04,
+      "end": 540.4,
+      "text": "And"
+    },
+    {
+      "start": 541.24,
+      "end": 541.4,
+      "text": "on"
+    },
+    {
+      "start": 541.44,
+      "end": 542.36,
+      "text": "The lower side"
+    },
+    {
+      "start": 543.92,
+      "end": 546.0,
+      "text": "Sir yesterday Godrej's stock"
+    },
+    {
+      "start": 546.04,
+      "end": 546.44,
+      "text": "Is open"
+    },
+    {
+      "start": 546.48,
+      "end": 546.68,
+      "text": "Equal"
+    },
+    {
+      "start": 546.72,
+      "end": 546.92,
+      "text": "To low"
+    },
+    {
+      "start": 546.96,
+      "end": 547.2,
+      "text": "sir"
+    },
+    {
+      "start": 547.72,
+      "end": 548.08,
+      "text": "Which one?"
+    },
+    {
+      "start": 548.12,
+      "end": 548.36,
+      "text": "Don't mind"
+    },
+    {
+      "start": 549.08,
+      "end": 549.56,
+      "text": "Godrej sir"
+    },
+    {
+      "start": 549.6,
+      "end": 550.04,
+      "text": "Godrej"
+    },
+    {
+      "start": 554.68,
+      "end": 555.4,
+      "text": "Godrej CP"
+    },
+    {
+      "start": 557.22,
+      "end": 557.42,
+      "text": "Yes"
+    },
+    {
+      "start": 557.42,
+      "end": 558.06,
+      "text": "Yes sir only"
+    },
+    {
+      "start": 558.1,
+      "end": 558.7,
+      "text": "Oh yes sir"
+    },
+    {
+      "start": 563.73,
+      "end": 564.41,
+      "text": "Godrej end"
+    },
+    {
+      "start": 564.45,
+      "end": 564.65,
+      "text": "Sir"
+    },
+    {
+      "start": 564.69,
+      "end": 565.01,
+      "text": "I and D"
+    },
+    {
+      "start": 565.05,
+      "end": 565.25,
+      "text": "Sir"
+    },
+    {
+      "start": 565.29,
+      "end": 565.69,
+      "text": "Godrej"
+    },
+    {
+      "start": 565.73,
+      "end": 566.01,
+      "text": "End"
+    },
+    {
+      "start": 566.05,
+      "end": 566.49,
+      "text": "End"
+    },
+    {
+      "start": 566.53,
+      "end": 566.69,
+      "text": "I"
+    },
+    {
+      "start": 566.73,
+      "end": 566.85,
+      "text": "And"
+    },
+    {
+      "start": 566.89,
+      "end": 566.93,
+      "text": "D"
+    },
+    {
+      "start": 566.97,
+      "end": 567.13,
+      "text": "Sir"
+    },
+    {
+      "start": 570.8,
+      "end": 571.0,
+      "text": "Yes"
+    },
+    {
+      "start": 571.04,
+      "end": 571.36,
+      "text": "Sir"
+    },
+    {
+      "start": 574.36,
+      "end": 574.6,
+      "text": "Open"
+    },
+    {
+      "start": 574.64,
+      "end": 574.8,
+      "text": "Equal"
+    },
+    {
+      "start": 574.84,
+      "end": 575.16,
+      "text": "To low"
+    },
+    {
+      "start": 580.18,
+      "end": 580.62,
+      "text": "No"
+    },
+    {
+      "start": 584.96,
+      "end": 585.2,
+      "text": "No"
+    },
+    {
+      "start": 585.24,
+      "end": 585.48,
+      "text": "No"
+    },
+    {
+      "start": 586.08,
+      "end": 586.48,
+      "text": "No"
+    },
+    {
+      "start": 587.72,
+      "end": 589.52,
+      "text": "Sir yesterday given the indicator"
+    },
+    {
+      "start": 590.08,
+      "end": 591.12,
+      "text": "The open was"
+    },
+    {
+      "start": 591.4,
+      "end": 591.92,
+      "text": "The open"
+    },
+    {
+      "start": 591.96,
+      "end": 592.36,
+      "text": "Was"
+    },
+    {
+      "start": 592.76,
+      "end": 593.2,
+      "text": "12"
+    },
+    {
+      "start": 593.24,
+      "end": 593.76,
+      "text": "17"
+    },
+    {
+      "start": 593.8,
+      "end": 593.96,
+      "text": "6"
+    },
+    {
+      "start": 594.0,
+      "end": 594.32,
+      "text": "0"
+    },
+    {
+      "start": 594.36,
+      "end": 594.68,
+      "text": "The low"
+    },
+    {
+      "start": 594.72,
+      "end": 594.92,
+      "text": "Was"
+    },
+    {
+      "start": 594.96,
+      "end": 595.16,
+      "text": "12"
+    },
+    {
+      "start": 595.2,
+      "end": 595.68,
+      "text": "10"
+    },
+    {
+      "start": 595.72,
+      "end": 595.92,
+      "text": "0."
+    },
+    {
+      "start": 595.96,
+      "end": 596.36,
+      "text": "0"
+    },
+    {
+      "start": 596.4,
+      "end": 596.56,
+      "text": "No"
+    },
+    {
+      "start": 596.6,
+      "end": 597.04,
+      "text": "This is not"
+    },
+    {
+      "start": 597.08,
+      "end": 597.24,
+      "text": "Open"
+    },
+    {
+      "start": 597.28,
+      "end": 597.4,
+      "text": "Is"
+    },
+    {
+      "start": 597.44,
+      "end": 597.56,
+      "text": "Equal"
+    },
+    {
+      "start": 597.6,
+      "end": 597.64,
+      "text": "To"
+    },
+    {
+      "start": 597.68,
+      "end": 597.92,
+      "text": "Low"
+    },
+    {
+      "start": 598.81,
+      "end": 599.01,
+      "text": "Okay"
+    },
+    {
+      "start": 599.05,
+      "end": 599.25,
+      "text": "Sir"
+    },
+    {
+      "start": 599.29,
+      "end": 600.17,
+      "text": "I have a list of"
+    },
+    {
+      "start": 600.21,
+      "end": 600.53,
+      "text": "Open"
+    },
+    {
+      "start": 600.57,
+      "end": 601.01,
+      "text": "Is equal"
+    },
+    {
+      "start": 601.05,
+      "end": 601.41,
+      "text": "to low"
+    },
+    {
+      "start": 601.45,
+      "end": 601.65,
+      "text": "And"
+    },
+    {
+      "start": 601.69,
+      "end": 601.93,
+      "text": "Open"
+    },
+    {
+      "start": 601.97,
+      "end": 602.41,
+      "text": "Is equal"
+    },
+    {
+      "start": 602.45,
+      "end": 602.73,
+      "text": "To high"
+    },
+    {
+      "start": 602.77,
+      "end": 603.41,
+      "text": "Of 1st"
+    },
+    {
+      "start": 603.53,
+      "end": 604.01,
+      "text": "June"
+    },
+    {
+      "start": 605.52,
+      "end": 611.52,
+      "text": "No, there are many counters will be there and there are some indicators also there. Screener.com"
+    },
+    {
+      "start": 611.52,
+      "end": 615.6,
+      "text": "will tell you open is equal to low, open is equal to high. It will give you at 9.15 itself"
+    },
+    {
+      "start": 615.6,
+      "end": 618.6,
+      "text": "which are the stocks are open is equal to high, which are the stocks are open is equal"
+    },
+    {
+      "start": 618.6,
+      "end": 623.16,
+      "text": "to low. You can also trade that but there will be 20, 40, 50 counters will be there."
+    },
+    {
+      "start": 623.16,
+      "end": 628.0,
+      "text": "Forget that. Whichever counter you have selected, if that counter is going to"
+    },
+    {
+      "start": 628.0,
+      "end": 633.81,
+      "text": "give you open is equal to high or open is equal to low, apply this formula. Apply"
+    },
+    {
+      "start": 633.81,
+      "end": 639.01,
+      "text": "this formula. But predominantly try to watch this open is equal to low, open is equal to high"
+    },
+    {
+      "start": 639.01,
+      "end": 645.41,
+      "text": "in index rather than stocks. But stocks also will work but predominantly index will give"
+    },
+    {
+      "start": 645.41,
+      "end": 652.45,
+      "text": "you much better view in the first five minutes itself whether market is going to trend or not."
+    },
+    {
+      "start": 652.45,
+      "end": 659.07,
+      "text": "For example, if you take BankNifty yesterday, no, it is not open is equal to high. This is"
+    },
+    {
+      "start": 659.07,
+      "end": 664.79,
+      "text": "different. The low was different, high was different and the open was different. So now"
+    },
+    {
+      "start": 664.79,
+      "end": 668.47,
+      "text": "this is not open is equal to high and low. So now what you can do? Simply mark the candle"
+    },
+    {
+      "start": 668.47,
+      "end": 679.39,
+      "text": "high and low and take the trade. That's all. Okay. Now this is the rule to trade the open is"
+    },
+    {
+      "start": 679.39,
+      "end": 683.31,
+      "text": "equal to high, open is equal to low. For example, now if you take here but this is"
+    },
+    {
+      "start": 683.31,
+      "end": 689.15,
+      "text": "not open is equal to high. Because if you talk, no, I will throw you out."
+    },
+    {
+      "start": 692.39,
+      "end": 693.27,
+      "text": "Guruji Namaskar."
+    },
+    {
+      "start": 695.09,
+      "end": 707.65,
+      "text": "Wait. So now if you go here, more or less, yeah boss, what do you want?"
+    },
+    {
+      "start": 707.65,
+      "end": 712.93,
+      "text": "Guruji, Guruji Namaskar. If open is equal to high and low, is there any deviation,"
+    },
+    {
+      "start": 712.93,
+      "end": 716.37,
+      "text": "say one or two points, one or two points minus one or two points."
+    },
+    {
+      "start": 716.37,
+      "end": 719.81,
+      "text": "You can give. You can give. Now in this case it is open is equal to more or less high."
+    },
+    {
+      "start": 719.81,
+      "end": 726.1,
+      "text": "It is only 10 rupees difference. This candle only 10 rupees difference. But exactly if open"
+    },
+    {
+      "start": 726.1,
+      "end": 730.74,
+      "text": "is equal to high, open is equal to low, it will try to give you lot of indication that"
+    },
+    {
+      "start": 731.46,
+      "end": 737.86,
+      "text": "how the market is going to perform. Thank you. I am not able to see it somewhere."
+    },
+    {
+      "start": 740.74,
+      "end": 746.74,
+      "text": "Nifty reality index is giving open equal to high in the first five minutes."
+    },
+    {
+      "start": 760.79,
+      "end": 766.24,
+      "text": "Okay. So now yesterday this was open is equal to high. So now what happened?"
+    },
+    {
+      "start": 766.96,
+      "end": 774.0,
+      "text": "If the market is going to break the open is equal to high, then the index will trend like this."
+    },
+    {
+      "start": 777.39,
+      "end": 782.51,
+      "text": "So you will know very clearly if open is equal to high and if it is breaking the high,"
+    },
+    {
+      "start": 782.51,
+      "end": 790.71,
+      "text": "it means market is going to trend like this. If open is equal to low, if open is equal to low,"
+    },
+    {
+      "start": 790.71,
+      "end": 796.51,
+      "text": "for example, and if it is going to break the low, then the market will trend on the"
+    },
+    {
+      "start": 796.51,
+      "end": 802.75,
+      "text": "downside like this. So you will know very clearly in the first five minutes itself whether the"
+    },
+    {
+      "start": 802.75,
+      "end": 810.16,
+      "text": "market is going to trend or not. That is what it shows. So now you need to follow this rule"
+    },
+    {
+      "start": 810.16,
+      "end": 815.68,
+      "text": "even on a daily basis and when it combines this rule with the time cycle date, it is going to"
+    },
+    {
+      "start": 815.68,
+      "end": 820.31,
+      "text": "give you much more clarity on the market. And that is what I am coming to. Nothing more than"
+    },
+    {
+      "start": 820.31,
+      "end": 827.36,
+      "text": "that. Okay. Now let us get into the one hour price time square. See there are lot of"
+    },
+    {
+      "start": 827.36,
+      "end": 832.37,
+      "text": "price time square in the market. One I showed you in the introduction webinar,"
+    },
+    {
+      "start": 833.25,
+      "end": 842.67,
+      "text": "the time and the price meets on candle here. And again, this candle also, if any candle"
+    },
+    {
+      "start": 842.67,
+      "end": 849.62,
+      "text": "is inside this candle or the wick is touching this candle, the time is same, the price is"
+    },
+    {
+      "start": 849.62,
+      "end": 857.11,
+      "text": "same. So it is called TP square, time price square possibility of a bigger move after that"
+    },
+    {
+      "start": 857.11,
+      "end": 862.55,
+      "text": "candle. Now we are going to do this. You can do this in five minutes time frame and"
+    },
+    {
+      "start": 862.55,
+      "end": 867.11,
+      "text": "15 minutes time frame. The discard alert is everything based on TP square only."
+    },
+    {
+      "start": 867.11,
+      "end": 873.27,
+      "text": "But we are going to identify time price square system in one hour time frame, which is"
+    },
+    {
+      "start": 874.87,
+      "end": 879.19,
+      "text": "according to me 95%. You can also go and do the homework and you can find it out."
+    },
+    {
+      "start": 879.19,
+      "end": 887.35,
+      "text": "Now how to get the one hour price time square? First what we need to do, let us take Nifty,"
+    },
+    {
+      "start": 895.95,
+      "end": 903.65,
+      "text": "keep it in one hour time frame. All time cycle, all timing candle you need to mark only in RTH,"
+    },
+    {
+      "start": 906.03,
+      "end": 914.43,
+      "text": "not in ETH, only in RTH. Now I am going to find out the one hour time price square."
+    },
+    {
+      "start": 915.07,
+      "end": 925.01,
+      "text": "How to do it? Very simple. Open the zigzag. The zigzag will automatically point you the"
+    },
+    {
+      "start": 925.01,
+      "end": 937.17,
+      "text": "high and low. So now this is the low, this is the high. Now we are going to use this low and high"
+    },
+    {
+      "start": 937.17,
+      "end": 942.53,
+      "text": "and we are going to put it in the system in the indicator. It will automatically show you"
+    },
+    {
+      "start": 942.53,
+      "end": 948.91,
+      "text": "that one hour price time square candle. Now let us go and check that. So now I have the"
+    },
+    {
+      "start": 948.91,
+      "end": 956.19,
+      "text": "indicator and the indicator details are already given in the website itself. You can put the"
+    },
+    {
+      "start": 956.19,
+      "end": 959.71,
+      "text": "date, you can put the time, you can put the date, you can put the time, finished."
+    },
+    {
+      "start": 960.43,
+      "end": 966.27,
+      "text": "Now what is this previous and what is this latest? That you need to understand. Now when"
+    },
+    {
+      "start": 966.27,
+      "end": 978.45,
+      "text": "you come here, this is the latest I, correct? And this is the previous low, correct? Whichever"
+    },
+    {
+      "start": 978.45,
+      "end": 988.98,
+      "text": "comes latest, you need to put the date here and the time here. Whichever is previous,"
+    },
+    {
+      "start": 988.98,
+      "end": 994.72,
+      "text": "you need to put the date here and the time here. Now I will show this in indicator,"
+    },
+    {
+      "start": 994.72,
+      "end": 1000.64,
+      "text": "then we will come to the actual calculator. Now I am opening the indicator. There is something"
+    },
+    {
+      "start": 1000.64,
+      "end": 1004.08,
+      "text": "called one hour price time square. This indicator will be given to you today."
+    },
+    {
+      "start": 1004.08,
+      "end": 1011.91,
+      "text": "You can start doing your OMOT. Now I am clicking this. First I need to enter the previous date."
+    },
+    {
+      "start": 1011.91,
+      "end": 1019.51,
+      "text": "The previous date is here. What was the date? It was 8th June 915 candle. So now I am going"
+    },
+    {
+      "start": 1019.51,
+      "end": 1050.03,
+      "text": "here, 8th June 915 candle. Then the high, 7th July 1115 candle. Just a minute."
+    },
+    {
+      "start": 1072.85,
+      "end": 1091.3,
+      "text": "So now I mark this I and I mark this low. Now I open the indicator. Now it says 11th August"
+    },
+    {
+      "start": 1091.3,
+      "end": 1101.44,
+      "text": "is the timing candle. 11th August. But 11th August is next month. We need to trade this month."
+    },
+    {
+      "start": 1104.26,
+      "end": 1113.19,
+      "text": "And it will also give you support and resistance candle. Now let us go to the previous thing"
+    },
+    {
+      "start": 1113.19,
+      "end": 1116.47,
+      "text": "and then we will try to mark that so that you will understand much better."
+    },
+    {
+      "start": 1116.47,
+      "end": 1123.27,
+      "text": "So now previously we have this candle I and this candle low. So now, oh, oh, oh,"
+    },
+    {
+      "start": 1123.27,
+      "end": 1129.76,
+      "text": "okay, I am sorry, I am sorry. I need to change 50-50. Sorry. Okay. Now we will get that."
+    },
+    {
+      "start": 1131.63,
+      "end": 1141.94,
+      "text": "Now let us take this recent I and this recent low. Now we will mark that in the indicator."
+    },
+    {
+      "start": 1147.07,
+      "end": 1171.73,
+      "text": "This is recent I and this is recent low. Right. Now see this. This is the support"
+    },
+    {
+      "start": 1171.73,
+      "end": 1181.86,
+      "text": "and resistance candle and this is the timing candle. In this case, it has not done well."
+    },
+    {
+      "start": 1181.86,
+      "end": 1186.34,
+      "text": "It has hit your stop loss twice and now also again it came and hit the stop loss."
+    },
+    {
+      "start": 1186.34,
+      "end": 1192.42,
+      "text": "So what you need to do? Always try to connect the predominant I and the predominant low."
+    },
+    {
+      "start": 1192.42,
+      "end": 1196.35,
+      "text": "Always."
+    },
+    {
+      "start": 1196.28,
+      "end": 1203.74,
+      "text": "Suppose if you want to trade this on August month, try to get the timing candle, the one"
+    },
+    {
+      "start": 1203.74,
+      "end": 1211.3,
+      "text": "hour price time candle, within the first week, with that candle you can trade the entire"
+    },
+    {
+      "start": 1211.3,
+      "end": 1213.1,
+      "text": "month."
+    },
+    {
+      "start": 1213.1,
+      "end": 1218.13,
+      "text": "For example, we will go and check how in case if you use this Time Price Square"
+    },
+    {
+      "start": 1218.13,
+      "end": 1222.8,
+      "text": "in June month to identify the July candle, we will go and see."
+    },
+    {
+      "start": 1223.12,
+      "end": 1230.08,
+      "text": "Now first what we do, we will go to the first June month and we will check where the high"
+    },
+    {
+      "start": 1230.08,
+      "end": 1232.86,
+      "text": "happened in June month."
+    },
+    {
+      "start": 1232.86,
+      "end": 1240.06,
+      "text": "This is May, this is also May."
+    },
+    {
+      "start": 1240.06,
+      "end": 1258.15,
+      "text": "June month the low was here and the high was somewhere here."
+    },
+    {
+      "start": 1258.15,
+      "end": 1264.38,
+      "text": "So the entire month the low is here and the high is here."
+    },
+    {
+      "start": 1264.38,
+      "end": 1268.12,
+      "text": "Now based on this we are going to trade July."
+    },
+    {
+      "start": 1268.12,
+      "end": 1274.82,
+      "text": "Now how to do that, again go here, mark this candle low."
+    },
+    {
+      "start": 1274.82,
+      "end": 1298.72,
+      "text": "This candle low was 8th June, 9.15 and the next candle was 25th June, 9.15."
+    },
+    {
+      "start": 1298.72,
+      "end": 1300.16,
+      "text": "I mark the high and low."
+    },
+    {
+      "start": 1300.16,
+      "end": 1311.4,
+      "text": "Now this is the timing candle, this is the support and resistance candle."
+    },
+    {
+      "start": 1311.4,
+      "end": 1315.64,
+      "text": "Now how to trade, very simple, first mark the high and low of the candle."
+    },
+    {
+      "start": 1315.64,
+      "end": 1324.45,
+      "text": "The high and low is already marked here, the high and low is already marked here and"
+    },
+    {
+      "start": 1324.45,
+      "end": 1326.29,
+      "text": "you will see the timing candle here."
+    },
+    {
+      "start": 1326.29,
+      "end": 1333.35,
+      "text": "High also will be here, low also will be here, everything the indicator will give."
+    },
+    {
+      "start": 1333.35,
+      "end": 1338.91,
+      "text": "Then once it close below that candle, wait for the retracement and go short and"
+    },
+    {
+      "start": 1338.91,
+      "end": 1340.74,
+      "text": "enjoy the trade."
+    },
+    {
+      "start": 1340.74,
+      "end": 1347.06,
+      "text": "Now what you can do, to capture this momentum on the downside, you can simply apply POB."
+    },
+    {
+      "start": 1347.06,
+      "end": 1349.46,
+      "text": "Now how to apply the POB?"
+    },
+    {
+      "start": 1349.46,
+      "end": 1353.58,
+      "text": "This candle closed below the timing candle."
+    },
+    {
+      "start": 1353.58,
+      "end": 1366.46,
+      "text": "So go to the POB, first mark this candle low, the low was 24.418 and the recent high"
+    },
+    {
+      "start": 1366.46,
+      "end": 1370.7,
+      "text": "because if you mark the POB in the timing candle you are going to get only very"
+    },
+    {
+      "start": 1370.7,
+      "end": 1374.96,
+      "text": "less points but we are going to trade this for the entire month."
+    },
+    {
+      "start": 1374.96,
+      "end": 1376.38,
+      "text": "So go to the recent high."
+    },
+    {
+      "start": 1376.38,
+      "end": 1382.86,
+      "text": "What was the recent high, 24.531."
+    },
+    {
+      "start": 1383.78,
+      "end": 1395.43,
+      "text": "Sir, it's in range can't finish."
+    },
+    {
+      "start": 1395.43,
+      "end": 1399.55,
+      "text": "Actually, this is old POB, maybe I will take the new POB."
+    },
+    {
+      "start": 1399.55,
+      "end": 1408.95,
+      "text": "Sir, that low is immediate next candle low or that candle?"
+    },
+    {
+      "start": 1408.95,
+      "end": 1410.53,
+      "text": "No, timing candle low."
+    },
+    {
+      "start": 1410.53,
+      "end": 1416.15,
+      "text": "But sir, in last class we understood that immediately next candle if low is gone."
+    },
+    {
+      "start": 1416.15,
+      "end": 1418.03,
+      "text": "No, it was timing candle low only."
+    },
+    {
+      "start": 1418.03,
+      "end": 1419.23,
+      "text": "Okay sir."
+    },
+    {
+      "start": 1419.23,
+      "end": 1422.15,
+      "text": "Then the high was 24.531."
+    },
+    {
+      "start": 1422.15,
+      "end": 1432.41,
+      "text": "All targets done on the downside?"
+    },
+    {
+      "start": 1432.41,
+      "end": 1433.97,
+      "text": "All the targets done?"
+    },
+    {
+      "start": 1433.97,
+      "end": 1435.33,
+      "text": "Yes sir."
+    },
+    {
+      "start": 1435.37,
+      "end": 1436.93,
+      "text": "This is how you need to capture the POB."
+    },
+    {
+      "start": 1436.93,
+      "end": 1438.73,
+      "text": "But sir, no retracement no?"
+    },
+    {
+      "start": 1438.73,
+      "end": 1440.37,
+      "text": "In this case no retracement."
+    },
+    {
+      "start": 1440.37,
+      "end": 1442.65,
+      "text": "I understand that."
+    },
+    {
+      "start": 1442.65,
+      "end": 1446.97,
+      "text": "Okay, you need to wait for the retracement to go short but in this there is no retracement."
+    },
+    {
+      "start": 1446.97,
+      "end": 1448.13,
+      "text": "So now what you can do?"
+    },
+    {
+      "start": 1448.13,
+      "end": 1451.34,
+      "text": "If there is no retracement, what to do now?"
+    },
+    {
+      "start": 1451.34,
+      "end": 1463.22,
+      "text": "Go to fortune signal, go to the lowest time frame and take the entry exactly"
+    },
+    {
+      "start": 1463.22,
+      "end": 1485.01,
+      "text": "it gave a cell here, it gave a G cell here, it closed below, you can go."
+    },
+    {
+      "start": 1485.01,
+      "end": 1486.01,
+      "text": "Bas, please."
+    },
+    {
+      "start": 1486.01,
+      "end": 1487.65,
+      "text": "Who is that?"
+    },
+    {
+      "start": 1487.65,
+      "end": 1491.27,
+      "text": "Who is that?"
+    },
+    {
+      "start": 1491.27,
+      "end": 1492.27,
+      "text": "Bas, put the mute."
+    },
+    {
+      "start": 1492.27,
+      "end": 1499.96,
+      "text": "Bas, do whatever you want to do."
+    },
+    {
+      "start": 1499.96,
+      "end": 1500.96,
+      "text": "Put the mute."
+    },
+    {
+      "start": 1500.96,
+      "end": 1501.96,
+      "text": "Jayaprakash, what is the doubt?"
+    },
+    {
+      "start": 1501.96,
+      "end": 1505.84,
+      "text": "Jayaprakash, what is the doubt?"
+    },
+    {
+      "start": 1505.84,
+      "end": 1506.84,
+      "text": "Okay."
+    },
+    {
+      "start": 1506.84,
+      "end": 1516.32,
+      "text": "Now let's go and do the same thing in stock."
+    },
+    {
+      "start": 1516.32,
+      "end": 1517.32,
+      "text": "Let's take Dixon."
+    },
+    {
+      "start": 1517.32,
+      "end": 1527.94,
+      "text": "Now first close the indicator, open the zigzag, the zigzag will automatically give"
+    },
+    {
+      "start": 1527.94,
+      "end": 1533.46,
+      "text": "you the high and low."
+    },
+    {
+      "start": 1533.46,
+      "end": 1546.12,
+      "text": "Now first we need to mark the June month high and the June month low."
+    },
+    {
+      "start": 1546.12,
+      "end": 1557.27,
+      "text": "This is June month low and June month high."
+    },
+    {
+      "start": 1557.27,
+      "end": 1563.5,
+      "text": "This is June month high."
+    },
+    {
+      "start": 1563.5,
+      "end": 1567.93,
+      "text": "Now we are going to mark it."
+    },
+    {
+      "start": 1567.93,
+      "end": 1569.59,
+      "text": "The previous candle is this one."
+    },
+    {
+      "start": 1569.59,
+      "end": 1579.62,
+      "text": "So we are going to mark 3rd June 12-15."
+    },
+    {
+      "start": 1579.62,
+      "end": 1581.58,
+      "text": "Then we need to mark the high."
+    },
+    {
+      "start": 1581.58,
+      "end": 1592.72,
+      "text": "The high was 18th June and the timing was 9-15 candle."
+    },
+    {
+      "start": 1592.72,
+      "end": 1594.72,
+      "text": "Now open the indicator."
+    },
+    {
+      "start": 1594.72,
+      "end": 1599.48,
+      "text": "The indicator will give you the timing candle and the support and resistance candle."
+    },
+    {
+      "start": 1599.48,
+      "end": 1600.48,
+      "text": "Now how to trade this?"
+    },
+    {
+      "start": 1600.48,
+      "end": 1601.48,
+      "text": "Let's go and see."
+    },
+    {
+      "start": 1601.48,
+      "end": 1615.5,
+      "text": "This is the timing candle high and low."
+    },
+    {
+      "start": 1615.5,
+      "end": 1617.68,
+      "text": "It closed below."
+    },
+    {
+      "start": 1617.68,
+      "end": 1623.93,
+      "text": "We need to go short and the stop loss, maybe you can keep this high, the stop"
+    },
+    {
+      "start": 1623.93,
+      "end": 1629.89,
+      "text": "loss got triggered, but there is no retracement, but there is no retracement."
+    },
+    {
+      "start": 1629.89,
+      "end": 1638.44,
+      "text": "So if there is no retracement, kindly go to the 5 minutes time frame, use fortune"
+    },
+    {
+      "start": 1638.44,
+      "end": 1645.46,
+      "text": "signals and take the trade and you can enjoy the full momentum."
+    },
+    {
+      "start": 1645.46,
+      "end": 1646.92,
+      "text": "You can put the P.O.B also."
+    },
+    {
+      "start": 1646.92,
+      "end": 1648.8,
+      "text": "Now let's go to P.O.B."
+    },
+    {
+      "start": 1648.8,
+      "end": 1651.04,
+      "text": "Now I will close this fortune signals."
+    },
+    {
+      "start": 1651.04,
+      "end": 1659.27,
+      "text": "Let's go and put the P.O.B."
+    },
+    {
+      "start": 1659.27,
+      "end": 1661.23,
+      "text": "So now this is the high of the candle."
+    },
+    {
+      "start": 1661.23,
+      "end": 1673.24,
+      "text": "So now go to the P.O.B, troll 0, 7, 1 and the low, you can take even this low or even"
+    },
+    {
+      "start": 1673.24,
+      "end": 1674.24,
+      "text": "this low."
+    },
+    {
+      "start": 1674.24,
+      "end": 1675.24,
+      "text": "Whichever low you want you can take."
+    },
+    {
+      "start": 1675.24,
+      "end": 1677.53,
+      "text": "Normally I go with the previous low only."
+    },
+    {
+      "start": 1677.53,
+      "end": 1690.08,
+      "text": "The previous low is 7, 11, 7, 1, 6, 11, 7, 1, 6, put the P.O.B."
+    },
+    {
+      "start": 1690.08,
+      "end": 1691.08,
+      "text": "All targets done?"
+    },
+    {
+      "start": 1691.08,
+      "end": 1694.96,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 1694.96,
+      "end": 1696.32,
+      "text": "Yes sir."
+    },
+    {
+      "start": 1696.32,
+      "end": 1700.87,
+      "text": "So the low is previous low or timing candle low?"
+    },
+    {
+      "start": 1700.87,
+      "end": 1701.87,
+      "text": "No boss."
+    },
+    {
+      "start": 1701.87,
+      "end": 1707.77,
+      "text": "When you are going to derive the P.O.B. target, don't use the timing candle low."
+    },
+    {
+      "start": 1707.77,
+      "end": 1711.63,
+      "text": "You will not get bigger picture."
+    },
+    {
+      "start": 1711.63,
+      "end": 1712.63,
+      "text": "Then previous low."
+    },
+    {
+      "start": 1712.63,
+      "end": 1713.63,
+      "text": "Previous low."
+    },
+    {
+      "start": 1713.63,
+      "end": 1718.18,
+      "text": "And sir what is the use of support line?"
+    },
+    {
+      "start": 1718.18,
+      "end": 1724.17,
+      "text": "Now let's come to the support line."
+    },
+    {
+      "start": 1724.17,
+      "end": 1731.25,
+      "text": "If the support line is on the downside, below the timing candle, the support and"
+    },
+    {
+      "start": 1731.25,
+      "end": 1738.65,
+      "text": "resistance line will act as a major support and then it will move."
+    },
+    {
+      "start": 1738.65,
+      "end": 1744.25,
+      "text": "Suppose if the support and resistance on the higher side here, it will go and reject"
+    },
+    {
+      "start": 1744.25,
+      "end": 1748.34,
+      "text": "here and it will come down."
+    },
+    {
+      "start": 1748.34,
+      "end": 1756.14,
+      "text": "If the support and resistance line and the timing candle line both are within convergence,"
+    },
+    {
+      "start": 1756.14,
+      "end": 1759.74,
+      "text": "this talk is going to do mad."
+    },
+    {
+      "start": 1759.74,
+      "end": 1761.42,
+      "text": "That is what you need to understand."
+    },
+    {
+      "start": 1761.42,
+      "end": 1766.94,
+      "text": "If the support and resistance candle and the timing candle both are within the timing"
+    },
+    {
+      "start": 1766.94,
+      "end": 1772.42,
+      "text": "candle high and low, then this talk is going to bust on one side."
+    },
+    {
+      "start": 1772.42,
+      "end": 1774.94,
+      "text": "It may be on the higher side, it may be on the lower side."
+    },
+    {
+      "start": 1774.94,
+      "end": 1777.68,
+      "text": "Can we have an example sir?"
+    },
+    {
+      "start": 1777.68,
+      "end": 1779.96,
+      "text": "If there is an example, I will show you."
+    },
+    {
+      "start": 1779.96,
+      "end": 1782.12,
+      "text": "As of now, I am not able to see any example here."
+    },
+    {
+      "start": 1782.12,
+      "end": 1785.58,
+      "text": "But normally you will get lot of examples when you do the homework."
+    },
+    {
+      "start": 1785.58,
+      "end": 1791.86,
+      "text": "But in this case, suppose it breaks below, possibility that it will come and take the"
+    },
+    {
+      "start": 1791.86,
+      "end": 1796.87,
+      "text": "support here and from there it will move."
+    },
+    {
+      "start": 1796.87,
+      "end": 1798.25,
+      "text": "Then you can watch it."
+    },
+    {
+      "start": 1798.25,
+      "end": 1802.11,
+      "text": "If it is taking a support here, you should understand that okay, the market is going"
+    },
+    {
+      "start": 1802.11,
+      "end": 1803.11,
+      "text": "to bottom out."
+    },
+    {
+      "start": 1803.11,
+      "end": 1805.19,
+      "text": "Dixson is going to bottom out and we need to trade from here."
+    },
+    {
+      "start": 1806.21,
+      "end": 1811.41,
+      "text": "You can add one quantity here based on fortune signal and you can add another quantity here"
+    },
+    {
+      "start": 1811.41,
+      "end": 1812.61,
+      "text": "and you can write the show."
+    },
+    {
+      "start": 1812.61,
+      "end": 1820.19,
+      "text": "Suppose if the support and resistance line is going to be on the top, it happens."
+    },
+    {
+      "start": 1820.19,
+      "end": 1823.73,
+      "text": "Then it will go here and it will reject here and it will come down."
+    },
+    {
+      "start": 1823.73,
+      "end": 1825.61,
+      "text": "So you need to be very careful here."
+    },
+    {
+      "start": 1825.61,
+      "end": 1830.21,
+      "text": "If it is rejecting the resistance candle, high and low, then you need to exit part"
+    },
+    {
+      "start": 1830.21,
+      "end": 1832.29,
+      "text": "of your positions."
+    },
+    {
+      "start": 1832.29,
+      "end": 1837.22,
+      "text": "Use fortune signals for that to exit or even POB third target to exit."
+    },
+    {
+      "start": 1837.7,
+      "end": 1840.42,
+      "text": "Now let us go and check some other counter."
+    },
+    {
+      "start": 1840.42,
+      "end": 1841.54,
+      "text": "Now let us take BSE."
+    },
+    {
+      "start": 1843.55,
+      "end": 1844.67,
+      "text": "Now first what we need to do?"
+    },
+    {
+      "start": 1846.07,
+      "end": 1853.49,
+      "text": "First understand the June month candle high and low first."
+    },
+    {
+      "start": 1853.49,
+      "end": 1854.77,
+      "text": "So where is the June month here?"
+    },
+    {
+      "start": 1856.05,
+      "end": 1858.88,
+      "text": "The June month low is here."
+    },
+    {
+      "start": 1861.22,
+      "end": 1864.61,
+      "text": "The June month high is here."
+    },
+    {
+      "start": 1867.33,
+      "end": 1871.92,
+      "text": "Now we are going to draw the candle."
+    },
+    {
+      "start": 1872.85,
+      "end": 1874.13,
+      "text": "Sorry 1 hour price time square."
+    },
+    {
+      "start": 1875.15,
+      "end": 1882.47,
+      "text": "Now this is 8th June, 9.15 candle."
+    },
+    {
+      "start": 1884.96,
+      "end": 1892.85,
+      "text": "Then 17th June, 9.15 candle."
+    },
+    {
+      "start": 1892.85,
+      "end": 1893.35,
+      "text": "Put OK."
+    },
+    {
+      "start": 1898.42,
+      "end": 1902.26,
+      "text": "Now when the candle came, 22nd June itself the timing candle came."
+    },
+    {
+      "start": 1903.14,
+      "end": 1904.66,
+      "text": "But we need to trade July."
+    },
+    {
+      "start": 1904.66,
+      "end": 1909.54,
+      "text": "You can even trade this and you can enjoy the trend."
+    },
+    {
+      "start": 1909.54,
+      "end": 1915.86,
+      "text": "But normally what I will tell my people is try to take the low of the previous month"
+    },
+    {
+      "start": 1915.86,
+      "end": 1921.22,
+      "text": "and the high of the previous month, put it in the indicator and trade."
+    },
+    {
+      "start": 1921.22,
+      "end": 1922.9,
+      "text": "Now in this case what happened?"
+    },
+    {
+      "start": 1922.9,
+      "end": 1924.1,
+      "text": "This is the timing candle."
+    },
+    {
+      "start": 1926.64,
+      "end": 1928.4,
+      "text": "This is the support and resistance candle."
+    },
+    {
+      "start": 1929.84,
+      "end": 1930.56,
+      "text": "Now watch this."
+    },
+    {
+      "start": 1932.32,
+      "end": 1936.98,
+      "text": "After the timing candle, the market closed below."
+    },
+    {
+      "start": 1940.39,
+      "end": 1942.23,
+      "text": "Now we need to wait for the retracement."
+    },
+    {
+      "start": 1942.23,
+      "end": 1943.91,
+      "text": "But again the retracement has not happened."
+    },
+    {
+      "start": 1943.91,
+      "end": 1944.87,
+      "text": "No problem."
+    },
+    {
+      "start": 1944.87,
+      "end": 1948.95,
+      "text": "But the support and resistance candle will give lot of support here."
+    },
+    {
+      "start": 1952.4,
+      "end": 1955.12,
+      "text": "Once it breaks that, it will be a free fall."
+    },
+    {
+      "start": 1957.7,
+      "end": 1959.22,
+      "text": "Now again how to get the targets?"
+    },
+    {
+      "start": 1959.94,
+      "end": 1961.06,
+      "text": "Now it closed below."
+    },
+    {
+      "start": 1961.78,
+      "end": 1963.62,
+      "text": "First we can go to the POB."
+    },
+    {
+      "start": 1964.42,
+      "end": 1966.5,
+      "text": "Put the timing candle low first."
+    },
+    {
+      "start": 1966.5,
+      "end": 1967.46,
+      "text": "3982."
+    },
+    {
+      "start": 1969.87,
+      "end": 1971.23,
+      "text": "Then the recent high."
+    },
+    {
+      "start": 1971.23,
+      "end": 1972.19,
+      "text": "Where is the recent high?"
+    },
+    {
+      "start": 1972.19,
+      "end": 1973.63,
+      "text": "You can take even this high."
+    },
+    {
+      "start": 1973.63,
+      "end": 1975.07,
+      "text": "You can take even this high."
+    },
+    {
+      "start": 1975.07,
+      "end": 1979.31,
+      "text": "But from year to year it is more than 5% to move."
+    },
+    {
+      "start": 1979.31,
+      "end": 1981.31,
+      "text": "So we can go to the recent high."
+    },
+    {
+      "start": 1981.31,
+      "end": 1984.27,
+      "text": "You can take this high which is 4079."
+    },
+    {
+      "start": 1987.49,
+      "end": 1988.77,
+      "text": "4079."
+    },
+    {
+      "start": 1989.41,
+      "end": 1989.97,
+      "text": "Put OK."
+    },
+    {
+      "start": 1990.96,
+      "end": 1991.68,
+      "text": "Open POB."
+    },
+    {
+      "start": 1995.75,
+      "end": 1996.63,
+      "text": "Five targets done."
+    },
+    {
+      "start": 1999.47,
+      "end": 2003.39,
+      "text": "Sir, when it is retracing after breaking low of timing candle."
+    },
+    {
+      "start": 2003.95,
+      "end": 2009.31,
+      "text": "Then sir we are seeing when it is retracing after breaking the low of timing candle, sir."
+    },
+    {
+      "start": 2009.31,
+      "end": 2009.79,
+      "text": "Yeah."
+    },
+    {
+      "start": 2009.79,
+      "end": 2014.43,
+      "text": "Then we are seeing that below there is support line."
+    },
+    {
+      "start": 2014.43,
+      "end": 2018.75,
+      "text": "Then should we be cautious that it may take that point?"
+    },
+    {
+      "start": 2018.75,
+      "end": 2021.63,
+      "text": "You can be cautious otherwise you have no fortune signals."
+    },
+    {
+      "start": 2021.63,
+      "end": 2023.23,
+      "text": "If it is in cell, be in cell only, no?"
+    },
+    {
+      "start": 2023.95,
+      "end": 2024.67,
+      "text": "OK sir, no."
+    },
+    {
+      "start": 2026.1,
+      "end": 2031.06,
+      "text": "Now this timing candle is valid till you get the next zigzag."
+    },
+    {
+      "start": 2032.02,
+      "end": 2033.78,
+      "text": "Now if I open the zigzag now."
+    },
+    {
+      "start": 2040.59,
+      "end": 2041.87,
+      "text": "You got the new zigzag here?"
+    },
+    {
+      "start": 2044.88,
+      "end": 2045.12,
+      "text": "Yes."
+    },
+    {
+      "start": 2046.16,
+      "end": 2047.04,
+      "text": "Now what we can do?"
+    },
+    {
+      "start": 2047.68,
+      "end": 2051.92,
+      "text": "From this high to this low to get the new one over price time square."
+    },
+    {
+      "start": 2052.63,
+      "end": 2054.31,
+      "text": "So now I will show you how to do that."
+    },
+    {
+      "start": 2056.9,
+      "end": 2058.26,
+      "text": "Now I am going to take this high."
+    },
+    {
+      "start": 2061.12,
+      "end": 2067.76,
+      "text": "The high was 17th June, 915 candle."
+    },
+    {
+      "start": 2068.48,
+      "end": 2077.95,
+      "text": "And the low was 7th July, 915 candle."
+    },
+    {
+      "start": 2077.95,
+      "end": 2078.83,
+      "text": "So now put OK."
+    },
+    {
+      "start": 2080.96,
+      "end": 2083.84,
+      "text": "Now we got only the support and resistance candle here."
+    },
+    {
+      "start": 2083.84,
+      "end": 2084.4,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 2089.2,
+      "end": 2091.52,
+      "text": "The timing candle is coming only when?"
+    },
+    {
+      "start": 2091.52,
+      "end": 2093.28,
+      "text": "23rd July."
+    },
+    {
+      "start": 2095.78,
+      "end": 2099.86,
+      "text": "Now you know which candle is going to be the price time square for BSE"
+    },
+    {
+      "start": 2100.58,
+      "end": 2104.9,
+      "text": "in the month of July which is happening on 23rd of July."
+    },
+    {
+      "start": 2104.9,
+      "end": 2107.78,
+      "text": "So you can mark that candle high and low and take the trade."
+    },
+    {
+      "start": 2107.78,
+      "end": 2108.34,
+      "text": "Understood."
+    },
+    {
+      "start": 2110.1,
+      "end": 2113.54,
+      "text": "Now this support and resistance till you get the timing candle"
+    },
+    {
+      "start": 2113.54,
+      "end": 2115.7,
+      "text": "which is going to happen on 23rd."
+    },
+    {
+      "start": 2115.7,
+      "end": 2121.22,
+      "text": "This support and resistance candle will give lot of resistance for the market."
+    },
+    {
+      "start": 2124.18,
+      "end": 2124.66,
+      "text": "Understood."
+    },
+    {
+      "start": 2126.87,
+      "end": 2127.83,
+      "text": "Yes sir."
+    },
+    {
+      "start": 2127.83,
+      "end": 2130.71,
+      "text": "But the trading we need to trade only on the timing candle."
+    },
+    {
+      "start": 2132.45,
+      "end": 2133.73,
+      "text": "Now we need to understand."
+    },
+    {
+      "start": 2133.73,
+      "end": 2135.49,
+      "text": "OK, now what is happening to the market?"
+    },
+    {
+      "start": 2135.49,
+      "end": 2138.69,
+      "text": "Whether it is not able to break the support and resistance candle, go short."
+    },
+    {
+      "start": 2140.21,
+      "end": 2140.77,
+      "text": "No problem."
+    },
+    {
+      "start": 2142.72,
+      "end": 2143.28,
+      "text": "Understood."
+    },
+    {
+      "start": 2144.45,
+      "end": 2147.81,
+      "text": "Now let us go and trade this in gold."
+    },
+    {
+      "start": 2149.23,
+      "end": 2151.39,
+      "text": "Sir, just one doubt if I may."
+    },
+    {
+      "start": 2151.39,
+      "end": 2152.19,
+      "text": "Yeah."
+    },
+    {
+      "start": 2152.19,
+      "end": 2156.11,
+      "text": "Sir, in the zigzag you had put the standard deviation as 50 instead of 100."
+    },
+    {
+      "start": 2156.11,
+      "end": 2157.87,
+      "text": "Any particular reason for that, sir?"
+    },
+    {
+      "start": 2157.87,
+      "end": 2160.35,
+      "text": "Normally I go with 100 because I do not want to trade"
+    },
+    {
+      "start": 2160.35,
+      "end": 2161.95,
+      "text": "because this is actually 50-50."
+    },
+    {
+      "start": 2161.95,
+      "end": 2163.07,
+      "text": "Can you trade all these stocks?"
+    },
+    {
+      "start": 2164.32,
+      "end": 2166.82,
+      "text": "OK, got it."
+    },
+    {
+      "start": 2167.86,
+      "end": 2169.22,
+      "text": "So I always keep 100."
+    },
+    {
+      "start": 2170.37,
+      "end": 2171.97,
+      "text": "Sometimes I keep 150 also."
+    },
+    {
+      "start": 2173.22,
+      "end": 2175.78,
+      "text": "See once in a month if you get one entry that is enough."
+    },
+    {
+      "start": 2178.79,
+      "end": 2179.59,
+      "text": "Understood sir."
+    },
+    {
+      "start": 2179.59,
+      "end": 2180.23,
+      "text": "Yeah."
+    },
+    {
+      "start": 2180.23,
+      "end": 2188.08,
+      "text": "Sir, how many times you trade?"
+    },
+    {
+      "start": 2188.08,
+      "end": 2189.12,
+      "text": "How many times you trade?"
+    },
+    {
+      "start": 2189.12,
+      "end": 2189.28,
+      "text": "No."
+    },
+    {
+      "start": 2191.54,
+      "end": 2196.74,
+      "text": "For example, you decided to trade only Dixen and you need only one one hour candle for the month."
+    },
+    {
+      "start": 2196.74,
+      "end": 2197.3,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 2198.26,
+      "end": 2199.22,
+      "text": "Right, yeah."
+    },
+    {
+      "start": 2199.22,
+      "end": 2200.02,
+      "text": "Great."
+    },
+    {
+      "start": 2200.02,
+      "end": 2201.38,
+      "text": "So one candle is enough."
+    },
+    {
+      "start": 2201.38,
+      "end": 2206.37,
+      "text": "You can even put 100-100 and then find out the candle and whenever the candle comes, come and trade."
+    },
+    {
+      "start": 2206.37,
+      "end": 2207.01,
+      "text": "Understood sir."
+    },
+    {
+      "start": 2207.01,
+      "end": 2210.05,
+      "text": "But why I am telling you should get within the first seven days"
+    },
+    {
+      "start": 2210.05,
+      "end": 2213.97,
+      "text": "because you are going to give the entire 23 days to be with the market."
+    },
+    {
+      "start": 2213.97,
+      "end": 2214.85,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 2214.85,
+      "end": 2215.97,
+      "text": "Yeah, yeah."
+    },
+    {
+      "start": 2215.97,
+      "end": 2221.49,
+      "text": "That is why I am telling you try to get the timing candle within the first week of the month."
+    },
+    {
+      "start": 2224.31,
+      "end": 2228.47,
+      "text": "If the candle is going to be very small, it's a jackpot trade."
+    },
+    {
+      "start": 2229.89,
+      "end": 2230.37,
+      "text": "Got it."
+    },
+    {
+      "start": 2230.37,
+      "end": 2231.17,
+      "text": "Right sir."
+    },
+    {
+      "start": 2231.17,
+      "end": 2232.53,
+      "text": "It's a jackpot trade."
+    },
+    {
+      "start": 2233.79,
+      "end": 2234.03,
+      "text": "OK."
+    },
+    {
+      "start": 2234.83,
+      "end": 2236.83,
+      "text": "Now let's go and check XAEOS BT."
+    },
+    {
+      "start": 2237.7,
+      "end": 2243.06,
+      "text": "Sir, in this bank Nifty you have given this timing 13-15 on 15th July."
+    },
+    {
+      "start": 2243.62,
+      "end": 2250.9,
+      "text": "But during the previous class, you said that till 17th July, the combo timing is valid."
+    },
+    {
+      "start": 2250.9,
+      "end": 2251.86,
+      "text": "So what is this?"
+    },
+    {
+      "start": 2251.86,
+      "end": 2253.22,
+      "text": "Madam, that is five minutes."
+    },
+    {
+      "start": 2253.22,
+      "end": 2254.26,
+      "text": "This is one hour, madam."
+    },
+    {
+      "start": 2256.15,
+      "end": 2260.15,
+      "text": "But then this timing we have to think or we have to think about that timing only?"
+    },
+    {
+      "start": 2260.15,
+      "end": 2261.75,
+      "text": "Madam, that is five minutes candle."
+    },
+    {
+      "start": 2261.75,
+      "end": 2263.75,
+      "text": "This is one hour price time square candle, madam."
+    },
+    {
+      "start": 2263.75,
+      "end": 2265.35,
+      "text": "Both are different completely."
+    },
+    {
+      "start": 2266.19,
+      "end": 2267.71,
+      "text": "Whichever you want to trade, you trade."
+    },
+    {
+      "start": 2268.43,
+      "end": 2268.83,
+      "text": "OK."
+    },
+    {
+      "start": 2270.05,
+      "end": 2270.29,
+      "text": "OK."
+    },
+    {
+      "start": 2270.29,
+      "end": 2271.41,
+      "text": "This is a separate system."
+    },
+    {
+      "start": 2271.41,
+      "end": 2272.53,
+      "text": "That is a separate system."
+    },
+    {
+      "start": 2272.53,
+      "end": 2276.13,
+      "text": "That bank Nifty five minutes candle is based on the cyclic line."
+    },
+    {
+      "start": 2276.13,
+      "end": 2277.33,
+      "text": "This is not cyclic line."
+    },
+    {
+      "start": 2278.53,
+      "end": 2279.25,
+      "text": "OK."
+    },
+    {
+      "start": 2279.25,
+      "end": 2280.37,
+      "text": "This is not cyclic line."
+    },
+    {
+      "start": 2281.07,
+      "end": 2281.71,
+      "text": "So now let's go and check it."
+    },
+    {
+      "start": 2281.71,
+      "end": 2286.99,
+      "text": "And sir, do we have to adjust the numbers there, levels?"
+    },
+    {
+      "start": 2286.99,
+      "end": 2288.91,
+      "text": "No need to adjust."
+    },
+    {
+      "start": 2289.71,
+      "end": 2290.91,
+      "text": "Stay with 50-50."
+    },
+    {
+      "start": 2291.86,
+      "end": 2292.98,
+      "text": "50-50."
+    },
+    {
+      "start": 2292.98,
+      "end": 2293.94,
+      "text": "OK."
+    },
+    {
+      "start": 2293.94,
+      "end": 2294.74,
+      "text": "Thank you."
+    },
+    {
+      "start": 2294.74,
+      "end": 2296.26,
+      "text": "Now let's go to XAEOS BT."
+    },
+    {
+      "start": 2300.9,
+      "end": 2305.89,
+      "text": "Now we got an high, we got a low."
+    },
+    {
+      "start": 2305.89,
+      "end": 2306.29,
+      "text": "Correct."
+    },
+    {
+      "start": 2310.15,
+      "end": 2312.55,
+      "text": "Now we are going to do the one hour price time square."
+    },
+    {
+      "start": 2312.55,
+      "end": 2313.67,
+      "text": "Now open the indicator."
+    },
+    {
+      "start": 2325.47,
+      "end": 2328.11,
+      "text": "Now we got the price time square candle here."
+    },
+    {
+      "start": 2328.11,
+      "end": 2330.19,
+      "text": "Sorry, the timing candle here."
+    },
+    {
+      "start": 2333.87,
+      "end": 2335.63,
+      "text": "And see the support and resistance candle."
+    },
+    {
+      "start": 2335.63,
+      "end": 2339.79,
+      "text": "How that market is rejecting exactly at the support and resistance candle."
+    },
+    {
+      "start": 2339.79,
+      "end": 2340.59,
+      "text": "Are you able to see it?"
+    },
+    {
+      "start": 2341.23,
+      "end": 2341.79,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 2342.95,
+      "end": 2343.91,
+      "text": "Now what happened here?"
+    },
+    {
+      "start": 2344.55,
+      "end": 2348.95,
+      "text": "It closed above, got rejected at the support and resistance candle,"
+    },
+    {
+      "start": 2348.95,
+      "end": 2353.75,
+      "text": "again came back, gave the entry here, and the retracement happened here."
+    },
+    {
+      "start": 2356.21,
+      "end": 2356.53,
+      "text": "Right."
+    },
+    {
+      "start": 2357.68,
+      "end": 2359.6,
+      "text": "You need to take the entry and be in long."
+    },
+    {
+      "start": 2360.67,
+      "end": 2363.63,
+      "text": "If it breaks this support and resistance candle on the higher side,"
+    },
+    {
+      "start": 2363.63,
+      "end": 2365.92,
+      "text": "it is going to give momentum."
+    },
+    {
+      "start": 2365.92,
+      "end": 2366.4,
+      "text": "Understood?"
+    },
+    {
+      "start": 2369.11,
+      "end": 2370.98,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 2370.98,
+      "end": 2372.34,
+      "text": "But what you need to do is,"
+    },
+    {
+      "start": 2374.91,
+      "end": 2379.92,
+      "text": "at least you need to keep 2-3 counters and trade."
+    },
+    {
+      "start": 2380.83,
+      "end": 2382.27,
+      "text": "Now this is in spotted."
+    },
+    {
+      "start": 2383.79,
+      "end": 2385.79,
+      "text": "And you think the stop loss will be a little high."
+    },
+    {
+      "start": 2385.79,
+      "end": 2386.35,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 2389.23,
+      "end": 2390.11,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 2390.11,
+      "end": 2390.91,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 2390.91,
+      "end": 2393.71,
+      "text": "You want only small stop loss for big profit."
+    },
+    {
+      "start": 2393.71,
+      "end": 2394.67,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 2394.67,
+      "end": 2395.71,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 2396.43,
+      "end": 2397.07,
+      "text": "Everyone is."
+    },
+    {
+      "start": 2397.07,
+      "end": 2397.71,
+      "text": "Always."
+    },
+    {
+      "start": 2397.71,
+      "end": 2398.75,
+      "text": "Always."
+    },
+    {
+      "start": 2398.75,
+      "end": 2399.55,
+      "text": "Always."
+    },
+    {
+      "start": 2399.55,
+      "end": 2399.87,
+      "text": "Yes."
+    },
+    {
+      "start": 2401.55,
+      "end": 2403.07,
+      "text": "That's why we come to you."
+    },
+    {
+      "start": 2403.07,
+      "end": 2405.47,
+      "text": "Our face will be looking like Vadivelu,"
+    },
+    {
+      "start": 2405.47,
+      "end": 2406.83,
+      "text": "but we want only Aishwarya Rai."
+    },
+    {
+      "start": 2406.83,
+      "end": 2417.71,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 2410.59,
+      "end": 2419.09,
+      "text": "Yes sir, yes sir, yes sir. Human mentality. At least think positive, at least think bigger."
+    },
+    {
+      "start": 2419.09,
+      "end": 2426.83,
+      "text": "This is too much, too much, okay. Right, now let's go and check that, how to do that."
+    },
+    {
+      "start": 2426.83,
+      "end": 2436.39,
+      "text": "First what you do is, go to Nifty. Now, check the closing price of the Nifty of the"
+    },
+    {
+      "start": 2436.39,
+      "end": 2445.88,
+      "text": "last month. For example, if I go to daily, now watch this very carefully, go to the"
+    },
+    {
+      "start": 2445.96,
+      "end": 2451.24,
+      "text": "last day of the month, which was July, sorry, which was June. So now, what was the June"
+    },
+    {
+      "start": 2453.21,
+      "end": 2466.88,
+      "text": "closing price? What was the June closing price? 23865. Which is near to 23900?"
+    },
+    {
+      "start": 2467.9,
+      "end": 2482.35,
+      "text": "Yes sir. Yes. Now, let's go to 23900 call. Done. I have taken, but you need to take"
+    },
+    {
+      "start": 2482.35,
+      "end": 2488.56,
+      "text": "monthly only, because we are going to trade the entire month. Yes or no? Yes sir."
+    },
+    {
+      "start": 2488.56,
+      "end": 2500.89,
+      "text": "Yes sir. So, we need to take monthly 23900 call. Now, change it to 1 hour. Now, mark,"
+    },
+    {
+      "start": 2500.89,
+      "end": 2516.48,
+      "text": "now mark the predominant high in June, the predominant low in June. This is the"
+    },
+    {
+      "start": 2516.48,
+      "end": 2521.96,
+      "text": "predominant high and predominant low of June month. Now, we are going to mark the 1 hour"
+    },
+    {
+      "start": 2521.96,
+      "end": 2538.16,
+      "text": "price time square. The high was, happened on 25th June. The predominant means maximum of all."
+    },
+    {
+      "start": 2538.4,
+      "end": 2541.92,
+      "text": "Not the recent high and low, you can take that also, but normally I will go with"
+    },
+    {
+      "start": 2541.92,
+      "end": 2560.97,
+      "text": "predominant high and low. Okay, 1115 candle. This one is this candle. Now, watch this."
+    },
+    {
+      "start": 2562.57,
+      "end": 2566.57,
+      "text": "The timing candle and the support and resistance candle are merging together,"
+    },
+    {
+      "start": 2566.57,
+      "end": 2577.98,
+      "text": "yes or no? Yes sir. Were you able to see the merging here? Yes. Now, possibility that"
+    },
+    {
+      "start": 2577.98,
+      "end": 2581.98,
+      "text": "it is going to give a bigger momentum on the upper side or on the lower side. Now, let's"
+    },
+    {
+      "start": 2581.98,
+      "end": 2594.52,
+      "text": "go to the first timing candle. The timing candle was here. Yes or no? Yes sir. It closed above,"
+    },
+    {
+      "start": 2594.52,
+      "end": 2599.08,
+      "text": "you got a retracement. Now, in this case, the stop loss is only 40 points or even if you take"
+    },
+    {
+      "start": 2599.08,
+      "end": 2606.44,
+      "text": "the recent low also or even this low also, it is only roughly around 100 points. For 100 points,"
+    },
+    {
+      "start": 2606.44,
+      "end": 2615.12,
+      "text": "it gave you 300 points on the higher side. Now, it closed below. Now, this candle will"
+    },
+    {
+      "start": 2615.12,
+      "end": 2625.77,
+      "text": "give lot of resistance. This candle will give lot of resistance. But now, you got the new"
+    },
+    {
+      "start": 2627.48,
+      "end": 2644.33,
+      "text": "zigzag, yes or no? Yes. Now, mark that new zigzag. Now, you got the timing candle."
+    },
+    {
+      "start": 2647.36,
+      "end": 2651.92,
+      "text": "It closed above, wait for the retracement, take the trade. But where is the resistance?"
+    },
+    {
+      "start": 2651.92,
+      "end": 2660.78,
+      "text": "The resistance is here. Understood? Yes sir. So now, instead of doing this in spot,"
+    },
+    {
+      "start": 2660.78,
+      "end": 2668.51,
+      "text": "you can do this in option itself. Faster it will be that line. Stop loss is very small"
+    },
+    {
+      "start": 2668.51,
+      "end": 2677.16,
+      "text": "and you can enjoy the profit. Faster it will be that line. Huh? Faster it will be that"
+    },
+    {
+      "start": 2677.16,
+      "end": 2684.3,
+      "text": "line, red line. This is the resistance level. Okay. Now, let's take BSE. Let's take BSE."
+    },
+    {
+      "start": 2685.31,
+      "end": 2693.68,
+      "text": "Now, let's go to daily. Now, check the closing price of the last month."
+    },
+    {
+      "start": 2693.68,
+      "end": 2704.46,
+      "text": "The closing price of the last month was 3865. You can take 3850 or 3900 or 3800. But always"
+    },
+    {
+      "start": 2704.46,
+      "end": 2714.6,
+      "text": "try to trade the rounding number. Don't trade the intermediary numbers. Never."
+    },
+    {
+      "start": 2717.6,
+      "end": 2725.68,
+      "text": "Always go for the rounding number. So now, in this case, it was 3865. So, which one is"
+    },
+    {
+      "start": 2725.68,
+      "end": 2741.82,
+      "text": "near to 3865? 3900. 3900. So now, first we will go to 3900 call. Now, one hour,"
+    },
+    {
+      "start": 2745.08,
+      "end": 2752.36,
+      "text": "go to the previous I which happened in June. This is 15 and now you are getting here 7th July."
+    },
+    {
+      "start": 2752.36,
+      "end": 2759.58,
+      "text": "But we need to trade. We need to trade in July. Yes or no? Yes sir. So now, what we"
+    },
+    {
+      "start": 2759.58,
+      "end": 2770.36,
+      "text": "can do, little bit common sense. This is the I and in the June month, this was somewhere around,"
+    },
+    {
+      "start": 2770.36,
+      "end": 2780.38,
+      "text": "the low was somewhere here. Yes or no? Yes. Okay. Now, what you can do, simply go and"
+    },
+    {
+      "start": 2780.38,
+      "end": 2812.19,
+      "text": "take that candle I, 15th June, 215 candle. Sir, here we are not following that low and low"
+    },
+    {
+      "start": 2812.91,
+      "end": 2835.23,
+      "text": "of generated figure. Okay, current one. Now, you got the candle to trade. That candle is coming on"
+    },
+    {
+      "start": 2835.23,
+      "end": 2847.2,
+      "text": "7th of July. Are you able to see it? Yes sir. Yes sir. The candle high was 63.5, low was 57.8."
+    },
+    {
+      "start": 2847.2,
+      "end": 2855.05,
+      "text": "Now, what is the stop loss here? 5 rupees? Yes sir. Now, now let's watch that."
+    },
+    {
+      "start": 2856.38,
+      "end": 2862.75,
+      "text": "First, it closed below the timing candle. You went short. This is the timing candle."
+    },
+    {
+      "start": 2863.31,
+      "end": 2869.07,
+      "text": "It closed below. You went short, but stop loss got triggered. Yes or no? Yes sir. Yes sir."
+    },
+    {
+      "start": 2869.07,
+      "end": 2874.54,
+      "text": "Now, again what you can do, wait for the retracement. Take the entry here. Stop loss"
+    },
+    {
+      "start": 2874.54,
+      "end": 2884.88,
+      "text": "this low and you can trade the entire month. Stop loss is only 5 rupees. Right. Now,"
+    },
+    {
+      "start": 2884.88,
+      "end": 2888.4,
+      "text": "let's take, don't trade this in reliance, reliance and all. You will be wasting your time."
+    },
+    {
+      "start": 2889.93,
+      "end": 2902.75,
+      "text": "Now, let's go to ABB. Go to the first spot chart. Why we are going to spot chart?"
+    },
+    {
+      "start": 2904.03,
+      "end": 2908.83,
+      "text": "Price to get. Which type price we need to select. For that only we are going to"
+    },
+    {
+      "start": 2908.83,
+      "end": 2916.51,
+      "text": "spot chart. Otherwise, nothing. Understood? Yes sir. Now, 30th June, the price was,"
+    },
+    {
+      "start": 2916.51,
+      "end": 2923.15,
+      "text": "closing price was 7031. So, we can straight away go to 7000 call or 7000 put. Okay."
+    },
+    {
+      "start": 2924.12,
+      "end": 2939.23,
+      "text": "Now, let's take the put. Now, go to one hour time frame. Now, this is a high 11th June and this is"
+    },
+    {
+      "start": 2939.23,
+      "end": 2962.4,
+      "text": "the low 23rd June. So, now mark it. So, why we choose put chart? No, no. You can do this in"
+    },
+    {
+      "start": 2962.4,
+      "end": 2970.6,
+      "text": "call also. Now, this is the timing candle. Yes. Every time rejection, it closed below."
+    },
+    {
+      "start": 2971.16,
+      "end": 2977.77,
+      "text": "Till now, it is not able to cross. So, now again when it closed below this support and"
+    },
+    {
+      "start": 2977.77,
+      "end": 2986.27,
+      "text": "resistance candle, it will go to 0 also. Option writer. Now, the same thing we will go to the"
+    },
+    {
+      "start": 2986.27,
+      "end": 2988.83,
+      "text": "call. We will go to the call."
+    },
+    {
+      "start": 2995.83,
+      "end": 3003.66,
+      "text": "Now, the call here, if you take the, this is the high and this is the low. Now, let's"
+    },
+    {
+      "start": 3003.66,
+      "end": 3017.15,
+      "text": "go and mark the high and low. This is the low and this is the, this is the timing handle."
+    },
+    {
+      "start": 3017.15,
+      "end": 3025.62,
+      "text": "Close to below, retracement done, game over. What is the stop loss here? The stop"
+    },
+    {
+      "start": 3025.62,
+      "end": 3030.73,
+      "text": "loss is roughly around 19 points. If you take the recent high also, the stop loss"
+    },
+    {
+      "start": 3031.17,
+      "end": 3036.17,
+      "text": "is roughly around mostly 35 points. For 35 points, how much it has given as of now?"
+    },
+    {
+      "start": 3036.17,
+      "end": 3045.98,
+      "text": "From 360 to 120. The low retracement here. No, no, the retracement happened here."
+    },
+    {
+      "start": 3045.98,
+      "end": 3053.32,
+      "text": "Sir, but this happened in June, sir. Yeah, 22nd June it happened. So, we can"
+    },
+    {
+      "start": 3053.32,
+      "end": 3058.32,
+      "text": "avoid this. But we marked the levels only at the end of June."
+    },
+    {
+      "start": 3058.32,
+      "end": 3063.18,
+      "text": "Yeah, yeah. Now, what you can do? You can take this low also. If you want to"
+    },
+    {
+      "start": 3063.62,
+      "end": 3072.15,
+      "text": "trade in July, this high, because this is the 29th June, where it made the low. So,"
+    },
+    {
+      "start": 3072.15,
+      "end": 3085.18,
+      "text": "now you can take this also. Now, let's take that to trade the July. Got it?"
+    },
+    {
+      "start": 3085.18,
+      "end": 3090.81,
+      "text": "Now, we are going to trade July. When the candle happened, it came, the candle"
+    },
+    {
+      "start": 3090.81,
+      "end": 3097.16,
+      "text": "happened on 6th of July. This is the timing candle. It went up, again gave the"
+    },
+    {
+      "start": 3097.16,
+      "end": 3102.16,
+      "text": "retracement, close to below, stop loss triggered. Now, when it goes again here,"
+    },
+    {
+      "start": 3102.6,
+      "end": 3111.89,
+      "text": "you can go short. Understood? You can sell the call or you can go and buy the put."
+    },
+    {
+      "start": 3111.89,
+      "end": 3116.89,
+      "text": "That means we can change the lower values and higher values according to chart?"
+    },
+    {
+      "start": 3116.89,
+      "end": 3121.89,
+      "text": "No. If you want to trade the first week of July, then you need to go to the"
+    },
+    {
+      "start": 3121.89,
+      "end": 3129.11,
+      "text": "lower low. With the low which happened recently, before the month connected."
+    },
+    {
+      "start": 3129.11,
+      "end": 3131.81,
+      "text": "Yes. Understood?"
+    },
+    {
+      "start": 3131.81,
+      "end": 3142.46,
+      "text": "Yes. Now, let's go to Bitcoin."
+    },
+    {
+      "start": 3142.9,
+      "end": 3159.37,
+      "text": "Now, let's go and take July. It's already here. Now, let's go to June."
+    },
+    {
+      "start": 3159.37,
+      "end": 3189.6,
+      "text": "June is here. The high is here and you can take this low."
+    },
+    {
+      "start": 3189.6,
+      "end": 3192.6,
+      "text": "Now, let's go to the timing candle. The timing candle was here."
+    },
+    {
+      "start": 3192.6,
+      "end": 3201.21,
+      "text": "It closed above, retracement done, but your stop loss got triggered."
+    },
+    {
+      "start": 3201.21,
+      "end": 3205.21,
+      "text": "Again, you went short on the retracement, your stop loss got triggered."
+    },
+    {
+      "start": 3205.65,
+      "end": 3212.0,
+      "text": "Again, it gave the entry on the long side. Now, we are here. Understood?"
+    },
+    {
+      "start": 3212.0,
+      "end": 3213.86,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 3213.86,
+      "end": 3218.44,
+      "text": "Full month you can trade. Full month only that particular candle."
+    },
+    {
+      "start": 3218.44,
+      "end": 3223.44,
+      "text": "You don't need to use other zigzag candles. One full month only this candle is enough."
+    },
+    {
+      "start": 3223.44,
+      "end": 3233.93,
+      "text": "If it is going to be very small, be happy. But this is again 1000 points range. Yes or no?"
+    },
+    {
+      "start": 3233.93,
+      "end": 3234.93,
+      "text": "Yes."
+    },
+    {
+      "start": 3234.93,
+      "end": 3240.73,
+      "text": "Once it hits that 2 stop loss..."
+    },
+    {
+      "start": 3241.17,
+      "end": 3244.93,
+      "text": "As of now, it has given 4000 points."
+    },
+    {
+      "start": 3244.93,
+      "end": 3247.93,
+      "text": "As of now, it has given more than 4000 points."
+    },
+    {
+      "start": 3247.93,
+      "end": 3251.5,
+      "text": "Roughly around 4700 points it has given till now."
+    },
+    {
+      "start": 3251.5,
+      "end": 3256.0,
+      "text": "One candle is enough."
+    },
+    {
+      "start": 3256.0,
+      "end": 3260.19,
+      "text": "You can also do this in Dow Jones. You can also do this in XI USD."
+    },
+    {
+      "start": 3260.19,
+      "end": 3265.11,
+      "text": "Now, let's go to Euro USD. Anybody trades Forex here?"
+    },
+    {
+      "start": 3265.11,
+      "end": 3267.68,
+      "text": "Anybody?"
+    },
+    {
+      "start": 3267.68,
+      "end": 3269.68,
+      "text": "In demo?"
+    },
+    {
+      "start": 3269.68,
+      "end": 3271.68,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 3271.68,
+      "end": 3275.81,
+      "text": "That is all okay. But will you trade is what I am asking."
+    },
+    {
+      "start": 3275.81,
+      "end": 3277.81,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 3278.25,
+      "end": 3281.14,
+      "text": "Let's go to June month."
+    },
+    {
+      "start": 3287.13,
+      "end": 3298.33,
+      "text": "Now, June month I was here and June month low was here."
+    },
+    {
+      "start": 3298.33,
+      "end": 3308.37,
+      "text": "Watch this very carefully."
+    },
+    {
+      "start": 3308.37,
+      "end": 3318.01,
+      "text": "June month low was here and June month I was here."
+    },
+    {
+      "start": 3337.77,
+      "end": 3340.79,
+      "text": "Now, watch this."
+    },
+    {
+      "start": 3340.79,
+      "end": 3342.82,
+      "text": "When is the timing candle?"
+    },
+    {
+      "start": 3342.82,
+      "end": 3344.82,
+      "text": "The timing candle has come just now."
+    },
+    {
+      "start": 3344.82,
+      "end": 3347.85,
+      "text": "Yes."
+    },
+    {
+      "start": 3348.29,
+      "end": 3352.29,
+      "text": "But you want to trade, no. First week is not there."
+    },
+    {
+      "start": 3352.29,
+      "end": 3357.93,
+      "text": "So, you need to find the support and resistance candle for the first week to trade the entire month."
+    },
+    {
+      "start": 3357.93,
+      "end": 3358.93,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 3358.93,
+      "end": 3360.21,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 3360.21,
+      "end": 3361.21,
+      "text": "Now, what you can do?"
+    },
+    {
+      "start": 3361.21,
+      "end": 3365.21,
+      "text": "Ignore the predominant high and low."
+    },
+    {
+      "start": 3365.21,
+      "end": 3370.21,
+      "text": "Now, go to the high and low which happened recently before July."
+    },
+    {
+      "start": 3370.21,
+      "end": 3374.66,
+      "text": "Before the July month start, take the recent high and low."
+    },
+    {
+      "start": 3374.66,
+      "end": 3382.62,
+      "text": "Now, let's go to July 1st. This is July starting."
+    },
+    {
+      "start": 3383.06,
+      "end": 3385.13,
+      "text": "So, now what we can do?"
+    },
+    {
+      "start": 3385.13,
+      "end": 3390.82,
+      "text": "This is the low and this is the high before the July starting."
+    },
+    {
+      "start": 3390.82,
+      "end": 3392.82,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 3392.82,
+      "end": 3393.82,
+      "text": "Yes."
+    },
+    {
+      "start": 3393.82,
+      "end": 3394.82,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 3394.82,
+      "end": 3397.65,
+      "text": "Now, mark that candle high and low."
+    },
+    {
+      "start": 3397.65,
+      "end": 3406.55,
+      "text": "Sir, we are adjusting that high and low in good terms, right?"
+    },
+    {
+      "start": 3406.55,
+      "end": 3411.55,
+      "text": "Because you want to get that trade within July 7th, no?"
+    },
+    {
+      "start": 3411.55,
+      "end": 3413.55,
+      "text": "Right, sir."
+    },
+    {
+      "start": 3413.55,
+      "end": 3416.55,
+      "text": "For that we are adjusting. But normally I won't adjust."
+    },
+    {
+      "start": 3417.44,
+      "end": 3421.44,
+      "text": "I stay with that predominant high and low only, then I will trade."
+    },
+    {
+      "start": 3421.44,
+      "end": 3425.44,
+      "text": "But the monkey mind will not allow, no?"
+    },
+    {
+      "start": 3425.44,
+      "end": 3426.44,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 3426.44,
+      "end": 3429.44,
+      "text": "Sir, we need to blindly follow that zigzag values."
+    },
+    {
+      "start": 3429.44,
+      "end": 3433.08,
+      "text": "Yes, yes. Blindly follow the zigzag."
+    },
+    {
+      "start": 3433.91,
+      "end": 3436.91,
+      "text": "Otherwise, little bit common sense. That's all."
+    },
+    {
+      "start": 3436.91,
+      "end": 3441.89,
+      "text": "Okay, I marked the high and low."
+    },
+    {
+      "start": 3441.89,
+      "end": 3443.89,
+      "text": "Now, let's go and check the timing candle."
+    },
+    {
+      "start": 3443.89,
+      "end": 3447.33,
+      "text": "Now, watch this."
+    },
+    {
+      "start": 3447.33,
+      "end": 3452.33,
+      "text": "The timing candle and the support and resistance candle are within the convergence, yes or no?"
+    },
+    {
+      "start": 3452.77,
+      "end": 3453.77,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 3453.77,
+      "end": 3454.77,
+      "text": "They are merged."
+    },
+    {
+      "start": 3454.77,
+      "end": 3459.21,
+      "text": "Both merged. No possibility of a bigger momentum."
+    },
+    {
+      "start": 3459.21,
+      "end": 3461.89,
+      "text": "Are you able to see it now?"
+    },
+    {
+      "start": 3461.89,
+      "end": 3463.89,
+      "text": "Sir, but there is no retracement."
+    },
+    {
+      "start": 3463.89,
+      "end": 3471.05,
+      "text": "Wait, no. It closed above?"
+    },
+    {
+      "start": 3471.05,
+      "end": 3472.05,
+      "text": "Yes."
+    },
+    {
+      "start": 3472.05,
+      "end": 3473.05,
+      "text": "But no retracement?"
+    },
+    {
+      "start": 3473.05,
+      "end": 3474.05,
+      "text": "Yes."
+    },
+    {
+      "start": 3474.05,
+      "end": 3477.05,
+      "text": "Again, it came down here. Here also no retracement. Now it is there."
+    },
+    {
+      "start": 3477.05,
+      "end": 3480.05,
+      "text": "So, now what you can do? How to take the entry?"
+    },
+    {
+      "start": 3480.05,
+      "end": 3481.05,
+      "text": "Fortune signal, sir."
+    },
+    {
+      "start": 3481.05,
+      "end": 3482.05,
+      "text": "That's all."
+    },
+    {
+      "start": 3482.05,
+      "end": 3483.49,
+      "text": "Fortune signal?"
+    },
+    {
+      "start": 3483.93,
+      "end": 3486.45,
+      "text": "Go to 5 minutes time frame."
+    },
+    {
+      "start": 3486.45,
+      "end": 3490.64,
+      "text": "Open the fortune signals and take the entry."
+    },
+    {
+      "start": 3490.64,
+      "end": 3495.26,
+      "text": "I don't know when I gave the entry."
+    },
+    {
+      "start": 3495.26,
+      "end": 3497.26,
+      "text": "It gave a buy here."
+    },
+    {
+      "start": 3497.26,
+      "end": 3501.77,
+      "text": "You can take the entry or you got a magical candle also."
+    },
+    {
+      "start": 3501.77,
+      "end": 3503.77,
+      "text": "After the buy, you got a magical candle also."
+    },
+    {
+      "start": 3503.77,
+      "end": 3507.77,
+      "text": "You can keep this as a small stop loss and you can trade."
+    },
+    {
+      "start": 3507.77,
+      "end": 3508.77,
+      "text": "Otherwise, fake sell here."
+    },
+    {
+      "start": 3508.77,
+      "end": 3512.77,
+      "text": "That also you can trade and you can enjoy the entire momentum for the month."
+    },
+    {
+      "start": 3512.77,
+      "end": 3513.84,
+      "text": "Understood?"
+    },
+    {
+      "start": 3514.28,
+      "end": 3515.28,
+      "text": "Put the POB."
+    },
+    {
+      "start": 3515.28,
+      "end": 3520.28,
+      "text": "Once you get the sixth target, close the system and enjoy for the next one month."
+    },
+    {
+      "start": 3520.28,
+      "end": 3523.05,
+      "text": "No need to trade."
+    },
+    {
+      "start": 3523.05,
+      "end": 3527.38,
+      "text": "No need to trade."
+    },
+    {
+      "start": 3527.38,
+      "end": 3533.38,
+      "text": "So, you can take three stocks and put this one hour price time square system in the"
+    },
+    {
+      "start": 3533.38,
+      "end": 3538.53,
+      "text": "option chart and trade."
+    },
+    {
+      "start": 3538.53,
+      "end": 3543.56,
+      "text": "And you know the price time square very well when it is going to come in the first"
+    },
+    {
+      "start": 3543.56,
+      "end": 3545.56,
+      "text": "week of July or first week of August."
+    },
+    {
+      "start": 3545.56,
+      "end": 3547.72,
+      "text": "So, you don't need to worry about it."
+    },
+    {
+      "start": 3548.16,
+      "end": 3551.16,
+      "text": "No need to trade on 1st of August, 2nd of August, 3rd of August."
+    },
+    {
+      "start": 3551.16,
+      "end": 3553.05,
+      "text": "Sleep."
+    },
+    {
+      "start": 3553.05,
+      "end": 3557.0,
+      "text": "Sleep."
+    },
+    {
+      "start": 3557.0,
+      "end": 3558.0,
+      "text": "Take rest."
+    },
+    {
+      "start": 3558.0,
+      "end": 3559.54,
+      "text": "No problem."
+    },
+    {
+      "start": 3559.54,
+      "end": 3561.54,
+      "text": "When the candle comes, take the trade."
+    },
+    {
+      "start": 3561.54,
+      "end": 3565.85,
+      "text": "Full month is there."
+    },
+    {
+      "start": 3565.85,
+      "end": 3575.85,
+      "text": "Sir, there must be several instances where retracement is done and we need to off"
+    },
+    {
+      "start": 3575.85,
+      "end": 3579.97,
+      "text": "from FS signal."
+    },
+    {
+      "start": 3579.97,
+      "end": 3582.97,
+      "text": "Without using FS signal, sir, while…"
+    },
+    {
+      "start": 3583.41,
+      "end": 3586.41,
+      "text": "Then you need to wait for the retracement only."
+    },
+    {
+      "start": 3586.41,
+      "end": 3589.41,
+      "text": "So, there must be several instances."
+    },
+    {
+      "start": 3590.95,
+      "end": 3629.94,
+      "text": "50-50 is default, but you also suggested 100, so what is your suggestion?"
+    },
+    {
+      "start": 3629.94,
+      "end": 3633.94,
+      "text": "I use 100, I use 150, you use 50, no, what is the problem?"
+    },
+    {
+      "start": 3634.94,
+      "end": 3645.34,
+      "text": "I don't want, see based on the 50, I got this many counters. Can I trade all this? Impossible."
+    },
+    {
+      "start": 3646.5,
+      "end": 3652.88,
+      "text": "But if I put 100-100, I will be getting only one or two. That I will focus."
+    },
+    {
+      "start": 3654.3,
+      "end": 3655.49,
+      "text": "Thank you."
+    },
+    {
+      "start": 3656.49,
+      "end": 3657.49,
+      "text": "Ram Kumar."
+    },
+    {
+      "start": 3659.29,
+      "end": 3669.29,
+      "text": "Sir, you told that we can do it in options for stocks, but what happens is when I do it in options, I don't see the price going like profit and loss, it is showing delay actually, is that a matter?"
+    },
+    {
+      "start": 3670.29,
+      "end": 3685.76,
+      "text": "Only in Sensex boss, nothing else, rest everything is paka. Only Sensex, there is a delay of 15 minutes, if you pay 2500 rupees, that also you will get like, that is only in Sensex."
+    },
+    {
+      "start": 3688.66,
+      "end": 3690.2,
+      "text": "Pranav."
+    },
+    {
+      "start": 3692.42,
+      "end": 3694.42,
+      "text": "Sir, how do you find those stocks and all like in the XC sheet?"
+    },
+    {
+      "start": 3696.15,
+      "end": 3698.15,
+      "text": "How do I find that stocks? Which stocks?"
+    },
+    {
+      "start": 3699.22,
+      "end": 3708.75,
+      "text": "I am just, I mean, you just said before like, if you put like 100 zigzag, you will have like those stocks and all like."
+    },
+    {
+      "start": 3709.75,
+      "end": 3714.82,
+      "text": "No, no, that and all I will not do boss. I have my own stock, I will trade, I will watch only in that stock."
+    },
+    {
+      "start": 3715.82,
+      "end": 3718.82,
+      "text": "Which stock you selected for the timing candle? Which stock you selected?"
+    },
+    {
+      "start": 3719.82,
+      "end": 3721.04,
+      "text": "M&M."
+    },
+    {
+      "start": 3722.04,
+      "end": 3723.04,
+      "text": "Same M&M you do know."
+    },
+    {
+      "start": 3724.04,
+      "end": 3725.1,
+      "text": "Okay."
+    },
+    {
+      "start": 3726.1,
+      "end": 3729.26,
+      "text": "Don't look out for stocks, if you want to make money. Jairam."
+    },
+    {
+      "start": 3731.54,
+      "end": 3733.92,
+      "text": "Jairam."
+    },
+    {
+      "start": 3734.92,
+      "end": 3737.92,
+      "text": "Guruji, namaskar Guruji. Please give me the gist of today's."
+    },
+    {
+      "start": 3741.1,
+      "end": 3742.86,
+      "text": "What?"
+    },
+    {
+      "start": 3743.86,
+      "end": 3746.99,
+      "text": "Gist of today's teaching Guruji. You have told so many things."
+    },
+    {
+      "start": 3747.99,
+      "end": 3774.0,
+      "text": "Not so many things, very clear. I will send you, whatever I send you for POB, I will send you the same thing for that one hour TPS also. For example, if I put these three, I will send you, you can use."
+    },
+    {
+      "start": 3774.0,
+      "end": 3775.0,
+      "text": "Thank you, thank you Guruji."
+    },
+    {
+      "start": 3776.0,
+      "end": 3779.0,
+      "text": "This is what I have talked about today, okay. Right, Sunil."
+    },
+    {
+      "start": 3780.0,
+      "end": 3784.0,
+      "text": "Sir, could you please show one example in Sensex options, like how will be."
+    },
+    {
+      "start": 3785.0,
+      "end": 3786.0,
+      "text": "Yeah, why not. Let's go to Sensex."
+    },
+    {
+      "start": 3790.1,
+      "end": 3791.1,
+      "text": "Thank you sir."
+    },
+    {
+      "start": 3792.1,
+      "end": 3793.1,
+      "text": "First what I need to do, tell me that first."
+    },
+    {
+      "start": 3794.68,
+      "end": 3796.68,
+      "text": "First we will mark the high and low over here."
+    },
+    {
+      "start": 3799.6,
+      "end": 3800.6,
+      "text": "First what I need to do."
+    },
+    {
+      "start": 3801.6,
+      "end": 3802.6,
+      "text": "No, the last days are candle."
+    },
+    {
+      "start": 3802.6,
+      "end": 3816.86,
+      "text": "First go to the daily and take the last month closing price. What is the last month closing price of 30th, June, it was 76,478."
+    },
+    {
+      "start": 3817.86,
+      "end": 3822.43,
+      "text": "So can we take 76,500 call or 76,500 put?"
+    },
+    {
+      "start": 3823.43,
+      "end": 3824.46,
+      "text": "Yes."
+    },
+    {
+      "start": 3824.46,
+      "end": 3825.46,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 3825.46,
+      "end": 3826.46,
+      "text": "Yes."
+    },
+    {
+      "start": 3826.46,
+      "end": 3838.93,
+      "text": "Now let's go to 76,500 put. Monthly, monthly 76,500 put or 76,500 call, whatever you want, you can take."
+    },
+    {
+      "start": 3840.38,
+      "end": 3853.86,
+      "text": "Now one hour. Now you need to go and check where the high made in June and where the low made in June."
+    },
+    {
+      "start": 3854.86,
+      "end": 3858.86,
+      "text": "So the high made in June was here and the low made in June was here. Yes or no?"
+    },
+    {
+      "start": 3859.86,
+      "end": 3861.75,
+      "text": "Yes."
+    },
+    {
+      "start": 3861.75,
+      "end": 3872.56,
+      "text": "This one and this one. So now we will mark that candle."
+    },
+    {
+      "start": 3878.49,
+      "end": 3883.49,
+      "text": "Now we are going to use the POV, sorry, one hour price time square."
+    },
+    {
+      "start": 3884.49,
+      "end": 3894.26,
+      "text": "This is the previous one. So we are going to take the previous one, 9th, June, 10, 15 and the high made was here."
+    },
+    {
+      "start": 3896.44,
+      "end": 3897.44,
+      "text": "Now let's see what happened."
+    },
+    {
+      "start": 3898.44,
+      "end": 3902.86,
+      "text": "Now this is the timing candle. It closed above, gave the retracement."
+    },
+    {
+      "start": 3903.86,
+      "end": 3904.86,
+      "text": "You entered. But next day what happened?"
+    },
+    {
+      "start": 3905.86,
+      "end": 3907.56,
+      "text": "Gap down."
+    },
+    {
+      "start": 3908.56,
+      "end": 3909.82,
+      "text": "Gap down."
+    },
+    {
+      "start": 3909.82,
+      "end": 3910.82,
+      "text": "Gap down."
+    },
+    {
+      "start": 3911.82,
+      "end": 3915.01,
+      "text": "It's a loss. Now what is happening? Again it is going and touching where?"
+    },
+    {
+      "start": 3916.01,
+      "end": 3919.54,
+      "text": "The support and resistance line."
+    },
+    {
+      "start": 3920.54,
+      "end": 3927.56,
+      "text": "Understood. Now if you want to trade from next week, what you can do now?"
+    },
+    {
+      "start": 3928.56,
+      "end": 3934.9,
+      "text": "Now mark this candle high and low. Now let's go and mark that candle high and low."
+    },
+    {
+      "start": 3935.9,
+      "end": 3943.52,
+      "text": "Okay."
+    },
+    {
+      "start": 3944.52,
+      "end": 3947.79,
+      "text": "Now you got the timing candle closed above."
+    },
+    {
+      "start": 3948.79,
+      "end": 3950.37,
+      "text": "Yes."
+    },
+    {
+      "start": 3950.37,
+      "end": 3952.37,
+      "text": "This is your stop loss. As of now stop loss not triggered."
+    },
+    {
+      "start": 3953.37,
+      "end": 3956.37,
+      "text": "Now you are in the long. And now where is the resistance?"
+    },
+    {
+      "start": 3957.37,
+      "end": 3959.36,
+      "text": "Resistance?"
+    },
+    {
+      "start": 3960.36,
+      "end": 3961.36,
+      "text": "Yes."
+    },
+    {
+      "start": 3962.36,
+      "end": 3963.42,
+      "text": "Are you able to see it?"
+    },
+    {
+      "start": 3964.42,
+      "end": 3965.42,
+      "text": "Yes."
+    },
+    {
+      "start": 3968.6,
+      "end": 3972.6,
+      "text": "Got it? Very easy. But the result is 95% accuracy."
+    },
+    {
+      "start": 3973.6,
+      "end": 3975.27,
+      "text": "Okay."
+    },
+    {
+      "start": 3976.27,
+      "end": 3982.27,
+      "text": "If you are a positional player, if you are a swing trader, this one system combined with the POV, your life is set."
+    },
+    {
+      "start": 3982.27,
+      "end": 3985.9,
+      "text": "You don't need any more statistics."
+    },
+    {
+      "start": 3986.94,
+      "end": 3990.94,
+      "text": "Sir, we can choose any of the chart. Either call or output."
+    },
+    {
+      "start": 3991.94,
+      "end": 3992.94,
+      "text": "Anything sir."
+    },
+    {
+      "start": 3994.03,
+      "end": 3995.03,
+      "text": "Okay sir."
+    },
+    {
+      "start": 3996.03,
+      "end": 3997.03,
+      "text": "Thank you sir."
+    },
+    {
+      "start": 3998.03,
+      "end": 4000.03,
+      "text": "Please sit in the coaching shipyard."
+    },
+    {
+      "start": 4002.79,
+      "end": 4003.79,
+      "text": "Okay."
+    },
+    {
+      "start": 4009.18,
+      "end": 4010.59,
+      "text": "Okay sir."
+    },
+    {
+      "start": 4012.55,
+      "end": 4013.55,
+      "text": "Raise your hand first."
+    },
+    {
+      "start": 4020.66,
+      "end": 4026.69,
+      "text": "Now coaching shipyard, this is the closing price of June."
+    },
+    {
+      "start": 4026.69,
+      "end": 4027.69,
+      "text": "Now what is the closing price?"
+    },
+    {
+      "start": 4030.19,
+      "end": 4031.19,
+      "text": "1500."
+    },
+    {
+      "start": 4032.42,
+      "end": 4035.42,
+      "text": "Right. So now let's go to, let's go to 1500 call."
+    },
+    {
+      "start": 4040.61,
+      "end": 4041.61,
+      "text": "Go to 1 hour."
+    },
+    {
+      "start": 4066.67,
+      "end": 4067.67,
+      "text": "This is the timing candle."
+    },
+    {
+      "start": 4071.04,
+      "end": 4072.04,
+      "text": "Closed below but no retracement."
+    },
+    {
+      "start": 4073.04,
+      "end": 4074.04,
+      "text": "And it was below the support line also."
+    },
+    {
+      "start": 4075.04,
+      "end": 4076.04,
+      "text": "Game over."
+    },
+    {
+      "start": 4078.26,
+      "end": 4081.18,
+      "text": "Got it?"
+    },
+    {
+      "start": 4082.18,
+      "end": 4083.4,
+      "text": "Manthan Sharma."
+    },
+    {
+      "start": 4085.71,
+      "end": 4086.71,
+      "text": "Sure."
+    },
+    {
+      "start": 4087.71,
+      "end": 4088.71,
+      "text": "Manthan Sharma."
+    },
+    {
+      "start": 4088.71,
+      "end": 4092.71,
+      "text": "Now, previous high and low basis zigzag and one hour high and low."
+    },
+    {
+      "start": 4093.71,
+      "end": 4094.71,
+      "text": "This is that without using a tool we can trade."
+    },
+    {
+      "start": 4095.71,
+      "end": 4096.71,
+      "text": "Right."
+    },
+    {
+      "start": 4098.42,
+      "end": 4105.42,
+      "text": "Sir, the strategy you taught today, the last high and low basis is zigzag and the one hour high and low."
+    },
+    {
+      "start": 4106.42,
+      "end": 4110.42,
+      "text": "Through this we can trade without using a tool, indicator."
+    },
+    {
+      "start": 4111.42,
+      "end": 4112.42,
+      "text": "Yeah, you don't need that."
+    },
+    {
+      "start": 4113.83,
+      "end": 4114.83,
+      "text": "And the basis those high and low we can trade."
+    },
+    {
+      "start": 4115.83,
+      "end": 4117.28,
+      "text": "Yes."
+    },
+    {
+      "start": 4118.28,
+      "end": 4119.28,
+      "text": "Okay sir. Thank you."
+    },
+    {
+      "start": 4123.06,
+      "end": 4124.86,
+      "text": "Okay."
+    },
+    {
+      "start": 4125.86,
+      "end": 4126.86,
+      "text": "Sir, can you explain it in XAU?"
+    },
+    {
+      "start": 4128.44,
+      "end": 4129.44,
+      "text": "I told, I already showed you, no?"
+    },
+    {
+      "start": 4131.56,
+      "end": 4132.56,
+      "text": "I already showed in XAU STG boss."
+    },
+    {
+      "start": 4136.92,
+      "end": 4137.92,
+      "text": "Sir, no sir."
+    },
+    {
+      "start": 4139.82,
+      "end": 4140.82,
+      "text": "Sir, can you please move?"
+    },
+    {
+      "start": 4141.82,
+      "end": 4143.82,
+      "text": "Sir, please can you show me in MCX stock?"
+    },
+    {
+      "start": 4144.82,
+      "end": 4145.82,
+      "text": "I am trading in only stock sir."
+    },
+    {
+      "start": 4146.82,
+      "end": 4147.82,
+      "text": "MCX."
+    },
+    {
+      "start": 4148.82,
+      "end": 4150.82,
+      "text": "Whatever I showed in coaching shipyard, the same thing in MCX."
+    },
+    {
+      "start": 4151.82,
+      "end": 4152.82,
+      "text": "Now whether it is trading in Jupiter, same India only, no?"
+    },
+    {
+      "start": 4153.82,
+      "end": 4154.98,
+      "text": "Earth only, no?"
+    },
+    {
+      "start": 4155.98,
+      "end": 4156.98,
+      "text": "What is the rule you tell me?"
+    },
+    {
+      "start": 4157.98,
+      "end": 4160.67,
+      "text": "Now what to do in MCX you tell me?"
+    },
+    {
+      "start": 4162.38,
+      "end": 4169.38,
+      "text": "Sir, I have marked for the month of July, 6th July."
+    },
+    {
+      "start": 4170.38,
+      "end": 4173.38,
+      "text": "I have marked for 30 minutes high and low for POB."
+    },
+    {
+      "start": 4174.38,
+      "end": 4176.38,
+      "text": "That time they have shown the target."
+    },
+    {
+      "start": 4177.38,
+      "end": 4180.38,
+      "text": "After fourth or fifth target, that retrace and…"
+    },
+    {
+      "start": 4180.85,
+      "end": 4188.85,
+      "text": "Stop loss hit. So, can we use that 30 instead of 30 minutes this one hour also, sir?"
+    },
+    {
+      "start": 4188.85,
+      "end": 4198.15,
+      "text": "That is separate system, this is separate system. Why you are mingling both? Why you are mingling both?"
+    },
+    {
+      "start": 4199.33,
+      "end": 4205.33,
+      "text": "That system you want to trade weekly, you are marking the first 30 minutes iron load, taking the trade, putting the POB, correct?"
+    },
+    {
+      "start": 4205.33,
+      "end": 4206.55,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 4206.55,
+      "end": 4214.63,
+      "text": "This is one hour price time square, Baba. This is in one hour time frame. Why you are comparing one hour and 30 minutes?"
+    },
+    {
+      "start": 4214.63,
+      "end": 4215.63,
+      "text": "Okay."
+    },
+    {
+      "start": 4215.63,
+      "end": 4223.63,
+      "text": "This is a separate system. That is just you are marking the first 30 minutes candle and you are trading. But this is much, much powerful than that."
+    },
+    {
+      "start": 4223.63,
+      "end": 4230.05,
+      "text": "Means this we can use for sir more than weekly means positional monthly, not for weekly."
+    },
+    {
+      "start": 4230.05,
+      "end": 4231.05,
+      "text": "No weekly."
+    },
+    {
+      "start": 4231.05,
+      "end": 4235.23,
+      "text": "Okay, sir. Thank you."
+    },
+    {
+      "start": 4235.23,
+      "end": 4236.23,
+      "text": "Full month."
+    },
+    {
+      "start": 4236.23,
+      "end": 4237.23,
+      "text": "Okay."
+    },
+    {
+      "start": 4237.23,
+      "end": 4239.44,
+      "text": "Tiyasampath."
+    },
+    {
+      "start": 4239.44,
+      "end": 4241.11,
+      "text": "Tiyasampath."
+    },
+    {
+      "start": 4241.11,
+      "end": 4243.01,
+      "text": "Yes."
+    },
+    {
+      "start": 4243.01,
+      "end": 4244.01,
+      "text": "Manik, sir."
+    },
+    {
+      "start": 4244.01,
+      "end": 4245.01,
+      "text": "Yes."
+    },
+    {
+      "start": 4245.01,
+      "end": 4253.07,
+      "text": "In the last period, we have done homework in POB, sir. Approximately, sir, 6 stop losses and 6000 point profit, sir."
+    },
+    {
+      "start": 4253.07,
+      "end": 4255.29,
+      "text": "Okay."
+    },
+    {
+      "start": 4255.29,
+      "end": 4256.29,
+      "text": "Next person, sir."
+    },
+    {
+      "start": 4256.29,
+      "end": 4257.29,
+      "text": "Raghavan."
+    },
+    {
+      "start": 4257.29,
+      "end": 4258.29,
+      "text": "Raghavan."
+    },
+    {
+      "start": 4258.29,
+      "end": 4272.6,
+      "text": "Yes, sir. Sorry, sir. Just I would like to add one point on option. Like you, for example, you take Sensex and show one input, right?"
+    },
+    {
+      "start": 4272.6,
+      "end": 4286.7,
+      "text": "So, before taking trade, we have to compare the same strike in call also. Okay. Suppose which premium is less, better and also we need to correlate with the index also, right?"
+    },
+    {
+      "start": 4286.7,
+      "end": 4294.7,
+      "text": "So, which one is low price, so that will be give move faster, sir."
+    },
+    {
+      "start": 4294.7,
+      "end": 4296.7,
+      "text": "Don't apply the monkey."
+    },
+    {
+      "start": 4296.7,
+      "end": 4298.4,
+      "text": "Okay."
+    },
+    {
+      "start": 4298.4,
+      "end": 4301.4,
+      "text": "Simply mark the candle iron low, take the trade."
+    },
+    {
+      "start": 4301.4,
+      "end": 4302.53,
+      "text": "Okay."
+    },
+    {
+      "start": 4302.53,
+      "end": 4303.53,
+      "text": "No, no."
+    },
+    {
+      "start": 4303.53,
+      "end": 4307.53,
+      "text": "No need to do all that. Simply mark the candle iron low, take the trade."
+    },
+    {
+      "start": 4307.53,
+      "end": 4317.53,
+      "text": "No, no. Because you take, for example, you take putt, right? That time, the price is already high. That is 2000."
+    },
+    {
+      "start": 4317.53,
+      "end": 4321.53,
+      "text": "That is what I am telling you. That is what I am telling you. That is monkey."
+    },
+    {
+      "start": 4321.53,
+      "end": 4322.75,
+      "text": "Okay."
+    },
+    {
+      "start": 4322.75,
+      "end": 4326.07,
+      "text": "Forget that. Mark the iron low, take the trade."
+    },
+    {
+      "start": 4326.07,
+      "end": 4327.07,
+      "text": "Okay."
+    },
+    {
+      "start": 4327.07,
+      "end": 4331.25,
+      "text": "Seelakshmi. Seelakshmi."
+    },
+    {
+      "start": 4331.25,
+      "end": 4333.44,
+      "text": "Good morning, sir."
+    },
+    {
+      "start": 4333.44,
+      "end": 4338.44,
+      "text": "Sir, I don't know whether I can ask it sir. I am very new to trading."
+    },
+    {
+      "start": 4338.44,
+      "end": 4345.44,
+      "text": "I don't know how to trade in broker platform. I don't know how to sell."
+    },
+    {
+      "start": 4345.44,
+      "end": 4348.7,
+      "text": "Oh, you don't know how to buy and how to sell?"
+    },
+    {
+      "start": 4348.7,
+      "end": 4355.95,
+      "text": "In options. I know the basics of trading, but I have not taken a single trade also."
+    },
+    {
+      "start": 4355.95,
+      "end": 4357.95,
+      "text": "Who is your broker?"
+    },
+    {
+      "start": 4357.95,
+      "end": 4359.24,
+      "text": "Triers."
+    },
+    {
+      "start": 4359.24,
+      "end": 4362.24,
+      "text": "Triers, no. Kindly go to YouTube channel."
+    },
+    {
+      "start": 4362.24,
+      "end": 4363.24,
+      "text": "Okay, sir."
+    },
+    {
+      "start": 4363.24,
+      "end": 4367.24,
+      "text": "Then put how to place order in flyers. It will give you video."
+    },
+    {
+      "start": 4367.24,
+      "end": 4368.24,
+      "text": "Okay, sir."
+    },
+    {
+      "start": 4368.24,
+      "end": 4376.24,
+      "text": "How to put the stop-loss order, how to buy the call, how to sell the call, how to put the stop-loss order, how to put the target, everything it will teach you."
+    },
+    {
+      "start": 4376.24,
+      "end": 4377.24,
+      "text": "Okay, okay."
+    },
+    {
+      "start": 4377.24,
+      "end": 4379.24,
+      "text": "Watch the video first. If there is any doubt, ask me."
+    },
+    {
+      "start": 4379.24,
+      "end": 4380.24,
+      "text": "Okay, sir. Thank you, sir."
+    },
+    {
+      "start": 4380.24,
+      "end": 4389.14,
+      "text": "Tejas. Tejas. Tejas."
+    },
+    {
+      "start": 4389.14,
+      "end": 4396.27,
+      "text": "Sir, can you, how can we manually calculate this 1 over 10?"
+    },
+    {
+      "start": 4396.27,
+      "end": 4399.27,
+      "text": "There is no manual calculation. You can use this calculator. It will come automatically."
+    },
+    {
+      "start": 4399.27,
+      "end": 4400.27,
+      "text": "Okay, okay."
+    },
+    {
+      "start": 4400.27,
+      "end": 4409.45,
+      "text": "You put the high and low, sorry, high, time, sorry, date, time, date, time you will put. For example, I will show you."
+    },
+    {
+      "start": 4409.45,
+      "end": 4416.57,
+      "text": "Now let's take this one and the same thing you will take. Now just take this one."
+    },
+    {
+      "start": 4416.57,
+      "end": 4435.08,
+      "text": "Okay? So now we got the timing candle here. Now I am going to put the same thing in the website."
+    },
+    {
+      "start": 4435.08,
+      "end": 4478.29,
+      "text": "30th June, 9.15. Then 3rd July, 10.15."
+    },
+    {
+      "start": 4478.29,
+      "end": 4484.47,
+      "text": "Sir, previous date is always high or always low. Is there any mandatory condition?"
+    },
+    {
+      "start": 4484.47,
+      "end": 4487.99,
+      "text": "Yeah. So the previous will be the first one."
+    },
+    {
+      "start": 4487.99,
+      "end": 4491.11,
+      "text": "First one means always high one."
+    },
+    {
+      "start": 4491.11,
+      "end": 4494.11,
+      "text": "High or low, anything. It should be previous one."
+    },
+    {
+      "start": 4494.11,
+      "end": 4495.11,
+      "text": "Okay."
+    },
+    {
+      "start": 4495.11,
+      "end": 4514.27,
+      "text": "9.15. So now I got this. Then calculate. That's all."
+    },
+    {
+      "start": 4514.27,
+      "end": 4520.8,
+      "text": "It will give you the timing candle. It will give you the support and resistance candle. Got it?"
+    },
+    {
+      "start": 4520.8,
+      "end": 4522.44,
+      "text": "Okay."
+    },
+    {
+      "start": 4522.44,
+      "end": 4527.64,
+      "text": "Right. Pranav."
+    },
+    {
+      "start": 4527.64,
+      "end": 4530.64,
+      "text": "Sir, what about the indicator after the close?"
+    },
+    {
+      "start": 4530.64,
+      "end": 4535.64,
+      "text": "No, if you want. Right now we are not giving this indicator to anyone. But anyway, Bagesh is planning for it."
+    },
+    {
+      "start": 4535.64,
+      "end": 4540.9,
+      "text": "So before you finish the thing, this will come for circulation."
+    },
+    {
+      "start": 4540.9,
+      "end": 4541.9,
+      "text": "Thank you."
+    },
+    {
+      "start": 4541.9,
+      "end": 4542.9,
+      "text": "Madhav."
+    },
+    {
+      "start": 4542.9,
+      "end": 4549.92,
+      "text": "Good morning, sir. Just I need to understand the, I understood the last month closing price."
+    },
+    {
+      "start": 4549.92,
+      "end": 4555.92,
+      "text": "Then coming to options, selecting the same strike price and then going to the call or whatever the put you choose."
+    },
+    {
+      "start": 4555.92,
+      "end": 4560.92,
+      "text": "Can you explain again after selecting the call price how to do the zigzag and this one hour?"
+    },
+    {
+      "start": 4560.92,
+      "end": 4565.92,
+      "text": "First you take the call and then put the first zigzag first."
+    },
+    {
+      "start": 4565.92,
+      "end": 4566.92,
+      "text": "Okay."
+    },
+    {
+      "start": 4566.92,
+      "end": 4569.92,
+      "text": "Then you use the one hour price time square indicator."
+    },
+    {
+      "start": 4569.92,
+      "end": 4578.0,
+      "text": "Okay. Can you just do one more time for any of this coaching?"
+    },
+    {
+      "start": 4578.0,
+      "end": 4581.0,
+      "text": "One hour I was teaching that only."
+    },
+    {
+      "start": 4581.0,
+      "end": 4583.0,
+      "text": "Just because."
+    },
+    {
+      "start": 4583.0,
+      "end": 4585.0,
+      "text": "Tell me one stop, which you like."
+    },
+    {
+      "start": 4585.0,
+      "end": 4587.0,
+      "text": "Okay, Dixon, Dixon."
+    },
+    {
+      "start": 4587.0,
+      "end": 4589.0,
+      "text": "Dixon, over. Tell me any other stop."
+    },
+    {
+      "start": 4589.0,
+      "end": 4592.0,
+      "text": "Okay, then MCX."
+    },
+    {
+      "start": 4592.0,
+      "end": 4594.0,
+      "text": "That also done, anything?"
+    },
+    {
+      "start": 4594.0,
+      "end": 4595.51,
+      "text": "Maruthi Suzuki."
+    },
+    {
+      "start": 4595.51,
+      "end": 4597.51,
+      "text": "ABB, ABB."
+    },
+    {
+      "start": 4597.51,
+      "end": 4600.51,
+      "text": "ABB also done. Let's go to Maruthi."
+    },
+    {
+      "start": 4600.51,
+      "end": 4606.26,
+      "text": "Okay, fine."
+    },
+    {
+      "start": 4606.26,
+      "end": 4611.39,
+      "text": "First we need to go and take the daily candle."
+    },
+    {
+      "start": 4611.39,
+      "end": 4613.39,
+      "text": "Yeah, this is clear."
+    },
+    {
+      "start": 4613.39,
+      "end": 4619.39,
+      "text": "To check the closing price of the month. The closing price of the month was 14,115."
+    },
+    {
+      "start": 4619.39,
+      "end": 4620.39,
+      "text": "Okay."
+    },
+    {
+      "start": 4620.39,
+      "end": 4625.39,
+      "text": "So now we are going for 14,000 call or 14,000 put."
+    },
+    {
+      "start": 4625.39,
+      "end": 4626.39,
+      "text": "Okay."
+    },
+    {
+      "start": 4626.39,
+      "end": 4628.39,
+      "text": "Now let's go to 14,000 call."
+    },
+    {
+      "start": 4628.39,
+      "end": 4636.06,
+      "text": "Now change it to one hour."
+    },
+    {
+      "start": 4636.06,
+      "end": 4640.46,
+      "text": "Now mark the zigzag."
+    },
+    {
+      "start": 4640.46,
+      "end": 4647.71,
+      "text": "Now in that zigzag for June month, this was the high and this was the low."
+    },
+    {
+      "start": 4647.71,
+      "end": 4648.71,
+      "text": "Yes."
+    },
+    {
+      "start": 4648.71,
+      "end": 4651.03,
+      "text": "Now mark that high and low."
+    },
+    {
+      "start": 4651.03,
+      "end": 4652.16,
+      "text": "Got it."
+    },
+    {
+      "start": 4652.16,
+      "end": 4661.11,
+      "text": "You got the timing candle. Both are more or less same."
+    },
+    {
+      "start": 4661.11,
+      "end": 4665.11,
+      "text": "First time stop loss got it, but the next time it was a rocker."
+    },
+    {
+      "start": 4665.11,
+      "end": 4667.11,
+      "text": "Yes, got it."
+    },
+    {
+      "start": 4667.11,
+      "end": 4669.11,
+      "text": "One more question about this."
+    },
+    {
+      "start": 4669.11,
+      "end": 4673.11,
+      "text": "How to now combine this, if there is no retracement as you told, there are two things."
+    },
+    {
+      "start": 4673.11,
+      "end": 4676.11,
+      "text": "One, the FS we can use in five minutes and then you can trade."
+    },
+    {
+      "start": 4676.11,
+      "end": 4682.27,
+      "text": "But the POB, how to now combine this TPS and the POB for one hour?"
+    },
+    {
+      "start": 4682.27,
+      "end": 4685.27,
+      "text": "POB you need to put in this timing candle."
+    },
+    {
+      "start": 4685.27,
+      "end": 4687.85,
+      "text": "So now it closed below."
+    },
+    {
+      "start": 4687.85,
+      "end": 4690.85,
+      "text": "So the timing candle low and the recent high."
+    },
+    {
+      "start": 4690.85,
+      "end": 4693.2,
+      "text": "Now it closed above."
+    },
+    {
+      "start": 4693.2,
+      "end": 4697.2,
+      "text": "So the timing candle high and the recent low use the POB."
+    },
+    {
+      "start": 4697.2,
+      "end": 4699.2,
+      "text": "Put the values and then you get it."
+    },
+    {
+      "start": 4699.2,
+      "end": 4700.2,
+      "text": "Yeah."
+    },
+    {
+      "start": 4700.2,
+      "end": 4701.62,
+      "text": "Thank you."
+    },
+    {
+      "start": 4701.62,
+      "end": 4702.62,
+      "text": "Very simple system."
+    },
+    {
+      "start": 4702.62,
+      "end": 4705.62,
+      "text": "No complication, but it will do wonders."
+    },
+    {
+      "start": 4705.62,
+      "end": 4708.03,
+      "text": "Chaiti Raj."
+    },
+    {
+      "start": 4708.03,
+      "end": 4710.16,
+      "text": "Chaiti Raj."
+    },
+    {
+      "start": 4710.16,
+      "end": 4716.82,
+      "text": "This is related to yesterday's strategy POB."
+    },
+    {
+      "start": 4716.82,
+      "end": 4718.82,
+      "text": "I was doing the homework."
+    },
+    {
+      "start": 4718.82,
+      "end": 4722.82,
+      "text": "So I want to know, once we get the first target, we need to exit one lot."
+    },
+    {
+      "start": 4722.82,
+      "end": 4727.82,
+      "text": "And then the second means after that, if two lots are still remaining."
+    },
+    {
+      "start": 4727.82,
+      "end": 4730.82,
+      "text": "So when it hit the stop loss, I should consider it as a stop loss."
+    },
+    {
+      "start": 4730.82,
+      "end": 4731.82,
+      "text": "Yeah."
+    },
+    {
+      "start": 4731.82,
+      "end": 4733.82,
+      "text": "Am I correct in understanding?"
+    },
+    {
+      "start": 4733.82,
+      "end": 4736.82,
+      "text": "See normally how I will trade, I will tell you."
+    },
+    {
+      "start": 4736.82,
+      "end": 4737.82,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 4737.82,
+      "end": 4743.75,
+      "text": "Let's take POB here itself."
+    },
+    {
+      "start": 4743.75,
+      "end": 4761.83,
+      "text": "Okay."
+    },
+    {
+      "start": 4761.83,
+      "end": 4763.83,
+      "text": "Now this is my entry price."
+    },
+    {
+      "start": 4763.83,
+      "end": 4766.15,
+      "text": "It closed above."
+    },
+    {
+      "start": 4766.15,
+      "end": 4768.15,
+      "text": "The next candle gave the retracement."
+    },
+    {
+      "start": 4768.15,
+      "end": 4769.15,
+      "text": "First target done."
+    },
+    {
+      "start": 4769.15,
+      "end": 4770.15,
+      "text": "I will exit one."
+    },
+    {
+      "start": 4770.15,
+      "end": 4771.15,
+      "text": "Second target done."
+    },
+    {
+      "start": 4771.15,
+      "end": 4772.15,
+      "text": "I will exit one."
+    },
+    {
+      "start": 4772.15,
+      "end": 4773.15,
+      "text": "Third target done."
+    },
+    {
+      "start": 4773.15,
+      "end": 4775.66,
+      "text": "I will exit one."
+    },
+    {
+      "start": 4775.66,
+      "end": 4780.66,
+      "text": "Suppose if it goes and achieves the second target and it is coming down."
+    },
+    {
+      "start": 4782.75,
+      "end": 4791.0,
+      "text": "Now, my stop loss is here. Once I get the first target done, I will move my stop loss to the"
+    },
+    {
+      "start": 4791.0,
+      "end": 4798.3,
+      "text": "cost. Then I will trial. Based on that, you can do."
+    },
+    {
+      "start": 4798.3,
+      "end": 4800.3,
+      "text": "Yes, sir. Yes, sir."
+    },
+    {
+      "start": 4800.3,
+      "end": 4807.41,
+      "text": "But try to buy three lots. Chaitanya Rai, Chaitanya Reddy."
+    },
+    {
+      "start": 4807.41,
+      "end": 4813.41,
+      "text": "Can you show me an example in MCX Gold or MCX Crude?"
+    },
+    {
+      "start": 4813.41,
+      "end": 4817.41,
+      "text": "MCX Crude and MCR Gold, I don't consider at all."
+    },
+    {
+      "start": 4817.41,
+      "end": 4824.66,
+      "text": "If you want, tell me. I will do it for you. I don't care. I don't worry about it. I will show for you."
+    },
+    {
+      "start": 4824.66,
+      "end": 4832.17,
+      "text": "But I won't trade. I trade based on the XIUSDT. I will trade, you know, MCX."
+    },
+    {
+      "start": 4832.17,
+      "end": 4835.17,
+      "text": "Now, tell me. MCX Silver, which one you want?"
+    },
+    {
+      "start": 4835.17,
+      "end": 4836.17,
+      "text": "Gold, Gold."
+    },
+    {
+      "start": 4836.17,
+      "end": 4839.96,
+      "text": "Which one you want me to select?"
+    },
+    {
+      "start": 4839.96,
+      "end": 4846.86,
+      "text": "Now, tell me, which one you want me to select?"
+    },
+    {
+      "start": 4846.86,
+      "end": 4850.39,
+      "text": "Current month, like July."
+    },
+    {
+      "start": 4850.39,
+      "end": 4851.39,
+      "text": "This one?"
+    },
+    {
+      "start": 4851.39,
+      "end": 4853.13,
+      "text": "Yeah."
+    },
+    {
+      "start": 4853.13,
+      "end": 4855.19,
+      "text": "Futures, no?"
+    },
+    {
+      "start": 4855.19,
+      "end": 4859.19,
+      "text": "Sorry, like July futures contract of Gold."
+    },
+    {
+      "start": 4859.19,
+      "end": 4866.18,
+      "text": "Correct."
+    },
+    {
+      "start": 4866.18,
+      "end": 4873.87,
+      "text": "What was the closing price of 30th?"
+    },
+    {
+      "start": 4873.87,
+      "end": 4884.46,
+      "text": "See here, like the monthly contract expiry is around in between 19th, 16th to 19th."
+    },
+    {
+      "start": 4884.46,
+      "end": 4886.46,
+      "text": "Will that impacts the..."
+    },
+    {
+      "start": 4886.46,
+      "end": 4892.26,
+      "text": "Forget boss. Forget boss. You go from month to month."
+    },
+    {
+      "start": 4892.26,
+      "end": 4897.22,
+      "text": "Okay. Now, no problem. Tell me when the expiry is over."
+    },
+    {
+      "start": 4897.22,
+      "end": 4899.22,
+      "text": "19th of June."
+    },
+    {
+      "start": 4899.22,
+      "end": 4904.98,
+      "text": "Correct."
+    },
+    {
+      "start": 4904.98,
+      "end": 4906.27,
+      "text": "Yes."
+    },
+    {
+      "start": 4906.27,
+      "end": 4908.27,
+      "text": "What is the closing price?"
+    },
+    {
+      "start": 4908.27,
+      "end": 4913.2,
+      "text": "Closing price is 147203."
+    },
+    {
+      "start": 4913.2,
+      "end": 4919.68,
+      "text": "So, if you are taking 1 lakh and all, you can go to 1 lakh 45,000 or 1 lakh 50,000. Correct?"
+    },
+    {
+      "start": 4919.68,
+      "end": 4920.68,
+      "text": "Correct."
+    },
+    {
+      "start": 4920.68,
+      "end": 4923.68,
+      "text": "Instead of taking this 1 lakh 47,000 and all."
+    },
+    {
+      "start": 4923.68,
+      "end": 4928.13,
+      "text": "Now, let's go to call or let's go to put. Whichever you want, you take."
+    },
+    {
+      "start": 4928.13,
+      "end": 4936.1,
+      "text": "Options. Which thing you want? July, August, which one you want?"
+    },
+    {
+      "start": 4936.1,
+      "end": 4938.1,
+      "text": "July, June."
+    },
+    {
+      "start": 4938.1,
+      "end": 4940.26,
+      "text": "Okay. Now, let's go to?"
+    },
+    {
+      "start": 4940.26,
+      "end": 4944.28,
+      "text": "147."
+    },
+    {
+      "start": 4944.28,
+      "end": 4948.28,
+      "text": "No, 147. You can go to 150 also."
+    },
+    {
+      "start": 4948.28,
+      "end": 4951.41,
+      "text": "Okay, like round figure numbers."
+    },
+    {
+      "start": 4951.41,
+      "end": 4958.63,
+      "text": "Okay, 147. Okay, 147."
+    },
+    {
+      "start": 4958.63,
+      "end": 4964.22,
+      "text": "This is why I don't trade this. Where is the volume?"
+    },
+    {
+      "start": 4964.22,
+      "end": 4968.21,
+      "text": "Where is the volume?"
+    },
+    {
+      "start": 4968.21,
+      "end": 4975.55,
+      "text": "That is why I don't trade this."
+    },
+    {
+      "start": 4975.55,
+      "end": 4976.87,
+      "text": "Okay."
+    },
+    {
+      "start": 4976.87,
+      "end": 4977.87,
+      "text": "Okay?"
+    },
+    {
+      "start": 4977.87,
+      "end": 4979.0,
+      "text": "Okay, thanks."
+    },
+    {
+      "start": 4979.0,
+      "end": 4981.0,
+      "text": "You can do it in spot. No problem at all."
+    },
+    {
+      "start": 4981.0,
+      "end": 4989.98,
+      "text": "This you can do."
+    },
+    {
+      "start": 4989.98,
+      "end": 4990.98,
+      "text": "Okay."
+    },
+    {
+      "start": 4990.98,
+      "end": 4991.98,
+      "text": "Now, watch this."
+    },
+    {
+      "start": 4991.98,
+      "end": 4993.98,
+      "text": "So, let's go to first 19th."
+    },
+    {
+      "start": 4993.98,
+      "end": 4994.98,
+      "text": "19th is where it is."
+    },
+    {
+      "start": 4994.98,
+      "end": 5001.9,
+      "text": "Yes."
+    },
+    {
+      "start": 5001.9,
+      "end": 5003.9,
+      "text": "Okay, 19th is yet to come."
+    },
+    {
+      "start": 5003.9,
+      "end": 5010.54,
+      "text": "So, now let's take the previous high and the previous low before the 19th."
+    },
+    {
+      "start": 5010.54,
+      "end": 5016.81,
+      "text": "And now we can trade the next expiry."
+    },
+    {
+      "start": 5016.81,
+      "end": 5019.87,
+      "text": "Now, open the zigzag. Sorry."
+    },
+    {
+      "start": 5019.87,
+      "end": 5022.22,
+      "text": "Open this thing."
+    },
+    {
+      "start": 5022.22,
+      "end": 5024.61,
+      "text": "Put this low."
+    },
+    {
+      "start": 5024.61,
+      "end": 5030.1,
+      "text": "Put this high."
+    },
+    {
+      "start": 5030.1,
+      "end": 5032.1,
+      "text": "Support and resistance candle broke."
+    },
+    {
+      "start": 5032.1,
+      "end": 5034.1,
+      "text": "Now, this is the timing candle broke."
+    },
+    {
+      "start": 5034.1,
+      "end": 5038.1,
+      "text": "Maybe you can keep this as a, because this is a gap down, so you can keep this as a stop-loss."
+    },
+    {
+      "start": 5038.1,
+      "end": 5045.58,
+      "text": "And you can enjoy fully anything and everything it will work."
+    },
+    {
+      "start": 5045.58,
+      "end": 5048.64,
+      "text": "Okay, thank you."
+    },
+    {
+      "start": 5048.64,
+      "end": 5049.67,
+      "text": "Ram Kumar."
+    },
+    {
+      "start": 5049.67,
+      "end": 5052.67,
+      "text": "Sir, this website calculator, is it for lifetime or it's for one month?"
+    },
+    {
+      "start": 5052.67,
+      "end": 5053.67,
+      "text": "Lifetime."
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+//@version=5
+indicator("Monthly Expected Move & Targets", overlay=true)
+
+// --- Inputs ---
+use_prev_month = input.bool(true, title="Use Previous Month's Close?", tooltip="Checked = Last finalized month. Unchecked = Current developing month. (Only applies if Base Price is Auto)")
+vix_symbol = input.symbol("NSE:INDIAVIX", title="Auto VIX Symbol", tooltip="Change to 'NSE:INDIAVIX' for Indian markets. (Only applies if Manual VIX is 0)")
+
+// Override Inputs (Setting to 0 keeps them Automatic)
+ticker_manual = input.float(0.0, title="Manual Base Price (0 = Auto)", tooltip="Type a price to override. Leave as 0.0 to automatically use the monthly close.")
+vix_manual = input.float(0.0, title="Manual VIX Value (0 = Auto)", tooltip="Type a VIX value to override. Leave as 0.0 to automatically fetch the VIX symbol.")
+
+dte = input.int(30, title="Days to Expiry")
+diy = input.int(360, title="Days in Year")
+
+// --- Fetching Automatic Data ---
+auto_ticker_close = request.security(syminfo.tickerid, "1M", use_prev_month ? close[1] : close)
+auto_vix_close = request.security(vix_symbol, "1M", use_prev_month ? close[1] : close)
+
+// --- Logic to Switch Between Auto and Manual ---
+// If the user typed a number greater than 0, use it. Otherwise, use the auto fetched data.
+ticker_price = ticker_manual > 0 ? ticker_manual : auto_ticker_close
+vix_value = vix_manual > 0 ? vix_manual : auto_vix_close
+
+
+// --- Math Calculations ---
+// 1. Calculate Expected Move (EM)
+em = ticker_price * (vix_value / 100.0) * math.sqrt(dte / diy)
+
+// 2. Calculate Ranges
+high_range = ticker_price + em
+low_range = ticker_price - em
+
+// 3. Determine Step Size (Rounded EM)
+step_size = math.round(em)
+
+// 4. Calculate Bullish Targets
+bull_base = math.round(high_range)
+bull_t1 = bull_base + step_size
+bull_t2 = bull_base + (step_size * 2)
+bull_t3 = bull_base + (step_size * 3)
+
+// 5. Calculate Bearish Targets
+bear_base = math.round(low_range)
+bear_t1 = bear_base - step_size
+bear_t2 = bear_base - (step_size * 2)
+bear_t3 = bear_base - (step_size * 3)
+
+
+// --- Price Scale Highlights (Y-Axis) ---
+plot(ticker_price, title="Base Close", color=color.gray, display=display.price_scale)
+plot(high_range, title="High Range", color=color.green, display=display.price_scale)
+plot(bull_t1, title="Bull T1", color=color.new(color.green, 40), display=display.price_scale)
+plot(bull_t2, title="Bull T2", color=color.new(color.green, 50), display=display.price_scale)
+plot(bull_t3, title="Bull T3", color=color.new(color.green, 60), display=display.price_scale)
+
+plot(low_range, title="Low Range", color=color.red, display=display.price_scale)
+plot(bear_t1, title="Bear T1", color=color.new(color.red, 40), display=display.price_scale)
+plot(bear_t2, title="Bear T2", color=color.new(color.red, 50), display=display.price_scale)
+plot(bear_t3, title="Bear T3", color=color.new(color.red, 60), display=display.price_scale)
+
+
+// --- Drawing Lines and Labels (Chart) ---
+f_draw_level(y, txt, c, w, s) =>
+    var line ln = line.new(na, na, na, na, extend=extend.both)
+    var label lb = label.new(na, na, "", style=label.style_none)
+    if barstate.islast
+        line.set_xy1(ln, bar_index, y)
+        line.set_xy2(ln, bar_index + 1, y)
+        line.set_color(ln, c)
+        line.set_width(ln, w)
+        line.set_style(ln, s)
+        
+        label.set_xy(lb, bar_index + 5, y)
+        label.set_text(lb, txt)
+        label.set_textcolor(lb, c)
+
+f_draw_level(ticker_price, "Base Close : " + str.tostring(ticker_price, "#.##"), color.new(color.gray, 30), 1, line.style_dashed)
+
+f_draw_level(high_range, "High Range : " + str.tostring(high_range, "#.##"), color.new(color.green, 0), 2, line.style_solid)
+f_draw_level(bull_t1, "Target 1 : " + str.tostring(bull_t1, "#"), color.new(color.green, 40), 1, line.style_solid)
+f_draw_level(bull_t2, "Target 2 : " + str.tostring(bull_t2, "#"), color.new(color.green, 50), 1, line.style_solid)
+f_draw_level(bull_t3, "Target 3 : " + str.tostring(bull_t3, "#"), color.new(color.green, 60), 1, line.style_solid)
+
+f_draw_level(low_range, "Low Range : " + str.tostring(low_range, "#.##"), color.new(color.red, 0), 2, line.style_solid)
+f_draw_level(bear_t1, "Target 1 : " + str.tostring(bear_t1, "#"), color.new(color.red, 40), 1, line.style_solid)
+f_draw_level(bear_t2, "Target 2 : " + str.tostring(bear_t2, "#"), color.new(color.red, 50), 1, line.style_solid)
+f_draw_level(bear_t3, "Target 3 : " + str.tostring(bear_t3, "#"), color.new(color.red, 60), 1, line.style_solid)
+
+
+// --- Displaying Data Table ---
+var table data_table = table.new(position.top_right, 2, 3, border_width = 1, border_color=color.gray)
+
+if barstate.islast
+    // Check if the user is using Auto or Manual for the labels
+    ticker_label = ticker_manual > 0 ? "Manual Base Price" : "Auto Ticker Monthly Close"
+    vix_label = vix_manual > 0 ? "Manual VIX Value" : "Auto VIX Monthly Close"
+
+    table.cell(data_table, 0, 0, ticker_label, text_color=color.white, bgcolor=color.gray)
+    table.cell(data_table, 1, 0, str.tostring(ticker_price, "#.##"), text_color=color.white, bgcolor=color.blue)
+    
+    table.cell(data_table, 0, 1, vix_label, text_color=color.white, bgcolor=color.gray)
+    table.cell(data_table, 1, 1, str.tostring(vix_value, "#.##"), text_color=color.white, bgcolor=color.purple)
+    
+    table.cell(data_table, 0, 2, "Calculated Expected Move", text_color=color.white, bgcolor=color.gray)
+    table.cell(data_table, 1, 2, str.tostring(em, "#.##"), text_color=color.white, bgcolor=color.teal)

@@ -1,0 +1,849 @@
+{
+  "video": "session_8_FOREX.mp4",
+  "duration_sec": 11270.683333,
+  "fps": 60.0,
+  "total_candidates": 337,
+  "extracted_count": 60,
+  "frames": [
+    {
+      "index": 1,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_001_00-00-00.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_001_00-00-00.jpg",
+      "timestamp_sec": 0.0,
+      "timestamp_hms": "00:00:00",
+      "frame_number": 0,
+      "reasons": [
+        "lecture_start",
+        "scene_change(diff=999.0)",
+        "periodic_interval"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 2,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_002_00-01-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_002_00-01-16.jpg",
+      "timestamp_sec": 76.0,
+      "timestamp_hms": "00:01:16",
+      "frame_number": 4560,
+      "reasons": [
+        "scene_change(diff=10.9)",
+        "transcript_trigger:minute,time frame"
+      ],
+      "transcript_context": "and Asia session start here and this is we are on one minute time frame,"
+    },
+    {
+      "index": 3,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_003_00-02-48.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_003_00-02-48.jpg",
+      "timestamp_sec": 168.0,
+      "timestamp_hms": "00:02:48",
+      "frame_number": 10080,
+      "reasons": [
+        "scene_change(diff=104.4)",
+        "transcript_trigger:minute"
+      ],
+      "transcript_context": "one minute. Yeah. So, this is today what we are learning about the time cycles basically."
+    },
+    {
+      "index": 4,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_004_00-07-40.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_004_00-07-40.jpg",
+      "timestamp_sec": 460.0,
+      "timestamp_hms": "00:07:40",
+      "frame_number": 27600,
+      "reasons": [
+        "scene_change(diff=20.3)",
+        "transcript_trigger:excel"
+      ],
+      "transcript_context": "this excel sheet will get shared to you. All the dates of Indian stock market are given to"
+    },
+    {
+      "index": 5,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_005_00-14-56.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_005_00-14-56.jpg",
+      "timestamp_sec": 896.0,
+      "timestamp_hms": "00:14:56",
+      "frame_number": 53760,
+      "reasons": [
+        "scene_change(diff=10.7)",
+        "transcript_trigger:chart"
+      ],
+      "transcript_context": "So in your chart, basically,"
+    },
+    {
+      "index": 6,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_006_00-17-24.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_006_00-17-24.jpg",
+      "timestamp_sec": 1044.0,
+      "timestamp_hms": "00:17:24",
+      "frame_number": 62640,
+      "reasons": [
+        "scene_change(diff=163.2)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 7,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_007_00-19-12.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_007_00-19-12.jpg",
+      "timestamp_sec": 1152.0,
+      "timestamp_hms": "00:19:12",
+      "frame_number": 69120,
+      "reasons": [
+        "scene_change(diff=14.9)",
+        "transcript_trigger:excel"
+      ],
+      "transcript_context": "in our Excel,"
+    },
+    {
+      "index": 8,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_008_00-23-40.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_008_00-23-40.jpg",
+      "timestamp_sec": 1420.0,
+      "timestamp_hms": "00:23:40",
+      "frame_number": 85200,
+      "reasons": [
+        "scene_change(diff=13.0)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "Now, if you see that particular day candle has given the upside move."
+    },
+    {
+      "index": 9,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_009_00-29-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_009_00-29-16.jpg",
+      "timestamp_sec": 1756.0,
+      "timestamp_hms": "00:29:16",
+      "frame_number": 105360,
+      "reasons": [
+        "scene_change(diff=12.6)",
+        "transcript_trigger:support"
+      ],
+      "transcript_context": "But where it has taken support?"
+    },
+    {
+      "index": 10,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_010_00-29-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_010_00-29-32.jpg",
+      "timestamp_sec": 1772.0,
+      "timestamp_hms": "00:29:32",
+      "frame_number": 106320,
+      "reasons": [
+        "scene_change(diff=15.6)",
+        "transcript_trigger:stop loss"
+      ],
+      "transcript_context": "But ultimately, it has broken that range where if you would have kept your stop loss,"
+    },
+    {
+      "index": 11,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_011_00-34-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_011_00-34-32.jpg",
+      "timestamp_sec": 2072.0,
+      "timestamp_hms": "00:34:32",
+      "frame_number": 124320,
+      "reasons": [
+        "scene_change(diff=30.1)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "separately. These you know dates are already done you can mark high low for particular candle"
+    },
+    {
+      "index": 12,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_012_00-35-04.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_012_00-35-04.jpg",
+      "timestamp_sec": 2104.0,
+      "timestamp_hms": "00:35:04",
+      "frame_number": 126240,
+      "reasons": [
+        "scene_change(diff=30.6)",
+        "transcript_trigger:nifty"
+      ],
+      "transcript_context": "So now moving to the you know indexes indices basically nifty bang nifty and everything"
+    },
+    {
+      "index": 13,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_013_00-37-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_013_00-37-08.jpg",
+      "timestamp_sec": 2228.0,
+      "timestamp_hms": "00:37:08",
+      "frame_number": 133680,
+      "reasons": [
+        "scene_change(diff=43.5)",
+        "transcript_trigger:nifty,risk"
+      ],
+      "transcript_context": "nifty has gone down if you are taking a short trade again your risk or your loss is limited"
+    },
+    {
+      "index": 14,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_014_00-38-44.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_014_00-38-44.jpg",
+      "timestamp_sec": 2324.0,
+      "timestamp_hms": "00:38:44",
+      "frame_number": 139440,
+      "reasons": [
+        "scene_change(diff=17.3)",
+        "transcript_trigger:nifty"
+      ],
+      "transcript_context": "will see that you know nifty is always you know difficult you know in terms of ups and downs it"
+    },
+    {
+      "index": 15,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_015_00-39-00.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_015_00-39-00.jpg",
+      "timestamp_sec": 2340.0,
+      "timestamp_hms": "00:39:00",
+      "frame_number": 140400,
+      "reasons": [
+        "scene_change(diff=16.2)",
+        "transcript_trigger:lot"
+      ],
+      "transcript_context": "that anniversary date will get respected there only a lot of vibration comes and a lot of ups"
+    },
+    {
+      "index": 16,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_016_00-39-56.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_016_00-39-56.jpg",
+      "timestamp_sec": 2396.0,
+      "timestamp_hms": "00:39:56",
+      "frame_number": 143760,
+      "reasons": [
+        "scene_change(diff=13.1)",
+        "transcript_trigger:example"
+      ],
+      "transcript_context": "For example, if you know that the anniversary date is coming on a particular date and stock"
+    },
+    {
+      "index": 17,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_017_00-41-48.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_017_00-41-48.jpg",
+      "timestamp_sec": 2508.0,
+      "timestamp_hms": "00:41:48",
+      "frame_number": 150480,
+      "reasons": [
+        "scene_change(diff=57.4)",
+        "transcript_trigger:chart"
+      ],
+      "transcript_context": "We will move to the 27th September 2024 on daily chart, 27th September 2024."
+    },
+    {
+      "index": 18,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_018_00-42-28.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_018_00-42-28.jpg",
+      "timestamp_sec": 2548.0,
+      "timestamp_hms": "00:42:28",
+      "frame_number": 152880,
+      "reasons": [
+        "scene_change(diff=12.0)",
+        "transcript_trigger:chart"
+      ],
+      "transcript_context": "Can you see entire chart, I know chart is visible to you."
+    },
+    {
+      "index": 19,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_019_00-43-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_019_00-43-16.jpg",
+      "timestamp_sec": 2596.0,
+      "timestamp_hms": "00:43:16",
+      "frame_number": 155760,
+      "reasons": [
+        "scene_change(diff=12.4)",
+        "transcript_trigger:nifty"
+      ],
+      "transcript_context": "So this is 27th September 2025, understand that Nifty made all time high in 24, 27th"
+    },
+    {
+      "index": 20,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_020_00-43-48.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_020_00-43-48.jpg",
+      "timestamp_sec": 2628.0,
+      "timestamp_hms": "00:43:48",
+      "frame_number": 157680,
+      "reasons": [
+        "scene_change(diff=13.5)",
+        "transcript_trigger:nifty"
+      ],
+      "transcript_context": "see how Nifty has behaved."
+    },
+    {
+      "index": 21,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_021_00-45-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_021_00-45-08.jpg",
+      "timestamp_sec": 2708.0,
+      "timestamp_hms": "00:45:08",
+      "frame_number": 162480,
+      "reasons": [
+        "scene_change(diff=13.9)",
+        "transcript_trigger:nifty"
+      ],
+      "transcript_context": "in somewhere in the first February, after September few months altogether, Nifty has"
+    },
+    {
+      "index": 22,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_022_00-45-40.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_022_00-45-40.jpg",
+      "timestamp_sec": 2740.0,
+      "timestamp_hms": "00:45:40",
+      "frame_number": 164400,
+      "reasons": [
+        "scene_change(diff=12.1)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "in the big candle but further could not able to sustain, it has gone down and"
+    },
+    {
+      "index": 23,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_023_00-45-56.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_023_00-45-56.jpg",
+      "timestamp_sec": 2756.0,
+      "timestamp_hms": "00:45:56",
+      "frame_number": 165360,
+      "reasons": [
+        "scene_change(diff=11.5)",
+        "transcript_trigger:resistance"
+      ],
+      "transcript_context": "become the resistance for the particular indices, from there it has again shown"
+    },
+    {
+      "index": 24,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_024_00-55-28.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_024_00-55-28.jpg",
+      "timestamp_sec": 3328.0,
+      "timestamp_hms": "00:55:28",
+      "frame_number": 199680,
+      "reasons": [
+        "scene_change(diff=11.9)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "So this is the candle."
+    },
+    {
+      "index": 25,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_025_00-55-44.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_025_00-55-44.jpg",
+      "timestamp_sec": 3344.0,
+      "timestamp_hms": "00:55:44",
+      "frame_number": 200640,
+      "reasons": [
+        "scene_change(diff=15.6)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "So this is basically based on WDC, we have marked this particular candle."
+    },
+    {
+      "index": 26,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_026_00-56-36.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_026_00-56-36.jpg",
+      "timestamp_sec": 3396.0,
+      "timestamp_hms": "00:56:36",
+      "frame_number": 203760,
+      "reasons": [
+        "scene_change(diff=14.7)",
+        "transcript_trigger:nifty"
+      ],
+      "transcript_context": "And for earlier months also, you will find that most of the time Nifty"
+    },
+    {
+      "index": 27,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_027_01-02-44.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_027_01-02-44.jpg",
+      "timestamp_sec": 3764.0,
+      "timestamp_hms": "01:02:44",
+      "frame_number": 225840,
+      "reasons": [
+        "scene_change(diff=54.8)",
+        "transcript_trigger:nifty"
+      ],
+      "transcript_context": "Nifty, so I am on to the Nifty now let's we are on whenever it comes to that particular date on"
+    },
+    {
+      "index": 28,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_028_01-03-04.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_028_01-03-04.jpg",
+      "timestamp_sec": 3784.0,
+      "timestamp_hms": "01:03:04",
+      "frame_number": 227040,
+      "reasons": [
+        "scene_change(diff=11.1)",
+        "transcript_trigger:lot"
+      ],
+      "transcript_context": "This is another time cycle I know time cycle and there are a lot of other important dates"
+    },
+    {
+      "index": 29,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_029_01-04-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_029_01-04-20.jpg",
+      "timestamp_sec": 3860.0,
+      "timestamp_hms": "01:04:20",
+      "frame_number": 231600,
+      "reasons": [
+        "scene_change(diff=13.5)",
+        "transcript_trigger:minute"
+      ],
+      "transcript_context": "again one minute just move it over here is this software yeah this software is having here"
+    },
+    {
+      "index": 30,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_030_01-10-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_030_01-10-20.jpg",
+      "timestamp_sec": 4220.0,
+      "timestamp_hms": "01:10:20",
+      "frame_number": 253200,
+      "reasons": [
+        "scene_change(diff=63.9)",
+        "periodic_interval"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 31,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_031_01-13-44.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_031_01-13-44.jpg",
+      "timestamp_sec": 4424.0,
+      "timestamp_hms": "01:13:44",
+      "frame_number": 265440,
+      "reasons": [
+        "scene_change(diff=13.4)",
+        "transcript_trigger:trend"
+      ],
+      "transcript_context": "the trend has to reverse, the trend has to go either upside or either go to the downside."
+    },
+    {
+      "index": 32,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_032_01-18-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_032_01-18-20.jpg",
+      "timestamp_sec": 4700.0,
+      "timestamp_hms": "01:18:20",
+      "frame_number": 282000,
+      "reasons": [
+        "scene_change(diff=86.2)",
+        "transcript_trigger:excel"
+      ],
+      "transcript_context": "Again we are back with our excel sheet."
+    },
+    {
+      "index": 33,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_033_01-20-52.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_033_01-20-52.jpg",
+      "timestamp_sec": 4852.0,
+      "timestamp_hms": "01:20:52",
+      "frame_number": 291120,
+      "reasons": [
+        "scene_change(diff=20.1)",
+        "transcript_trigger:example"
+      ],
+      "transcript_context": "specifically designed by the Partha Sir that there are certain formulas are there. For example,"
+    },
+    {
+      "index": 34,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_034_01-28-44.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_034_01-28-44.jpg",
+      "timestamp_sec": 5324.0,
+      "timestamp_hms": "01:28:44",
+      "frame_number": 319440,
+      "reasons": [
+        "scene_change(diff=20.7)",
+        "transcript_trigger:lot,square"
+      ],
+      "transcript_context": "important you know concept which we'll be learning now which is the gang you know square"
+    },
+    {
+      "index": 35,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_035_01-38-04.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_035_01-38-04.jpg",
+      "timestamp_sec": 5884.0,
+      "timestamp_hms": "01:38:04",
+      "frame_number": 353040,
+      "reasons": [
+        "scene_change(diff=30.3)",
+        "transcript_trigger:chart"
+      ],
+      "transcript_context": "See, this is, we are into the Google daily chart."
+    },
+    {
+      "index": 36,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_036_01-48-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_036_01-48-32.jpg",
+      "timestamp_sec": 6512.0,
+      "timestamp_hms": "01:48:32",
+      "frame_number": 390720,
+      "reasons": [
+        "scene_change(diff=17.5)",
+        "transcript_trigger:excel"
+      ],
+      "transcript_context": "because this excel sheet is you know limited to 529 if you want to know exactly you know"
+    },
+    {
+      "index": 37,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_037_01-48-48.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_037_01-48-48.jpg",
+      "timestamp_sec": 6528.0,
+      "timestamp_hms": "01:48:48",
+      "frame_number": 391680,
+      "reasons": [
+        "scene_change(diff=17.7)",
+        "transcript_trigger:square"
+      ],
+      "transcript_context": "that is called dynamic this square of nine numbers will remain static these same numbers"
+    },
+    {
+      "index": 38,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_038_01-51-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_038_01-51-16.jpg",
+      "timestamp_sec": 6676.0,
+      "timestamp_hms": "01:51:16",
+      "frame_number": 400560,
+      "reasons": [
+        "scene_change(diff=21.5)",
+        "transcript_trigger:formula"
+      ],
+      "transcript_context": "missing one formula over here. Sir you don't put that plus sir it's not required."
+    },
+    {
+      "index": 39,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_039_01-54-44.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_039_01-54-44.jpg",
+      "timestamp_sec": 6884.0,
+      "timestamp_hms": "01:54:44",
+      "frame_number": 413040,
+      "reasons": [
+        "scene_change(diff=20.6)",
+        "transcript_trigger:square"
+      ],
+      "transcript_context": "of square of 9 if you see the you know center over here you will find that you know the"
+    },
+    {
+      "index": 40,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_040_02-09-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_040_02-09-08.jpg",
+      "timestamp_sec": 7748.0,
+      "timestamp_hms": "02:09:08",
+      "frame_number": 464880,
+      "reasons": [
+        "scene_change(diff=28.2)",
+        "transcript_trigger:square"
+      ],
+      "transcript_context": "this GAN dates again, same GAN square of"
+    },
+    {
+      "index": 41,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_041_02-10-28.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_041_02-10-28.jpg",
+      "timestamp_sec": 7828.0,
+      "timestamp_hms": "02:10:28",
+      "frame_number": 469680,
+      "reasons": [
+        "scene_change(diff=20.7)",
+        "transcript_trigger:example"
+      ],
+      "transcript_context": "now see the example in which you can"
+    },
+    {
+      "index": 42,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_042_02-12-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_042_02-12-08.jpg",
+      "timestamp_sec": 7928.0,
+      "timestamp_hms": "02:12:08",
+      "frame_number": 475680,
+      "reasons": [
+        "scene_change(diff=11.3)",
+        "transcript_trigger:nifty"
+      ],
+      "transcript_context": "of particular dates which is the 360 date for the particular Nifty when it has been"
+    },
+    {
+      "index": 43,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_043_02-24-24.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_043_02-24-24.jpg",
+      "timestamp_sec": 8664.0,
+      "timestamp_hms": "02:24:24",
+      "frame_number": 519840,
+      "reasons": [
+        "scene_change(diff=15.7)",
+        "transcript_trigger:excel"
+      ],
+      "transcript_context": "So this is all you know in the excel before you know moving to the question and answer"
+    },
+    {
+      "index": 44,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_044_02-24-40.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_044_02-24-40.jpg",
+      "timestamp_sec": 8680.0,
+      "timestamp_hms": "02:24:40",
+      "frame_number": 520800,
+      "reasons": [
+        "scene_change(diff=14.5)",
+        "transcript_trigger:time frame"
+      ],
+      "transcript_context": "different cycles okay the any time frame intraday whenever if you are using any intraday"
+    },
+    {
+      "index": 45,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_045_02-35-36.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_045_02-35-36.jpg",
+      "timestamp_sec": 9336.0,
+      "timestamp_hms": "02:35:36",
+      "frame_number": 560160,
+      "reasons": [
+        "scene_change(diff=11.0)",
+        "transcript_trigger:lot"
+      ],
+      "transcript_context": "lot of robot, what should be the average length? Average is basically, again, if you"
+    },
+    {
+      "index": 46,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_046_02-35-52.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_046_02-35-52.jpg",
+      "timestamp_sec": 9352.0,
+      "timestamp_hms": "02:35:52",
+      "frame_number": 561120,
+      "reasons": [
+        "scene_change(diff=13.2)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "50 points, okay, you can say 50 or 60 point candle is there, right? Then you will get"
+    },
+    {
+      "index": 47,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_047_02-36-44.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_047_02-36-44.jpg",
+      "timestamp_sec": 9404.0,
+      "timestamp_hms": "02:36:44",
+      "frame_number": 564240,
+      "reasons": [
+        "scene_change(diff=115.3)",
+        "transcript_trigger:candle,pob"
+      ],
+      "transcript_context": "okay, what is this POB? Okay, so I am adding this POB, right? Okay, this is the first candle,"
+    },
+    {
+      "index": 48,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_048_02-37-00.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_048_02-37-00.jpg",
+      "timestamp_sec": 9420.0,
+      "timestamp_hms": "02:37:00",
+      "frame_number": 565200,
+      "reasons": [
+        "scene_change(diff=56.8)",
+        "transcript_trigger:pob"
+      ],
+      "transcript_context": "Okay, I'm into the POB. Okay, now we'll move to the higher. What is this higher here? 24,"
+    },
+    {
+      "index": 49,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_049_02-37-36.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_049_02-37-36.jpg",
+      "timestamp_sec": 9456.0,
+      "timestamp_hms": "02:37:36",
+      "frame_number": 567360,
+      "reasons": [
+        "scene_change(diff=56.4)",
+        "transcript_trigger:pob"
+      ],
+      "transcript_context": "Right, okay. Now, this POB, if at all you want to trade on, you know, based on the POB,"
+    },
+    {
+      "index": 50,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_050_02-38-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_050_02-38-16.jpg",
+      "timestamp_sec": 9496.0,
+      "timestamp_hms": "02:38:16",
+      "frame_number": 569760,
+      "reasons": [
+        "scene_change(diff=15.5)",
+        "transcript_trigger:stop loss"
+      ],
+      "transcript_context": "you will see that your yellow line just touched, but for the stop loss touch is not enough,"
+    },
+    {
+      "index": 51,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_051_02-38-48.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_051_02-38-48.jpg",
+      "timestamp_sec": 9528.0,
+      "timestamp_hms": "02:38:48",
+      "frame_number": 571680,
+      "reasons": [
+        "scene_change(diff=14.4)",
+        "transcript_trigger:example,pob,target"
+      ],
+      "transcript_context": "not on that. For example, now you see this POB levels, right? The first target, you know,"
+    },
+    {
+      "index": 52,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_052_02-42-24.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_052_02-42-24.jpg",
+      "timestamp_sec": 9744.0,
+      "timestamp_hms": "02:42:24",
+      "frame_number": 584640,
+      "reasons": [
+        "scene_change(diff=12.5)",
+        "transcript_trigger:backtest,pob"
+      ],
+      "transcript_context": "not into the, you know, developing your mindset, if you are not, you know, comfortable, you know, you need to do the backtest. And still, if you want to move them, still you can use this, you know, POB for achieving small targets, but you should not regret thereafter."
+    },
+    {
+      "index": 53,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_053_02-45-12.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_053_02-45-12.jpg",
+      "timestamp_sec": 9912.0,
+      "timestamp_hms": "02:45:12",
+      "frame_number": 594720,
+      "reasons": [
+        "scene_change(diff=62.7)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "You see how the big candle is? You want to see that gold? See here, in the evening. See this one, I'm talking about."
+    },
+    {
+      "index": 54,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_054_02-45-44.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_054_02-45-44.jpg",
+      "timestamp_sec": 9944.0,
+      "timestamp_hms": "02:45:44",
+      "frame_number": 596640,
+      "reasons": [
+        "scene_change(diff=11.9)",
+        "transcript_trigger:timing"
+      ],
+      "transcript_context": "I'm day and day out, you know, using time cycles as well as timing candles on this world, only one asset, okay?"
+    },
+    {
+      "index": 55,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_055_02-55-44.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_055_02-55-44.jpg",
+      "timestamp_sec": 10544.0,
+      "timestamp_hms": "02:55:44",
+      "frame_number": 632640,
+      "reasons": [
+        "scene_change(diff=42.4)",
+        "transcript_trigger:candle,chart,minute"
+      ],
+      "transcript_context": "Three minute candle and the fortune signals."
+    },
+    {
+      "index": 56,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_056_02-56-00.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_056_02-56-00.jpg",
+      "timestamp_sec": 10560.0,
+      "timestamp_hms": "02:56:00",
+      "frame_number": 633600,
+      "reasons": [
+        "scene_change(diff=60.6)",
+        "transcript_trigger:nifty,pob"
+      ],
+      "transcript_context": "We are on Nifty."
+    },
+    {
+      "index": 57,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_057_02-56-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_057_02-56-32.jpg",
+      "timestamp_sec": 10592.0,
+      "timestamp_hms": "02:56:32",
+      "frame_number": 635520,
+      "reasons": [
+        "scene_change(diff=12.5)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "candle has got peep peep and candle further, you"
+    },
+    {
+      "index": 58,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_058_02-56-48.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_058_02-56-48.jpg",
+      "timestamp_sec": 10608.0,
+      "timestamp_hms": "02:56:48",
+      "frame_number": 636480,
+      "reasons": [
+        "scene_change(diff=15.0)",
+        "transcript_trigger:magical"
+      ],
+      "transcript_context": "Because I use three, three, one magical by also."
+    },
+    {
+      "index": 59,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_059_02-59-40.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_059_02-59-40.jpg",
+      "timestamp_sec": 10780.0,
+      "timestamp_hms": "02:59:40",
+      "frame_number": 646800,
+      "reasons": [
+        "scene_change(diff=12.6)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "you know, since this candle"
+    },
+    {
+      "index": 60,
+      "video": "session_8_FOREX.mp4",
+      "filename": "frame_060_03-07-28.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_8_FOREX/frame_060_03-07-28.jpg",
+      "timestamp_sec": 11248.0,
+      "timestamp_hms": "03:07:28",
+      "frame_number": 674880,
+      "reasons": [
+        "scene_change(diff=90.4)",
+        "transcript_trigger:astro"
+      ],
+      "transcript_context": "So, we will see you again in the next session basically on the Astro as well as we have lined up another sessions for the options also which Partha sir will be taking."
+    }
+  ]
+}

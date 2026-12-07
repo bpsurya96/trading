@@ -1,0 +1,80 @@
+//@version=5
+indicator("Targets & Decider Calculator", overlay=true, max_lines_count=50, max_labels_count=50)
+
+// ==========================================
+// 1. INPUT SETTINGS
+// ==========================================
+grp_main = "Calculation Settings"
+i_mode   = input.string("Manual Inputs", title="Input Mode", options=["Manual Inputs", "Select Candle"], group=grp_main)
+i_high   = input.float(11515.0, title="Manual High", group=grp_main)
+i_low    = input.float(11446.0, title="Manual Low", group=grp_main)
+i_time   = input.time(0, title="Select Candle (Interactive)", confirm=true, group=grp_main, tooltip="If 'Select Candle' is chosen, click a candle on the chart to auto-fill High/Low.")
+
+grp_disp = "Display Settings"
+show_bull = input.bool(true, title="Show Bullish Levels", group=grp_disp)
+show_bear = input.bool(true, title="Show Bearish Levels", group=grp_disp)
+
+// Colors based on the website UI
+col_bull_tgt = input.color(color.new(#00FF00, 0), title="Bullish Targets Color", group=grp_disp) // Green
+col_bear_tgt = input.color(color.new(#FF0000, 0), title="Bearish Targets Color", group=grp_disp) // Red
+col_onm      = input.color(color.new(#1E90FF, 0), title="ONM & Decider Color", group=grp_disp)   // Blue
+col_sl       = input.color(color.new(#FFD700, 0), title="Stop Loss Color", group=grp_disp)       // Yellow
+
+// ==========================================
+// 2. DETERMINE HIGH & LOW
+// ==========================================
+// Switch between user's manual typing OR the candle they clicked on
+final_high = i_mode == "Manual Inputs" ? i_high : ta.valuewhen(time == i_time, high, 0)
+final_low  = i_mode == "Manual Inputs" ? i_low  : ta.valuewhen(time == i_time, low, 0)
+
+rng = final_high - final_low
+
+// ==========================================
+// 3. DRAWING LINES AND LABELS
+// ==========================================
+// We use arrays so the script wipes old lines clean on every tick and draws fresh ones
+var line[] lines = array.new_line()
+var label[] labels = array.new_label()
+
+// Helper function to plot lines and labels (MUST BE IN GLOBAL SCOPE)
+add_level(price, txt, col) =>
+    if not na(price)
+        array.push(lines, line.new(bar_index - 1, price, bar_index, price, extend=extend.both, color=col, style=line.style_solid, width=1))
+        array.push(labels, label.new(bar_index + 3, price, text=txt + " : " + str.tostring(price, "#.##"), color=color.new(col, 90), textcolor=col, style=label.style_label_left, size=size.normal))
+
+if barstate.islast
+    // Clear previous drawings 
+    if array.size(lines) > 0
+        for i = 0 to array.size(lines) - 1
+            line.delete(array.get(lines, i))
+            label.delete(array.get(labels, i))
+    array.clear(lines)
+    array.clear(labels)
+
+    // Calculate and draw Bullish Levels
+    if show_bull
+        add_level(final_high + (rng * 0.146), "Bull ONM", col_onm)
+        add_level(final_high + (rng * 0.236), "Bull Decider", col_onm)
+        add_level(final_high - (rng * 0.236), "Bull SL", col_sl)
+        add_level(final_high + (rng * 0.876), "Bull Target 1", col_bull_tgt)
+        add_level(final_high + (rng * 1.460), "Bull Target 2", col_bull_tgt)
+        add_level(final_high + (rng * 1.416), "Bull Target 3", col_bull_tgt)
+        add_level(final_high + (rng * 2.360), "Bull Target 4", col_bull_tgt)
+        add_level(final_high + (rng * 2.190), "Bull Target 5", col_bull_tgt)
+        add_level(final_high + (rng * 2.774), "Bull Target 6", col_bull_tgt)
+        add_level(final_high + (rng * 3.540), "Bull Target 7", col_bull_tgt)
+        add_level(final_high + (rng * 4.484), "Bull Target 8", col_bull_tgt)
+
+    // Calculate and draw Bearish Levels
+    if show_bear
+        add_level(final_low - (rng * 0.146), "Bear ONM", col_onm)
+        add_level(final_low - (rng * 0.236), "Bear Decider", col_onm)
+        add_level(final_low + (rng * 0.236), "Bear SL", col_sl)
+        add_level(final_low - (rng * 0.876), "Bear Target 1", col_bear_tgt)
+        add_level(final_low - (rng * 1.460), "Bear Target 2", col_bear_tgt)
+        add_level(final_low - (rng * 1.416), "Bear Target 3", col_bear_tgt)
+        add_level(final_low - (rng * 2.360), "Bear Target 4", col_bear_tgt)
+        add_level(final_low - (rng * 2.190), "Bear Target 5", col_bear_tgt)
+        add_level(final_low - (rng * 2.774), "Bear Target 6", col_bear_tgt)
+        add_level(final_low - (rng * 3.540), "Bear Target 7", col_bear_tgt)
+        add_level(final_low - (rng * 4.484), "Bear Target 8", col_bear_tgt)

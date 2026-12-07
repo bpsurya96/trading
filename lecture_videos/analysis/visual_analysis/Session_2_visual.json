@@ -1,0 +1,269 @@
+{
+  "video": "Session_2.mp4",
+  "model": "qwen2.5vl:7b",
+  "total_extracted_frames": 60,
+  "frames_analyzed": 18,
+  "frames": [
+    {
+      "index": 1,
+      "filename": "frame_001_00-00-00.jpg",
+      "timestamp_sec": 0.0,
+      "timestamp_hms": "00:00:00",
+      "frame_number": 0,
+      "reasons": [
+        "lecture_start",
+        "scene_change(diff=999.0)",
+        "periodic_interval"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 48.94,
+      "analysis": "The image provided is a screenshot of the OBS Studio software, which is used for streaming and recording. It does not contain any trading-related content such as a trading chart, calculator, Excel, slide, option chain, Pine Script, or video call. Therefore, the following details cannot be determined from the image:\n\n1. Screen Type: Not visible.\n2. Instrument & Timeframe: Not visible.\n3. Indicators & Settings: Not visible.\n4. Key Price Levels / Drawings / SL / Targets: Not visible.\n5. Trade Setup / Pattern / On-Screen Text: Not visible."
+    },
+    {
+      "index": 5,
+      "filename": "frame_005_00-01-04.jpg",
+      "timestamp_sec": 64.0,
+      "timestamp_hms": "00:01:04",
+      "frame_number": 3840,
+      "reasons": [
+        "scene_change(diff=21.5)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 8.7,
+      "analysis": "1. Screen Type: Not visible.\n2. Instrument & Timeframe: Not visible.\n3. Indicators & Settings: Not visible.\n4. Key Price Levels / Drawings / SL / Targets: Not visible.\n5. Trade Setup / Pattern / On-Screen Text: Not visible."
+    },
+    {
+      "index": 8,
+      "filename": "frame_008_00-01-56.jpg",
+      "timestamp_sec": 116.0,
+      "timestamp_hms": "00:01:56",
+      "frame_number": 6960,
+      "reasons": [
+        "scene_change(diff=32.7)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 8.02,
+      "analysis": "1. Screen Type: Video call\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Not visible"
+    },
+    {
+      "index": 14,
+      "filename": "frame_014_00-18-56.jpg",
+      "timestamp_sec": 1136.0,
+      "timestamp_hms": "00:18:56",
+      "frame_number": 68160,
+      "reasons": [
+        "transcript_trigger:hour,time frame"
+      ],
+      "transcript_context": "It's in one hour time frame.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 33.22,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY 1h (1 hour timeframe)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - A horizontal line at 27,700 is visible.\n   - A horizontal line at 26,254.60 is visible.\n   - A horizontal line at 25,800 is visible.\n   - A horizontal line at 25,400 is visible.\n   - A horizontal line at 25,000 is visible.\n   - A horizontal line at 24,600 is visible.\n   - A horizontal line at 24,200 is visible.\n   - A horizontal line at 23,800 is visible.\n   - A horizontal line at 23,400 is visible.\n   - A horizontal line at 23,000 is visible.\n5. Trade Setup / Pattern / On-Screen Text: \n   - The text \"Sell\" is visible near a red box.\n   - The text \"Buy\" is visible near a green box.\n   - The text \"FS: FREE FROM EMOTIONS\" is visible at the bottom of the chart.\n   - The text \"LOT\" is handwritten in pink on the chart."
+    },
+    {
+      "index": 16,
+      "filename": "frame_016_00-29-28.jpg",
+      "timestamp_sec": 1768.0,
+      "timestamp_hms": "00:29:28",
+      "frame_number": 106080,
+      "reasons": [
+        "scene_change(diff=42.8)",
+        "transcript_trigger:candle,magical"
+      ],
+      "transcript_context": "So now let's watch. Let's watch today. Whether you got any magical candle? Yes,",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 11.54,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY 50 Index - 1M (1 Minute timeframe)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the screenshot.\n5. Trade Setup / Pattern / On-Screen Text: Sell signal with a red arrow and the text \"Sell\" is visible."
+    },
+    {
+      "index": 18,
+      "filename": "frame_018_00-30-16.jpg",
+      "timestamp_sec": 1816.0,
+      "timestamp_hms": "00:30:16",
+      "frame_number": 108960,
+      "reasons": [
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "any candle closes below that, even one rupee also, this signal will come on the",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 20.33,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY, 1M (1 Minute)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - Blue horizontal lines at 24,110.45 and 24,102.20\n   - Red horizontal line at 24,175.70\n   - Green box labeled \"S-Buy\"\n5. Trade Setup / Pattern / On-Screen Text: \n   - \"FS: FREE FROM EMOTIONS\"\n   - \"S-HGC\" (likely a label for a specific pattern or indicator)\n   - \"Buy\" and \"Sell\" signals are visible near the chart."
+    },
+    {
+      "index": 21,
+      "filename": "frame_021_00-31-20.jpg",
+      "timestamp_sec": 1880.0,
+      "timestamp_hms": "00:31:20",
+      "frame_number": 112800,
+      "reasons": [
+        "scene_change(diff=30.6)",
+        "transcript_trigger:stop loss"
+      ],
+      "transcript_context": "you know, the market is, it's my stop loss. I made the loss and after that the market was",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 34.7,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY 50 Index - 1M (Monthly timeframe)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - Horizontal lines at 24,175.70, 24,160.00, 24,150.00, 24,140.00, 24,130.00, 24,120.00, 24,110.00, 24,100.00, 24,090.00, 24,080.00, 24,070.00, 24,060.00, 24,050.00, 24,040.00, 24,030.00.\n   - Box at 24,110.40.\n5. Trade Setup / Pattern / On-Screen Text: \n   - \"S-MCC\" and \"G-Sell\" annotations.\n   - \"FS: FREE FROM EMOTIONS\" text at the bottom left.\n   - \"1M NIFTY\" text in the"
+    },
+    {
+      "index": 25,
+      "filename": "frame_025_00-37-00.jpg",
+      "timestamp_sec": 2220.0,
+      "timestamp_hms": "00:37:00",
+      "frame_number": 133200,
+      "reasons": [
+        "transcript_trigger:bank nifty,candle,magical"
+      ],
+      "transcript_context": "If the magical candle in Bank Nifty, if the Bank Nifty is roughly around let's say 55,000,",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 34.63,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: BANKNIFTY - 3M (3-month timeframe)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - Horizontal lines at 57,777.20, 57,749.75, 57,745.80, 57,536.46, 57,676.44\n   - Box labeled \"S-HGC\" at 57,777.20\n   - Box labeled \"S-Buy\" at 57,777.20\n   - Box labeled \"G-Buy\" at 57,777.20\n   - Box labeled \"S-Set\" at 57,777.20\n5. Trade Setup / Pattern / On-Screen Text: \n   - \"FS: FREE FROM EMOTIONS\" at the bottom left\n   - \"Fortune Signals-v3 With FSB 20,069 20,039 20,693 20,369 44,444 44,444 false 0900-0930\" in the top left"
+    },
+    {
+      "index": 29,
+      "filename": "frame_029_00-40-08.jpg",
+      "timestamp_sec": 2408.0,
+      "timestamp_hms": "00:40:08",
+      "frame_number": 144480,
+      "reasons": [
+        "transcript_trigger:formula,nifty"
+      ],
+      "transcript_context": "And based on my teaching, he derived one, you know, Nifty formula for himself.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 22.36,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: BANKNIFTY, 3M (3-month timeframe)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - Horizontal lines at 58,031.65, 58,089.17, 58,115.49, 58,102.61, 57,804.64\n   - Green box labeled \"G8w\"\n   - Red box labeled \"Sell\"\n5. Trade Setup / Pattern / On-Screen Text: \n   - \"G-Sell\" in a red box\n   - \"G8w\" in a green box\n   - \"Sell\" in a red box\n   - \"FS: FREE FROM EMOTIONS\" at the bottom of the chart"
+    },
+    {
+      "index": 31,
+      "filename": "frame_031_00-52-52.jpg",
+      "timestamp_sec": 3172.0,
+      "timestamp_hms": "00:52:52",
+      "frame_number": 190320,
+      "reasons": [
+        "scene_change(diff=10.8)",
+        "transcript_trigger:fake"
+      ],
+      "transcript_context": "You got a fake sell here?",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 24.05,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: INDIANB, 1D (Daily)\n3. Indicators & Settings: Not visible in the image.\n4. Key Price Levels / Drawings / SL / Targets: \n   - Horizontal lines: 498.10, 466.40\n   - Box: Not visible in the image.\n   - Labels: Not visible in the image.\n5. Trade Setup / Pattern / On-Screen Text: \n   - Buy/Sell signals: SELL\n   - Arrows: Not visible in the image.\n   - Annotations: Not visible in the image.\n   - On-Screen Text: \"FS : FREE FROM EMOTIONS\", \"TIME TREND TRADE BATCH 35\", \"Hello Everyone, Use below link to join season 6 tonight at 9pm. Li...\""
+    },
+    {
+      "index": 35,
+      "filename": "frame_035_00-58-48.jpg",
+      "timestamp_sec": 3528.0,
+      "timestamp_hms": "00:58:48",
+      "frame_number": 211680,
+      "reasons": [
+        "transcript_trigger:candle,magical"
+      ],
+      "transcript_context": "the high of magical candle is broken.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 28.63,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: XAUUSD (Gold Spot), 3M (3-month timeframe)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - Horizontal lines at 4,060.597, 4,057.217, 4,054.326\n   - A green box labeled \"R-RGC\"\n5. Trade Setup / Pattern / On-Screen Text: \n   - \"FS: FREE FROM EMOTIONS\" is visible at the bottom of the chart.\n   - \"XAUUSD\" is visible in the top-left corner.\n   - \"4,116.450\" is the current price of XAUUSD.\n   - \"2.10%\" is the change in price.\n   - \"4,116.769\" is the buy price.\n   - \"4,116.760\" is the sell price."
+    },
+    {
+      "index": 38,
+      "filename": "frame_038_01-03-28.jpg",
+      "timestamp_sec": 3808.0,
+      "timestamp_hms": "01:03:28",
+      "frame_number": 228480,
+      "reasons": [
+        "scene_change(diff=28.0)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 20.91,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: XAUUSD (Gold Spot / U.S. Dollar - 3M)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: 4,063.43 (Support), 4,061.140 (Resistance), 4,063.435 (Resistance), 4,062.547 (Support), 4,039.963 (Support)\n5. Trade Setup / Pattern / On-Screen Text: FS: FREE FROM EMOTIONS, Buy/Sell signals, arrows, annotations, or slide/table text are not visible in the screenshot."
+    },
+    {
+      "index": 42,
+      "filename": "frame_042_01-12-36.jpg",
+      "timestamp_sec": 4356.0,
+      "timestamp_hms": "01:12:36",
+      "frame_number": 261360,
+      "reasons": [
+        "transcript_trigger:nifty",
+        "periodic_interval"
+      ],
+      "transcript_context": "sir. Please index options. Nifty. Oh, now you want to go only two rupees top loss or 200 rupees",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 23.06,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: XAUUSD (Gold Spot / U.S. Dollar) - 15S (15-second timeframe)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - Horizontal lines: 4,133.20, 4,117.540, 4,106.125\n   - Boxes: S-Buy, S-Sell, C-Sell\n   - Labels: S-Buy, S-Sell, C-Sell\n5. Trade Setup / Pattern / On-Screen Text: \n   - Buy/Sell signals: S-Buy, S-Sell, C-Sell\n   - On-screen text: \"FS: FREE FROM EMOTIONS\""
+    },
+    {
+      "index": 45,
+      "filename": "frame_045_01-14-04.jpg",
+      "timestamp_sec": 4444.0,
+      "timestamp_hms": "01:14:04",
+      "frame_number": 266640,
+      "reasons": [
+        "transcript_trigger:candle,magical"
+      ],
+      "transcript_context": "you know, holding me as undone, you know, screwing our happiness. Magical candle is done",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 24.4,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: XAUUSD (Gold Spot / U.S. Dollar) - 15S (15-minute timeframe)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - Horizontal lines: 4,115.40 (red), 4,118.60 (red), 4,120.00 (red), 4,122.05 (red), 4,121.025 (red), 4,121.885 (red)\n   - Boxes: Red boxes indicating sell signals\n   - Labels: S-MGC, J-Sell\n5. Trade Setup / Pattern / On-Screen Text: \n   - Buy/Sell signals: J-Sell (red box indicating sell signal)\n   - On-Screen Text: \"FS: FREE FROM EMOTIONS\""
+    },
+    {
+      "index": 49,
+      "filename": "frame_049_01-18-20.jpg",
+      "timestamp_sec": 4700.0,
+      "timestamp_hms": "01:18:20",
+      "frame_number": 282000,
+      "reasons": [
+        "scene_change(diff=11.4)",
+        "transcript_trigger:stop loss,time frame"
+      ],
+      "transcript_context": "it went to 340. But this is 15 minutes time frame. Unfortunately, again, it came down",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 26.03,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY260707C24000 (15M)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - S-MOC (Sell Market Order Cancel)\n   - B-MOC (Buy Market Order Cancel)\n   - Horizontal lines at 286.20, 301.95, 350.05, 350.05, 301.95, 286.20, 262.45\n   - Box with \"Sell\" annotation\n5. Trade Setup / Pattern / On-Screen Text: \n   - \"FS: FREE FROM EMOTIONS\"\n   - \"Sell\" annotation with a red box\n   - \"15M\" label\n   - \"NIFTY260707C24000\" label\n   - \"Fortune Advisorz\" label in the top-right corner"
+    },
+    {
+      "index": 53,
+      "filename": "frame_053_01-23-20.jpg",
+      "timestamp_sec": 5000.0,
+      "timestamp_hms": "01:23:20",
+      "frame_number": 300000,
+      "reasons": [
+        "scene_change(diff=139.8)",
+        "transcript_trigger:magical"
+      ],
+      "transcript_context": "So, what you understood basically from the magical buy and magical sale, right?",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 8.56,
+      "analysis": "1. Screen Type: Other\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Abhinandan Adike"
+    },
+    {
+      "index": 56,
+      "filename": "frame_056_01-24-08.jpg",
+      "timestamp_sec": 5048.0,
+      "timestamp_hms": "01:24:08",
+      "frame_number": 302880,
+      "reasons": [
+        "transcript_trigger:candle,magical"
+      ],
+      "transcript_context": "Whenever the magical candle comes, in trading premium view, we have any option",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 8.23,
+      "analysis": "1. Screen Type: Other\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Manthan Sharma"
+    },
+    {
+      "index": 58,
+      "filename": "frame_058_01-24-40.jpg",
+      "timestamp_sec": 5080.0,
+      "timestamp_hms": "01:24:40",
+      "frame_number": 304800,
+      "reasons": [
+        "scene_change(diff=134.5)",
+        "transcript_trigger:magical"
+      ],
+      "transcript_context": "He is telling that if magical can arise, then we get a…",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 8.68,
+      "analysis": "1. Screen Type: Other\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: TEJAS thakkar"
+    }
+  ]
+}

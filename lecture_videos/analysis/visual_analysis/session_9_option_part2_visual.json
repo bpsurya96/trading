@@ -1,0 +1,272 @@
+{
+  "video": "session_9_option_part2.mp4",
+  "model": "qwen2.5vl:7b",
+  "total_extracted_frames": 60,
+  "frames_analyzed": 18,
+  "frames": [
+    {
+      "index": 1,
+      "filename": "frame_001_00-00-00.jpg",
+      "timestamp_sec": 0.0,
+      "timestamp_hms": "00:00:00",
+      "frame_number": 0,
+      "reasons": [
+        "lecture_start",
+        "scene_change(diff=999.0)",
+        "transcript_trigger:formula",
+        "periodic_interval"
+      ],
+      "transcript_context": "So, if I click here, you will see the formula here, okay.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 55.66,
+      "analysis": "The image provided is not a trading lecture screenshot but rather a screenshot of the OBS (Open Broadcaster Software) interface, which is used for streaming and recording content. Here is the analysis based on the visible elements in the image:\n\n1. Screen Type: Other\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Not visible"
+    },
+    {
+      "index": 5,
+      "filename": "frame_005_00-06-44.jpg",
+      "timestamp_sec": 404.0,
+      "timestamp_hms": "00:06:44",
+      "frame_number": 24240,
+      "reasons": [
+        "scene_change(diff=16.9)",
+        "transcript_trigger:square"
+      ],
+      "transcript_context": "196, so 14 square no sir.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 20.7,
+      "analysis": "1. Screen Type: Excel\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: The text \"VOLATILITY CALCULATOR FOR BATCH STUDENTS\" is visible at the top of the Excel sheet. The sheet contains columns labeled \"square\" and \"cube,\" with numerical values in each row. There are also some highlighted cells with specific values, such as 27, 216, 729, 1000, 1331, 1728, 2197, 2744, and 3375. The cell M13 contains the formula \"=M12/2\"."
+    },
+    {
+      "index": 8,
+      "filename": "frame_008_00-09-08.jpg",
+      "timestamp_sec": 548.0,
+      "timestamp_hms": "00:09:08",
+      "frame_number": 32880,
+      "reasons": [
+        "scene_change(diff=30.6)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "Now, first candle.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 16.97,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY 24,334.30 (15 min)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Horizontal lines and a red box are visible, but their specific values or labels are not clear.\n5. Trade Setup / Pattern / On-Screen Text: The screen shows a trading chart with a call and put option chain for NIFTY. The call and put strike prices are listed, but no specific trade setup or pattern is clearly visible. The text \"NIFTY Options\" is visible at the top of the option chain."
+    },
+    {
+      "index": 11,
+      "filename": "frame_011_00-14-08.jpg",
+      "timestamp_sec": 848.0,
+      "timestamp_hms": "00:14:08",
+      "frame_number": 50880,
+      "reasons": [
+        "scene_change(diff=17.2)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 15.61,
+      "analysis": "1. Screen Type: Excel\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: The text \"VOLATILITY CALCULATOR FOR BATCH STUDENTS\" is visible at the top of the Excel sheet. The sheet contains a table with columns labeled \"square\" and \"cube,\" and there are some highlighted cells with numbers. The text \"100,\" \"169,\" \"269,\" and \"135\" are visible in the right-hand side of the sheet."
+    },
+    {
+      "index": 16,
+      "filename": "frame_016_00-32-16.jpg",
+      "timestamp_sec": 1936.0,
+      "timestamp_hms": "00:32:16",
+      "frame_number": 116160,
+      "reasons": [
+        "scene_change(diff=15.7)",
+        "transcript_trigger:target"
+      ],
+      "transcript_context": "Now where is my target? What are my targets?",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 8.21,
+      "analysis": "1. Screen Type: Excel\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Not visible"
+    },
+    {
+      "index": 20,
+      "filename": "frame_020_00-44-48.jpg",
+      "timestamp_sec": 2688.0,
+      "timestamp_hms": "00:44:48",
+      "frame_number": 161280,
+      "reasons": [
+        "scene_change(diff=22.3)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "Now day candle.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 13.26,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: Dixon Technologies (India) Ltd. - 1M - NSE\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the screenshot.\n5. Trade Setup / Pattern / On-Screen Text: Buy/Sell signals are visible, with \"14,329.00 SELL\" and \"14,329.00 BUY\" displayed."
+    },
+    {
+      "index": 21,
+      "filename": "frame_021_00-45-36.jpg",
+      "timestamp_sec": 2736.0,
+      "timestamp_hms": "00:45:36",
+      "frame_number": 164160,
+      "reasons": [
+        "scene_change(diff=32.3)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 13.79,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY260721C24000 15m\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the screenshot.\n5. Trade Setup / Pattern / On-Screen Text: NIFTY Options menu is open, showing call and put options for the NIFTY index. The current price of NIFTY is 24,334.30."
+    },
+    {
+      "index": 25,
+      "filename": "frame_025_00-50-16.jpg",
+      "timestamp_sec": 3016.0,
+      "timestamp_hms": "00:50:16",
+      "frame_number": 180960,
+      "reasons": [
+        "scene_change(diff=13.7)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 16.5,
+      "analysis": "1. Screen Type: Excel\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: The text \"VOLATILITY CALCULATOR FOR BATCH STUDENTS\" is visible at the top of the Excel sheet. The table contains numerical data, with some cells highlighted in yellow and red. There are annotations and formulas visible in the cells, such as `=E43*F43`. The text \"Fortune Advisorz\" is visible in the top-right corner, possibly indicating the name of the channel or the person presenting."
+    },
+    {
+      "index": 28,
+      "filename": "frame_028_00-54-24.jpg",
+      "timestamp_sec": 3264.0,
+      "timestamp_hms": "00:54:24",
+      "frame_number": 195840,
+      "reasons": [
+        "scene_change(diff=16.8)",
+        "transcript_trigger:square"
+      ],
+      "transcript_context": "This square number you can follow.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 14.97,
+      "analysis": "1. Screen Type: Excel\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: The text \"VOLATILITY CALCULATOR FOR BATCH STUDENTS\" is visible at the top of the Excel sheet. The content of the cells appears to be related to a volatility calculation, with numbers in yellow highlighted cells and a formula in cell M12. The text \"Fortune Advisorz\" is visible in the top-right corner, indicating a video call."
+    },
+    {
+      "index": 31,
+      "filename": "frame_031_00-58-52.jpg",
+      "timestamp_sec": 3532.0,
+      "timestamp_hms": "00:58:52",
+      "frame_number": 211920,
+      "reasons": [
+        "scene_change(diff=20.3)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 8.26,
+      "analysis": "1. Screen Type: Excel\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Not visible"
+    },
+    {
+      "index": 35,
+      "filename": "frame_035_01-07-32.jpg",
+      "timestamp_sec": 4052.0,
+      "timestamp_hms": "01:07:32",
+      "frame_number": 243120,
+      "reasons": [
+        "scene_change(diff=14.6)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 11.83,
+      "analysis": "1. Screen Type: Excel\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: The text \"VOLATILITY CALCULATOR FOR BATCH STUDENTS\" is visible at the top of the Excel sheet. There are annotations and highlighted cells, but no specific trade setup or pattern is clearly visible."
+    },
+    {
+      "index": 38,
+      "filename": "frame_038_01-12-32.jpg",
+      "timestamp_sec": 4352.0,
+      "timestamp_hms": "01:12:32",
+      "frame_number": 261120,
+      "reasons": [
+        "scene_change(diff=17.3)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 18.48,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NATIONALUM260728C340 15M (15-minute timeframe)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Red horizontal lines at 36.00, 19.00, 15.00, 11.00, and 9.00. A blue horizontal line at 15.00.\n5. Trade Setup / Pattern / On-Screen Text: The text \"FREE FROM EMOTIONS\" is visible at the bottom of the chart. There are no clear buy/sell signals, arrows, or annotations visible in the screenshot."
+    },
+    {
+      "index": 44,
+      "filename": "frame_044_01-17-32.jpg",
+      "timestamp_sec": 4652.0,
+      "timestamp_hms": "01:17:32",
+      "frame_number": 279120,
+      "reasons": [
+        "scene_change(diff=31.3)",
+        "transcript_trigger:chart"
+      ],
+      "transcript_context": "Now I don't want the chart.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 15.46,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: CDSL - 15 - NSE (15-minute timeframe)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the screenshot.\n5. Trade Setup / Pattern / On-Screen Text: The chart shows a sell signal at 1,418.20 and a buy signal at 1,418.20. There are annotations and text related to trading strategies and indicators, but specific trade setups or patterns are not clearly visible."
+    },
+    {
+      "index": 46,
+      "filename": "frame_046_01-22-00.jpg",
+      "timestamp_sec": 4920.0,
+      "timestamp_hms": "01:22:00",
+      "frame_number": 295200,
+      "reasons": [
+        "scene_change(diff=12.8)",
+        "transcript_trigger:breakout,stop loss"
+      ],
+      "transcript_context": "Last one. 4752, sir. 4752. See how the number works in that particular number. How market works in that particular number. Exactly from here to here, then here, then here, then here, then breakout happened. Now, in this case, the stop loss got hit. Yes or no? If you put the 50% rule here, your stop loss got hit. Yes or no?",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 24.08,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: Titan Company Limited - 1D - NSE\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - Horizontal lines at 4,320.00, 4,400.00, 4,600.70, 4,638.10, and 4,800.00.\n   - A red horizontal line at 4,638.10.\n5. Trade Setup / Pattern / On-Screen Text: \n   - A sell signal is visible at 4,638.10.\n   - A buy signal is visible at 4,638.10.\n   - Arrows are pointing upwards, indicating potential upward movement.\n   - The text \"TITAN\" is visible in the bottom right corner."
+    },
+    {
+      "index": 48,
+      "filename": "frame_048_01-25-00.jpg",
+      "timestamp_sec": 5100.0,
+      "timestamp_hms": "01:25:00",
+      "frame_number": 306000,
+      "reasons": [
+        "scene_change(diff=17.5)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 13.49,
+      "analysis": "1. Screen Type: Excel\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: \"FIVE IMP NUMBERS\" is visible in the top-right corner. The table on the left appears to be a volatility calculator for batch students, with columns labeled \"cube\" and \"re\". The table on the right lists \"FIVE IMP NUMBERS\" with corresponding values."
+    },
+    {
+      "index": 52,
+      "filename": "frame_052_01-29-52.jpg",
+      "timestamp_sec": 5392.0,
+      "timestamp_hms": "01:29:52",
+      "frame_number": 323520,
+      "reasons": [
+        "scene_change(diff=30.8)",
+        "transcript_trigger:square"
+      ],
+      "transcript_context": "Silver and all, it is below 144. You can now go and use normal square number.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 14.58,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: XAUUSD / 1D (Daily)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the screenshot.\n5. Trade Setup / Pattern / On-Screen Text: The screenshot shows a search bar with \"XAUUSD\" entered, and a list of trading platforms offering XAUUSD (Gold) contracts. There are no visible buy/sell signals, arrows, annotations, or trade setup information in the screenshot."
+    },
+    {
+      "index": 55,
+      "filename": "frame_055_01-35-56.jpg",
+      "timestamp_sec": 5756.0,
+      "timestamp_hms": "01:35:56",
+      "frame_number": 345360,
+      "reasons": [
+        "scene_change(diff=33.8)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 23.95,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: BTCUSDT, 1D (1 Day)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - Horizontal lines at 96,927.22, 93,107.95, 90,092.83, 70,378.63, 68,791.25, 64,598.00\n5. Trade Setup / Pattern / On-Screen Text: \n   - The chart shows a sell signal at 64,598.00 with a price of 64,597.99 and a buy signal at 64,598.00. There are annotations and text related to the chart, but specific trade setups or patterns are not clearly visible."
+    },
+    {
+      "index": 60,
+      "filename": "frame_060_01-49-48.jpg",
+      "timestamp_sec": 6588.0,
+      "timestamp_hms": "01:49:48",
+      "frame_number": 395280,
+      "reasons": [
+        "scene_change(diff=10.2)",
+        "transcript_trigger:nifty"
+      ],
+      "transcript_context": "And go to nifty.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 25.99,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: S&P BSE Sensex Index - 1D (15s, 1m, 3m, 5m, 15m, 30m, 1h, 4h, 1D, 3M, 12M)\n3. Indicators & Settings: Not visible in the image.\n4. Key Price Levels / Drawings / SL / Targets: \n   - 75, 111, 124, 30, 5, 23, 24, 24+, 260\n   - Horizontal lines at 75,000, 77,500, 79,000, 80,500, 82,000\n5. Trade Setup / Pattern / On-Screen Text: \n   - Buy/Sell signals are not explicitly visible.\n   - Annotations include numbers and lines, but no clear buy/sell signals are present."
+    }
+  ]
+}

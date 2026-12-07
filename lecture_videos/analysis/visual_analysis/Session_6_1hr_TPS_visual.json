@@ -1,0 +1,272 @@
+{
+  "video": "Session_6_1hr_TPS.mp4",
+  "model": "qwen2.5vl:7b",
+  "total_extracted_frames": 60,
+  "frames_analyzed": 18,
+  "frames": [
+    {
+      "index": 3,
+      "filename": "frame_003_00-01-56.jpg",
+      "timestamp_sec": 116.0,
+      "timestamp_hms": "00:01:56",
+      "frame_number": 6960,
+      "reasons": [
+        "scene_change(diff=122.7)",
+        "transcript_trigger:candle,timing"
+      ],
+      "transcript_context": "how to trade the timing candle",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 44.22,
+      "analysis": "1. Screen Type: Video call\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Not visible"
+    },
+    {
+      "index": 5,
+      "filename": "frame_005_00-06-56.jpg",
+      "timestamp_sec": 416.0,
+      "timestamp_hms": "00:06:56",
+      "frame_number": 24960,
+      "reasons": [
+        "scene_change(diff=25.7)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 12.83,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: ADANIENSOL, 1D (1 Day)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the screenshot.\n5. Trade Setup / Pattern / On-Screen Text: Buy/Sell signals are visible, with \"Buy\" highlighted in green. The text \"FS: FREE FROM EMOTIONS\" is also visible."
+    },
+    {
+      "index": 8,
+      "filename": "frame_008_00-14-52.jpg",
+      "timestamp_sec": 892.0,
+      "timestamp_hms": "00:14:52",
+      "frame_number": 53520,
+      "reasons": [
+        "scene_change(diff=30.0)",
+        "transcript_trigger:candle,hour,time frame,timing"
+      ],
+      "transcript_context": "keep it in one hour time frame. All time cycle, all timing candle you need to mark only in RTH,",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 14.94,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: CNXREALTY Index - 5 M\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the screenshot.\n5. Trade Setup / Pattern / On-Screen Text: The chart shows a price action with a buy/sell signal at 938.60. The chart also displays a search bar with \"CNXREALTY\" entered, and a watchlist on the right side with various stock symbols and their last prices."
+    },
+    {
+      "index": 13,
+      "filename": "frame_013_00-16-40.jpg",
+      "timestamp_sec": 1000.0,
+      "timestamp_hms": "00:16:40",
+      "frame_number": 60000,
+      "reasons": [
+        "scene_change(diff=10.9)",
+        "transcript_trigger:hour,indicator,square"
+      ],
+      "transcript_context": "called one hour price time square. This indicator will be given to you today.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 13.54,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY, 1h (1 hour)\n3. Indicators & Settings: POB Range Calc, Range Calculation, ZigZag, LuxLog, ICT KZones Toolkit\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Buy/Sell signals, arrows, annotations, or slide/table text: \"Fortune Advisorz\" in the top-right corner."
+    },
+    {
+      "index": 16,
+      "filename": "frame_016_00-36-12.jpg",
+      "timestamp_sec": 2172.0,
+      "timestamp_hms": "00:36:12",
+      "frame_number": 130320,
+      "reasons": [
+        "transcript_trigger:entry"
+      ],
+      "transcript_context": "See once in a month if you get one entry that is enough.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 14.88,
+      "analysis": "1. Screen Type: Excel\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: The text in the screenshot includes \"Ticker\" and \"Forecast Date\" with various stock tickers and their corresponding forecast dates. There are also some other entries like \"XAUUSD,\" \"XGUUSD,\" and \"BTCUSDT\" with their respective forecast times. The text \"All Forecasts\" and \"Tomorrow TPS\" are also visible."
+    },
+    {
+      "index": 18,
+      "filename": "frame_018_00-38-52.jpg",
+      "timestamp_sec": 2332.0,
+      "timestamp_hms": "00:38:52",
+      "frame_number": 139920,
+      "reasons": [
+        "scene_change(diff=30.0)",
+        "transcript_trigger:candle,resistance,support,timing"
+      ],
+      "transcript_context": "Sorry, the timing candle here.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 19.04,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: XAUUSD (Gold Spot / U.S. Dollar) - 1Hr TPS (1 Hour Time Period)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - Horizontal support and resistance lines are visible.\n   - A red dashed line is circled in the chart, indicating a specific price level.\n5. Trade Setup / Pattern / On-Screen Text: \n   - The chart shows a candlestick pattern with a sell signal at the bottom.\n   - There are annotations and text labels related to the chart, such as \"POB B Range Calc\", \"Fixed High Low\", and \"New POB B Range Calc\"."
+    },
+    {
+      "index": 24,
+      "filename": "frame_024_00-48-12.jpg",
+      "timestamp_sec": 2892.0,
+      "timestamp_hms": "00:48:12",
+      "frame_number": 173520,
+      "reasons": [
+        "scene_change(diff=29.6)",
+        "transcript_trigger:chart"
+      ],
+      "transcript_context": "Now, let's go to ABB. Go to the first spot chart. Why we are going to spot chart?",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 17.49,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: BSE260728C3900, 1hr\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: 82.15 Sell, 83.00 Buy, 86.00, 86.90, 83.45, 83.50, 82.85\n5. Trade Setup / Pattern / On-Screen Text: BSE Options, Call 3,900, Put 3,900, BSE 3,811.60"
+    },
+    {
+      "index": 26,
+      "filename": "frame_026_00-48-44.jpg",
+      "timestamp_sec": 2924.0,
+      "timestamp_hms": "00:48:44",
+      "frame_number": 175440,
+      "reasons": [
+        "scene_change(diff=29.5)",
+        "transcript_trigger:hour,time frame"
+      ],
+      "transcript_context": "Now, let's take the put. Now, go to one hour time frame. Now, this is a high 11th June and this is",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 9.35,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: ABB India Limited - 10 + NSE (15m)\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Not visible"
+    },
+    {
+      "index": 28,
+      "filename": "frame_028_00-54-24.jpg",
+      "timestamp_sec": 3264.0,
+      "timestamp_hms": "00:54:24",
+      "frame_number": 195840,
+      "reasons": [
+        "scene_change(diff=31.3)",
+        "transcript_trigger:forex"
+      ],
+      "transcript_context": "Now, let's go to Euro USD. Anybody trades Forex here?",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 16.68,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: BTCUSDT, 1h (1 hour)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the screenshot.\n5. Trade Setup / Pattern / On-Screen Text: The chart shows a sell signal with a price of 63,758.88 and a buy signal with a price of 63,758.89. There are annotations and a trend line on the chart. The text \"Fortune Advisorz\" is visible in the top-right corner, indicating a video call."
+    },
+    {
+      "index": 31,
+      "filename": "frame_031_00-57-56.jpg",
+      "timestamp_sec": 3476.0,
+      "timestamp_hms": "00:57:56",
+      "frame_number": 208560,
+      "reasons": [
+        "scene_change(diff=34.3)",
+        "transcript_trigger:entry"
+      ],
+      "transcript_context": "So, now what you can do? How to take the entry?",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 15.1,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: EURUSD, 1h (1 hour)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Dashed horizontal lines are visible, but the specific numbers are not clear.\n5. Trade Setup / Pattern / On-Screen Text: The chart shows a price action with candlesticks, but no clear buy/sell signals, arrows, or annotations are visible. The on-screen text includes \"Fortune Advisorz\" and a reminder to press \"Esc\" to exit full screen."
+    },
+    {
+      "index": 37,
+      "filename": "frame_037_01-03-24.jpg",
+      "timestamp_sec": 3804.0,
+      "timestamp_hms": "01:03:24",
+      "frame_number": 228240,
+      "reasons": [
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "No, the last days are candle.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 11.84,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: S&P BSE Sensex Index - 1D (Daily)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the screenshot.\n5. Trade Setup / Pattern / On-Screen Text: SELL and BUY signals are visible, along with some annotations and text related to trading strategies."
+    },
+    {
+      "index": 39,
+      "filename": "frame_039_01-04-04.jpg",
+      "timestamp_sec": 3844.0,
+      "timestamp_hms": "01:04:04",
+      "frame_number": 230640,
+      "reasons": [
+        "scene_change(diff=33.2)",
+        "transcript_trigger:hour"
+      ],
+      "transcript_context": "Now one hour. Now you need to go and check where the high made in June and where the low made in June.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 15.24,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: BSX260730C76500 (1h)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: 1,664.15 (Support/Resistance), 1,730.25 (Target), 1,656.35 (Stop Loss)\n5. Trade Setup / Pattern / On-Screen Text: Buy/Sell signals, annotations, and on-screen text indicating \"Fortune Advisorz\"."
+    },
+    {
+      "index": 41,
+      "filename": "frame_041_01-07-20.jpg",
+      "timestamp_sec": 4040.0,
+      "timestamp_hms": "01:07:20",
+      "frame_number": 242400,
+      "reasons": [
+        "scene_change(diff=29.1)",
+        "transcript_trigger:hour"
+      ],
+      "transcript_context": "Go to 1 hour.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 16.57,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: COCHINSHIP EUROPEAN STYLE 28 JUL 2026 CALL 1500 - 1D - NSE\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the screenshot.\n5. Trade Setup / Pattern / On-Screen Text: Fortune Signals v3 with TSB 70,069, POS B Range Calc, Range Calculation Fixed High Low, ZigZag, New POB B Range Calc test Purity of Breakout, etc."
+    },
+    {
+      "index": 45,
+      "filename": "frame_045_01-13-20.jpg",
+      "timestamp_sec": 4400.0,
+      "timestamp_hms": "01:13:20",
+      "frame_number": 264000,
+      "reasons": [
+        "scene_change(diff=15.1)",
+        "transcript_trigger:example"
+      ],
+      "transcript_context": "You put the high and low, sorry, high, time, sorry, date, time, date, time you will put. For example, I will show you.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 8.05,
+      "analysis": "1. Screen Type: Calculator\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Not visible"
+    },
+    {
+      "index": 50,
+      "filename": "frame_050_01-15-12.jpg",
+      "timestamp_sec": 4512.0,
+      "timestamp_hms": "01:15:12",
+      "frame_number": 270720,
+      "reasons": [
+        "transcript_trigger:candle,resistance,support,timing"
+      ],
+      "transcript_context": "It will give you the timing candle. It will give you the support and resistance candle. Got it?",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 7.93,
+      "analysis": "1. Screen Type: Calculator\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Not visible"
+    },
+    {
+      "index": 51,
+      "filename": "frame_051_01-15-28.jpg",
+      "timestamp_sec": 4528.0,
+      "timestamp_hms": "01:15:28",
+      "frame_number": 271680,
+      "reasons": [
+        "scene_change(diff=13.4)",
+        "transcript_trigger:indicator"
+      ],
+      "transcript_context": "Sir, what about the indicator after the close?",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 20.69,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: COCHINSHIP EUROPEAN STYLE 28 JUL 2020 CALL, 1h - NSE\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: 15.80, 16.20, 15.55, 16.20, 15.75 (Potential Support/Resistance levels)\n5. Trade Setup / Pattern / On-Screen Text: Buy/Sell signals, arrows, annotations, or slide/table text: \"15.95 SELL\", \"16.30 BUY\", \"15.80 16.20\", \"15.55 16.20\", \"15.75\""
+    },
+    {
+      "index": 55,
+      "filename": "frame_055_01-20-24.jpg",
+      "timestamp_sec": 4824.0,
+      "timestamp_hms": "01:20:24",
+      "frame_number": 289440,
+      "reasons": [
+        "scene_change(diff=31.8)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 11.44,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: MARUTI OPTIONS 28 JUL 2026 CALL 14000 (1h)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the screenshot.\n5. Trade Setup / Pattern / On-Screen Text: Not visible in the screenshot."
+    },
+    {
+      "index": 60,
+      "filename": "frame_060_01-23-36.jpg",
+      "timestamp_sec": 5016.0,
+      "timestamp_hms": "01:23:36",
+      "frame_number": 300960,
+      "reasons": [
+        "transcript_trigger:zigzag"
+      ],
+      "transcript_context": "Now, open the zigzag. Sorry.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 11.12,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: Gold Futures (Aug 2026) - 1h\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the screenshot.\n5. Trade Setup / Pattern / On-Screen Text: Not visible in the screenshot."
+    }
+  ]
+}

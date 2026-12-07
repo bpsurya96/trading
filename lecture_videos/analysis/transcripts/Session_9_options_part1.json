@@ -1,0 +1,8296 @@
+{
+  "video": "Session_9_options_part1.mp4",
+  "language": "English",
+  "language_code": "en",
+  "model": "medium",
+  "device": "cuda",
+  "compute_type": "int8_float16",
+  "segments_count": 1657,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.0,
+      "text": "What do you learn?"
+    },
+    {
+      "start": 1.0,
+      "end": 3.92,
+      "text": "So, please allow me to talk for two minutes."
+    },
+    {
+      "start": 3.92,
+      "end": 4.92,
+      "text": "Of course."
+    },
+    {
+      "start": 4.92,
+      "end": 7.84,
+      "text": "I manually done without knowing anything."
+    },
+    {
+      "start": 7.84,
+      "end": 8.84,
+      "text": "Okay."
+    },
+    {
+      "start": 8.84,
+      "end": 11.52,
+      "text": "Options, you know, is what, you know, we have learnt, you know."
+    },
+    {
+      "start": 11.52,
+      "end": 12.52,
+      "text": "I can adjust."
+    },
+    {
+      "start": 12.52,
+      "end": 13.52,
+      "text": "Basis."
+    },
+    {
+      "start": 13.52,
+      "end": 17.32,
+      "text": "95, they will take the option course for three days."
+    },
+    {
+      "start": 17.32,
+      "end": 20.72,
+      "text": "After you come out, you do not know which one to apply and you will be literally"
+    },
+    {
+      "start": 20.72,
+      "end": 24.04,
+      "text": "confused and finally, you know, you will end up in loss."
+    },
+    {
+      "start": 24.04,
+      "end": 30.38,
+      "text": "So, now we are not going to talk about any of those and especially option chain."
+    },
+    {
+      "start": 30.38,
+      "end": 34.01,
+      "text": "We do not want chain at all."
+    },
+    {
+      "start": 34.01,
+      "end": 35.82,
+      "text": "We do not need chain."
+    },
+    {
+      "start": 35.82,
+      "end": 38.9,
+      "text": "I never seen option chain analysis in my life."
+    },
+    {
+      "start": 38.9,
+      "end": 45.87,
+      "text": "Believe me, many people told me that, sir, you need to learn these strategies like"
+    },
+    {
+      "start": 45.87,
+      "end": 49.35,
+      "text": "bull spread, back spread, you know, whatever spread which is there in the market, you"
+    },
+    {
+      "start": 49.35,
+      "end": 50.35,
+      "text": "need to learn."
+    },
+    {
+      "start": 50.35,
+      "end": 51.35,
+      "text": "So, honestly, I tried."
+    },
+    {
+      "start": 51.35,
+      "end": 52.35,
+      "text": "Honestly, I tried."
+    },
+    {
+      "start": 52.35,
+      "end": 53.99,
+      "text": "I joined the course also."
+    },
+    {
+      "start": 53.99,
+      "end": 59.18,
+      "text": "But believe me, after 30 minutes, I said, this is not my cup of tea."
+    },
+    {
+      "start": 59.18,
+      "end": 60.98,
+      "text": "So, I left it."
+    },
+    {
+      "start": 60.98,
+      "end": 66.26,
+      "text": "But the gentleman who taught us is a is very good, but I am not able to understand anything"
+    },
+    {
+      "start": 66.26,
+      "end": 68.38,
+      "text": "and it is too complicated."
+    },
+    {
+      "start": 68.38,
+      "end": 73.9,
+      "text": "So, I do not need to complicate things when it comes to the market."
+    },
+    {
+      "start": 73.9,
+      "end": 76.58,
+      "text": "Make it easy so that, you know, we can trade and make money."
+    },
+    {
+      "start": 76.58,
+      "end": 77.58,
+      "text": "No, it will give loss."
+    },
+    {
+      "start": 77.58,
+      "end": 79.18,
+      "text": "I am not telling no to it."
+    },
+    {
+      "start": 79.18,
+      "end": 83.43,
+      "text": "But at least we know the direction and we know where it is going to go."
+    },
+    {
+      "start": 83.43,
+      "end": 85.43,
+      "text": "So that I understood very clearly."
+    },
+    {
+      "start": 85.43,
+      "end": 90.59,
+      "text": "So I left all these kind of, you know, jargons which was used in the options,"
+    },
+    {
+      "start": 90.59,
+      "end": 93.15,
+      "text": "you know, market or option course and all that."
+    },
+    {
+      "start": 93.15,
+      "end": 95.19,
+      "text": "Mine is very, very simple."
+    },
+    {
+      "start": 95.19,
+      "end": 98.81,
+      "text": "Even a nine year old kid can trade option."
+    },
+    {
+      "start": 98.81,
+      "end": 100.29,
+      "text": "And that is what you are going to learn."
+    },
+    {
+      "start": 100.29,
+      "end": 101.45,
+      "text": "Okay."
+    },
+    {
+      "start": 101.45,
+      "end": 102.45,
+      "text": "Now let us go to the something."
+    },
+    {
+      "start": 102.45,
+      "end": 103.45,
+      "text": "Something, some noise is coming."
+    },
+    {
+      "start": 103.45,
+      "end": 104.64,
+      "text": "I do not know."
+    },
+    {
+      "start": 104.64,
+      "end": 105.64,
+      "text": "Okay."
+    },
+    {
+      "start": 105.64,
+      "end": 106.64,
+      "text": "Right."
+    },
+    {
+      "start": 106.64,
+      "end": 122.74,
+      "text": "Now, first and foremost, we need to know when the market is going to trend."
+    },
+    {
+      "start": 124.12,
+      "end": 128.16,
+      "text": "While we are not an option writer, we will go to the option writer later."
+    },
+    {
+      "start": 128.16,
+      "end": 133.2,
+      "text": "But predominantly, if you say that there are more than 150 people on the webinar,"
+    },
+    {
+      "start": 133.2,
+      "end": 139.38,
+      "text": "95% are option buyers."
+    },
+    {
+      "start": 139.38,
+      "end": 140.38,
+      "text": "Okay."
+    },
+    {
+      "start": 140.38,
+      "end": 145.45,
+      "text": "Because option sellers very few and you need a bigger capital."
+    },
+    {
+      "start": 145.45,
+      "end": 148.89,
+      "text": "So that is why most of the people, they do not go for option selling, they go"
+    },
+    {
+      "start": 148.89,
+      "end": 150.69,
+      "text": "for option buying only."
+    },
+    {
+      "start": 150.69,
+      "end": 154.85,
+      "text": "But fortunately, option selling will be more profitable than option buying."
+    },
+    {
+      "start": 154.85,
+      "end": 156.57,
+      "text": "I am not telling no to it."
+    },
+    {
+      "start": 156.57,
+      "end": 163.91,
+      "text": "But we are going to work on this, how to make money in option buying."
+    },
+    {
+      "start": 163.91,
+      "end": 164.91,
+      "text": "Okay."
+    },
+    {
+      "start": 164.91,
+      "end": 165.91,
+      "text": "No."
+    },
+    {
+      "start": 165.91,
+      "end": 170.35,
+      "text": "For that, first we need to know when the market is going to expand."
+    },
+    {
+      "start": 170.35,
+      "end": 175.55,
+      "text": "Because if the market is going to trade within this range, the option buyer will"
+    },
+    {
+      "start": 175.55,
+      "end": 176.55,
+      "text": "not make money."
+    },
+    {
+      "start": 176.55,
+      "end": 179.05,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 179.05,
+      "end": 181.01,
+      "text": "The option sellers will make money."
+    },
+    {
+      "start": 181.01,
+      "end": 182.01,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 182.01,
+      "end": 183.01,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 183.01,
+      "end": 184.01,
+      "text": "Yes."
+    },
+    {
+      "start": 184.01,
+      "end": 185.01,
+      "text": "Options."
+    },
+    {
+      "start": 185.01,
+      "end": 186.01,
+      "text": "Buyers will make money only above here."
+    },
+    {
+      "start": 186.01,
+      "end": 187.01,
+      "text": "Correct."
+    },
+    {
+      "start": 187.01,
+      "end": 188.01,
+      "text": "Correct."
+    },
+    {
+      "start": 188.01,
+      "end": 192.17,
+      "text": "So, we need to understand when the market is going to trade."
+    },
+    {
+      "start": 192.17,
+      "end": 195.22,
+      "text": "Now, let us talk about index first."
+    },
+    {
+      "start": 195.22,
+      "end": 196.22,
+      "text": "Okay."
+    },
+    {
+      "start": 196.22,
+      "end": 200.1,
+      "text": "Now, this is a very simple calculation, nothing, you know, jargon here."
+    },
+    {
+      "start": 200.1,
+      "end": 207.15,
+      "text": "First, what you need to do, this is the yearly closing of Nifty, yearly."
+    },
+    {
+      "start": 207.15,
+      "end": 212.41,
+      "text": "For example, December 31st, 2025, market ended at 26,130."
+    },
+    {
+      "start": 212.41,
+      "end": 216.1,
+      "text": "So, I am taking that number."
+    },
+    {
+      "start": 216.1,
+      "end": 228.02,
+      "text": "On that day, what was the Wix closing, India Wix, which is 9.475, then number of days"
+    },
+    {
+      "start": 228.02,
+      "end": 239.69,
+      "text": "in a year, then square root of B, which is nothing but square root of 365, which"
+    },
+    {
+      "start": 239.69,
+      "end": 247.6,
+      "text": "is 19, then A divided by C, which is 0.5."
+    },
+    {
+      "start": 250.3,
+      "end": 257.44,
+      "text": "Now, this 0.5 will be multiplied with this number, the closing price of the yearly number,"
+    },
+    {
+      "start": 257.44,
+      "end": 262.3,
+      "text": "then you will get one number here."
+    },
+    {
+      "start": 262.3,
+      "end": 264.02,
+      "text": "Why this number is important?"
+    },
+    {
+      "start": 264.02,
+      "end": 272.76,
+      "text": "So, whenever, this is on a daily closing basis, whenever the Nifty is going to trade"
+    },
+    {
+      "start": 272.76,
+      "end": 288.46,
+      "text": "within 130 points, for consecutive two days or three days, the market is going to expand."
+    },
+    {
+      "start": 288.46,
+      "end": 293.62,
+      "text": "First we need to understand when it is going to expand, for that we are doing this simple"
+    },
+    {
+      "start": 293.62,
+      "end": 294.62,
+      "text": "rule."
+    },
+    {
+      "start": 294.62,
+      "end": 300.02,
+      "text": "Again, when it comes to Bank Nifty, yearly closing, yearly Wix, 365 days, square root"
+    },
+    {
+      "start": 300.02,
+      "end": 302.78,
+      "text": "of 365, and then you will get this number."
+    },
+    {
+      "start": 302.98,
+      "end": 310.78,
+      "text": "Whenever Bank Nifty is going to trade within 300 points, continuously for two days or three"
+    },
+    {
+      "start": 310.78,
+      "end": 314.1,
+      "text": "days, the fourth day will be explosion."
+    },
+    {
+      "start": 314.1,
+      "end": 320.68,
+      "text": "So, you can capture the explosion rather than trading within that 300 points."
+    },
+    {
+      "start": 320.68,
+      "end": 323.68,
+      "text": "Now, let us go to the chart and we will see this."
+    },
+    {
+      "start": 323.68,
+      "end": 327.09,
+      "text": "Now, let us go to daily."
+    },
+    {
+      "start": 327.09,
+      "end": 339.98,
+      "text": "Now, let us take this recent one."
+    },
+    {
+      "start": 339.98,
+      "end": 345.98,
+      "text": "So, now if you take this iron low, more or less it is within 130 points."
+    },
+    {
+      "start": 345.98,
+      "end": 352.52,
+      "text": "Then again if you go and see here, this is much bigger, you know, it is 200 points"
+    },
+    {
+      "start": 352.52,
+      "end": 356.72,
+      "text": "move and again if you see here, it is again 130 points."
+    },
+    {
+      "start": 356.72,
+      "end": 363.78,
+      "text": "So, if you are going to see within that 130 points in three days time frame, minimum"
+    },
+    {
+      "start": 363.78,
+      "end": 366.38,
+      "text": "two days, the market is going to burst."
+    },
+    {
+      "start": 366.38,
+      "end": 374.43,
+      "text": "Again, if you see on the top side, if you check here, the high and low, it is more"
+    },
+    {
+      "start": 374.43,
+      "end": 376.43,
+      "text": "or less within 150 points."
+    },
+    {
+      "start": 376.43,
+      "end": 381.43,
+      "text": "Again, this is not 150 points, it is 200 points and again if you go and see here,"
+    },
+    {
+      "start": 381.43,
+      "end": 384.43,
+      "text": "it is 150 points or 130 points."
+    },
+    {
+      "start": 384.43,
+      "end": 388.43,
+      "text": "So, if that going to be there, then possibility of an expansion."
+    },
+    {
+      "start": 388.43,
+      "end": 397.94,
+      "text": "So, first we are figuring out when the market is going to expand."
+    },
+    {
+      "start": 397.94,
+      "end": 403.94,
+      "text": "You can go and apply anywhere, you will get that, you know, momentum after the third"
+    },
+    {
+      "start": 403.94,
+      "end": 406.94,
+      "text": "day or exactly on the fourth day, you will get the momentum."
+    },
+    {
+      "start": 406.94,
+      "end": 411.94,
+      "text": "The price is also converse and the price is also contracting."
+    },
+    {
+      "start": 411.94,
+      "end": 415.94,
+      "text": "So, it has to expand and the expansion will be there."
+    },
+    {
+      "start": 415.94,
+      "end": 421.94,
+      "text": "So, now first we need to understand when the market is going to expand so that we"
+    },
+    {
+      "start": 421.94,
+      "end": 424.3,
+      "text": "can go and trade that market."
+    },
+    {
+      "start": 424.3,
+      "end": 427.3,
+      "text": "Okay, now next, how to select the strike price?"
+    },
+    {
+      "start": 427.3,
+      "end": 433.32,
+      "text": "Too much of confusion, too much of confusion, how to select the strike price?"
+    },
+    {
+      "start": 433.32,
+      "end": 436.32,
+      "text": "Now, I am going to teach you a very simple method."
+    },
+    {
+      "start": 436.32,
+      "end": 441.32,
+      "text": "Even the 0-0 player or the people those who are having a smallest capital or"
+    },
+    {
+      "start": 441.32,
+      "end": 447.77,
+      "text": "the medium capital or the bigger capital, a simple calculation will do under."
+    },
+    {
+      "start": 447.77,
+      "end": 450.92,
+      "text": "Yes, Naga Madam."
+    },
+    {
+      "start": 450.92,
+      "end": 453.92,
+      "text": "Sir, this range will be applicable for the whole year."
+    },
+    {
+      "start": 453.92,
+      "end": 455.92,
+      "text": "Entire year."
+    },
+    {
+      "start": 455.92,
+      "end": 460.92,
+      "text": "And again we will calculate in end of 2026 for 2027."
+    },
+    {
+      "start": 460.92,
+      "end": 461.92,
+      "text": "That's all."
+    },
+    {
+      "start": 461.92,
+      "end": 464.92,
+      "text": "One minute work, one minute work your game is over for the entire year."
+    },
+    {
+      "start": 464.92,
+      "end": 466.92,
+      "text": "Sir, will you be sharing this excel sheet?"
+    },
+    {
+      "start": 466.92,
+      "end": 468.92,
+      "text": "Yeah, yeah, of course."
+    },
+    {
+      "start": 468.92,
+      "end": 473.92,
+      "text": "And sir, how many candles should I consider when I am counting these 130 points or 150?"
+    },
+    {
+      "start": 473.92,
+      "end": 474.92,
+      "text": "Maximum three."
+    },
+    {
+      "start": 474.92,
+      "end": 476.92,
+      "text": "Maximum three, okay."
+    },
+    {
+      "start": 476.92,
+      "end": 481.92,
+      "text": "And with the help of FS, we can see the trend which upper side, down side."
+    },
+    {
+      "start": 481.92,
+      "end": 482.92,
+      "text": "That we will talk about later."
+    },
+    {
+      "start": 482.92,
+      "end": 483.92,
+      "text": "Forget the FS now."
+    },
+    {
+      "start": 483.92,
+      "end": 485.92,
+      "text": "Concentrate only on the numbers."
+    },
+    {
+      "start": 485.92,
+      "end": 486.95,
+      "text": "Okay, sir."
+    },
+    {
+      "start": 486.95,
+      "end": 489.95,
+      "text": "Okay, I will answer all your queries."
+    },
+    {
+      "start": 489.95,
+      "end": 490.95,
+      "text": "Don't ask now."
+    },
+    {
+      "start": 490.95,
+      "end": 492.95,
+      "text": "Just I finish that then I will come to you."
+    },
+    {
+      "start": 492.95,
+      "end": 493.95,
+      "text": "Okay."
+    },
+    {
+      "start": 493.95,
+      "end": 495.95,
+      "text": "Now, how to select the strike price?"
+    },
+    {
+      "start": 495.95,
+      "end": 499.07,
+      "text": "Very simple method."
+    },
+    {
+      "start": 499.07,
+      "end": 501.26,
+      "text": "So, now what you need to do?"
+    },
+    {
+      "start": 501.26,
+      "end": 506.25,
+      "text": "This is for monthly and this is for weekly."
+    },
+    {
+      "start": 506.25,
+      "end": 508.98,
+      "text": "That's all."
+    },
+    {
+      "start": 508.98,
+      "end": 511.42,
+      "text": "Now, what you need to do?"
+    },
+    {
+      "start": 511.42,
+      "end": 512.42,
+      "text": "For example, this week."
+    },
+    {
+      "start": 512.42,
+      "end": 514.42,
+      "text": "For example, we will take this week."
+    },
+    {
+      "start": 514.42,
+      "end": 517.42,
+      "text": "How we are going to trade or how we are going to select the strike price?"
+    },
+    {
+      "start": 517.42,
+      "end": 521.55,
+      "text": "Now, the closing price of the week."
+    },
+    {
+      "start": 521.55,
+      "end": 523.55,
+      "text": "What is the closing price of the week here?"
+    },
+    {
+      "start": 523.55,
+      "end": 525.55,
+      "text": "24, 334."
+    },
+    {
+      "start": 525.55,
+      "end": 526.55,
+      "text": "Correct."
+    },
+    {
+      "start": 526.55,
+      "end": 529.5,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 529.5,
+      "end": 530.5,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 530.5,
+      "end": 531.5,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 531.5,
+      "end": 533.5,
+      "text": "Please be with me or anybody be with me."
+    },
+    {
+      "start": 533.5,
+      "end": 534.5,
+      "text": "Okay."
+    },
+    {
+      "start": 534.5,
+      "end": 535.5,
+      "text": "24, 334."
+    },
+    {
+      "start": 535.5,
+      "end": 539.6,
+      "text": "Just come here and put 24, 334."
+    },
+    {
+      "start": 539.6,
+      "end": 540.6,
+      "text": "That's all."
+    },
+    {
+      "start": 540.6,
+      "end": 543.21,
+      "text": "Now, weekly expiry we have only Sensex."
+    },
+    {
+      "start": 543.21,
+      "end": 544.21,
+      "text": "Okay."
+    },
+    {
+      "start": 544.21,
+      "end": 545.21,
+      "text": "So, now let us go to Sensex."
+    },
+    {
+      "start": 545.21,
+      "end": 552.94,
+      "text": "What is the weekly closing?"
+    },
+    {
+      "start": 552.94,
+      "end": 553.94,
+      "text": "78, 151."
+    },
+    {
+      "start": 553.94,
+      "end": 554.94,
+      "text": "Correct."
+    },
+    {
+      "start": 554.94,
+      "end": 555.94,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 555.94,
+      "end": 556.94,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 556.94,
+      "end": 557.94,
+      "text": "I want to come here."
+    },
+    {
+      "start": 557.94,
+      "end": 558.94,
+      "text": "78, 151."
+    },
+    {
+      "start": 558.94,
+      "end": 563.18,
+      "text": "Now, I know the strike price to trade."
+    },
+    {
+      "start": 563.18,
+      "end": 576.54,
+      "text": "If you are having monthly, you need to."
+    },
+    {
+      "start": 576.54,
+      "end": 577.54,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 577.54,
+      "end": 580.46,
+      "text": "Now."
+    },
+    {
+      "start": 580.46,
+      "end": 581.46,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 581.46,
+      "end": 583.99,
+      "text": "Okay."
+    },
+    {
+      "start": 583.99,
+      "end": 585.99,
+      "text": "So, now are you able to see my excel sheet?"
+    },
+    {
+      "start": 585.99,
+      "end": 586.99,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 586.99,
+      "end": 587.99,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 587.99,
+      "end": 593.99,
+      "text": "Now, I put my weekly closing number for Nifty and I put my weekly closing number"
+    },
+    {
+      "start": 593.99,
+      "end": 594.99,
+      "text": "for Sensex."
+    },
+    {
+      "start": 594.99,
+      "end": 598.99,
+      "text": "So, now when it comes to monthly, you need to put the monthly closing price here."
+    },
+    {
+      "start": 598.99,
+      "end": 599.99,
+      "text": "Understood?"
+    },
+    {
+      "start": 600.95,
+      "end": 608.82,
+      "text": "Yes sir. Yes sir. Done. Done. Now, how I am getting the strike price here? Very simple calculation."
+    },
+    {
+      "start": 609.62,
+      "end": 620.28,
+      "text": "First, I divide this number by 2, I got this number. Then I divide this number by 10,"
+    },
+    {
+      "start": 621.49,
+      "end": 630.18,
+      "text": "I got this number. Then I divide this number by 2, I got this number. Then I divide this number"
+    },
+    {
+      "start": 630.18,
+      "end": 636.85,
+      "text": "by 2, I got this number. Any doubt in this? No sir. Sir, we have to write the steps?"
+    },
+    {
+      "start": 636.85,
+      "end": 642.17,
+      "text": "Yes sir. We will have to write the steps or? You don't need to write the step."
+    },
+    {
+      "start": 642.17,
+      "end": 646.41,
+      "text": "Okay sir. Once I give this excel sheet, just put the closing price here. That's all. Your"
+    },
+    {
+      "start": 646.41,
+      "end": 649.93,
+      "text": "game is over. You don't need to do anything. Everything will get automatically updated."
+    },
+    {
+      "start": 650.57,
+      "end": 656.57,
+      "text": "Okay sir. Sir, just one doubt. Any particular reason as to why we are taking these numbers,"
+    },
+    {
+      "start": 657.13,
+      "end": 661.29,
+      "text": "in terms of like divided by 2 and then 10 percent of it and then divided by 2 and then"
+    },
+    {
+      "start": 661.29,
+      "end": 666.17,
+      "text": "divided by 2 again? Because these numbers will match the option price."
+    },
+    {
+      "start": 667.86,
+      "end": 671.46,
+      "text": "When I go to the option number, you will understand. I got it sir."
+    },
+    {
+      "start": 671.46,
+      "end": 677.62,
+      "text": "Yes. Okay. Right. Now, what I am going to do, first I am going to add, no no keep quiet"
+    },
+    {
+      "start": 677.62,
+      "end": 689.49,
+      "text": "please. First, I am going to add this 608 plus 24334. I got this number. Then the 304"
+    },
+    {
+      "start": 689.49,
+      "end": 695.16,
+      "text": "plus this number, I got this number. Any doubt in this? So once again, once again."
+    },
+    {
+      "start": 696.81,
+      "end": 701.59,
+      "text": "So now, you know how I got these numbers? Yes sir."
+    },
+    {
+      "start": 703.27,
+      "end": 709.43,
+      "text": "Now, to get the strike price, I am doing two things. One, I am adding this 608 points with"
+    },
+    {
+      "start": 709.43,
+      "end": 722.13,
+      "text": "the closing price of 50. I got this number. Okay. Yes sir. Yes sir. Again, I am subtracting"
+    },
+    {
+      "start": 722.13,
+      "end": 729.69,
+      "text": "this number with this number. I got this number here. Yes sir. Yes sir. Yes sir. Now,"
+    },
+    {
+      "start": 730.33,
+      "end": 736.79,
+      "text": "next, again I am adding this number with this number to get this strike price. Got it? Yes"
+    },
+    {
+      "start": 736.79,
+      "end": 742.13,
+      "text": "sir. Yes sir. Again, I am minusing this number with this number, subtracting this number. So,"
+    },
+    {
+      "start": 742.13,
+      "end": 749.09,
+      "text": "I got this number. Understood. Any doubt in this? No sir. No sir. Now, we are going to"
+    },
+    {
+      "start": 749.09,
+      "end": 755.75,
+      "text": "trade within this strike price only. Now, which one is suitable for who? For example,"
+    },
+    {
+      "start": 755.75,
+      "end": 761.19,
+      "text": "if your capital is very very less and you don't want to buy the higher prices in option like"
+    },
+    {
+      "start": 761.19,
+      "end": 771.49,
+      "text": "200, 300, 400, 500. We can't hear you sir. Again, light is connected. Yeah."
+    },
+    {
+      "start": 773.24,
+      "end": 780.52,
+      "text": "Good. Then divide by 2, I got this number. Yeah. Yes sir. Right. Yes sir. The power has come now,"
+    },
+    {
+      "start": 780.52,
+      "end": 783.96,
+      "text": "so most probably there won't be any problem hereafter. So now, again I am telling,"
+    },
+    {
+      "start": 784.6,
+      "end": 791.21,
+      "text": "we are going to put the closing price here. The first one is divide by 2, I got this number."
+    },
+    {
+      "start": 791.77,
+      "end": 797.21,
+      "text": "Then divide by 10, I got this number. Then divide by 2, I got this number. Then divide by"
+    },
+    {
+      "start": 797.21,
+      "end": 803.32,
+      "text": "2, I got this number. So now, to get the strike price, first I am going to add this number to"
+    },
+    {
+      "start": 803.32,
+      "end": 808.6,
+      "text": "this number, I got this number. Then I am going to minus this same number with this number,"
+    },
+    {
+      "start": 808.6,
+      "end": 816.5,
+      "text": "I got this number. So now, when it comes to the conservative, I am adding this number with"
+    },
+    {
+      "start": 816.5,
+      "end": 821.93,
+      "text": "this number, I got this number. I am minusing this number with this number, I got this number."
+    },
+    {
+      "start": 821.93,
+      "end": 826.85,
+      "text": "So now I have my strike price ready."
+    },
+    {
+      "start": 826.85,
+      "end": 836.79,
+      "text": "The best option is to trade this strike price, which is ATM, always."
+    },
+    {
+      "start": 836.79,
+      "end": 847.12,
+      "text": "It means if it is 24,334, you can go and trade 24,400 or 24,300."
+    },
+    {
+      "start": 847.12,
+      "end": 854.16,
+      "text": "Now, this 24,334 is near to 24,400 or 300?"
+    },
+    {
+      "start": 854.16,
+      "end": 855.16,
+      "text": "300."
+    },
+    {
+      "start": 855.16,
+      "end": 859.04,
+      "text": "So our job is over."
+    },
+    {
+      "start": 859.04,
+      "end": 865.17,
+      "text": "We need to trade only that 24,300 call or 24,300 put."
+    },
+    {
+      "start": 865.17,
+      "end": 870.6,
+      "text": "Now coming to the aggressive strike price, 24,942."
+    },
+    {
+      "start": 870.6,
+      "end": 877.47,
+      "text": "So this 24,942 is near to 24,900 or 25,000?"
+    },
+    {
+      "start": 877.47,
+      "end": 878.47,
+      "text": "Absolutely."
+    },
+    {
+      "start": 878.47,
+      "end": 879.47,
+      "text": "That's all."
+    },
+    {
+      "start": 879.47,
+      "end": 880.57,
+      "text": "So your strike price is selected."
+    },
+    {
+      "start": 880.57,
+      "end": 881.57,
+      "text": "Now when it comes to the put, you will be selecting 24,700 put."
+    },
+    {
+      "start": 881.57,
+      "end": 882.57,
+      "text": "Understood?"
+    },
+    {
+      "start": 882.57,
+      "end": 883.79,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 883.79,
+      "end": 884.79,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 884.79,
+      "end": 885.79,
+      "text": "We need to match."
+    },
+    {
+      "start": 885.79,
+      "end": 886.79,
+      "text": "23,700 sir."
+    },
+    {
+      "start": 886.79,
+      "end": 887.79,
+      "text": "23,700."
+    },
+    {
+      "start": 887.79,
+      "end": 888.79,
+      "text": "So we need to match this number to the nearest strike price."
+    },
+    {
+      "start": 888.79,
+      "end": 889.79,
+      "text": "Any doubt in this?"
+    },
+    {
+      "start": 889.79,
+      "end": 890.79,
+      "text": "No, sir."
+    },
+    {
+      "start": 890.79,
+      "end": 891.79,
+      "text": "Clear?"
+    },
+    {
+      "start": 891.79,
+      "end": 892.79,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 892.79,
+      "end": 893.79,
+      "text": "Clear."
+    },
+    {
+      "start": 893.79,
+      "end": 894.79,
+      "text": "Right."
+    },
+    {
+      "start": 894.79,
+      "end": 895.79,
+      "text": "Yes."
+    },
+    {
+      "start": 895.79,
+      "end": 898.79,
+      "text": "So now this is how we trade the strike price."
+    },
+    {
+      "start": 898.79,
+      "end": 914.67,
+      "text": "The best of the best will be trading ATM."
+    },
+    {
+      "start": 914.67,
+      "end": 923.55,
+      "text": "But if you feel that the premium is very high, 1000, 1200, 1800, 600, many people"
+    },
+    {
+      "start": 923.55,
+      "end": 924.55,
+      "text": "doesn't buy."
+    },
+    {
+      "start": 925.61,
+      "end": 930.97,
+      "text": "They always go for the minimum number so that they think it is going to move."
+    },
+    {
+      "start": 931.49,
+      "end": 932.49,
+      "text": "It's not like that."
+    },
+    {
+      "start": 932.49,
+      "end": 935.45,
+      "text": "But anyway, you know, that's how the people think the option market."
+    },
+    {
+      "start": 935.45,
+      "end": 936.45,
+      "text": "Anyway, no problem."
+    },
+    {
+      "start": 936.45,
+      "end": 937.45,
+      "text": "You can go for it."
+    },
+    {
+      "start": 937.45,
+      "end": 938.45,
+      "text": "Okay."
+    },
+    {
+      "start": 938.45,
+      "end": 939.89,
+      "text": "Now, next one."
+    },
+    {
+      "start": 939.89,
+      "end": 942.89,
+      "text": "So now you understood how to select the strike price."
+    },
+    {
+      "start": 942.89,
+      "end": 943.99,
+      "text": "Correct?"
+    },
+    {
+      "start": 943.99,
+      "end": 944.99,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 944.99,
+      "end": 945.99,
+      "text": "Now let's go to monthly."
+    },
+    {
+      "start": 945.99,
+      "end": 946.99,
+      "text": "Let's go to monthly."
+    },
+    {
+      "start": 946.99,
+      "end": 952.89,
+      "text": "Now let's go to this one and let's go to nifty."
+    },
+    {
+      "start": 952.89,
+      "end": 953.89,
+      "text": "Go to monthly."
+    },
+    {
+      "start": 953.89,
+      "end": 954.89,
+      "text": "Now I am in monthly chart."
+    },
+    {
+      "start": 954.89,
+      "end": 957.89,
+      "text": "Now we need to select the strike price."
+    },
+    {
+      "start": 958.75,
+      "end": 961.36,
+      "text": "Just tell me."
+    },
+    {
+      "start": 961.36,
+      "end": 965.95,
+      "text": "Ya, Swetha."
+    },
+    {
+      "start": 965.95,
+      "end": 968.9,
+      "text": "Ya, Swetha."
+    },
+    {
+      "start": 968.9,
+      "end": 969.9,
+      "text": "Normal one."
+    },
+    {
+      "start": 969.9,
+      "end": 970.9,
+      "text": "Normal one."
+    },
+    {
+      "start": 970.9,
+      "end": 972.22,
+      "text": "Normal one."
+    },
+    {
+      "start": 972.22,
+      "end": 973.22,
+      "text": "Thank you."
+    },
+    {
+      "start": 973.22,
+      "end": 974.25,
+      "text": "Bye."
+    },
+    {
+      "start": 974.25,
+      "end": 975.25,
+      "text": "Bye."
+    },
+    {
+      "start": 975.25,
+      "end": 976.25,
+      "text": "Bye."
+    },
+    {
+      "start": 976.25,
+      "end": 977.25,
+      "text": "Okay."
+    },
+    {
+      "start": 977.25,
+      "end": 978.25,
+      "text": "Now."
+    },
+    {
+      "start": 978.25,
+      "end": 979.25,
+      "text": "So now we are going to select the strike price."
+    },
+    {
+      "start": 979.25,
+      "end": 980.25,
+      "text": "So what is the June month closing price?"
+    },
+    {
+      "start": 980.25,
+      "end": 981.25,
+      "text": "23, 866."
+    },
+    {
+      "start": 981.25,
+      "end": 982.41,
+      "text": "Correct?"
+    },
+    {
+      "start": 982.41,
+      "end": 984.09,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 984.09,
+      "end": 989.09,
+      "text": "So simply I am going to put here 23, 866."
+    },
+    {
+      "start": 989.09,
+      "end": 991.69,
+      "text": "Then let's go to bank nifty."
+    },
+    {
+      "start": 991.69,
+      "end": 994.11,
+      "text": "What is the closing price?"
+    },
+    {
+      "start": 994.11,
+      "end": 995.11,
+      "text": "57, 543."
+    },
+    {
+      "start": 995.59,
+      "end": 999.09,
+      "text": "Give over."
+    },
+    {
+      "start": 999.09,
+      "end": 1002.92,
+      "text": "Any doubt in this?"
+    },
+    {
+      "start": 1002.92,
+      "end": 1010.9,
+      "text": "So in this I am not taking this into consideration because this is monthly."
+    },
+    {
+      "start": 1010.9,
+      "end": 1015.34,
+      "text": "Now again what I did?"
+    },
+    {
+      "start": 1015.34,
+      "end": 1018.34,
+      "text": "I divided this number by 2."
+    },
+    {
+      "start": 1018.34,
+      "end": 1023.1,
+      "text": "I divided this number by 10."
+    },
+    {
+      "start": 1023.1,
+      "end": 1025.1,
+      "text": "I divided this number by 2."
+    },
+    {
+      "start": 1025.1,
+      "end": 1026.1,
+      "text": "Any doubt in this?"
+    },
+    {
+      "start": 1026.1,
+      "end": 1028.0,
+      "text": "No, sir."
+    },
+    {
+      "start": 1028.0,
+      "end": 1029.0,
+      "text": "No, sir."
+    },
+    {
+      "start": 1029.0,
+      "end": 1030.03,
+      "text": "No, sir."
+    },
+    {
+      "start": 1030.51,
+      "end": 1032.51,
+      "text": "I am adding this number to this number."
+    },
+    {
+      "start": 1032.51,
+      "end": 1034.51,
+      "text": "I got this number."
+    },
+    {
+      "start": 1034.51,
+      "end": 1039.43,
+      "text": "I am subtracting this number with this number."
+    },
+    {
+      "start": 1039.43,
+      "end": 1040.43,
+      "text": "I got this number."
+    },
+    {
+      "start": 1040.43,
+      "end": 1041.43,
+      "text": "Any doubt in this?"
+    },
+    {
+      "start": 1041.43,
+      "end": 1042.56,
+      "text": "No, sir."
+    },
+    {
+      "start": 1042.56,
+      "end": 1043.56,
+      "text": "No, sir."
+    },
+    {
+      "start": 1043.56,
+      "end": 1044.56,
+      "text": "Yes."
+    },
+    {
+      "start": 1044.56,
+      "end": 1046.56,
+      "text": "Then again I am adding this number with this number."
+    },
+    {
+      "start": 1046.56,
+      "end": 1047.56,
+      "text": "I got this."
+    },
+    {
+      "start": 1047.56,
+      "end": 1051.36,
+      "text": "Again I am subtracting this number with this number."
+    },
+    {
+      "start": 1051.36,
+      "end": 1052.36,
+      "text": "I got this."
+    },
+    {
+      "start": 1052.36,
+      "end": 1053.74,
+      "text": "Any doubt in this?"
+    },
+    {
+      "start": 1053.74,
+      "end": 1054.74,
+      "text": "Yes."
+    },
+    {
+      "start": 1054.74,
+      "end": 1055.81,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 1055.81,
+      "end": 1056.81,
+      "text": "So strike price."
+    },
+    {
+      "start": 1056.81,
+      "end": 1057.81,
+      "text": "Select."
+    },
+    {
+      "start": 1057.81,
+      "end": 1059.81,
+      "text": "Now we are going to trade."
+    },
+    {
+      "start": 1059.81,
+      "end": 1063.35,
+      "text": "Now we are going to trade."
+    },
+    {
+      "start": 1063.35,
+      "end": 1069.19,
+      "text": "Now let's start with ATM, then we will go to the aggressive strike price, then we will"
+    },
+    {
+      "start": 1069.19,
+      "end": 1072.39,
+      "text": "go to the conservative strike price, okay."
+    },
+    {
+      "start": 1072.39,
+      "end": 1076.31,
+      "text": "Now let's go to, first we will go to the monthly because already 15 days over we will"
+    },
+    {
+      "start": 1076.31,
+      "end": 1077.37,
+      "text": "go to monthly."
+    },
+    {
+      "start": 1077.37,
+      "end": 1079.85,
+      "text": "Now which strike price we are going to trade?"
+    },
+    {
+      "start": 1079.85,
+      "end": 1080.85,
+      "text": "The 23,900."
+    },
+    {
+      "start": 1080.85,
+      "end": 1094.2,
+      "text": "Excellent, 23,900 call or a put, now let's go to the option chart."
+    },
+    {
+      "start": 1094.2,
+      "end": 1097.52,
+      "text": "The 23,900 of which month?"
+    },
+    {
+      "start": 1097.52,
+      "end": 1098.52,
+      "text": "Monthly boss."
+    },
+    {
+      "start": 1098.52,
+      "end": 1099.52,
+      "text": "July."
+    },
+    {
+      "start": 1099.52,
+      "end": 1100.52,
+      "text": "Which month sir?"
+    },
+    {
+      "start": 1100.52,
+      "end": 1101.52,
+      "text": "July."
+    },
+    {
+      "start": 1102.24,
+      "end": 1146.57,
+      "text": "Okay, I have July monthly call and I need to open one more thing, the July put, I don't"
+    },
+    {
+      "start": 1146.57,
+      "end": 1154.72,
+      "text": "know why it read is doing this."
+    },
+    {
+      "start": 1154.72,
+      "end": 1166.2,
+      "text": "Understood now, what to do first?"
+    },
+    {
+      "start": 1166.2,
+      "end": 1167.2,
+      "text": "Yes."
+    },
+    {
+      "start": 1167.2,
+      "end": 1171.2,
+      "text": "Now, once you have kept this, go to one hour time."
+    },
+    {
+      "start": 1172.2,
+      "end": 1181.16,
+      "text": "Now we are going to trade only these two strike price till 15th of the month."
+    },
+    {
+      "start": 1181.16,
+      "end": 1186.16,
+      "text": "We selected the strike price based on the previous month closing and we are going to"
+    },
+    {
+      "start": 1186.16,
+      "end": 1191.61,
+      "text": "trade only this strike price till 15th of July, understood?"
+    },
+    {
+      "start": 1191.61,
+      "end": 1192.61,
+      "text": "Yes."
+    },
+    {
+      "start": 1192.61,
+      "end": 1193.61,
+      "text": "Yes sir."
+    },
+    {
+      "start": 1193.61,
+      "end": 1194.61,
+      "text": "Yes sir."
+    },
+    {
+      "start": 1194.61,
+      "end": 1196.8,
+      "text": "Now, what I need to do?"
+    },
+    {
+      "start": 1196.8,
+      "end": 1198.8,
+      "text": "First, go to nifty spot chart."
+    },
+    {
+      "start": 1206.24,
+      "end": 1211.56,
+      "text": "Now, the first day of the month, don't think about expiry."
+    },
+    {
+      "start": 1211.56,
+      "end": 1216.56,
+      "text": "Sir, the expiry happened on Tuesday, sir. The new expiry happened started on Wednesday, sir."
+    },
+    {
+      "start": 1216.56,
+      "end": 1221.56,
+      "text": "But why you are taking the month beginning, sir? Forget what happened with the expiry."
+    },
+    {
+      "start": 1221.56,
+      "end": 1228.17,
+      "text": "The bigger players will trade only the monthly, not the expiry to expiry."
+    },
+    {
+      "start": 1228.17,
+      "end": 1235.17,
+      "text": "So, always concentrate on monthly opening, which is 1st of July or 1st of August or whenever the first day."
+    },
+    {
+      "start": 1235.17,
+      "end": 1241.17,
+      "text": "It may be, in case if May 1st is holiday, then may 2nd, the first day of the month."
+    },
+    {
+      "start": 1241.17,
+      "end": 1247.06,
+      "text": "Ok, the trading day of the month. So, now let's go to the first day of the month."
+    },
+    {
+      "start": 1247.06,
+      "end": 1259.1,
+      "text": "So, first day of the month was here, correct? 1st of July? Yes, sir."
+    },
+    {
+      "start": 1259.1,
+      "end": 1268.1,
+      "text": "Now, if you want to trade based on daily candle also good, otherwise trade based on 1 hour candle of the first day."
+    },
+    {
+      "start": 1268.1,
+      "end": 1275.99,
+      "text": "Trade based on the 1 hour candle of the first day. This is the 1 hour candle of the first day? Yes, sir."
+    },
+    {
+      "start": 1275.99,
+      "end": 1291.9,
+      "text": "Now, what I am going to do, very simple. I am going to mark the candle high and I am going to mark the candle low."
+    },
+    {
+      "start": 1291.9,
+      "end": 1297.02,
+      "text": "Any difficulty in this? No, sir. Clear? Yeah."
+    },
+    {
+      "start": 1297.02,
+      "end": 1304.15,
+      "text": "The next one. After that, a candle closed above or below? Above, sir."
+    },
+    {
+      "start": 1304.15,
+      "end": 1311.15,
+      "text": "If it is above, if it is above, then we need to go and buy the call, correct? Yes, sir."
+    },
+    {
+      "start": 1311.15,
+      "end": 1319.15,
+      "text": "If it is below, then we are going to concentrate on put. Yes, sir. Any doubts? No, sir."
+    },
+    {
+      "start": 1319.15,
+      "end": 1322.63,
+      "text": "Very simple. No doubts, sir. Very simple? Yes."
+    },
+    {
+      "start": 1322.63,
+      "end": 1327.63,
+      "text": "Now, the same thing, we are going to do an option. Now, why we are selecting this?"
+    },
+    {
+      "start": 1327.63,
+      "end": 1335.17,
+      "text": "Because we need to know whether we need to buy the call or a put to be with the direction."
+    },
+    {
+      "start": 1335.17,
+      "end": 1343.17,
+      "text": "So, we selected the strike price. Now, we know whether to buy the call or a put from the first 1 hour candle of the month. Any doubt in this?"
+    },
+    {
+      "start": 1343.17,
+      "end": 1346.17,
+      "text": "No, sir. Clear? Yes, sir."
+    },
+    {
+      "start": 1346.17,
+      "end": 1353.33,
+      "text": "Now, I am going to concentrate only on the call. Now, I am going to talk about buyers. Later on, I will come to sellers."
+    },
+    {
+      "start": 1353.33,
+      "end": 1365.5,
+      "text": "Now, nifty option. We already selected the strike price based on the closing price or based on how to select the strike price model."
+    },
+    {
+      "start": 1365.5,
+      "end": 1381.3,
+      "text": "Now, we are going to the first day. Now, this is in daily candle. Now, I need to change it to hourly candle. Any doubt in this?"
+    },
+    {
+      "start": 1381.3,
+      "end": 1384.0,
+      "text": "No, sir. So far, so good."
+    },
+    {
+      "start": 1384.0,
+      "end": 1390.76,
+      "text": "Now, I need to mark the candle high. I need to mark the candle low."
+    },
+    {
+      "start": 1390.76,
+      "end": 1403.21,
+      "text": "Sir, both charts should be in RTH."
+    },
+    {
+      "start": 1404.53,
+      "end": 1408.53,
+      "text": "All in RTH. The trading will be in RTH. We will come to know that later."
+    },
+    {
+      "start": 1408.53,
+      "end": 1409.53,
+      "text": "Okay, sir."
+    },
+    {
+      "start": 1409.53,
+      "end": 1419.56,
+      "text": "Okay. I marked by I n low. My deal is done. Now, watch the magic now."
+    },
+    {
+      "start": 1419.56,
+      "end": 1431.46,
+      "text": "The entire option market, the entire how to trade the option market is there in one excel sheet. If you master that excel sheet, option is over."
+    },
+    {
+      "start": 1431.46,
+      "end": 1437.12,
+      "text": "For that, you need to pass third standard."
+    },
+    {
+      "start": 1439.62,
+      "end": 1444.65,
+      "text": "You all passed the third standard, correct? Thank God, I have passed the third standard."
+    },
+    {
+      "start": 1444.65,
+      "end": 1447.65,
+      "text": "Thank God. Very difficult, but somehow we passed."
+    },
+    {
+      "start": 1447.65,
+      "end": 1451.65,
+      "text": "Somehow we passed the third standard and then we have passed the third standard."
+    },
+    {
+      "start": 1451.65,
+      "end": 1459.3,
+      "text": "What we learned in third standard is more or less, correct?"
+    },
+    {
+      "start": 1459.3,
+      "end": 1460.39,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 1460.39,
+      "end": 1461.39,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 1461.39,
+      "end": 1466.39,
+      "text": "One into one is one. One into two is two. One into three is three. Any difficulty in this?"
+    },
+    {
+      "start": 1466.39,
+      "end": 1467.39,
+      "text": "No, sir."
+    },
+    {
+      "start": 1467.39,
+      "end": 1468.39,
+      "text": "No, sir."
+    },
+    {
+      "start": 1468.39,
+      "end": 1472.71,
+      "text": "Absolute. Then option course is over."
+    },
+    {
+      "start": 1472.71,
+      "end": 1477.19,
+      "text": "Over, boss. Seriously, I am telling you. Option course is over."
+    },
+    {
+      "start": 1477.19,
+      "end": 1481.19,
+      "text": "If you know the tables, your option course is over."
+    },
+    {
+      "start": 1481.19,
+      "end": 1490.89,
+      "text": "Now, let us go and see that. That is all. Option course is over."
+    },
+    {
+      "start": 1490.89,
+      "end": 1496.36,
+      "text": "Now, as of now, concentrate only on the square."
+    },
+    {
+      "start": 1496.36,
+      "end": 1500.81,
+      "text": "Don't concentrate on the cube. Cube we will talk about later."
+    },
+    {
+      "start": 1500.81,
+      "end": 1503.81,
+      "text": "Don't concentrate on the cube. Concentrate only on the square."
+    },
+    {
+      "start": 1503.81,
+      "end": 1510.54,
+      "text": "Now, in this what it is saying, 3 into 3, 9, correct?"
+    },
+    {
+      "start": 1510.54,
+      "end": 1511.54,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 1511.54,
+      "end": 1513.54,
+      "text": "6 into 6, correct?"
+    },
+    {
+      "start": 1513.54,
+      "end": 1514.54,
+      "text": "Yes."
+    },
+    {
+      "start": 1514.54,
+      "end": 1515.64,
+      "text": "Correct?"
+    },
+    {
+      "start": 1515.64,
+      "end": 1516.64,
+      "text": "Yes."
+    },
+    {
+      "start": 1516.64,
+      "end": 1517.64,
+      "text": "Correct?"
+    },
+    {
+      "start": 1517.64,
+      "end": 1518.64,
+      "text": "Yes."
+    },
+    {
+      "start": 1518.64,
+      "end": 1523.64,
+      "text": "Like that, the numbers got derived. Understood. Any doubt in this?"
+    },
+    {
+      "start": 1523.64,
+      "end": 1524.64,
+      "text": "No, sir."
+    },
+    {
+      "start": 1524.64,
+      "end": 1525.64,
+      "text": "No."
+    },
+    {
+      "start": 1525.64,
+      "end": 1526.64,
+      "text": "Very clear?"
+    },
+    {
+      "start": 1526.64,
+      "end": 1527.64,
+      "text": "Yes."
+    },
+    {
+      "start": 1527.64,
+      "end": 1530.93,
+      "text": "Now, let us go to the call first. So, now we are going to the call."
+    },
+    {
+      "start": 1530.93,
+      "end": 1532.93,
+      "text": "Now, what is the I of the call?"
+    },
+    {
+      "start": 1537.03,
+      "end": 1539.03,
+      "text": "So, 514."
+    },
+    {
+      "start": 1539.03,
+      "end": 1540.03,
+      "text": "457."
+    },
+    {
+      "start": 1540.03,
+      "end": 1541.32,
+      "text": "457."
+    },
+    {
+      "start": 1541.32,
+      "end": 1542.32,
+      "text": "457. Okay?"
+    },
+    {
+      "start": 1542.32,
+      "end": 1543.32,
+      "text": "Yes."
+    },
+    {
+      "start": 1543.32,
+      "end": 1544.32,
+      "text": "Come to the excel sheet."
+    },
+    {
+      "start": 1544.32,
+      "end": 1549.32,
+      "text": "No, it is 728. No, sir. I of the call. Oh, sorry, sir. On that candle, we have to take."
+    },
+    {
+      "start": 1549.32,
+      "end": 1550.32,
+      "text": "Oh, sorry."
+    },
+    {
+      "start": 1550.32,
+      "end": 1551.32,
+      "text": "Oh, candle."
+    },
+    {
+      "start": 1551.32,
+      "end": 1552.32,
+      "text": "It is 57, sir."
+    },
+    {
+      "start": 1552.32,
+      "end": 1553.35,
+      "text": "That candle."
+    },
+    {
+      "start": 1553.35,
+      "end": 1554.35,
+      "text": "Yeah."
+    },
+    {
+      "start": 1554.35,
+      "end": 1555.35,
+      "text": "Now, 457. Correct?"
+    },
+    {
+      "start": 1555.35,
+      "end": 1556.35,
+      "text": "Yes."
+    },
+    {
+      "start": 1556.35,
+      "end": 1557.35,
+      "text": "Yes."
+    },
+    {
+      "start": 1557.35,
+      "end": 1561.35,
+      "text": "Now, what we need to do, where is this 457 in that excel sheet?"
+    },
+    {
+      "start": 1561.35,
+      "end": 1565.67,
+      "text": "That is what we need to understand. Now, we are going to the excel sheet."
+    },
+    {
+      "start": 1565.67,
+      "end": 1577.88,
+      "text": "141. Correct. Yes. This is the number very near to 457, correct? Yes, sir."
+    },
+    {
+      "start": 1577.88,
+      "end": 1589.42,
+      "text": "Now, suppose, now watch this very carefully. Suppose, if I buy at 441, my targets are 1, 2, 3."
+    },
+    {
+      "start": 1592.47,
+      "end": 1598.15,
+      "text": "My stop loss is this, understood? Yes, sir. Any doubt in this?"
+    },
+    {
+      "start": 1598.15,
+      "end": 1600.23,
+      "text": "No, sir. Very easy."
+    },
+    {
+      "start": 1600.79,
+      "end": 1608.76,
+      "text": "Yes. Now, let us go and check that. So, now it closed above. Now, we need to put the targets."
+    },
+    {
+      "start": 1608.76,
+      "end": 1617.27,
+      "text": "The targets are first one is 576. The second target is 729."
+    },
+    {
+      "start": 1620.01,
+      "end": 1624.65,
+      "text": "Very nice, sir. No, wait boss. Just a trailer boss. Wait, trailer."
+    },
+    {
+      "start": 1624.65,
+      "end": 1638.52,
+      "text": "Now, this 729 is the number, I do not know how many of you attended my introduction webinar,"
+    },
+    {
+      "start": 1638.52,
+      "end": 1642.6,
+      "text": "I used to talk about this number, 729, 729. Yes, sir."
+    },
+    {
+      "start": 1642.6,
+      "end": 1644.2,
+      "text": "Do you remember? Yes, sir."
+    },
+    {
+      "start": 1644.2,
+      "end": 1646.84,
+      "text": "144 also. 144 and 729."
+    },
+    {
+      "start": 1646.84,
+      "end": 1655.14,
+      "text": "But see how exactly the I was 729. 727 seen, sir."
+    },
+    {
+      "start": 1655.14,
+      "end": 1657.94,
+      "text": "729, very near to 729. Yes, near to 729."
+    },
+    {
+      "start": 1657.94,
+      "end": 1667.16,
+      "text": "More or less, this number holds the key of the market. Why? Because if you go here,"
+    },
+    {
+      "start": 1668.65,
+      "end": 1672.17,
+      "text": "the 729 is here. Yes or no? Yes, sir."
+    },
+    {
+      "start": 1673.05,
+      "end": 1676.87,
+      "text": "The same 729 is here also, no? Yes, sir."
+    },
+    {
+      "start": 1678.7,
+      "end": 1684.86,
+      "text": "Whenever the number is coming in square number and the number is coming in cube number,"
+    },
+    {
+      "start": 1684.86,
+      "end": 1688.38,
+      "text": "this number will play a vital role in stock market."
+    },
+    {
+      "start": 1689.88,
+      "end": 1692.84,
+      "text": "Okay, sir. Now, if you go here,"
+    },
+    {
+      "start": 1700.07,
+      "end": 1702.55,
+      "text": "we are able to see that number separately I have given you."
+    },
+    {
+      "start": 1704.47,
+      "end": 1708.25,
+      "text": "Yes, sir. Very, very vital number."
+    },
+    {
+      "start": 1708.25,
+      "end": 1713.61,
+      "text": "Okay. Okay. Now, forget that. So, now what happened here? First and foremost,"
+    },
+    {
+      "start": 1713.61,
+      "end": 1716.33,
+      "text": "we got two targets. Yes or no? Yes, sir."
+    },
+    {
+      "start": 1717.37,
+      "end": 1723.85,
+      "text": "Now, when you are buying this monthly option or the weekly option, we need to trade"
+    },
+    {
+      "start": 1724.17,
+      "end": 1732.44,
+      "text": "minimum three lots. That is the condition. Once you get one target achieved, exit one lot."
+    },
+    {
+      "start": 1733.3,
+      "end": 1737.14,
+      "text": "Once you get the target to exit one lot. So, two targets, two"
+    },
+    {
+      "start": 1738.66,
+      "end": 1741.62,
+      "text": "position you already exited and we are holding one position with us. Correct?"
+    },
+    {
+      "start": 1742.46,
+      "end": 1743.82,
+      "text": "Yes, sir. Correct?"
+    },
+    {
+      "start": 1744.46,
+      "end": 1748.46,
+      "text": "Yes, sir. Now, the stop loss."
+    },
+    {
+      "start": 1749.24,
+      "end": 1757.43,
+      "text": "So, now suppose once it close above 729, we can move the stop loss to 576, yes or no?"
+    },
+    {
+      "start": 1758.3,
+      "end": 1763.02,
+      "text": "Yes, sir. And the stop loss got triggered."
+    },
+    {
+      "start": 1763.02,
+      "end": 1764.3,
+      "text": "Okay. So, you are out of the market?"
+    },
+    {
+      "start": 1765.38,
+      "end": 1767.3,
+      "text": "Right. On the call side,"
+    },
+    {
+      "start": 1767.3,
+      "end": 1769.72,
+      "text": "you are out of the market? Yes, sir."
+    },
+    {
+      "start": 1769.72,
+      "end": 1770.92,
+      "text": "Correct. Yes, sir."
+    },
+    {
+      "start": 1770.92,
+      "end": 1774.52,
+      "text": "Watch the fun. Watch the fun. Now, again, I am going to nifty spot."
+    },
+    {
+      "start": 1776.22,
+      "end": 1779.18,
+      "text": "Whether nifty spot close to below that one hour candle?"
+    },
+    {
+      "start": 1783.82,
+      "end": 1786.22,
+      "text": "Which candle, sir? No, sir."
+    },
+    {
+      "start": 1786.22,
+      "end": 1789.42,
+      "text": "No, sir, it is not. Suppose if you"
+    },
+    {
+      "start": 1789.98,
+      "end": 1793.74,
+      "text": "trade this candle iron low, what is the stop loss for the month?"
+    },
+    {
+      "start": 1794.7,
+      "end": 1795.74,
+      "text": "Red one, sir."
+    },
+    {
+      "start": 1797.59,
+      "end": 1805.15,
+      "text": "This is the stop loss? Recent low. Recent low is the stop loss? Yes. What market is saying,"
+    },
+    {
+      "start": 1805.15,
+      "end": 1813.75,
+      "text": "I am bullish only. Whenever it come back and touches this number, take the entry here,"
+    },
+    {
+      "start": 1813.75,
+      "end": 1820.83,
+      "text": "stop loss, recent low. Correct? Yes. This is the rule we follow? Yes sir. In spot,"
+    },
+    {
+      "start": 1820.83,
+      "end": 1824.71,
+      "text": "it is not close to below. It is not close to below the stop loss. But when it goes"
+    },
+    {
+      "start": 1824.71,
+      "end": 1834.16,
+      "text": "to option, it close to below. Yes or no? Yes sir. This is what happens like if we. Because,"
+    },
+    {
+      "start": 1834.16,
+      "end": 1841.92,
+      "text": "because, this is because of the time decay. We have lesser time means the option will"
+    },
+    {
+      "start": 1841.92,
+      "end": 1848.76,
+      "text": "lose the value. So, no problem sir. The option will lose the value. I already exceeded"
+    },
+    {
+      "start": 1848.76,
+      "end": 1854.32,
+      "text": "two lots. I am holding one lot. That also stop loss. No problem sir. But whether"
+    },
+    {
+      "start": 1854.32,
+      "end": 1860.62,
+      "text": "I need to be in long or short, that I need to know. Whether I should focus more on the short"
+    },
+    {
+      "start": 1860.62,
+      "end": 1866.3,
+      "text": "or more on the long, that I need to know because that one hour nifty candle, the spot"
+    },
+    {
+      "start": 1866.3,
+      "end": 1872.5,
+      "text": "candle is still holding. Yes or no? Yes sir. I need to concentrate only on the buying rather"
+    },
+    {
+      "start": 1872.5,
+      "end": 1888.85,
+      "text": "than selling. Now, the number here was, this is our buy number? Yes sir. This is our stop"
+    },
+    {
+      "start": 1888.85,
+      "end": 1898.68,
+      "text": "loss? Yes. Now, you need to understand only one thing. The two numbers in this entire excel"
+    },
+    {
+      "start": 1898.68,
+      "end": 1909.82,
+      "text": "sheet is the miracle. If you able to buy guard that two number, your option course is done."
+    },
+    {
+      "start": 1909.82,
+      "end": 1914.12,
+      "text": "Whether you are able to buy guard the two number, I will give you two number now. Are"
+    },
+    {
+      "start": 1914.12,
+      "end": 1929.03,
+      "text": "you able to buy guard it? Why not? Are you ready? Are you ready? Yes sir. Option course"
+    },
+    {
+      "start": 1929.03,
+      "end": 1939.04,
+      "text": "over. Okay sir. Option course over. So, 144 is the group and then right sir? Yes."
+    },
+    {
+      "start": 1939.04,
+      "end": 1948.58,
+      "text": "This is nothing but Jupiter. Yes. This is nothing but Venus. Okay sir. Because Jupiter"
+    },
+    {
+      "start": 1948.58,
+      "end": 1957.95,
+      "text": "takes 12 years to revolve the sun. So, 12 into 12 is 144. 15 into 15. Venus takes 225"
+    },
+    {
+      "start": 1957.95,
+      "end": 1966.18,
+      "text": "days to revolve the sun. So, the entire option market is ruled by only two numbers"
+    },
+    {
+      "start": 1966.18,
+      "end": 1976.29,
+      "text": "and the two numbers are in front of you. Okay sir. Now, what you need to understand"
+    },
+    {
+      "start": 1976.29,
+      "end": 1984.18,
+      "text": "here is, if the market is going to hold 225 in option number, you need to be in"
+    },
+    {
+      "start": 1984.18,
+      "end": 1990.55,
+      "text": "bullish only. Because this is the king point for the entire month. That number holds the"
+    },
+    {
+      "start": 1990.55,
+      "end": 1998.13,
+      "text": "key for the entire month. Sir, up to 15 or up to 30 entire month? Entire month, up"
+    },
+    {
+      "start": 1998.13,
+      "end": 2001.41,
+      "text": "to 15. Then we are going to change only the strike price. The number remains the"
+    },
+    {
+      "start": 2001.41,
+      "end": 2008.11,
+      "text": "same. Okay sir. This number won't change for your entire life. We are going to"
+    },
+    {
+      "start": 2008.11,
+      "end": 2011.95,
+      "text": "select the strike price. That's all. Now, let's go and check what happened at 225."
+    },
+    {
+      "start": 2011.95,
+      "end": 2018.25,
+      "text": "So, now when you are able, when you are going to analyze the option chart, first"
+    },
+    {
+      "start": 2018.25,
+      "end": 2028.52,
+      "text": "you need to mark this number in your chart. If this number is getting old, we"
+    },
+    {
+      "start": 2028.52,
+      "end": 2036.26,
+      "text": "can only go long. See how beautifully it happened here. That no option"
+    },
+    {
+      "start": 2036.26,
+      "end": 2047.73,
+      "text": "strategy player can design this. Yes. Beautiful. Absolutely beautiful sir. One number"
+    },
+    {
+      "start": 2047.93,
+      "end": 2055.68,
+      "text": "dictates everything. Why you need a standard list angle, a butterfly, a cat, a dog, a bull spreader,"
+    },
+    {
+      "start": 2055.68,
+      "end": 2062.95,
+      "text": "batch adjustment, option chart analysis, PCR ratio, implied volatility? Yes sir. One"
+    },
+    {
+      "start": 2062.95,
+      "end": 2071.89,
+      "text": "number knows everything. Sir, if 225 holds, then 144 already holds, right sir? Yeah. So, when"
+    },
+    {
+      "start": 2071.89,
+      "end": 2076.09,
+      "text": "you are taking the monthly expiry, we need to concentrate on this particular"
+    },
+    {
+      "start": 2076.29,
+      "end": 2085.97,
+      "text": "number which is 225. For weekly it is different. Understood? Yes sir. So now, you can start"
+    },
+    {
+      "start": 2085.97,
+      "end": 2090.73,
+      "text": "watching this number right from June 11th also. Whenever this is going to"
+    },
+    {
+      "start": 2090.73,
+      "end": 2095.13,
+      "text": "hold, but that time the strike price will not be same. It is not 23,900."
+    },
+    {
+      "start": 2095.13,
+      "end": 2098.33,
+      "text": "It may be some other strike price. But we are not worried about what"
+    },
+    {
+      "start": 2098.33,
+      "end": 2104.25,
+      "text": "happened. We are here to check whether this number is holding or not. That is"
+    },
+    {
+      "start": 2104.25,
+      "end": 2114.88,
+      "text": "our job. Right sir. Understood? Yes. Now, what you can do here, this closed below, but the option,"
+    },
+    {
+      "start": 2114.88,
+      "end": 2124.11,
+      "text": "but the spot chart not closed below, correct? Yes sir. Now, below 441, what is the number?"
+    },
+    {
+      "start": 2124.11,
+      "end": 2139.6,
+      "text": "324. 324 sir. Now, let us go and put that particular number. More or less that is the"
+    },
+    {
+      "start": 2139.6,
+      "end": 2156.5,
+      "text": "support area. Yes or no? Yes sir. How many times it is bouncing? One, two, three, four, at least five times sir."
+    },
+    {
+      "start": 2156.5,
+      "end": 2164.01,
+      "text": "Six times. Let us say, suppose if I buy at 324, what is my stop-loss?"
+    },
+    {
+      "start": 2164.01,
+      "end": 2181.55,
+      "text": "225. Closing below 225. Closing below 225 is my stop-loss. Right. In this case, it achieved two targets. Fine, no problem."
+    },
+    {
+      "start": 2181.55,
+      "end": 2192.23,
+      "text": "And remaining my stop-loss got hit, but still my 225 is holding. And I don't want to buy at 324. I am not that great"
+    },
+    {
+      "start": 2192.23,
+      "end": 2200.23,
+      "text": "to buy exactly at the bottom. I don't want to buy, but I will always try to buy at 441. Yes or no? Yes."
+    },
+    {
+      "start": 2200.23,
+      "end": 2209.64,
+      "text": "But I will keep my stop-loss of 324 based on the closing price because my spot is holding. That is what you need to understand in your mind."
+    },
+    {
+      "start": 2209.64,
+      "end": 2217.12,
+      "text": "My spot is holding, my spot is holding, my spot is holding, so I will be in long, I will be in long, I will be in long. Understood? Yes."
+    },
+    {
+      "start": 2217.12,
+      "end": 2224.12,
+      "text": "If the spot closed below the first one-hour candle, then I am not long. I will be concentrating only on the puttu, puttu, puttu. Understood?"
+    },
+    {
+      "start": 2224.12,
+      "end": 2235.6,
+      "text": "Sir, in that case, what about 225 in option? It will come down. Yeah, obviously it will close below. Then this strike price will go to zero. Okay, sir. Okay."
+    },
+    {
+      "start": 2235.6,
+      "end": 2244.98,
+      "text": "Now let's apply the same number in the puttu. Sir, this 225 will come in every chart. Of course, yes sir."
+    },
+    {
+      "start": 2244.98,
+      "end": 2253.98,
+      "text": "Sir, all of this is very mesmerizing. I am not able to believe. You will not believe. Anyway, today you are not going to sleep at all."
+    },
+    {
+      "start": 2253.98,
+      "end": 2263.98,
+      "text": "Those who paid 1 lakh, 2 lakhs and all, don't go to terrace. You may even commit suicide. Don't go near to the wall. I am not responsible for your head."
+    },
+    {
+      "start": 2263.98,
+      "end": 2286.31,
+      "text": "Now, let's go to first one-hour candle of the month. Correct? Yes. Now, I am going to mark the candle I. Sir, why not choose 24000, put Y23900?"
+    },
+    {
+      "start": 2286.31,
+      "end": 2294.53,
+      "text": "That was the number we derived here. No. That is the monthly number we derived from this calculation. Okay, sir. Okay."
+    },
+    {
+      "start": 2294.53,
+      "end": 2307.51,
+      "text": "Closing price number we are taking. ATM. State ATM we are trading. I will explain this also. Don't worry about it. Right now we are trading ATM. Understood? Yes, sir."
+    },
+    {
+      "start": 2307.51,
+      "end": 2313.51,
+      "text": "This is not valid for this month right now because it is 19th. Right now it is valid. No, it is running. No, I am showing it. No."
+    },
+    {
+      "start": 2313.51,
+      "end": 2321.61,
+      "text": "No, but you said we can only do it till 15th. We will go to the 15th later. As of now, this is running. We will go to the 15th later."
+    },
+    {
+      "start": 2321.61,
+      "end": 2329.61,
+      "text": "Because more or less Nifty is trading at this point only. Even on 3 days back itself, it was trading that number only. Nothing moved this month. Right."
+    },
+    {
+      "start": 2329.61,
+      "end": 2342.14,
+      "text": "Now, watch again. What is I of this candle? I am low, sir. What is the low of this candle? 266."
+    },
+    {
+      "start": 2342.14,
+      "end": 2365.58,
+      "text": "There also we talked about only 324. Here also we are talking only about 324. Yes, sir. Near 324. Right. Now, in this case it closed below. Yes, sir."
+    },
+    {
+      "start": 2365.58,
+      "end": 2384.95,
+      "text": "Now, this number is 260. Correct? Yes, sir. Right. Yes, sir. Now, if I want to go short, I don't want to go short at 260. But I can go short at 225. Yes or no? Because that is my number. Yes, sir. Yes, sir."
+    },
+    {
+      "start": 2386.5,
+      "end": 2394.03,
+      "text": "I went short now. You can even go short here also, no problem at all but the number is"
+    },
+    {
+      "start": 2394.03,
+      "end": 2401.73,
+      "text": "225 and i will be going short there only. Now once it's below 225 what is my target?"
+    },
+    {
+      "start": 2401.73,
+      "end": 2421.22,
+      "text": "144. Below 144 where it'll come? 81. You need to remember your tables there. You"
+    },
+    {
+      "start": 2421.22,
+      "end": 2442.19,
+      "text": "need to remember your table there. So what is the number here? 81. Deal done! Now below"
+    },
+    {
+      "start": 2442.19,
+      "end": 2448.76,
+      "text": "it's going go 36, below 36 will be 9 and below 9 it'll 0 now I know all the targets"
+    },
+    {
+      "start": 2460.66,
+      "end": 2470.31,
+      "text": "Wait wait now again the market gave 2 targets. Again it went up, watch this very carefully"
+    },
+    {
+      "start": 2470.31,
+      "end": 2478.47,
+      "text": "whether any candle closed above the put candle i? No sir no but when it goes to call it"
+    },
+    {
+      "start": 2478.47,
+      "end": 2489.8,
+      "text": "close below 1 hour number yes or not? Yes Sir! It close below here? Yes Sir."
+    },
+    {
+      "start": 2489.8,
+      "end": 2494.08,
+      "text": "But put has not closed about so clearly telling I am still on long side only in"
+    },
+    {
+      "start": 2494.08,
+      "end": 2501.48,
+      "text": "this market understood or not? Yes Sir! Please repeat sir once. No no here see first of"
+    },
+    {
+      "start": 2501.48,
+      "end": 2507.04,
+      "text": "all spot not closed below the 1 hour candle i and low, first day of"
+    },
+    {
+      "start": 2507.04,
+      "end": 2511.04,
+      "text": "the one-hour candle I and low, spot is still holding yes when it comes to"
+    },
+    {
+      "start": 2511.04,
+      "end": 2517.68,
+      "text": "call it close to be lower than 1 hour candle of that option correct yes you"
+    },
+    {
+      "start": 2517.68,
+      "end": 2522.11,
+      "text": "may think are you closed below we need go short correct? Correct! But"
+    },
+    {
+      "start": 2522.27,
+      "end": 2528.33,
+      "text": "when you go to the put whether it closed above? No Sir! So,"
+    },
+    {
+      "start": 2528.33,
+      "end": 2536.68,
+      "text": "It is still saying that put is weak only go short. Okay be on the call side so same"
+    },
+    {
+      "start": 2536.68,
+      "end": 2541.24,
+      "text": "option player can sell this now for example now you sold here"
+    },
+    {
+      "start": 2542.88,
+      "end": 2548.0,
+      "text": "You are talking about put high yeah put high only okay"
+    },
+    {
+      "start": 2548.08,
+      "end": 2556.32,
+      "text": "So, now you sold here option seller the stop loss is 324 correct yes or no? Yes Sir!"
+    },
+    {
+      "start": 2560.36,
+      "end": 2566.14,
+      "text": "Is there any candle closed above nothing more or less this call will be"
+    },
+    {
+      "start": 2566.14,
+      "end": 2572.01,
+      "text": "This put will be zero. Zero that means it's not going up"
+    },
+    {
+      "start": 2573.69,
+      "end": 2577.05,
+      "text": "That means your stock will not go down again and again"
+    },
+    {
+      "start": 2577.05,
+      "end": 2583.44,
+      "text": "You can go short but 324 stop last light sir"
+    },
+    {
+      "start": 2583.68,
+      "end": 2587.44,
+      "text": "On a closing basis 324 stop loss you can even take 15 minutes also on"
+    },
+    {
+      "start": 2587.44,
+      "end": 2596.14,
+      "text": "A closing basis. You can exit no problem understood understood yes sir"
+    },
+    {
+      "start": 2597.15,
+      "end": 2600.75,
+      "text": "Now let's go to the aggressive strike price now how we are going"
+    },
+    {
+      "start": 2600.75,
+      "end": 2603.55,
+      "text": "To select that aggressive strike price? Now, going here"
+    },
+    {
+      "start": 2604.59,
+      "end": 2609.07,
+      "text": "No Sir! 324 220 grand all very big Sir I have"
+    },
+    {
+      "start": 2609.07,
+      "end": 2612.59,
+      "text": "Very small amount Sir tell me 10 rupees 20 rupees i will buy"
+    },
+    {
+      "start": 2612.67,
+      "end": 2617.47,
+      "text": "Yes or no? Yes Sir! We were looking for this to come actually"
+    },
+    {
+      "start": 2618.03,
+      "end": 2621.47,
+      "text": "But when I say how many laddu you want i want 10 laddus"
+    },
+    {
+      "start": 2626.51,
+      "end": 2630.43,
+      "text": "There, I will make ten quantity 20 quantity."
+    },
+    {
+      "start": 2630.43,
+      "end": 2632.19,
+      "text": "I'll increase my quantity and make money"
+    },
+    {
+      "start": 2632.19,
+      "end": 2635.58,
+      "text": "You need to trade only three lots"
+    },
+    {
+      "start": 2636.4,
+      "end": 2638.8,
+      "text": "Okay now let's go the next aggressive people"
+    },
+    {
+      "start": 2638.8,
+      "end": 2641.84,
+      "text": "So from here which one is very nearby"
+    },
+    {
+      "start": 2645.15,
+      "end": 2649.47,
+      "text": "324 4400 500 this is nearby"
+    },
+    {
+      "start": 2651.87,
+      "end": 2656.11,
+      "text": "So now which call I am going to take 24 500"
+    },
+    {
+      "start": 2659.63,
+      "end": 2661.15,
+      "text": "Be ready for the goosebumps okay"
+    },
+    {
+      "start": 2664.33,
+      "end": 2669.87,
+      "text": "First we will go to the call 24 500 correct"
+    },
+    {
+      "start": 2672.67,
+      "end": 2676.41,
+      "text": "Why i'm selecting call instead of put because"
+    },
+    {
+      "start": 2676.41,
+      "end": 2683.77,
+      "text": "Because it is bullish because the one hour candle is still bullish"
+    },
+    {
+      "start": 2683.77,
+      "end": 2687.45,
+      "text": "The 1-hour candle closed above correct you are right"
+    },
+    {
+      "start": 2688.7,
+      "end": 2694.59,
+      "text": "Okay now I put that call so first what we need to do"
+    },
+    {
+      "start": 2697.2,
+      "end": 2698.16,
+      "text": "First one hour sir"
+    },
+    {
+      "start": 2698.64,
+      "end": 2702.24,
+      "text": "First day 1-hour candle correct first day one hour candle"
+    },
+    {
+      "start": 2704.38,
+      "end": 2710.28,
+      "text": "Yes Sir! So watch the miracle now"
+    },
+    {
+      "start": 2737.8,
+      "end": 2739.08,
+      "text": "On that our number only"
+    },
+    {
+      "start": 2742.09,
+      "end": 2745.56,
+      "text": "1.4 only yes sir so"
+    },
+    {
+      "start": 2745.56,
+      "end": 2754.35,
+      "text": "Now if you go here in the monthly ATM call we concentrate on this number correct"
+    },
+    {
+      "start": 2755.47,
+      "end": 2758.67,
+      "text": "Yes sir and you kept a stop loss of this number correct"
+    },
+    {
+      "start": 2760.59,
+      "end": 2762.99,
+      "text": "Now we are going aggressive so"
+    },
+    {
+      "start": 2762.99,
+      "end": 2765.39,
+      "text": "This is the number two strike price below"
+    },
+    {
+      "start": 2768.73,
+      "end": 2771.21,
+      "text": "Exactly 144 yeah"
+    },
+    {
+      "start": 2771.21,
+      "end": 2773.29,
+      "text": "So now have you understood why I told"
+    },
+    {
+      "start": 2773.29,
+      "end": 2776.25,
+      "text": "You that if you buy guard these two numbers your option course is over"
+    },
+    {
+      "start": 2777.8,
+      "end": 2780.84,
+      "text": "Yes yes sir yes or no"
+    },
+    {
+      "start": 2780.84,
+      "end": 2781.32,
+      "text": "Yes Sir!"
+    },
+    {
+      "start": 2782.68,
+      "end": 2789.96,
+      "text": "Now let's go to 144 okay the 144 is holding now"
+    },
+    {
+      "start": 2789.96,
+      "end": 2795.88,
+      "text": "The high is 169 you can even go and buy about 225 also"
+    },
+    {
+      "start": 2803.71,
+      "end": 2807.23,
+      "text": "Not a problem but still it is holding this number"
+    },
+    {
+      "start": 2807.23,
+      "end": 2809.07,
+      "text": "You can try at 169"
+    },
+    {
+      "start": 2809.07,
+      "end": 2811.15,
+      "text": "Or he can try even at 144"
+    },
+    {
+      "start": 2811.15,
+      "end": 2812.19,
+      "text": "And stay long"
+    },
+    {
+      "start": 2812.19,
+      "end": 2813.31,
+      "text": "And targets are 2"
+    },
+    {
+      "start": 2819.32,
+      "end": 2820.04,
+      "text": "324"
+    },
+    {
+      "start": 2820.6,
+      "end": 2826.04,
+      "text": "Sir but after the 1-hour candle we would have gotten to buy right"
+    },
+    {
+      "start": 2826.04,
+      "end": 2826.68,
+      "text": "and then"
+    },
+    {
+      "start": 2826.68,
+      "end": 2829.48,
+      "text": "We would have seen that 225 is held"
+    },
+    {
+      "start": 2829.48,
+      "end": 2831.4,
+      "text": "But not crossing 324"
+    },
+    {
+      "start": 2832.04,
+      "end": 2833.32,
+      "text": "So my criteria"
+    },
+    {
+      "start": 2834.76,
+      "end": 2837.96,
+      "text": "Mine I need to see whether 144 is holding or not"
+    },
+    {
+      "start": 2838.52,
+      "end": 2839.24,
+      "text": "Yeah it's below"
+    },
+    {
+      "start": 2839.24,
+      "end": 2839.8,
+      "text": "That so"
+    },
+    {
+      "start": 2839.8,
+      "end": 2840.76,
+      "text": "It's not a buy"
+    },
+    {
+      "start": 2840.76,
+      "end": 2841.32,
+      "text": "Not now"
+    },
+    {
+      "start": 2841.88,
+      "end": 2843.24,
+      "text": "I am talking about the first"
+    },
+    {
+      "start": 2844.64,
+      "end": 2845.76,
+      "text": "Starting of the month"
+    },
+    {
+      "start": 2846.81,
+      "end": 2848.01,
+      "text": "That is what I was going to say"
+    },
+    {
+      "start": 2848.01,
+      "end": 2851.45,
+      "text": "i would have bought initially after the 1-hour candle"
+    },
+    {
+      "start": 2853.24,
+      "end": 2854.52,
+      "text": "Now it is a sell"
+    },
+    {
+      "start": 2855.72,
+      "end": 2858.6,
+      "text": "I forget don't check this"
+    },
+    {
+      "start": 2859.16,
+      "end": 2861.24,
+      "text": "First be here we will come to that later"
+    },
+    {
+      "start": 2861.8,
+      "end": 2862.28,
+      "text": "Okay sir"
+    },
+    {
+      "start": 2863.08,
+      "end": 2865.8,
+      "text": "now so my 144 is holding"
+    },
+    {
+      "start": 2868.67,
+      "end": 2869.23,
+      "text": "okay"
+    },
+    {
+      "start": 2869.23,
+      "end": 2871.23,
+      "text": "So,I got the first target but second"
+    },
+    {
+      "start": 2871.23,
+      "end": 2873.23,
+      "text": "Target not achieved why timeline"
+    },
+    {
+      "start": 2874.08,
+      "end": 2875.28,
+      "text": "The time is decaying"
+    },
+    {
+      "start": 2875.28,
+      "end": 2878.0,
+      "text": "So if I trade the ATM call"
+    },
+    {
+      "start": 2878.0,
+      "end": 2879.76,
+      "text": "i got the second target 729"
+    },
+    {
+      "start": 2879.76,
+      "end": 2880.48,
+      "text": "But here whether"
+    },
+    {
+      "start": 2880.48,
+      "end": 2881.44,
+      "text": "I got it here"
+    },
+    {
+      "start": 2881.44,
+      "end": 2881.6,
+      "text": "No"
+    },
+    {
+      "start": 2883.12,
+      "end": 2885.84,
+      "text": "Because you want small kallu beddha manga"
+    },
+    {
+      "start": 2888.0,
+      "end": 2888.8,
+      "text": "That is the problem"
+    },
+    {
+      "start": 2889.36,
+      "end": 2889.92,
+      "text": "no problems"
+    },
+    {
+      "start": 2890.8,
+      "end": 2892.16,
+      "text": "You got one target"
+    },
+    {
+      "start": 2892.16,
+      "end": 2894.0,
+      "text": "And then next targets top loss got it"
+    },
+    {
+      "start": 2894.0,
+      "end": 2894.56,
+      "text": "Yes or no"
+    },
+    {
+      "start": 2895.95,
+      "end": 2896.27,
+      "text": "yes"
+    },
+    {
+      "start": 2898.03,
+      "end": 2901.64,
+      "text": "Okay now watch this very carefully"
+    },
+    {
+      "start": 2906.27,
+      "end": 2907.63,
+      "text": "When we are buying here"
+    },
+    {
+      "start": 2908.35,
+      "end": 2910.67,
+      "text": "Earlier I said if it holds 225"
+    },
+    {
+      "start": 2910.67,
+      "end": 2911.87,
+      "text": "My job is done"
+    },
+    {
+      "start": 2911.87,
+      "end": 2912.43,
+      "text": "Yes or no"
+    },
+    {
+      "start": 2913.32,
+      "end": 2913.64,
+      "text": "yes"
+    },
+    {
+      "start": 2914.52,
+      "end": 2915.16,
+      "text": "In the previous"
+    },
+    {
+      "start": 2916.68,
+      "end": 2918.84,
+      "text": "Now,we're going aggressive"
+    },
+    {
+      "start": 2918.84,
+      "end": 2920.44,
+      "text": "So i need to hold"
+    },
+    {
+      "start": 2920.44,
+      "end": 2922.2,
+      "text": "The market has to hold this number"
+    },
+    {
+      "start": 2923.56,
+      "end": 2923.8,
+      "text": "But"
+    },
+    {
+      "start": 2924.8,
+      "end": 2927.92,
+      "text": "The overall option price"
+    },
+    {
+      "start": 2927.92,
+      "end": 2928.72,
+      "text": "If It holds"
+    },
+    {
+      "start": 2928.72,
+      "end": 2929.44,
+      "text": "This number"
+    },
+    {
+      "start": 2931.66,
+      "end": 2932.22,
+      "text": "Still"
+    },
+    {
+      "start": 2932.22,
+      "end": 2933.18,
+      "text": "It is in buy only"
+    },
+    {
+      "start": 2935.24,
+      "end": 2936.36,
+      "text": "What you need to understand"
+    },
+    {
+      "start": 2937.44,
+      "end": 2937.76,
+      "text": "If"
+    },
+    {
+      "start": 2937.76,
+      "end": 2940.08,
+      "text": "You are taking the aggressive strike price"
+    },
+    {
+      "start": 2940.64,
+      "end": 2941.52,
+      "text": "And check where"
+    },
+    {
+      "start": 2941.52,
+      "end": 2942.8,
+      "text": "The market is open"
+    },
+    {
+      "start": 2943.6,
+      "end": 2944.24,
+      "text": "Go to"
+    },
+    {
+      "start": 2944.88,
+      "end": 2946.24,
+      "text": "Price below that"
+    },
+    {
+      "start": 2946.24,
+      "end": 2946.64,
+      "text": "and put"
+    },
+    {
+      "start": 2946.64,
+      "end": 2947.36,
+      "text": "That number"
+    },
+    {
+      "start": 2947.36,
+      "end": 2948.24,
+      "text": "And check whether it"
+    },
+    {
+      "start": 2948.24,
+      "end": 2948.8,
+      "text": "Is holding"
+    },
+    {
+      "start": 2948.8,
+      "end": 2949.36,
+      "text": "That number"
+    },
+    {
+      "start": 2950.7,
+      "end": 2951.26,
+      "text": "if yes"
+    },
+    {
+      "start": 2951.82,
+      "end": 2952.38,
+      "text": "Possibility"
+    },
+    {
+      "start": 2952.38,
+      "end": 2952.7,
+      "text": "That"
+    },
+    {
+      "start": 2952.7,
+      "end": 2953.26,
+      "text": "It is going"
+    },
+    {
+      "start": 2953.26,
+      "end": 2953.66,
+      "text": "To go on"
+    },
+    {
+      "start": 2953.66,
+      "end": 2954.06,
+      "text": "The upside"
+    },
+    {
+      "start": 2954.94,
+      "end": 2955.42,
+      "text": "So now we"
+    },
+    {
+      "start": 2955.42,
+      "end": 2955.74,
+      "text": "Are going"
+    },
+    {
+      "start": 2955.74,
+      "end": 2956.54,
+      "text": "To put that number"
+    },
+    {
+      "start": 2957.26,
+      "end": 2957.82,
+      "text": "36"
+    },
+    {
+      "start": 2964.33,
+      "end": 2964.73,
+      "text": "Holding"
+    },
+    {
+      "start": 2968.2,
+      "end": 2968.6,
+      "text": "Holding"
+    },
+    {
+      "start": 2971.16,
+      "end": 2973.48,
+      "text": "But now because we are on 19th"
+    },
+    {
+      "start": 2973.48,
+      "end": 2973.8,
+      "text": "Or we"
+    },
+    {
+      "start": 2973.8,
+      "end": 2974.6,
+      "text": "Are on 20th"
+    },
+    {
+      "start": 2974.6,
+      "end": 2975.72,
+      "text": "That is why this happened"
+    },
+    {
+      "start": 2975.72,
+      "end": 2977.08,
+      "text": "Now after 15"
+    },
+    {
+      "start": 2977.08,
+      "end": 2978.2,
+      "text": "We're going to change"
+    },
+    {
+      "start": 2978.2,
+      "end": 2978.76,
+      "text": "The strike price"
+    },
+    {
+      "start": 2978.76,
+      "end": 2979.24,
+      "text": "Yes or no"
+    },
+    {
+      "start": 2981.13,
+      "end": 2981.53,
+      "text": "You will go"
+    },
+    {
+      "start": 2981.53,
+      "end": 2982.33,
+      "text": "To the strike price"
+    },
+    {
+      "start": 2982.33,
+      "end": 2982.89,
+      "text": "And then"
+    },
+    {
+      "start": 2982.89,
+      "end": 2983.53,
+      "text": "We'll talk about"
+    },
+    {
+      "start": 2983.53,
+      "end": 2983.69,
+      "text": "That"
+    },
+    {
+      "start": 2983.69,
+      "end": 2984.33,
+      "text": "but as of"
+    },
+    {
+      "start": 2984.33,
+      "end": 2984.97,
+      "text": "Now"
+    },
+    {
+      "start": 2984.97,
+      "end": 2985.85,
+      "text": "Till it is holding"
+    },
+    {
+      "start": 2985.85,
+      "end": 2986.33,
+      "text": "36"
+    },
+    {
+      "start": 2986.33,
+      "end": 2986.65,
+      "text": "There's"
+    },
+    {
+      "start": 2986.65,
+      "end": 2987.29,
+      "text": "No problem"
+    },
+    {
+      "start": 2989.95,
+      "end": 2990.75,
+      "text": "If It goes below"
+    },
+    {
+      "start": 2990.75,
+      "end": 2991.23,
+      "text": "36"
+    },
+    {
+      "start": 2995.95,
+      "end": 3001.23,
+      "text": "Now, let us go to the very aggressive strike price, very very conservative, sir I will"
+    },
+    {
+      "start": 3001.23,
+      "end": 3006.15,
+      "text": "put only 20 rupees 30 rupees, so for that we will go, 20 rupees 30 rupees people are here,"
+    },
+    {
+      "start": 3006.15,
+      "end": 3007.15,
+      "text": "yes or no?"
+    },
+    {
+      "start": 3007.15,
+      "end": 3008.15,
+      "text": "Yes sir."
+    },
+    {
+      "start": 3008.15,
+      "end": 3009.15,
+      "text": "We have many numbers sir."
+    },
+    {
+      "start": 3009.15,
+      "end": 3010.15,
+      "text": "Yes sir."
+    },
+    {
+      "start": 3010.15,
+      "end": 3011.15,
+      "text": "I know."
+    },
+    {
+      "start": 3011.15,
+      "end": 3012.15,
+      "text": "We are waiting for that."
+    },
+    {
+      "start": 3012.15,
+      "end": 3013.15,
+      "text": "I know."
+    },
+    {
+      "start": 3013.15,
+      "end": 3016.44,
+      "text": "So 25059, so which strike price we can take?"
+    },
+    {
+      "start": 3016.44,
+      "end": 3017.44,
+      "text": "25,000."
+    },
+    {
+      "start": 3017.44,
+      "end": 3018.44,
+      "text": "25,100."
+    },
+    {
+      "start": 3018.44,
+      "end": 3025.44,
+      "text": "Always try to trade, always try to trade the rounding number, so 25,000 call."
+    },
+    {
+      "start": 3025.64,
+      "end": 3029.28,
+      "text": "Now let us go to 25,000 call."
+    },
+    {
+      "start": 3029.28,
+      "end": 3036.02,
+      "text": "Sir we will first target here."
+    },
+    {
+      "start": 3036.02,
+      "end": 3037.02,
+      "text": "Ok."
+    },
+    {
+      "start": 3037.02,
+      "end": 3069.05,
+      "text": "Now, first one hour candle of the month, now which number I need to check in this"
+    },
+    {
+      "start": 3069.05,
+      "end": 3073.45,
+      "text": "case if I am going deep out of the money, which number I need to check here?"
+    },
+    {
+      "start": 3073.45,
+      "end": 3074.45,
+      "text": "36."
+    },
+    {
+      "start": 3074.45,
+      "end": 3075.45,
+      "text": "36."
+    },
+    {
+      "start": 3075.45,
+      "end": 3076.45,
+      "text": "9."
+    },
+    {
+      "start": 3076.45,
+      "end": 3077.45,
+      "text": "9."
+    },
+    {
+      "start": 3077.45,
+      "end": 3078.71,
+      "text": "36."
+    },
+    {
+      "start": 3078.71,
+      "end": 3079.81,
+      "text": "Below 9, 0."
+    },
+    {
+      "start": 3079.81,
+      "end": 3080.81,
+      "text": "10."
+    },
+    {
+      "start": 3080.81,
+      "end": 3081.81,
+      "text": "Below 9, 0."
+    },
+    {
+      "start": 3083.03,
+      "end": 3084.03,
+      "text": "Below 9, 0."
+    },
+    {
+      "start": 3084.03,
+      "end": 3088.03,
+      "text": "So I need to check, see previously we checked this number."
+    },
+    {
+      "start": 3088.03,
+      "end": 3089.03,
+      "text": "154."
+    },
+    {
+      "start": 3089.03,
+      "end": 3094.03,
+      "text": "But now the first one, the ATM we checked this number."
+    },
+    {
+      "start": 3094.03,
+      "end": 3095.03,
+      "text": "Yes sir."
+    },
+    {
+      "start": 3095.03,
+      "end": 3096.03,
+      "text": "320."
+    },
+    {
+      "start": 3096.03,
+      "end": 3099.13,
+      "text": "Now when you are going deep out, which number?"
+    },
+    {
+      "start": 3099.13,
+      "end": 3100.13,
+      "text": "36."
+    },
+    {
+      "start": 3100.13,
+      "end": 3102.12,
+      "text": "Stop loss."
+    },
+    {
+      "start": 3102.12,
+      "end": 3105.12,
+      "text": "Now let us go to, stop loss is 9."
+    },
+    {
+      "start": 3105.12,
+      "end": 3107.12,
+      "text": "Now let us go to 36."
+    },
+    {
+      "start": 3107.12,
+      "end": 3114.25,
+      "text": "So here it yielded 36 correct?"
+    },
+    {
+      "start": 3114.25,
+      "end": 3115.25,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 3115.25,
+      "end": 3116.25,
+      "text": "Yes sir."
+    },
+    {
+      "start": 3116.25,
+      "end": 3117.25,
+      "text": "Yes sir."
+    },
+    {
+      "start": 3117.45,
+      "end": 3121.66,
+      "text": "Now after 36 what is your target?"
+    },
+    {
+      "start": 3121.66,
+      "end": 3122.66,
+      "text": "9."
+    },
+    {
+      "start": 3122.66,
+      "end": 3123.66,
+      "text": "81."
+    },
+    {
+      "start": 3123.66,
+      "end": 3124.66,
+      "text": "81 sir."
+    },
+    {
+      "start": 3124.66,
+      "end": 3125.66,
+      "text": "81."
+    },
+    {
+      "start": 3125.66,
+      "end": 3131.45,
+      "text": "More or less it missed by 2-3 points."
+    },
+    {
+      "start": 3131.45,
+      "end": 3135.15,
+      "text": "But normally it will go and achieve it."
+    },
+    {
+      "start": 3135.15,
+      "end": 3136.15,
+      "text": "Ok."
+    },
+    {
+      "start": 3136.15,
+      "end": 3137.15,
+      "text": "Now watch this very carefully."
+    },
+    {
+      "start": 3137.15,
+      "end": 3142.28,
+      "text": "Now it closed below and what is the ultimate number we need to watch?"
+    },
+    {
+      "start": 3142.28,
+      "end": 3143.28,
+      "text": "9."
+    },
+    {
+      "start": 3143.28,
+      "end": 3144.28,
+      "text": "9."
+    },
+    {
+      "start": 3144.28,
+      "end": 3154.46,
+      "text": "9."
+    },
+    {
+      "start": 3154.46,
+      "end": 3155.46,
+      "text": "9."
+    },
+    {
+      "start": 3155.46,
+      "end": 3156.46,
+      "text": "9."
+    },
+    {
+      "start": 3156.46,
+      "end": 3157.46,
+      "text": "9."
+    },
+    {
+      "start": 3157.46,
+      "end": 3158.46,
+      "text": "9."
+    },
+    {
+      "start": 3158.46,
+      "end": 3159.46,
+      "text": "9."
+    },
+    {
+      "start": 3159.46,
+      "end": 3161.1,
+      "text": "9."
+    },
+    {
+      "start": 3161.3,
+      "end": 3164.3,
+      "text": "Sir but we can't buy until it crosses 36 right sir?"
+    },
+    {
+      "start": 3164.3,
+      "end": 3165.3,
+      "text": "No."
+    },
+    {
+      "start": 3165.3,
+      "end": 3169.94,
+      "text": "You can take a chance here at 9 rupees by keeping a stop loss of 6 rupees."
+    },
+    {
+      "start": 3169.94,
+      "end": 3170.94,
+      "text": "Ok."
+    },
+    {
+      "start": 3170.94,
+      "end": 3173.94,
+      "text": "Because you want only put small but you want the entire tree to be with you."
+    },
+    {
+      "start": 3173.94,
+      "end": 3174.94,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 3174.94,
+      "end": 3177.07,
+      "text": "Not even two mango."
+    },
+    {
+      "start": 3177.07,
+      "end": 3178.07,
+      "text": "Full tree."
+    },
+    {
+      "start": 3178.07,
+      "end": 3188.35,
+      "text": "Otherwise you can try at 36 not a problem."
+    },
+    {
+      "start": 3188.35,
+      "end": 3192.35,
+      "text": "Because only above 36 it will become bullish."
+    },
+    {
+      "start": 3192.55,
+      "end": 3193.55,
+      "text": "Otherwise no."
+    },
+    {
+      "start": 3193.55,
+      "end": 3196.18,
+      "text": "This will become zero."
+    },
+    {
+      "start": 3196.18,
+      "end": 3197.18,
+      "text": "Understood."
+    },
+    {
+      "start": 3197.18,
+      "end": 3202.85,
+      "text": "Sir here we can apply the multiple lots and then book profit because it is going above"
+    },
+    {
+      "start": 3202.85,
+      "end": 3203.85,
+      "text": "and below when we go out of them."
+    },
+    {
+      "start": 3203.85,
+      "end": 3208.85,
+      "text": "And all after seeing the chart you will do all the information you want to do."
+    },
+    {
+      "start": 3208.85,
+      "end": 3209.85,
+      "text": "No no I am asking sir."
+    },
+    {
+      "start": 3209.85,
+      "end": 3210.85,
+      "text": "Should we do that or should we just hold?"
+    },
+    {
+      "start": 3210.85,
+      "end": 3211.85,
+      "text": "You can do."
+    },
+    {
+      "start": 3211.85,
+      "end": 3215.85,
+      "text": "So now what you need to understand here is now watch this very carefully."
+    },
+    {
+      "start": 3215.85,
+      "end": 3223.52,
+      "text": "When you are selecting the strike price you need to know whether you need to be"
+    },
+    {
+      "start": 3223.72,
+      "end": 3225.72,
+      "text": "in the long side or on the short side."
+    },
+    {
+      "start": 3225.72,
+      "end": 3235.58,
+      "text": "So any option premium you take 23, 400, 23, 500, 600, 900, 24, 200, 25,000 anything"
+    },
+    {
+      "start": 3235.58,
+      "end": 3243.93,
+      "text": "what you need to understand if it is monthly if it is monthly option it has to hold"
+    },
+    {
+      "start": 3243.93,
+      "end": 3244.93,
+      "text": "this number."
+    },
+    {
+      "start": 3246.27,
+      "end": 3248.59,
+      "text": "It means what?"
+    },
+    {
+      "start": 3248.59,
+      "end": 3254.85,
+      "text": "This number is called ward."
+    },
+    {
+      "start": 3254.85,
+      "end": 3255.85,
+      "text": "What is this ward?"
+    },
+    {
+      "start": 3256.05,
+      "end": 3262.17,
+      "text": "When you go into the hospital first they will put you in emergency ward or on the normal"
+    },
+    {
+      "start": 3262.17,
+      "end": 3263.17,
+      "text": "ward."
+    },
+    {
+      "start": 3263.17,
+      "end": 3264.17,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 3264.17,
+      "end": 3265.17,
+      "text": "Yes."
+    },
+    {
+      "start": 3265.17,
+      "end": 3266.17,
+      "text": "Yes sir."
+    },
+    {
+      "start": 3266.17,
+      "end": 3273.17,
+      "text": "So if the option strike price is going to old 81 there is a possibility that from"
+    },
+    {
+      "start": 3273.17,
+      "end": 3275.17,
+      "text": "the ward you can go to home."
+    },
+    {
+      "start": 3275.17,
+      "end": 3276.17,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 3276.17,
+      "end": 3277.85,
+      "text": "Yes sir."
+    },
+    {
+      "start": 3277.85,
+      "end": 3278.85,
+      "text": "Yes."
+    },
+    {
+      "start": 3279.05,
+      "end": 3289.17,
+      "text": "But in case if the problem escalates then possibility that you will go to ICU."
+    },
+    {
+      "start": 3289.17,
+      "end": 3290.17,
+      "text": "Yes."
+    },
+    {
+      "start": 3290.17,
+      "end": 3296.45,
+      "text": "The ICU is 36."
+    },
+    {
+      "start": 3296.45,
+      "end": 3299.98,
+      "text": "The ward is 81."
+    },
+    {
+      "start": 3299.98,
+      "end": 3304.98,
+      "text": "Now in case if you are going you know in case your health is deteriorating in"
+    },
+    {
+      "start": 3304.98,
+      "end": 3309.98,
+      "text": "ICU also from there where it will go where it will go?"
+    },
+    {
+      "start": 3309.98,
+      "end": 3310.98,
+      "text": "Ventilator."
+    },
+    {
+      "start": 3310.98,
+      "end": 3311.98,
+      "text": "Ventilator."
+    },
+    {
+      "start": 3312.18,
+      "end": 3313.18,
+      "text": "Coma."
+    },
+    {
+      "start": 3313.18,
+      "end": 3314.18,
+      "text": "Coma."
+    },
+    {
+      "start": 3314.18,
+      "end": 3315.18,
+      "text": "Coma or ventilator."
+    },
+    {
+      "start": 3315.18,
+      "end": 3316.53,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 3316.53,
+      "end": 3317.53,
+      "text": "Ventilator."
+    },
+    {
+      "start": 3317.53,
+      "end": 3318.53,
+      "text": "Yes."
+    },
+    {
+      "start": 3318.53,
+      "end": 3319.53,
+      "text": "Now you are in ventilator."
+    },
+    {
+      "start": 3319.53,
+      "end": 3322.53,
+      "text": "The 9 is nothing but the ventilator."
+    },
+    {
+      "start": 3322.53,
+      "end": 3323.53,
+      "text": "Yes."
+    },
+    {
+      "start": 3323.53,
+      "end": 3329.27,
+      "text": "Now from 9 possibility that you can come back to ICU."
+    },
+    {
+      "start": 3329.27,
+      "end": 3330.27,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 3330.27,
+      "end": 3332.84,
+      "text": "Yes sir."
+    },
+    {
+      "start": 3332.84,
+      "end": 3333.84,
+      "text": "You are not in mortuary."
+    },
+    {
+      "start": 3333.84,
+      "end": 3334.84,
+      "text": "Below 9 mortuary only."
+    },
+    {
+      "start": 3334.84,
+      "end": 3335.84,
+      "text": "Finished."
+    },
+    {
+      "start": 3335.84,
+      "end": 3336.84,
+      "text": "Your chapter is over."
+    },
+    {
+      "start": 3336.84,
+      "end": 3339.84,
+      "text": "Stay in mortuary and the option price will be 0."
+    },
+    {
+      "start": 3340.04,
+      "end": 3343.04,
+      "text": "But possibility from Coma you can turn around to ICU."
+    },
+    {
+      "start": 3343.04,
+      "end": 3345.04,
+      "text": "They will shift you to ICU."
+    },
+    {
+      "start": 3345.04,
+      "end": 3348.52,
+      "text": "Then from ICU they will also shift you to the ward."
+    },
+    {
+      "start": 3348.52,
+      "end": 3351.52,
+      "text": "Then from ward you will go to home."
+    },
+    {
+      "start": 3351.52,
+      "end": 3352.52,
+      "text": "That home is now 144."
+    },
+    {
+      "start": 3352.52,
+      "end": 3353.52,
+      "text": "Got it?"
+    },
+    {
+      "start": 3353.52,
+      "end": 3354.52,
+      "text": "Yes sir."
+    },
+    {
+      "start": 3354.52,
+      "end": 3355.52,
+      "text": "Amazing."
+    },
+    {
+      "start": 3355.52,
+      "end": 3360.74,
+      "text": "Why I am telling this number is because if any deep out of the money option"
+    },
+    {
+      "start": 3360.94,
+      "end": 3377.33,
+      "text": "the strike price which we already selected if it is in 9 possibility that bloody I will"
+    },
+    {
+      "start": 3377.33,
+      "end": 3384.05,
+      "text": "go to ICU, ICU to ward, ward to home."
+    },
+    {
+      "start": 3384.05,
+      "end": 3391.05,
+      "text": "So now what it is saying now is this strike price which is 23000 whatever, 25000 call"
+    },
+    {
+      "start": 3391.25,
+      "end": 3399.53,
+      "text": "possibility that I may go to ward because I have another 10 days time."
+    },
+    {
+      "start": 3399.53,
+      "end": 3404.53,
+      "text": "But when I will try to go to ward once I crosses my ICU."
+    },
+    {
+      "start": 3404.53,
+      "end": 3405.53,
+      "text": "It is resistance."
+    },
+    {
+      "start": 3406.43,
+      "end": 3407.43,
+      "text": "36 will be a major resistance."
+    },
+    {
+      "start": 3407.43,
+      "end": 3413.13,
+      "text": "So hope you are able to see it whenever I put any option number 36, 36, 39, 36,"
+    },
+    {
+      "start": 3413.13,
+      "end": 3414.13,
+      "text": "33."
+    },
+    {
+      "start": 3414.13,
+      "end": 3415.13,
+      "text": "This is what I am roaming around."
+    },
+    {
+      "start": 3415.13,
+      "end": 3416.13,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 3416.13,
+      "end": 3417.13,
+      "text": "Yes sir."
+    },
+    {
+      "start": 3417.33,
+      "end": 3422.53,
+      "text": "In my whatsapp calls because that is the ICU."
+    },
+    {
+      "start": 3422.53,
+      "end": 3427.53,
+      "text": "So it will say from ICU possibility that you will go to ward or you will go to."
+    },
+    {
+      "start": 3427.53,
+      "end": 3428.53,
+      "text": "No sir."
+    },
+    {
+      "start": 3428.53,
+      "end": 3429.53,
+      "text": "Option number simplified."
+    },
+    {
+      "start": 3429.53,
+      "end": 3436.69,
+      "text": "Sir this is the premium number right?"
+    },
+    {
+      "start": 3436.69,
+      "end": 3437.69,
+      "text": "Always premium."
+    },
+    {
+      "start": 3437.69,
+      "end": 3440.69,
+      "text": "We are going to trade only the premium ones."
+    },
+    {
+      "start": 3440.69,
+      "end": 3443.69,
+      "text": "We do not care what is happening in the money."
+    },
+    {
+      "start": 3443.89,
+      "end": 3449.62,
+      "text": "Sir in the whole saga we have to stay on the hourly only from starting of the month."
+    },
+    {
+      "start": 3449.62,
+      "end": 3454.62,
+      "text": "It is always best to stay on the hourly when it comes to monthly."
+    },
+    {
+      "start": 3454.62,
+      "end": 3457.62,
+      "text": "But weekly you cannot do like this no, weekly expiry."
+    },
+    {
+      "start": 3457.62,
+      "end": 3458.62,
+      "text": "Yes sir."
+    },
+    {
+      "start": 3458.62,
+      "end": 3459.62,
+      "text": "We need to change no."
+    },
+    {
+      "start": 3459.62,
+      "end": 3460.72,
+      "text": "But numbers are same."
+    },
+    {
+      "start": 3460.72,
+      "end": 3465.91,
+      "text": "Number will not change whether it is weekly or monthly or you know quarterly or half"
+    },
+    {
+      "start": 3465.91,
+      "end": 3466.91,
+      "text": "yearly."
+    },
+    {
+      "start": 3466.91,
+      "end": 3467.91,
+      "text": "Numbers will not change."
+    },
+    {
+      "start": 3467.91,
+      "end": 3468.91,
+      "text": "Numbers is done."
+    },
+    {
+      "start": 3468.91,
+      "end": 3471.91,
+      "text": "You have already learned this in third standard finished."
+    },
+    {
+      "start": 3472.11,
+      "end": 3475.11,
+      "text": "Your option class you have already learned on third standard itself."
+    },
+    {
+      "start": 3475.11,
+      "end": 3478.11,
+      "text": "But you are not practicing it."
+    },
+    {
+      "start": 3478.11,
+      "end": 3481.11,
+      "text": "Sir you are telling it today."
+    },
+    {
+      "start": 3481.11,
+      "end": 3488.11,
+      "text": "Sir in monthly options strikes when there is a one week left for that month then"
+    },
+    {
+      "start": 3488.11,
+      "end": 3489.11,
+      "text": "I think you should avoid it."
+    },
+    {
+      "start": 3489.11,
+      "end": 3492.11,
+      "text": "No you are going to shift after the expiry."
+    },
+    {
+      "start": 3492.11,
+      "end": 3499.11,
+      "text": "For example now when we are going to shift the strike price after 15th correct?"
+    },
+    {
+      "start": 3499.31,
+      "end": 3504.31,
+      "text": "The number which I showed till now it is based on 15th."
+    },
+    {
+      "start": 3504.31,
+      "end": 3516.03,
+      "text": "So now when you go to 15th more or less we are at that number only 23,900, 23,800"
+    },
+    {
+      "start": 3516.03,
+      "end": 3521.03,
+      "text": "same we are at 23,900 only or 24,000 call only."
+    },
+    {
+      "start": 3521.03,
+      "end": 3529.44,
+      "text": "Suppose if the market on 15th of July the market is here will you trade 23,800 call"
+    },
+    {
+      "start": 3529.44,
+      "end": 3532.44,
+      "text": "no you will be trading this ATM correct?"
+    },
+    {
+      "start": 3532.64,
+      "end": 3540.86,
+      "text": "So what you can do if on 15th come here and change this number whatever is the closing"
+    },
+    {
+      "start": 3540.86,
+      "end": 3541.86,
+      "text": "price of 15th understood?"
+    },
+    {
+      "start": 3541.86,
+      "end": 3546.21,
+      "text": "Then you will get all your strike price to trade."
+    },
+    {
+      "start": 3546.21,
+      "end": 3550.09,
+      "text": "Apply the number trade."
+    },
+    {
+      "start": 3550.09,
+      "end": 3556.47,
+      "text": "But even if we are always going with ATM then no issue."
+    },
+    {
+      "start": 3556.47,
+      "end": 3560.47,
+      "text": "If you are with ATM no problem at all but most of the people they don't trade."
+    },
+    {
+      "start": 3560.47,
+      "end": 3562.47,
+      "text": "See why I am not giving call at ATM."
+    },
+    {
+      "start": 3562.47,
+      "end": 3567.46,
+      "text": "If I give call at ATM buy at 800 rupees you will not buy."
+    },
+    {
+      "start": 3567.66,
+      "end": 3571.21,
+      "text": "Do you always want zero zero?"
+    },
+    {
+      "start": 3571.21,
+      "end": 3572.21,
+      "text": "Zero to zero."
+    },
+    {
+      "start": 3572.21,
+      "end": 3574.91,
+      "text": "You always want zero zero correct?"
+    },
+    {
+      "start": 3574.91,
+      "end": 3577.87,
+      "text": "That is the problem."
+    },
+    {
+      "start": 3577.87,
+      "end": 3579.87,
+      "text": "After 15th still be weekly only right?"
+    },
+    {
+      "start": 3579.87,
+      "end": 3583.87,
+      "text": "After 15th still be weekly only you can trade right?"
+    },
+    {
+      "start": 3584.0,
+      "end": 3595.2,
+      "text": "You are saying on 15th, after 15th we will come on this tab again and change to closing."
+    },
+    {
+      "start": 3595.2,
+      "end": 3598.92,
+      "text": "That's all 14th closing or 15th closing you put it here?"
+    },
+    {
+      "start": 3598.92,
+      "end": 3605.58,
+      "text": "It doesn't have to be a Friday just has that day closing exactly on Friday year there"
+    },
+    {
+      "start": 3605.58,
+      "end": 3612.1,
+      "text": "is no question of expiry 15th whatever is the date closing price yes sir suppose it"
+    },
+    {
+      "start": 3612.1,
+      "end": 3620.7,
+      "text": "is a Thursday I will do the closing here Thursday ok sir understood right so now we know"
+    },
+    {
+      "start": 3620.7,
+      "end": 3624.73,
+      "text": "the option target, whether it's bullish or not but"
+    },
+    {
+      "start": 3624.73,
+      "end": 3629.68,
+      "text": "We need to know where this going to go forget the option number no."
+    },
+    {
+      "start": 3629.68,
+      "end": 3630.68,
+      "text": "We need to"
+    },
+    {
+      "start": 3630.68,
+      "end": 3631.68,
+      "text": "Know"
+    },
+    {
+      "start": 3631.68,
+      "end": 3634.15,
+      "text": "Where"
+    },
+    {
+      "start": 3634.15,
+      "end": 3635.15,
+      "text": "This"
+    },
+    {
+      "start": 3635.15,
+      "end": 3636.15,
+      "text": "Market"
+    },
+    {
+      "start": 3636.15,
+      "end": 3637.66,
+      "text": "Is"
+    },
+    {
+      "start": 3637.66,
+      "end": 3638.66,
+      "text": "Going"
+    },
+    {
+      "start": 3638.66,
+      "end": 3639.66,
+      "text": "To"
+    },
+    {
+      "start": 3639.66,
+      "end": 3640.66,
+      "text": "Hit"
+    },
+    {
+      "start": 3640.66,
+      "end": 3641.66,
+      "text": "Nifty"
+    },
+    {
+      "start": 3641.66,
+      "end": 3642.66,
+      "text": "Where"
+    },
+    {
+      "start": 3643.5,
+      "end": 3651.44,
+      "text": "The Nifty will go yes or no yes sir that I need to decide on the 30th of June itself"
+    },
+    {
+      "start": 3651.44,
+      "end": 3652.44,
+      "text": "i"
+    },
+    {
+      "start": 3652.44,
+      "end": 3653.44,
+      "text": "Need"
+    },
+    {
+      "start": 3653.44,
+      "end": 3654.44,
+      "text": "To"
+    },
+    {
+      "start": 3654.44,
+      "end": 3656.43,
+      "text": "Decide"
+    },
+    {
+      "start": 3656.43,
+      "end": 3657.43,
+      "text": "When"
+    },
+    {
+      "start": 3657.43,
+      "end": 3659.49,
+      "text": "Where"
+    },
+    {
+      "start": 3659.49,
+      "end": 3662.12,
+      "text": "The"
+    },
+    {
+      "start": 3662.12,
+      "end": 3663.12,
+      "text": "Market"
+    },
+    {
+      "start": 3663.12,
+      "end": 3664.41,
+      "text": "Is"
+    },
+    {
+      "start": 3664.41,
+      "end": 3665.41,
+      "text": "Going"
+    },
+    {
+      "start": 3665.41,
+      "end": 3668.1,
+      "text": "To"
+    },
+    {
+      "start": 3668.1,
+      "end": 3669.1,
+      "text": "Go"
+    },
+    {
+      "start": 3669.1,
+      "end": 3670.94,
+      "text": "In"
+    },
+    {
+      "start": 3670.94,
+      "end": 3675.14,
+      "text": "July"
+    },
+    {
+      "start": 3675.14,
+      "end": 3676.14,
+      "text": "And"
+    },
+    {
+      "start": 3676.14,
+      "end": 3677.14,
+      "text": "How"
+    },
+    {
+      "start": 3677.14,
+      "end": 3678.14,
+      "text": "To"
+    },
+    {
+      "start": 3678.14,
+      "end": 3683.07,
+      "text": "Get"
+    },
+    {
+      "start": 3683.07,
+      "end": 3684.07,
+      "text": "That"
+    },
+    {
+      "start": 3684.07,
+      "end": 3685.07,
+      "text": "Is"
+    },
+    {
+      "start": 3685.07,
+      "end": 3686.07,
+      "text": "What"
+    },
+    {
+      "start": 3686.27,
+      "end": 3687.27,
+      "text": "Is"
+    },
+    {
+      "start": 3687.27,
+      "end": 3688.27,
+      "text": "Fixed"
+    },
+    {
+      "start": 3688.27,
+      "end": 3698.9,
+      "text": "One is P O B E one is range calculation correct yes sir right now we are going to concentrate"
+    },
+    {
+      "start": 3698.9,
+      "end": 3699.9,
+      "text": "on range"
+    },
+    {
+      "start": 3699.9,
+      "end": 3700.9,
+      "text": "Calculation and"
+    },
+    {
+      "start": 3700.9,
+      "end": 3701.9,
+      "text": "Right"
+    },
+    {
+      "start": 3701.9,
+      "end": 3705.08,
+      "text": "Now"
+    },
+    {
+      "start": 3705.08,
+      "end": 3706.08,
+      "text": "We"
+    },
+    {
+      "start": 3706.08,
+      "end": 3707.14,
+      "text": "Are"
+    },
+    {
+      "start": 3707.14,
+      "end": 3708.85,
+      "text": "Going"
+    },
+    {
+      "start": 3708.85,
+      "end": 3709.85,
+      "text": "To"
+    },
+    {
+      "start": 3709.85,
+      "end": 3711.14,
+      "text": "Concentrate"
+    },
+    {
+      "start": 3711.14,
+      "end": 3712.14,
+      "text": "On"
+    },
+    {
+      "start": 3712.14,
+      "end": 3713.14,
+      "text": "Monthly"
+    },
+    {
+      "start": 3713.14,
+      "end": 3714.14,
+      "text": "Nifty"
+    },
+    {
+      "start": 3714.14,
+      "end": 3715.14,
+      "text": "I am"
+    },
+    {
+      "start": 3715.14,
+      "end": 3718.57,
+      "text": "Going"
+    },
+    {
+      "start": 3718.57,
+      "end": 3719.57,
+      "text": "To"
+    },
+    {
+      "start": 3719.57,
+      "end": 3721.72,
+      "text": "Open"
+    },
+    {
+      "start": 3721.72,
+      "end": 3722.72,
+      "text": "That"
+    },
+    {
+      "start": 3722.92,
+      "end": 3723.92,
+      "text": "Is"
+    },
+    {
+      "start": 3723.92,
+      "end": 3724.92,
+      "text": "Called"
+    },
+    {
+      "start": 3724.92,
+      "end": 3725.92,
+      "text": "Range"
+    },
+    {
+      "start": 3725.92,
+      "end": 3726.92,
+      "text": "Calculation and"
+    },
+    {
+      "start": 3726.92,
+      "end": 3727.92,
+      "text": "Actually"
+    },
+    {
+      "start": 3727.92,
+      "end": 3728.92,
+      "text": "Right"
+    },
+    {
+      "start": 3728.92,
+      "end": 3729.92,
+      "text": "Now"
+    },
+    {
+      "start": 3729.92,
+      "end": 3731.24,
+      "text": "This"
+    },
+    {
+      "start": 3731.24,
+      "end": 3732.24,
+      "text": "Number"
+    },
+    {
+      "start": 3732.24,
+      "end": 3733.24,
+      "text": "Is"
+    },
+    {
+      "start": 3733.24,
+      "end": 3734.24,
+      "text": "Not"
+    },
+    {
+      "start": 3734.24,
+      "end": 3735.24,
+      "text": "Right"
+    },
+    {
+      "start": 3735.24,
+      "end": 3736.24,
+      "text": "Because"
+    },
+    {
+      "start": 3736.24,
+      "end": 3737.24,
+      "text": "The"
+    },
+    {
+      "start": 3737.24,
+      "end": 3741.57,
+      "text": "Market"
+    },
+    {
+      "start": 3741.57,
+      "end": 3747.53,
+      "text": "Is"
+    },
+    {
+      "start": 3747.53,
+      "end": 3748.53,
+      "text": "Closed"
+    },
+    {
+      "start": 3748.53,
+      "end": 3749.53,
+      "text": "If"
+    },
+    {
+      "start": 3749.53,
+      "end": 3750.53,
+      "text": "The"
+    },
+    {
+      "start": 3750.53,
+      "end": 3751.53,
+      "text": "Market"
+    },
+    {
+      "start": 3751.53,
+      "end": 3752.53,
+      "text": "Opens"
+    },
+    {
+      "start": 3752.53,
+      "end": 3753.53,
+      "text": "On"
+    },
+    {
+      "start": 3753.53,
+      "end": 3754.53,
+      "text": "Monday"
+    },
+    {
+      "start": 3754.53,
+      "end": 3755.53,
+      "text": "At"
+    },
+    {
+      "start": 3755.53,
+      "end": 3758.13,
+      "text": "915"
+    },
+    {
+      "start": 3758.13,
+      "end": 3759.13,
+      "text": "This"
+    },
+    {
+      "start": 3759.13,
+      "end": 3760.13,
+      "text": "Number"
+    },
+    {
+      "start": 3760.13,
+      "end": 3761.13,
+      "text": "Exactly"
+    },
+    {
+      "start": 3761.13,
+      "end": 3762.13,
+      "text": "Will"
+    },
+    {
+      "start": 3762.33,
+      "end": 3763.33,
+      "text": "Come"
+    },
+    {
+      "start": 3763.33,
+      "end": 3764.33,
+      "text": "And"
+    },
+    {
+      "start": 3764.33,
+      "end": 3765.33,
+      "text": "Try"
+    },
+    {
+      "start": 3765.33,
+      "end": 3766.33,
+      "text": "To"
+    },
+    {
+      "start": 3766.33,
+      "end": 3767.74,
+      "text": "Touch"
+    },
+    {
+      "start": 3767.74,
+      "end": 3768.74,
+      "text": "This"
+    },
+    {
+      "start": 3768.74,
+      "end": 3769.74,
+      "text": "Number"
+    },
+    {
+      "start": 3769.74,
+      "end": 3771.06,
+      "text": "Which"
+    },
+    {
+      "start": 3771.06,
+      "end": 3772.06,
+      "text": "Is"
+    },
+    {
+      "start": 3772.06,
+      "end": 3773.06,
+      "text": "22,929"
+    },
+    {
+      "start": 3773.06,
+      "end": 3775.5,
+      "text": "So"
+    },
+    {
+      "start": 3775.5,
+      "end": 3776.5,
+      "text": "Now"
+    },
+    {
+      "start": 3776.5,
+      "end": 3777.5,
+      "text": "We"
+    },
+    {
+      "start": 3777.5,
+      "end": 3778.5,
+      "text": "Know"
+    },
+    {
+      "start": 3778.5,
+      "end": 3779.5,
+      "text": "The"
+    },
+    {
+      "start": 3779.5,
+      "end": 3780.6,
+      "text": "Target"
+    },
+    {
+      "start": 3780.6,
+      "end": 3781.6,
+      "text": "Sir"
+    },
+    {
+      "start": 3781.6,
+      "end": 3782.6,
+      "text": "Whether"
+    },
+    {
+      "start": 3782.6,
+      "end": 3784.98,
+      "text": "It"
+    },
+    {
+      "start": 3784.98,
+      "end": 3785.98,
+      "text": "Be"
+    },
+    {
+      "start": 3785.98,
+      "end": 3786.98,
+      "text": "Long"
+    },
+    {
+      "start": 3786.98,
+      "end": 3787.98,
+      "text": "Or"
+    },
+    {
+      "start": 3787.98,
+      "end": 3788.98,
+      "text": "Short"
+    },
+    {
+      "start": 3788.98,
+      "end": 3789.98,
+      "text": "You"
+    },
+    {
+      "start": 3789.98,
+      "end": 3790.98,
+      "text": "Can"
+    },
+    {
+      "start": 3790.98,
+      "end": 3791.98,
+      "text": "Do"
+    },
+    {
+      "start": 3791.98,
+      "end": 3792.98,
+      "text": "That"
+    },
+    {
+      "start": 3792.98,
+      "end": 3793.98,
+      "text": "Otherwise"
+    },
+    {
+      "start": 3793.98,
+      "end": 3795.74,
+      "text": "Very"
+    },
+    {
+      "start": 3795.74,
+      "end": 3796.74,
+      "text": "Close"
+    },
+    {
+      "start": 3796.74,
+      "end": 3797.74,
+      "text": "In"
+    },
+    {
+      "start": 3797.74,
+      "end": 3798.74,
+      "text": "Our"
+    },
+    {
+      "start": 3798.74,
+      "end": 3799.74,
+      "text": "Candle"
+    },
+    {
+      "start": 3799.74,
+      "end": 3808.23,
+      "text": "What"
+    },
+    {
+      "start": 3808.23,
+      "end": 3809.23,
+      "text": "Is"
+    },
+    {
+      "start": 3809.23,
+      "end": 3810.23,
+      "text": "The"
+    },
+    {
+      "start": 3810.23,
+      "end": 3811.23,
+      "text": "Opening"
+    },
+    {
+      "start": 3811.23,
+      "end": 3812.23,
+      "text": "Price"
+    },
+    {
+      "start": 3812.23,
+      "end": 3813.23,
+      "text": "Of"
+    },
+    {
+      "start": 3813.23,
+      "end": 3814.97,
+      "text": "That"
+    },
+    {
+      "start": 3814.97,
+      "end": 3815.97,
+      "text": "Candles"
+    },
+    {
+      "start": 3815.97,
+      "end": 3816.97,
+      "text": "23,99"
+    },
+    {
+      "start": 3816.97,
+      "end": 3817.97,
+      "text": "23,99"
+    },
+    {
+      "start": 3822.1,
+      "end": 3823.1,
+      "text": "23,99"
+    },
+    {
+      "start": 3823.1,
+      "end": 3824.64,
+      "text": "This"
+    },
+    {
+      "start": 3824.64,
+      "end": 3825.64,
+      "text": "Is"
+    },
+    {
+      "start": 3825.64,
+      "end": 3826.64,
+      "text": "My"
+    },
+    {
+      "start": 3826.64,
+      "end": 3827.64,
+      "text": "Number"
+    },
+    {
+      "start": 3827.64,
+      "end": 3829.95,
+      "text": "Whether"
+    },
+    {
+      "start": 3829.95,
+      "end": 3830.95,
+      "text": "On"
+    },
+    {
+      "start": 3830.95,
+      "end": 3832.14,
+      "text": "That"
+    },
+    {
+      "start": 3832.14,
+      "end": 3833.14,
+      "text": "Day"
+    },
+    {
+      "start": 3833.14,
+      "end": 3834.14,
+      "text": "Any"
+    },
+    {
+      "start": 3834.14,
+      "end": 3835.14,
+      "text": "Candle"
+    },
+    {
+      "start": 3835.14,
+      "end": 3836.14,
+      "text": "Close"
+    },
+    {
+      "start": 3836.14,
+      "end": 3840.34,
+      "text": "To"
+    },
+    {
+      "start": 3840.34,
+      "end": 3841.34,
+      "text": "Below"
+    },
+    {
+      "start": 3841.34,
+      "end": 3842.34,
+      "text": "The"
+    },
+    {
+      "start": 3842.34,
+      "end": 3843.34,
+      "text": "Opening"
+    },
+    {
+      "start": 3843.34,
+      "end": 3844.34,
+      "text": "Price"
+    },
+    {
+      "start": 3844.34,
+      "end": 3845.34,
+      "text": "Of"
+    },
+    {
+      "start": 3845.34,
+      "end": 3846.34,
+      "text": "The"
+    },
+    {
+      "start": 3846.34,
+      "end": 3847.34,
+      "text": "Month"
+    },
+    {
+      "start": 3847.34,
+      "end": 3848.34,
+      "text": "No"
+    },
+    {
+      "start": 3848.34,
+      "end": 3849.34,
+      "text": "Close"
+    },
+    {
+      "start": 3849.34,
+      "end": 3850.34,
+      "text": "I need"
+    },
+    {
+      "start": 3850.34,
+      "end": 3851.34,
+      "text": "To"
+    },
+    {
+      "start": 3851.34,
+      "end": 3852.34,
+      "text": "Be"
+    },
+    {
+      "start": 3852.34,
+      "end": 3853.34,
+      "text": "Long"
+    },
+    {
+      "start": 3853.34,
+      "end": 3854.34,
+      "text": "Only"
+    },
+    {
+      "start": 3854.34,
+      "end": 3855.34,
+      "text": "Long"
+    },
+    {
+      "start": 3855.34,
+      "end": 3856.34,
+      "text": "Only"
+    },
+    {
+      "start": 3856.34,
+      "end": 3857.34,
+      "text": "It"
+    },
+    {
+      "start": 3857.34,
+      "end": 3858.34,
+      "text": "Closed"
+    },
+    {
+      "start": 3858.34,
+      "end": 3859.34,
+      "text": "But"
+    },
+    {
+      "start": 3859.34,
+      "end": 3860.34,
+      "text": "Did"
+    },
+    {
+      "start": 3860.34,
+      "end": 3861.34,
+      "text": "Not"
+    },
+    {
+      "start": 3861.34,
+      "end": 3863.08,
+      "text": "Stop"
+    },
+    {
+      "start": 3863.08,
+      "end": 3864.08,
+      "text": "Okay"
+    },
+    {
+      "start": 3864.08,
+      "end": 3865.21,
+      "text": "Now"
+    },
+    {
+      "start": 3865.21,
+      "end": 3866.21,
+      "text": "If"
+    },
+    {
+      "start": 3866.21,
+      "end": 3867.21,
+      "text": "I"
+    },
+    {
+      "start": 3867.21,
+      "end": 3868.21,
+      "text": "Go"
+    },
+    {
+      "start": 3868.21,
+      "end": 3869.21,
+      "text": "Where"
+    },
+    {
+      "start": 3869.21,
+      "end": 3870.21,
+      "text": "Is"
+    },
+    {
+      "start": 3870.21,
+      "end": 3871.24,
+      "text": "My"
+    },
+    {
+      "start": 3871.24,
+      "end": 3873.04,
+      "text": "Target"
+    },
+    {
+      "start": 3873.04,
+      "end": 3874.04,
+      "text": "24,711"
+    },
+    {
+      "start": 3874.04,
+      "end": 3875.04,
+      "text": "24,7 11"
+    },
+    {
+      "start": 3875.04,
+      "end": 3876.04,
+      "text": "24,7"
+    },
+    {
+      "start": 3876.04,
+      "end": 3877.04,
+      "text": "11"
+    },
+    {
+      "start": 3877.04,
+      "end": 3878.04,
+      "text": "Now"
+    },
+    {
+      "start": 3878.04,
+      "end": 3879.04,
+      "text": "You"
+    },
+    {
+      "start": 3879.04,
+      "end": 3880.04,
+      "text": "Know"
+    },
+    {
+      "start": 3880.04,
+      "end": 3881.2,
+      "text": "The"
+    },
+    {
+      "start": 3881.2,
+      "end": 3882.26,
+      "text": "Target"
+    },
+    {
+      "start": 3882.26,
+      "end": 3883.26,
+      "text": "No"
+    },
+    {
+      "start": 3883.26,
+      "end": 3884.26,
+      "text": "Yes"
+    },
+    {
+      "start": 3884.26,
+      "end": 3885.26,
+      "text": "Sir"
+    },
+    {
+      "start": 3885.26,
+      "end": 3886.55,
+      "text": "This"
+    },
+    {
+      "start": 3886.55,
+      "end": 3887.55,
+      "text": "Also"
+    },
+    {
+      "start": 3887.55,
+      "end": 3888.55,
+      "text": "Came"
+    },
+    {
+      "start": 3888.55,
+      "end": 3889.68,
+      "text": "From"
+    },
+    {
+      "start": 3889.68,
+      "end": 3890.68,
+      "text": "Range"
+    },
+    {
+      "start": 3890.68,
+      "end": 3891.68,
+      "text": "Calculation"
+    },
+    {
+      "start": 3891.68,
+      "end": 3892.68,
+      "text": "Yes"
+    },
+    {
+      "start": 3892.68,
+      "end": 3893.68,
+      "text": "Madam"
+    },
+    {
+      "start": 3893.68,
+      "end": 3894.68,
+      "text": "Now"
+    },
+    {
+      "start": 3894.68,
+      "end": 3895.68,
+      "text": "I"
+    },
+    {
+      "start": 3895.68,
+      "end": 3896.68,
+      "text": "Will"
+    },
+    {
+      "start": 3896.68,
+      "end": 3897.68,
+      "text": "Show"
+    },
+    {
+      "start": 3897.68,
+      "end": 3917.75,
+      "text": "You"
+    },
+    {
+      "start": 3917.75,
+      "end": 3921.02,
+      "text": "The"
+    },
+    {
+      "start": 3921.02,
+      "end": 3922.02,
+      "text": "Range"
+    },
+    {
+      "start": 3922.02,
+      "end": 3923.02,
+      "text": "Calculation"
+    },
+    {
+      "start": 3923.02,
+      "end": 3924.02,
+      "text": "Now"
+    },
+    {
+      "start": 3924.02,
+      "end": 3925.02,
+      "text": "First"
+    },
+    {
+      "start": 3925.02,
+      "end": 3926.02,
+      "text": "Closing"
+    },
+    {
+      "start": 3926.02,
+      "end": 3927.09,
+      "text": "Price"
+    },
+    {
+      "start": 3927.09,
+      "end": 3928.09,
+      "text": "Of"
+    },
+    {
+      "start": 3928.09,
+      "end": 3929.09,
+      "text": "The"
+    },
+    {
+      "start": 3929.09,
+      "end": 3930.09,
+      "text": "Week"
+    },
+    {
+      "start": 3930.09,
+      "end": 3931.09,
+      "text": "I"
+    },
+    {
+      "start": 3931.09,
+      "end": 3932.09,
+      "text": "Am"
+    },
+    {
+      "start": 3932.09,
+      "end": 3935.01,
+      "text": "Going"
+    },
+    {
+      "start": 3935.01,
+      "end": 3936.01,
+      "text": "To"
+    },
+    {
+      "start": 3936.01,
+      "end": 3937.01,
+      "text": "Show"
+    },
+    {
+      "start": 3937.01,
+      "end": 3938.49,
+      "text": "You"
+    },
+    {
+      "start": 3938.49,
+      "end": 3939.49,
+      "text": "Now"
+    },
+    {
+      "start": 3939.49,
+      "end": 3940.49,
+      "text": "For"
+    },
+    {
+      "start": 3940.49,
+      "end": 3941.49,
+      "text": "Coming"
+    },
+    {
+      "start": 3941.49,
+      "end": 3942.49,
+      "text": "Week"
+    },
+    {
+      "start": 3942.49,
+      "end": 3943.49,
+      "text": "What"
+    },
+    {
+      "start": 3943.49,
+      "end": 3944.49,
+      "text": "Is"
+    },
+    {
+      "start": 3944.49,
+      "end": 3945.49,
+      "text": "Closing"
+    },
+    {
+      "start": 3945.49,
+      "end": 3946.49,
+      "text": "Price"
+    },
+    {
+      "start": 3946.49,
+      "end": 3947.49,
+      "text": "Of"
+    },
+    {
+      "start": 3947.49,
+      "end": 3948.49,
+      "text": "The"
+    },
+    {
+      "start": 3948.49,
+      "end": 3949.49,
+      "text": "Week"
+    },
+    {
+      "start": 3949.49,
+      "end": 3950.49,
+      "text": "24,340"
+    },
+    {
+      "start": 3950.49,
+      "end": 3951.49,
+      "text": "334"
+    },
+    {
+      "start": 3951.49,
+      "end": 3952.49,
+      "text": "334"
+    },
+    {
+      "start": 3952.49,
+      "end": 3953.49,
+      "text": "It"
+    },
+    {
+      "start": 3953.49,
+      "end": 3954.71,
+      "text": "Is"
+    },
+    {
+      "start": 3954.71,
+      "end": 3955.71,
+      "text": "Last"
+    },
+    {
+      "start": 3955.71,
+      "end": 3956.71,
+      "text": "We"
+    },
+    {
+      "start": 3956.71,
+      "end": 3957.71,
+      "text": "Are"
+    },
+    {
+      "start": 3957.71,
+      "end": 3958.71,
+      "text": "Taking"
+    },
+    {
+      "start": 3958.71,
+      "end": 3959.71,
+      "text": "Closing"
+    },
+    {
+      "start": 3959.71,
+      "end": 3960.71,
+      "text": "Right"
+    },
+    {
+      "start": 3960.71,
+      "end": 3961.71,
+      "text": "Sir"
+    },
+    {
+      "start": 3961.71,
+      "end": 3962.71,
+      "text": "Yeah"
+    },
+    {
+      "start": 3962.71,
+      "end": 3966.37,
+      "text": "Boss"
+    },
+    {
+      "start": 3966.37,
+      "end": 3968.9,
+      "text": "Okay"
+    },
+    {
+      "start": 3968.9,
+      "end": 3969.9,
+      "text": "Now"
+    },
+    {
+      "start": 3969.9,
+      "end": 3970.9,
+      "text": "Where"
+    },
+    {
+      "start": 3970.9,
+      "end": 3971.94,
+      "text": "Is"
+    },
+    {
+      "start": 3971.94,
+      "end": 3975.56,
+      "text": "The"
+    },
+    {
+      "start": 3975.56,
+      "end": 3977.94,
+      "text": "Week"
+    },
+    {
+      "start": 3977.94,
+      "end": 3978.94,
+      "text": "Closing"
+    },
+    {
+      "start": 3978.94,
+      "end": 3980.06,
+      "text": "1315"
+    },
+    {
+      "start": 3980.06,
+      "end": 3981.06,
+      "text": "No"
+    },
+    {
+      "start": 3981.06,
+      "end": 3982.06,
+      "text": "Thirteen"
+    },
+    {
+      "start": 3982.06,
+      "end": 3983.06,
+      "text": "Point"
+    },
+    {
+      "start": 3983.06,
+      "end": 3984.06,
+      "text": "Then"
+    },
+    {
+      "start": 3984.06,
+      "end": 3985.06,
+      "text": "How"
+    },
+    {
+      "start": 3985.06,
+      "end": 3986.06,
+      "text": "Many"
+    },
+    {
+      "start": 3986.06,
+      "end": 3987.06,
+      "text": "Days"
+    },
+    {
+      "start": 3987.06,
+      "end": 3988.42,
+      "text": "To"
+    },
+    {
+      "start": 3988.42,
+      "end": 3989.42,
+      "text": "Expiry"
+    },
+    {
+      "start": 3989.42,
+      "end": 3990.42,
+      "text": "Weekly"
+    },
+    {
+      "start": 3990.42,
+      "end": 3991.42,
+      "text": "If"
+    },
+    {
+      "start": 3991.42,
+      "end": 3992.42,
+      "text": "We"
+    },
+    {
+      "start": 3992.42,
+      "end": 3993.54,
+      "text": "Choose"
+    },
+    {
+      "start": 3993.54,
+      "end": 3994.54,
+      "text": "What"
+    },
+    {
+      "start": 3994.54,
+      "end": 3996.12,
+      "text": "Calculate"
+    },
+    {
+      "start": 3996.12,
+      "end": 3997.12,
+      "text": "Now"
+    },
+    {
+      "start": 3997.12,
+      "end": 3998.22,
+      "text": "You"
+    },
+    {
+      "start": 3998.22,
+      "end": 3999.22,
+      "text": "Got"
+    },
+    {
+      "start": 3999.22,
+      "end": 4000.22,
+      "text": "The"
+    },
+    {
+      "start": 4000.22,
+      "end": 4001.22,
+      "text": "Numbers"
+    },
+    {
+      "start": 4001.22,
+      "end": 4002.22,
+      "text": "Sir"
+    },
+    {
+      "start": 4002.22,
+      "end": 4003.22,
+      "text": "If"
+    },
+    {
+      "start": 4003.22,
+      "end": 4004.22,
+      "text": "We"
+    },
+    {
+      "start": 4004.22,
+      "end": 4005.22,
+      "text": "Are"
+    },
+    {
+      "start": 4005.22,
+      "end": 4006.22,
+      "text": "Putting"
+    },
+    {
+      "start": 4006.22,
+      "end": 4007.22,
+      "text": "It"
+    },
+    {
+      "start": 4007.22,
+      "end": 4008.22,
+      "text": "On Friday"
+    },
+    {
+      "start": 4008.22,
+      "end": 4009.22,
+      "text": "Price"
+    },
+    {
+      "start": 4009.22,
+      "end": 4010.22,
+      "text": "Then"
+    },
+    {
+      "start": 4010.22,
+      "end": 4011.22,
+      "text": "Expiry"
+    },
+    {
+      "start": 4011.22,
+      "end": 4012.22,
+      "text": "Is"
+    },
+    {
+      "start": 4012.22,
+      "end": 4016.61,
+      "text": "On"
+    },
+    {
+      "start": 4016.61,
+      "end": 4017.61,
+      "text": "Week"
+    },
+    {
+      "start": 4017.61,
+      "end": 4019.95,
+      "text": "Closing"
+    },
+    {
+      "start": 4019.95,
+      "end": 4020.95,
+      "text": "Price"
+    },
+    {
+      "start": 4020.95,
+      "end": 4023.87,
+      "text": "Of"
+    },
+    {
+      "start": 4023.87,
+      "end": 4024.87,
+      "text": "The"
+    },
+    {
+      "start": 4024.87,
+      "end": 4025.87,
+      "text": "Week"
+    },
+    {
+      "start": 4025.87,
+      "end": 4026.97,
+      "text": "Stay"
+    },
+    {
+      "start": 4026.97,
+      "end": 4027.97,
+      "text": "With"
+    },
+    {
+      "start": 4027.97,
+      "end": 4028.97,
+      "text": "The"
+    },
+    {
+      "start": 4028.97,
+      "end": 4032.62,
+      "text": "Bigger"
+    },
+    {
+      "start": 4033.62,
+      "end": 4034.62,
+      "text": "Yes"
+    },
+    {
+      "start": 4034.62,
+      "end": 4035.62,
+      "text": "Sir"
+    },
+    {
+      "start": 4035.62,
+      "end": 4036.62,
+      "text": "Now"
+    },
+    {
+      "start": 4036.62,
+      "end": 4037.62,
+      "text": "The"
+    },
+    {
+      "start": 4037.62,
+      "end": 4039.2,
+      "text": "Low"
+    },
+    {
+      "start": 4039.2,
+      "end": 4040.2,
+      "text": "Number"
+    },
+    {
+      "start": 4041.2,
+      "end": 4042.81,
+      "text": "Is"
+    },
+    {
+      "start": 4043.81,
+      "end": 4044.81,
+      "text": "What"
+    },
+    {
+      "start": 4045.81,
+      "end": 4046.81,
+      "text": "23956"
+    },
+    {
+      "start": 4047.81,
+      "end": 4049.13,
+      "text": "Yes"
+    },
+    {
+      "start": 4050.13,
+      "end": 4051.13,
+      "text": "Sir"
+    },
+    {
+      "start": 4052.13,
+      "end": 4053.13,
+      "text": "If"
+    },
+    {
+      "start": 4054.13,
+      "end": 4055.13,
+      "text": "The"
+    },
+    {
+      "start": 4056.13,
+      "end": 4057.13,
+      "text": "Market"
+    },
+    {
+      "start": 4058.13,
+      "end": 4060.54,
+      "text": "Is"
+    },
+    {
+      "start": 4061.54,
+      "end": 4062.54,
+      "text": "Going"
+    },
+    {
+      "start": 4063.54,
+      "end": 4064.54,
+      "text": "To"
+    },
+    {
+      "start": 4064.54,
+      "end": 4065.54,
+      "text": "Week"
+    },
+    {
+      "start": 4065.54,
+      "end": 4066.54,
+      "text": "The"
+    },
+    {
+      "start": 4067.54,
+      "end": 4068.54,
+      "text": "Target"
+    },
+    {
+      "start": 4069.54,
+      "end": 4070.54,
+      "text": "Is"
+    },
+    {
+      "start": 4071.54,
+      "end": 4072.63,
+      "text": "Here"
+    },
+    {
+      "start": 4074.18,
+      "end": 4075.18,
+      "text": "Understood"
+    },
+    {
+      "start": 4076.18,
+      "end": 4077.18,
+      "text": "One hour"
+    },
+    {
+      "start": 4078.18,
+      "end": 4079.18,
+      "text": "Or"
+    },
+    {
+      "start": 4080.18,
+      "end": 4081.18,
+      "text": "Daily"
+    },
+    {
+      "start": 4082.18,
+      "end": 4083.18,
+      "text": "Sir"
+    },
+    {
+      "start": 4084.18,
+      "end": 4085.18,
+      "text": "Okay"
+    },
+    {
+      "start": 4086.18,
+      "end": 4088.84,
+      "text": "Now"
+    },
+    {
+      "start": 4089.84,
+      "end": 4090.84,
+      "text": "You"
+    },
+    {
+      "start": 4091.84,
+      "end": 4092.84,
+      "text": "Know"
+    },
+    {
+      "start": 4093.84,
+      "end": 4094.84,
+      "text": "Where"
+    },
+    {
+      "start": 4094.84,
+      "end": 4095.84,
+      "text": "Go"
+    },
+    {
+      "start": 4096.84,
+      "end": 4097.84,
+      "text": "To"
+    },
+    {
+      "start": 4098.84,
+      "end": 4099.84,
+      "text": "Monthly"
+    },
+    {
+      "start": 4100.87,
+      "end": 4101.87,
+      "text": "What"
+    },
+    {
+      "start": 4102.87,
+      "end": 4103.87,
+      "text": "Was"
+    },
+    {
+      "start": 4104.87,
+      "end": 4105.87,
+      "text": "The"
+    },
+    {
+      "start": 4106.87,
+      "end": 4107.87,
+      "text": "Last"
+    },
+    {
+      "start": 4108.87,
+      "end": 4109.87,
+      "text": "Month"
+    },
+    {
+      "start": 4110.87,
+      "end": 4111.87,
+      "text": "Closing"
+    },
+    {
+      "start": 4112.87,
+      "end": 4113.87,
+      "text": "Price"
+    },
+    {
+      "start": 4118.39,
+      "end": 4119.39,
+      "text": "Now"
+    },
+    {
+      "start": 4120.39,
+      "end": 4121.39,
+      "text": "I"
+    },
+    {
+      "start": 4122.39,
+      "end": 4124.32,
+      "text": "Am"
+    },
+    {
+      "start": 4129.9,
+      "end": 4130.9,
+      "text": "Going"
+    },
+    {
+      "start": 4132.06,
+      "end": 4133.06,
+      "text": "To"
+    },
+    {
+      "start": 4134.06,
+      "end": 4135.06,
+      "text": "13.6"
+    },
+    {
+      "start": 4136.06,
+      "end": 4139.68,
+      "text": "13.6"
+    },
+    {
+      "start": 4140.68,
+      "end": 4141.68,
+      "text": "Now"
+    },
+    {
+      "start": 4143.7,
+      "end": 4144.7,
+      "text": "Days to expiry"
+    },
+    {
+      "start": 4145.7,
+      "end": 4146.7,
+      "text": "How many"
+    },
+    {
+      "start": 4147.7,
+      "end": 4148.7,
+      "text": "20"
+    },
+    {
+      "start": 4149.7,
+      "end": 4150.7,
+      "text": "30"
+    },
+    {
+      "start": 4151.7,
+      "end": 4154.08,
+      "text": "Don't try"
+    },
+    {
+      "start": 4155.08,
+      "end": 4156.08,
+      "text": "To calculate"
+    },
+    {
+      "start": 4157.08,
+      "end": 4158.08,
+      "text": "Monday,"
+    },
+    {
+      "start": 4159.08,
+      "end": 4160.08,
+      "text": "Holiday"
+    },
+    {
+      "start": 4161.66,
+      "end": 4162.66,
+      "text": "Tuesday"
+    },
+    {
+      "start": 4163.66,
+      "end": 4164.78,
+      "text": "Simply"
+    },
+    {
+      "start": 4165.78,
+      "end": 4166.78,
+      "text": "Put"
+    },
+    {
+      "start": 4167.78,
+      "end": 4168.78,
+      "text": "30"
+    },
+    {
+      "start": 4169.78,
+      "end": 4170.78,
+      "text": "From 5"
+    },
+    {
+      "start": 4171.78,
+      "end": 4172.78,
+      "text": "To"
+    },
+    {
+      "start": 4173.78,
+      "end": 4174.78,
+      "text": "3"
+    },
+    {
+      "start": 4176.52,
+      "end": 4177.68,
+      "text": "But in"
+    },
+    {
+      "start": 4178.68,
+      "end": 4180.13,
+      "text": "Monthly"
+    },
+    {
+      "start": 4181.13,
+      "end": 4182.13,
+      "text": "100%"
+    },
+    {
+      "start": 4184.76,
+      "end": 4185.76,
+      "text": "It should be"
+    },
+    {
+      "start": 4186.76,
+      "end": 4187.76,
+      "text": "In"
+    },
+    {
+      "start": 4188.86,
+      "end": 4189.86,
+      "text": "30"
+    },
+    {
+      "start": 4190.86,
+      "end": 4194.83,
+      "text": "Only"
+    },
+    {
+      "start": 4195.83,
+      "end": 4196.83,
+      "text": "Now"
+    },
+    {
+      "start": 4198.25,
+      "end": 4199.25,
+      "text": "Calculate"
+    },
+    {
+      "start": 4198.85,
+      "end": 4209.2,
+      "text": "Based on today's learning, first you know where the market is going to go. That we will know at 3.35 on Friday evening itself, yes or no?"
+    },
+    {
+      "start": 4200.25,
+      "end": 4201.25,
+      "text": "Got"
+    },
+    {
+      "start": 4202.25,
+      "end": 4203.25,
+      "text": "The"
+    },
+    {
+      "start": 4204.25,
+      "end": 4205.25,
+      "text": "Number"
+    },
+    {
+      "start": 4209.2,
+      "end": 4211.94,
+      "text": "Yes."
+    },
+    {
+      "start": 4211.94,
+      "end": 4216.94,
+      "text": "And when the month close, you know the next month where Nifty is going to go, yes or no?"
+    },
+    {
+      "start": 4216.94,
+      "end": 4219.26,
+      "text": "Yes."
+    },
+    {
+      "start": 4219.26,
+      "end": 4222.26,
+      "text": "The correction is the biggest problem for the option player."
+    },
+    {
+      "start": 4222.26,
+      "end": 4223.71,
+      "text": "Yes."
+    },
+    {
+      "start": 4223.71,
+      "end": 4225.96,
+      "text": "Now we got the direction?"
+    },
+    {
+      "start": 4225.96,
+      "end": 4227.28,
+      "text": "Yes sir."
+    },
+    {
+      "start": 4227.28,
+      "end": 4230.28,
+      "text": "Now the next problem is selecting the strike price?"
+    },
+    {
+      "start": 4230.28,
+      "end": 4233.15,
+      "text": "That problem is also over."
+    },
+    {
+      "start": 4233.15,
+      "end": 4241.52,
+      "text": "Now when to exit, when to enter and when to exit, that is the third problem. The number is there with you?"
+    },
+    {
+      "start": 4241.52,
+      "end": 4244.64,
+      "text": "Correct."
+    },
+    {
+      "start": 4244.64,
+      "end": 4259.25,
+      "text": "That's all. Now sir, this is monthly sir. Now let's talk about weekly sir. This is monthly. Now let's talk about weekly."
+    },
+    {
+      "start": 4259.25,
+      "end": 4262.25,
+      "text": "So now weekly we have already done the calculation here, yes or no?"
+    },
+    {
+      "start": 4262.25,
+      "end": 4266.33,
+      "text": "Yes."
+    },
+    {
+      "start": 4266.33,
+      "end": 4267.33,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 4267.33,
+      "end": 4268.33,
+      "text": "Yes sir."
+    },
+    {
+      "start": 4268.33,
+      "end": 4282.16,
+      "text": "Now let's go and check this. Now first we will go with the ATM. 23334, sorry 24334. So 24334 is equal to 20, which type price you will trade?"
+    },
+    {
+      "start": 4282.16,
+      "end": 4284.16,
+      "text": "24300."
+    },
+    {
+      "start": 4284.16,
+      "end": 4294.55,
+      "text": "You are right. Now first I am going to do my analysis to trade for the next week. Now first I am going for the call."
+    },
+    {
+      "start": 4294.55,
+      "end": 4317.69,
+      "text": "24300 call and 24300 put. Done. Any doubt with this?"
+    },
+    {
+      "start": 4317.69,
+      "end": 4324.01,
+      "text": "Sir, call you have selected 28."
+    },
+    {
+      "start": 4324.01,
+      "end": 4331.02,
+      "text": "Oh sorry, sorry."
+    },
+    {
+      "start": 4331.02,
+      "end": 4336.19,
+      "text": "Now what I need to check here?"
+    },
+    {
+      "start": 4336.19,
+      "end": 4338.19,
+      "text": "25."
+    },
+    {
+      "start": 4338.19,
+      "end": 4340.19,
+      "text": "Sir, opening price of the month for first hour."
+    },
+    {
+      "start": 4340.19,
+      "end": 4341.19,
+      "text": "144 sir."
+    },
+    {
+      "start": 4341.19,
+      "end": 4346.19,
+      "text": "That is to trade for tomorrow. The trade is not started, no."
+    },
+    {
+      "start": 4346.19,
+      "end": 4348.03,
+      "text": "144 sir."
+    },
+    {
+      "start": 4348.03,
+      "end": 4357.03,
+      "text": "When we are going to trade the next week, we are going to first concentrate on 30 minutes because this is weekly. Only in monthly it is hourly."
+    },
+    {
+      "start": 4357.03,
+      "end": 4358.03,
+      "text": "Yes."
+    },
+    {
+      "start": 4358.03,
+      "end": 4360.03,
+      "text": "When it comes to weekly 30 minutes?"
+    },
+    {
+      "start": 4360.03,
+      "end": 4361.03,
+      "text": "Yes."
+    },
+    {
+      "start": 4361.03,
+      "end": 4365.03,
+      "text": "If it is going to hold the opening price you are going to be in buy side?"
+    },
+    {
+      "start": 4365.03,
+      "end": 4366.03,
+      "text": "Buy side, yes."
+    },
+    {
+      "start": 4366.03,
+      "end": 4370.03,
+      "text": "If it is going to be below the opening number you are going to be on the sell side?"
+    },
+    {
+      "start": 4370.03,
+      "end": 4371.03,
+      "text": "Right sir."
+    },
+    {
+      "start": 4371.03,
+      "end": 4372.03,
+      "text": "Yes sir."
+    },
+    {
+      "start": 4372.03,
+      "end": 4374.03,
+      "text": "We will decide only tomorrow after 30 minutes no?"
+    },
+    {
+      "start": 4374.03,
+      "end": 4375.03,
+      "text": "Yes sir."
+    },
+    {
+      "start": 4375.03,
+      "end": 4377.03,
+      "text": "But what I need to do now?"
+    },
+    {
+      "start": 4377.03,
+      "end": 4380.56,
+      "text": "Mark 144."
+    },
+    {
+      "start": 4380.56,
+      "end": 4385.2,
+      "text": "First we will go and check."
+    },
+    {
+      "start": 4385.2,
+      "end": 4388.2,
+      "text": "Weekly, weekly, weekly, weekly."
+    },
+    {
+      "start": 4388.2,
+      "end": 4391.93,
+      "text": "30 minutes sir."
+    },
+    {
+      "start": 4391.93,
+      "end": 4398.11,
+      "text": "Weekly start with the ward of the monthly."
+    },
+    {
+      "start": 4398.11,
+      "end": 4404.81,
+      "text": "Weekly start with the ward of the monthly. In monthly this is the ward, yes or no?"
+    },
+    {
+      "start": 4404.81,
+      "end": 4405.81,
+      "text": "Right sir."
+    },
+    {
+      "start": 4405.81,
+      "end": 4406.81,
+      "text": "Yes sir."
+    },
+    {
+      "start": 4406.81,
+      "end": 4407.81,
+      "text": "Yes."
+    },
+    {
+      "start": 4407.81,
+      "end": 4415.94,
+      "text": "But for weekly this is the main number. This is your in, you are already in there. If it holds you are okay otherwise you are dead."
+    },
+    {
+      "start": 4415.94,
+      "end": 4417.45,
+      "text": "Correct."
+    },
+    {
+      "start": 4417.45,
+      "end": 4426.67,
+      "text": "Now let us go and put that number first of all to know whether it is going to be on the long side or on the short side?"
+    },
+    {
+      "start": 4426.67,
+      "end": 4431.17,
+      "text": "As of now holding?"
+    },
+    {
+      "start": 4431.17,
+      "end": 4437.17,
+      "text": "Sir when you say hold does it mean ever in the month or on particular day?"
+    },
+    {
+      "start": 4437.17,
+      "end": 4450.35,
+      "text": "Anywhere it should hold that particular number. It may be here also, last month also, this month also don't care. It has to hold that 81 number, holding or not?"
+    },
+    {
+      "start": 4450.35,
+      "end": 4452.35,
+      "text": "Holding sir."
+    },
+    {
+      "start": 4452.35,
+      "end": 4454.35,
+      "text": "It is not close to below no?"
+    },
+    {
+      "start": 4454.35,
+      "end": 4456.48,
+      "text": "Hold."
+    },
+    {
+      "start": 4456.48,
+      "end": 4462.73,
+      "text": "Now if I am going to hold 81 then where I will enter?"
+    },
+    {
+      "start": 4462.73,
+      "end": 4464.73,
+      "text": "144."
+    },
+    {
+      "start": 4464.73,
+      "end": 4467.15,
+      "text": "144."
+    },
+    {
+      "start": 4467.15,
+      "end": 4469.5,
+      "text": "Now stop loss is intact?"
+    },
+    {
+      "start": 4469.5,
+      "end": 4470.5,
+      "text": "Yes sir."
+    },
+    {
+      "start": 4470.5,
+      "end": 4472.5,
+      "text": "Now my target?"
+    },
+    {
+      "start": 4472.5,
+      "end": 4473.5,
+      "text": "225."
+    },
+    {
+      "start": 4473.5,
+      "end": 4476.68,
+      "text": "225 sir."
+    },
+    {
+      "start": 4476.68,
+      "end": 4485.95,
+      "text": "This is happened last week no? Now coming week only we are going to trade."
+    },
+    {
+      "start": 4485.95,
+      "end": 4486.95,
+      "text": "Yes sir."
+    },
+    {
+      "start": 4486.95,
+      "end": 4489.95,
+      "text": "So that means as per daily all the price are the entry price."
+    },
+    {
+      "start": 4489.95,
+      "end": 4494.07,
+      "text": "So as of now it closed about 225?"
+    },
+    {
+      "start": 4494.07,
+      "end": 4496.07,
+      "text": "Yes sir."
+    },
+    {
+      "start": 4496.07,
+      "end": 4498.07,
+      "text": "Now my number moved to here?"
+    },
+    {
+      "start": 4498.07,
+      "end": 4500.07,
+      "text": "Yes stop loss."
+    },
+    {
+      "start": 4500.07,
+      "end": 4504.07,
+      "text": "If it is going to hold 144 I will be in the call side only understood or not?"
+    },
+    {
+      "start": 4504.07,
+      "end": 4506.07,
+      "text": "Yes sir."
+    },
+    {
+      "start": 4506.07,
+      "end": 4508.07,
+      "text": "Just one 30 minutes please."
+    },
+    {
+      "start": 4508.07,
+      "end": 4510.52,
+      "text": "Let's go to put."
+    },
+    {
+      "start": 4510.52,
+      "end": 4512.52,
+      "text": "Let's go to put."
+    },
+    {
+      "start": 4512.52,
+      "end": 4521.2,
+      "text": "Now, first of all we need to ascertain the I. What is the I here?"
+    },
+    {
+      "start": 4521.2,
+      "end": 4523.75,
+      "text": "566."
+    },
+    {
+      "start": 4523.75,
+      "end": 4526.07,
+      "text": "I is 7."
+    },
+    {
+      "start": 4526.07,
+      "end": 4530.13,
+      "text": "Now watch very carefully."
+    },
+    {
+      "start": 4530.13,
+      "end": 4532.13,
+      "text": "577."
+    },
+    {
+      "start": 4532.13,
+      "end": 4534.13,
+      "text": "But our number is 576 correct?"
+    },
+    {
+      "start": 4534.13,
+      "end": 4537.67,
+      "text": "Yes sir."
+    },
+    {
+      "start": 4537.67,
+      "end": 4539.67,
+      "text": "Not able to cross 576."
+    },
+    {
+      "start": 4539.67,
+      "end": 4544.67,
+      "text": "Sorry to interrupt you. You have opened 21st for put and 28th for call."
+    },
+    {
+      "start": 4544.67,
+      "end": 4546.67,
+      "text": "Yes sir."
+    },
+    {
+      "start": 4546.67,
+      "end": 4548.67,
+      "text": "That's what I want."
+    },
+    {
+      "start": 4548.67,
+      "end": 4551.53,
+      "text": "What this week only?"
+    },
+    {
+      "start": 4551.53,
+      "end": 4553.53,
+      "text": "Different dates."
+    },
+    {
+      "start": 4553.53,
+      "end": 4555.53,
+      "text": "No."
+    },
+    {
+      "start": 4555.53,
+      "end": 4557.56,
+      "text": "What 24300 put only?"
+    },
+    {
+      "start": 4557.56,
+      "end": 4559.56,
+      "text": "Sir for call only."
+    },
+    {
+      "start": 4559.56,
+      "end": 4561.56,
+      "text": "Call is 28."
+    },
+    {
+      "start": 4562.56,
+      "end": 4564.56,
+      "text": "Sir date."
+    },
+    {
+      "start": 4564.56,
+      "end": 4566.56,
+      "text": "It's date."
+    },
+    {
+      "start": 4566.56,
+      "end": 4568.56,
+      "text": "We selected 21st to put."
+    },
+    {
+      "start": 4568.56,
+      "end": 4570.56,
+      "text": "Call sir."
+    },
+    {
+      "start": 4570.56,
+      "end": 4572.56,
+      "text": "Not put."
+    },
+    {
+      "start": 4572.56,
+      "end": 4574.56,
+      "text": "Put only no."
+    },
+    {
+      "start": 4574.56,
+      "end": 4577.56,
+      "text": "Call also you selected 28 sir."
+    },
+    {
+      "start": 4577.56,
+      "end": 4580.39,
+      "text": "Sir one year take."
+    },
+    {
+      "start": 4580.39,
+      "end": 4582.39,
+      "text": "Monthly expiry."
+    },
+    {
+      "start": 4582.39,
+      "end": 4584.39,
+      "text": "One year take on next week."
+    },
+    {
+      "start": 4584.39,
+      "end": 4588.31,
+      "text": "So then only it will become next week?"
+    },
+    {
+      "start": 4588.31,
+      "end": 4597.26,
+      "text": "Yes."
+    },
+    {
+      "start": 4597.26,
+      "end": 4599.26,
+      "text": "So now this is the one."
+    },
+    {
+      "start": 4599.26,
+      "end": 4601.29,
+      "text": "Now where it closed?"
+    },
+    {
+      "start": 4601.29,
+      "end": 4603.29,
+      "text": "141."
+    },
+    {
+      "start": 4605.29,
+      "end": 4612.12,
+      "text": "Our number only."
+    },
+    {
+      "start": 4612.12,
+      "end": 4614.12,
+      "text": "The option market is going to roll only in this number."
+    },
+    {
+      "start": 4614.12,
+      "end": 4617.02,
+      "text": "Now what I need to check now?"
+    },
+    {
+      "start": 4617.02,
+      "end": 4619.02,
+      "text": "For the weekly what I need to check?"
+    },
+    {
+      "start": 4619.02,
+      "end": 4621.02,
+      "text": "81 sir."
+    },
+    {
+      "start": 4621.02,
+      "end": 4623.05,
+      "text": "81 as well."
+    },
+    {
+      "start": 4623.05,
+      "end": 4625.05,
+      "text": "Whether I am in ward or ICU?"
+    },
+    {
+      "start": 4625.05,
+      "end": 4628.07,
+      "text": "Correct sir."
+    },
+    {
+      "start": 4628.07,
+      "end": 4632.07,
+      "text": "Now the ward will become in weekly is 36."
+    },
+    {
+      "start": 4632.07,
+      "end": 4635.33,
+      "text": "The ward in monthly is 81 correct?"
+    },
+    {
+      "start": 4635.33,
+      "end": 4638.83,
+      "text": "Correct."
+    },
+    {
+      "start": 4638.83,
+      "end": 4640.83,
+      "text": "In monthly this is my ward."
+    },
+    {
+      "start": 4640.83,
+      "end": 4642.83,
+      "text": "This is my ICU."
+    },
+    {
+      "start": 4642.83,
+      "end": 4645.86,
+      "text": "This is my coma."
+    },
+    {
+      "start": 4645.86,
+      "end": 4647.86,
+      "text": "But when it comes to weekly."
+    },
+    {
+      "start": 4647.86,
+      "end": 4649.99,
+      "text": "This is my ward."
+    },
+    {
+      "start": 4649.99,
+      "end": 4651.99,
+      "text": "This is my ICU."
+    },
+    {
+      "start": 4651.99,
+      "end": 4656.26,
+      "text": "And this is my coma."
+    },
+    {
+      "start": 4656.26,
+      "end": 4658.26,
+      "text": "Understood or not?"
+    },
+    {
+      "start": 4658.26,
+      "end": 4662.18,
+      "text": "Yes sir."
+    },
+    {
+      "start": 4662.18,
+      "end": 4664.18,
+      "text": "Sir we don't have to put 81 on this one?"
+    },
+    {
+      "start": 4664.18,
+      "end": 4666.18,
+      "text": "Weekly?"
+    },
+    {
+      "start": 4666.18,
+      "end": 4668.18,
+      "text": "Above 81 it is bullish."
+    },
+    {
+      "start": 4668.18,
+      "end": 4670.18,
+      "text": "But we need to check whether it is holding 36."
+    },
+    {
+      "start": 4670.18,
+      "end": 4672.18,
+      "text": "You are in ward."
+    },
+    {
+      "start": 4672.18,
+      "end": 4674.18,
+      "text": "Whether it is holding ward or not?"
+    },
+    {
+      "start": 4674.18,
+      "end": 4676.4,
+      "text": "Ok sir."
+    },
+    {
+      "start": 4676.4,
+      "end": 4678.59,
+      "text": "Now let's go to that particular number."
+    },
+    {
+      "start": 4678.59,
+      "end": 4685.39,
+      "text": "36."
+    },
+    {
+      "start": 4685.39,
+      "end": 4690.34,
+      "text": "Yes sir."
+    },
+    {
+      "start": 4690.34,
+      "end": 4692.34,
+      "text": "Holding."
+    },
+    {
+      "start": 4692.34,
+      "end": 4699.59,
+      "text": "39 to 36 is where the market will take from U turn from ward to home."
+    },
+    {
+      "start": 4699.59,
+      "end": 4701.59,
+      "text": "36 to 39."
+    },
+    {
+      "start": 4701.59,
+      "end": 4703.59,
+      "text": "If you go and check my whatsapp again and again I use to write this number."
+    },
+    {
+      "start": 4703.59,
+      "end": 4710.58,
+      "text": "If you need to turn you need to turn from here."
+    },
+    {
+      "start": 4710.58,
+      "end": 4712.58,
+      "text": "Otherwise you are dead."
+    },
+    {
+      "start": 4712.58,
+      "end": 4715.79,
+      "text": "The option is dead."
+    },
+    {
+      "start": 4715.79,
+      "end": 4717.79,
+      "text": "So exactly if you see it was 39."
+    },
+    {
+      "start": 4717.79,
+      "end": 4722.32,
+      "text": "Turned."
+    },
+    {
+      "start": 4722.32,
+      "end": 4725.35,
+      "text": "Right sir."
+    },
+    {
+      "start": 4725.35,
+      "end": 4727.89,
+      "text": "Now where is the first target?"
+    },
+    {
+      "start": 4727.89,
+      "end": 4729.89,
+      "text": "81."
+    },
+    {
+      "start": 4729.89,
+      "end": 4733.04,
+      "text": "Ok."
+    },
+    {
+      "start": 4733.04,
+      "end": 4735.04,
+      "text": "Now where is the second target?"
+    },
+    {
+      "start": 4735.04,
+      "end": 4739.35,
+      "text": "144."
+    },
+    {
+      "start": 4739.35,
+      "end": 4741.35,
+      "text": "Now break about 144 where it will go?"
+    },
+    {
+      "start": 4741.35,
+      "end": 4743.35,
+      "text": "225."
+    },
+    {
+      "start": 4743.35,
+      "end": 4748.13,
+      "text": "Job over."
+    },
+    {
+      "start": 4748.13,
+      "end": 4750.13,
+      "text": "Sir 39 is the ward."
+    },
+    {
+      "start": 4750.13,
+      "end": 4752.93,
+      "text": "This is the stop loss or entry."
+    },
+    {
+      "start": 4752.93,
+      "end": 4754.93,
+      "text": "No. If it is holding 39."
+    },
+    {
+      "start": 4754.93,
+      "end": 4756.93,
+      "text": "36 is the entry."
+    },
+    {
+      "start": 4756.93,
+      "end": 4759.31,
+      "text": "Where is your stop loss?"
+    },
+    {
+      "start": 4759.31,
+      "end": 4762.27,
+      "text": "9."
+    },
+    {
+      "start": 4762.27,
+      "end": 4764.66,
+      "text": "Yes yes. Understood."
+    },
+    {
+      "start": 4764.66,
+      "end": 4766.88,
+      "text": "Correct no?"
+    },
+    {
+      "start": 4766.88,
+      "end": 4768.88,
+      "text": "To summarize."
+    },
+    {
+      "start": 4768.88,
+      "end": 4772.88,
+      "text": "If it holds 144 on this particular option chart for Monday for first half an hour."
+    },
+    {
+      "start": 4772.88,
+      "end": 4776.88,
+      "text": "So we can enter this on any retracement or same level."
+    },
+    {
+      "start": 4776.88,
+      "end": 4778.88,
+      "text": "On retracement you can enter."
+    },
+    {
+      "start": 4778.88,
+      "end": 4780.88,
+      "text": "But where is my stop loss?"
+    },
+    {
+      "start": 4780.88,
+      "end": 4782.88,
+      "text": "9."
+    },
+    {
+      "start": 4782.88,
+      "end": 4784.88,
+      "text": "It is like 81."
+    },
+    {
+      "start": 4784.88,
+      "end": 4786.88,
+      "text": "81 is the stop loss."
+    },
+    {
+      "start": 4786.88,
+      "end": 4788.88,
+      "text": "Where is the target?"
+    },
+    {
+      "start": 4788.88,
+      "end": 4790.88,
+      "text": "225."
+    },
+    {
+      "start": 4790.88,
+      "end": 4792.88,
+      "text": "3 targets always."
+    },
+    {
+      "start": 4792.88,
+      "end": 4795.2,
+      "text": "The first target is 225."
+    },
+    {
+      "start": 4795.2,
+      "end": 4797.2,
+      "text": "Then 324."
+    },
+    {
+      "start": 4797.2,
+      "end": 4799.36,
+      "text": "Understood."
+    },
+    {
+      "start": 4799.36,
+      "end": 4801.36,
+      "text": "Yes sir."
+    },
+    {
+      "start": 4801.36,
+      "end": 4803.36,
+      "text": "Understood or not?"
+    },
+    {
+      "start": 4803.36,
+      "end": 4805.36,
+      "text": "Yes sir."
+    },
+    {
+      "start": 4805.36,
+      "end": 4811.65,
+      "text": "Now let us go to the put."
+    },
+    {
+      "start": 4811.65,
+      "end": 4813.65,
+      "text": "Now."
+    },
+    {
+      "start": 4813.15,
+      "end": 4824.82,
+      "text": "Correct only no? 21st January 24300 put. Ok now, which number I need to see?"
+    },
+    {
+      "start": 4824.82,
+      "end": 4831.2,
+      "text": "81 sir. Now, possibility that till it holds 81, it"
+    },
+    {
+      "start": 4831.2,
+      "end": 4834.0,
+      "text": "is still having a value. Right sir."
+    },
+    {
+      "start": 4834.0,
+      "end": 4837.52,
+      "text": "But it closed below 144 correct? Yes."
+    },
+    {
+      "start": 4837.52,
+      "end": 4845.51,
+      "text": "Now, possibility that, possibility that if it is not going to cross 225, it will"
+    },
+    {
+      "start": 4845.51,
+      "end": 4849.41,
+      "text": "go to 0? Right sir."
+    },
+    {
+      "start": 4849.41,
+      "end": 4855.77,
+      "text": "Now, I need to know two things. One, based on Monday opening, whether if it is going"
+    },
+    {
+      "start": 4855.77,
+      "end": 4860.21,
+      "text": "to hold the opening price of the week of the first 30 minutes, if it is going to be"
+    },
+    {
+      "start": 4860.21,
+      "end": 4864.01,
+      "text": "above that, this will go to 0? Right sir."
+    },
+    {
+      "start": 4864.01,
+      "end": 4866.01,
+      "text": "Understood or not? Yes."
+    },
+    {
+      "start": 4866.01,
+      "end": 4873.47,
+      "text": "Sir, please repeat sir. If tomorrow, this is the 30 minute scan"
+    },
+    {
+      "start": 4873.47,
+      "end": 4879.12,
+      "text": "and this is the opening price. If the market is going to close above this, the"
+    },
+    {
+      "start": 4879.12,
+      "end": 4883.98,
+      "text": "opening price, this put will go to 0? Yes or no?"
+    },
+    {
+      "start": 4883.98,
+      "end": 4887.98,
+      "text": "Yes sir, if it is not going above 225, it will go down low."
+    },
+    {
+      "start": 4887.98,
+      "end": 4893.98,
+      "text": "Till it is below 225, it will go to 0? Yes sir."
+    },
+    {
+      "start": 4893.98,
+      "end": 4904.98,
+      "text": "But, possibility, possibility, watch this. Take a U-turn from here, possible."
+    },
+    {
+      "start": 4904.98,
+      "end": 4911.28,
+      "text": "Now, break below, where it will go? 36."
+    },
+    {
+      "start": 4911.28,
+      "end": 4919.06,
+      "text": "36 and then 9. Possibility it can turn around, correct?"
+    },
+    {
+      "start": 4919.06,
+      "end": 4934.04,
+      "text": "Now, correct. Right sir."
+    },
+    {
+      "start": 4934.04,
+      "end": 4938.07,
+      "text": "Now, I need to know whether I need to be in long or short, no."
+    },
+    {
+      "start": 4938.07,
+      "end": 4942.84,
+      "text": "So, what I will do, I will change to 15 minutes time frame."
+    },
+    {
+      "start": 4942.84,
+      "end": 4954.11,
+      "text": "I will open fortune signal. If it is in red, this will go to 0, finished."
+    },
+    {
+      "start": 4954.11,
+      "end": 4960.47,
+      "text": "Game over."
+    },
+    {
+      "start": 4960.47,
+      "end": 4964.95,
+      "text": "In fortune, sir, it is giving bi-magic candle."
+    },
+    {
+      "start": 4964.95,
+      "end": 4972.26,
+      "text": "No, no, no, don't talk about the bi-magical candle. Whether we are in G cell or not."
+    },
+    {
+      "start": 4972.26,
+      "end": 4976.26,
+      "text": "Yes. If the market is going to hold this candle,"
+    },
+    {
+      "start": 4976.26,
+      "end": 4981.18,
+      "text": "it is going to turn upside down. The put will turn upside down. Correct."
+    },
+    {
+      "start": 4981.18,
+      "end": 4985.98,
+      "text": "As of now, it closed exactly at the G cell. Yes or no?"
+    },
+    {
+      "start": 4985.98,
+      "end": 4989.98,
+      "text": "Yes. Right. If you are an option seller,"
+    },
+    {
+      "start": 4989.98,
+      "end": 4994.02,
+      "text": "I will give you one brahmastra now. Put this number and"
+    },
+    {
+      "start": 4994.02,
+      "end": 4999.23,
+      "text": "keep the option chart in 15 minutes time frame."
+    },
+    {
+      "start": 4999.23,
+      "end": 5006.91,
+      "text": "If it is in red day, sell and sleep."
+    },
+    {
+      "start": 5006.91,
+      "end": 5012.86,
+      "text": "If it is in red day, sell and sleep, it will go to 0. Option writer,"
+    },
+    {
+      "start": 5012.86,
+      "end": 5018.85,
+      "text": "not the option buyer. Writer means putna, sir."
+    },
+    {
+      "start": 5018.85,
+      "end": 5022.85,
+      "text": "Writer means selling the option. Writer means"
+    },
+    {
+      "start": 5022.85,
+      "end": 5027.78,
+      "text": "selling the option, not buying the option."
+    },
+    {
+      "start": 5027.78,
+      "end": 5031.9,
+      "text": "So, now let's go and check what happened last week."
+    },
+    {
+      "start": 5031.9,
+      "end": 5035.9,
+      "text": "What happened last week, the same call, the same put."
+    },
+    {
+      "start": 5035.9,
+      "end": 5040.0,
+      "text": "The last week, it started on 13th of July. Correct."
+    },
+    {
+      "start": 5041.0,
+      "end": 5048.78,
+      "text": "We should see the previous Friday's closing now, sir. That's okay."
+    },
+    {
+      "start": 5048.78,
+      "end": 5058.66,
+      "text": "I am just giving the number. Magical candle."
+    },
+    {
+      "start": 5058.66,
+      "end": 5062.82,
+      "text": "And it is in red day. Correct."
+    },
+    {
+      "start": 5062.82,
+      "end": 5068.04,
+      "text": "So, now what is the IE of this candle?"
+    },
+    {
+      "start": 5068.04,
+      "end": 5075.46,
+      "text": "Which number I need to go short?"
+    },
+    {
+      "start": 5075.46,
+      "end": 5079.46,
+      "text": "Which number I need to go short?"
+    },
+    {
+      "start": 5084.43,
+      "end": 5089.71,
+      "text": "So, I got two targets, 225 I got."
+    },
+    {
+      "start": 5089.71,
+      "end": 5094.45,
+      "text": "225 or 821."
+    },
+    {
+      "start": 5094.45,
+      "end": 5100.14,
+      "text": "First target done on the first day. Second target is"
+    },
+    {
+      "start": 5100.14,
+      "end": 5105.42,
+      "text": "144. Deal done."
+    },
+    {
+      "start": 5105.42,
+      "end": 5110.38,
+      "text": "Option selling simplified. You go to any option course and ask for the"
+    },
+    {
+      "start": 5110.38,
+      "end": 5114.38,
+      "text": "option, how to sell the option. They will give you"
+    },
+    {
+      "start": 5114.38,
+      "end": 5118.38,
+      "text": "10,000 jargons. Yes, Sundar sir."
+    },
+    {
+      "start": 5119.38,
+      "end": 5123.38,
+      "text": "Immediately go and burn it. I can show you, sir."
+    },
+    {
+      "start": 5123.38,
+      "end": 5127.38,
+      "text": "6 months course, sir. Otherwise, use it in the toilet paper."
+    },
+    {
+      "start": 5127.38,
+      "end": 5131.38,
+      "text": "But this diary and all cannot be used as a toilet paper also."
+    },
+    {
+      "start": 5131.38,
+      "end": 5135.38,
+      "text": "It is not worth it."
+    },
+    {
+      "start": 5135.38,
+      "end": 5139.38,
+      "text": "Sir, you are selling red red means the G cell or the"
+    },
+    {
+      "start": 5139.38,
+      "end": 5143.38,
+      "text": "top line. See, when it is in red itself,"
+    },
+    {
+      "start": 5143.38,
+      "end": 5147.7,
+      "text": "I am through us. No, no. The reds are confusing."
+    },
+    {
+      "start": 5147.7,
+      "end": 5151.7,
+      "text": "I always go for the G cell."
+    },
+    {
+      "start": 5151.7,
+      "end": 5156.18,
+      "text": "That you considering as the red."
+    },
+    {
+      "start": 5156.18,
+      "end": 5161.5,
+      "text": "Wait, wait, wait. I will show you one more example. Watch this."
+    },
+    {
+      "start": 5161.5,
+      "end": 5166.78,
+      "text": "Now, I am going to sell the monthly puttu. There is one guy called"
+    },
+    {
+      "start": 5166.78,
+      "end": 5170.9,
+      "text": "P. R. Sundar. You all know about that P. R. Sundar? Yes, sir."
+    },
+    {
+      "start": 5170.9,
+      "end": 5175.26,
+      "text": "So, for you, he is Jambavan, correct?"
+    },
+    {
+      "start": 5175.26,
+      "end": 5179.26,
+      "text": "Those are one lakh course. One lakh course. He will tell you how to sell"
+    },
+    {
+      "start": 5179.26,
+      "end": 5184.25,
+      "text": "Rs. 33 rupees to get that 9 rupees target."
+    },
+    {
+      "start": 5184.25,
+      "end": 5188.25,
+      "text": "For that, 1 lakh rupees course fee. For that, 1 lakh rupees course fee."
+    },
+    {
+      "start": 5188.25,
+      "end": 5192.25,
+      "text": "No problem. No problem. Now, the opening price of the month,"
+    },
+    {
+      "start": 5192.25,
+      "end": 5196.25,
+      "text": "it was Rs. 23, 865. So, we took Rs. 23, 900"
+    },
+    {
+      "start": 5196.25,
+      "end": 5200.25,
+      "text": "call and puttu monthly. Yes, sir."
+    },
+    {
+      "start": 5200.25,
+      "end": 5204.82,
+      "text": "I am going to say call and puttu. Now, watch this."
+    },
+    {
+      "start": 5204.82,
+      "end": 5208.82,
+      "text": "But this month was little bit tricky but still okay."
+    },
+    {
+      "start": 5208.82,
+      "end": 5218.17,
+      "text": "Rs. 23, 900 puttu. In 15 minutes, whether it is in cell"
+    },
+    {
+      "start": 5218.17,
+      "end": 5222.26,
+      "text": "or buy-in. Cell, sir."
+    },
+    {
+      "start": 5222.26,
+      "end": 5227.67,
+      "text": "The market is cell only, cell only, cell only. Where you can sell?"
+    },
+    {
+      "start": 5227.67,
+      "end": 5233.78,
+      "text": "Rs. 225. Oh, 225 you sell because you want the red colour."
+    },
+    {
+      "start": 5233.78,
+      "end": 5237.78,
+      "text": "Once fortune signals give the cell, be with the"
+    },
+    {
+      "start": 5237.78,
+      "end": 5243.19,
+      "text": "red colour, it will go to zero. Why you need 1 lakh rupees course fee?"
+    },
+    {
+      "start": 5243.19,
+      "end": 5251.19,
+      "text": "Fortune signals, whether it is in red or blue."
+    },
+    {
+      "start": 5251.19,
+      "end": 5256.7,
+      "text": "It means the puttu is going to go to zero or"
+    },
+    {
+      "start": 5256.7,
+      "end": 5261.24,
+      "text": "it is going to go to the lower numbers. Now, it is below 81. Where it will go?"
+    },
+    {
+      "start": 5261.24,
+      "end": 5265.24,
+      "text": "36. No, no. Now, you know the targets now."
+    },
+    {
+      "start": 5265.24,
+      "end": 5271.0,
+      "text": "You are very clear and it is in cell. So, sell at the number."
+    },
+    {
+      "start": 5271.0,
+      "end": 5275.29,
+      "text": "Keep at stop loss of 324 and enjoy. No. Sir, can you"
+    },
+    {
+      "start": 5275.29,
+      "end": 5279.29,
+      "text": "just go to first of the month because they should have been in buy."
+    },
+    {
+      "start": 5279.29,
+      "end": 5283.54,
+      "text": "So, they should have been in buy. Which one, call or puttu?"
+    },
+    {
+      "start": 5283.54,
+      "end": 5296.54,
+      "text": "Puttu only, sir. From there, it is in cell only"
+    },
+    {
+      "start": 5296.54,
+      "end": 5301.05,
+      "text": "or G cell only. So, in this case, it never went above"
+    },
+    {
+      "start": 5301.05,
+      "end": 5305.05,
+      "text": "the candle. So, wait. When it goes to G cell, sell. Yeah. Now, it gave a G"
+    },
+    {
+      "start": 5305.05,
+      "end": 5309.3,
+      "text": "buy here. Yeah. Yes. Now, you can take an entry at"
+    },
+    {
+      "start": 5309.3,
+      "end": 5313.3,
+      "text": "144. Stop loss is 81 and you can be with the trend. 324"
+    },
+    {
+      "start": 5313.3,
+      "end": 5319.32,
+      "text": "done. Yes. Yes, sir."
+    },
+    {
+      "start": 5319.32,
+      "end": 5323.32,
+      "text": "Simply follow. One doubt, sir. Simply follow"
+    },
+    {
+      "start": 5323.32,
+      "end": 5327.32,
+      "text": "the number with the fortune signals in 15 minutes to trade the monthly. Game over."
+    },
+    {
+      "start": 5327.32,
+      "end": 5331.32,
+      "text": "Yes. Beautiful. Sir, fortune signal settings for the option."
+    },
+    {
+      "start": 5331.32,
+      "end": 5335.32,
+      "text": "You don't need any changes. Same setting."
+    },
+    {
+      "start": 5335.32,
+      "end": 5339.32,
+      "text": "G cell, you said like in the earlier. I always go with the G cell."
+    },
+    {
+      "start": 5339.32,
+      "end": 5343.32,
+      "text": "If I get the G cell confirmation, I will be in shot. This month it was"
+    },
+    {
+      "start": 5343.32,
+      "end": 5347.32,
+      "text": "tricky because suddenly one day the market came down. No."
+    },
+    {
+      "start": 5347.32,
+      "end": 5351.9,
+      "text": "On that day only, it went like this. Normally, it"
+    },
+    {
+      "start": 5351.9,
+      "end": 5356.34,
+      "text": "won't happen. Normally, it won't happen."
+    },
+    {
+      "start": 5356.34,
+      "end": 5360.89,
+      "text": "Okay. Now. Sir, one question, sir."
+    },
+    {
+      "start": 5360.89,
+      "end": 5364.89,
+      "text": "For intraday, you said like G cell has to be unchecked"
+    },
+    {
+      "start": 5364.89,
+      "end": 5368.89,
+      "text": "and all other settings has to be there. That is intraday, boss."
+    },
+    {
+      "start": 5368.89,
+      "end": 5372.89,
+      "text": "This is positional. This is positional, boss. Okay."
+    },
+    {
+      "start": 5372.89,
+      "end": 5377.46,
+      "text": "I never came to intraday trading in option. Okay. We are talking about"
+    },
+    {
+      "start": 5377.46,
+      "end": 5381.46,
+      "text": "monthly and weekly only. Right. Right. Right. Both are positional."
+    },
+    {
+      "start": 5381.46,
+      "end": 5385.46,
+      "text": "Yes. Weekly means position only. Correct. Yes, sir."
+    },
+    {
+      "start": 5385.46,
+      "end": 5389.46,
+      "text": "When we come to daily, intraday I will come to that topic. That is different issue."
+    },
+    {
+      "start": 5389.46,
+      "end": 5393.56,
+      "text": "Yes, sir. As of now, we are concentrating only on positional."
+    },
+    {
+      "start": 5393.56,
+      "end": 5397.91,
+      "text": "Right. Sir, the lot size will be 3? Of course,"
+    },
+    {
+      "start": 5397.91,
+      "end": 5402.71,
+      "text": "boss. Then only you will make money, boss. See, if you"
+    },
+    {
+      "start": 5402.71,
+      "end": 5410.97,
+      "text": "trade 3 lots, let's say you are buying at 441."
+    },
+    {
+      "start": 5410.97,
+      "end": 5415.19,
+      "text": "If you get 3 lots target, your money is"
+    },
+    {
+      "start": 5415.19,
+      "end": 5420.41,
+      "text": "more or less 60% done. Yes or no? Yes."
+    },
+    {
+      "start": 5420.41,
+      "end": 5425.43,
+      "text": "Even if you get 2 targets."
+    },
+    {
+      "start": 5745.87,
+      "end": 5757.85,
+      "text": "If you buy at 1296, where is my stop loss?"
+    },
+    {
+      "start": 5757.85,
+      "end": 5759.47,
+      "text": "1089, 1089."
+    },
+    {
+      "start": 5759.47,
+      "end": 5762.01,
+      "text": "Where are my targets?"
+    },
+    {
+      "start": 5762.01,
+      "end": 5763.27,
+      "text": "1012."
+    },
+    {
+      "start": 5763.27,
+      "end": 5765.04,
+      "text": "Correct."
+    },
+    {
+      "start": 5765.04,
+      "end": 5768.76,
+      "text": "Now, before that, what I need to do."
+    },
+    {
+      "start": 5768.76,
+      "end": 5770.44,
+      "text": "I need to do a little bit of analysis."
+    },
+    {
+      "start": 5770.44,
+      "end": 5778.33,
+      "text": "ही तीखासकरीब चाग हो वो यह था एक लो और किछ्टी नहीं �操़ा?"
+    },
+    {
+      "start": 5781.27,
+      "end": 5785.25,
+      "text": "बांग निफ्टी बांग निफ्टी कषाए चाए यह देखासक।"
+    },
+    {
+      "start": 5785.27,
+      "end": 5790.55,
+      "text": "विपती बांग निफ्री पर लिख आका रहे है।"
+    },
+    {
+      "start": 5790.55,
+      "end": 5794.38,
+      "text": "metro number, when it comes to bank gravity,"
+    },
+    {
+      "start": 5794.38,
+      "end": 5797.38,
+      "text": "this is the holding number this has to hold this number,"
+    },
+    {
+      "start": 5797.38,
+      "end": 5801.67,
+      "text": "that call has to hold this number if it holds this number,"
+    },
+    {
+      "start": 5801.67,
+      "end": 5807.95,
+      "text": "possibility of come the opposite, if it is a put side it has to be above"
+    },
+    {
+      "start": 5807.95,
+      "end": 5811.95,
+      "text": "this number if it is the put is below this number the put is going for a toss."
+    },
+    {
+      "start": 5811.95,
+      "end": 5816.49,
+      "text": "Now, let's go an check on call side 324,"
+    },
+    {
+      "start": 5816.49,
+      "end": 5830.43,
+      "text": "yes more or less only correct, yes or no, yes right."
+    },
+    {
+      "start": 5964.68,
+      "end": 5975.99,
+      "text": "My stop loss remained at 802, so I went for 1089."
+    },
+    {
+      "start": 5975.99,
+      "end": 5979.03,
+      "text": "Where is my stop loss?"
+    },
+    {
+      "start": 5979.03,
+      "end": 5980.03,
+      "text": "900 sir."
+    },
+    {
+      "start": 5980.03,
+      "end": 5983.24,
+      "text": "Correct."
+    },
+    {
+      "start": 5983.24,
+      "end": 5990.75,
+      "text": "This month, my bank nifty was very much in trouble."
+    },
+    {
+      "start": 5990.75,
+      "end": 5993.49,
+      "text": "Stop loss got it?"
+    },
+    {
+      "start": 5993.49,
+      "end": 5994.49,
+      "text": "Many times."
+    },
+    {
+      "start": 5994.49,
+      "end": 5999.49,
+      "text": "This month, when the bank nifty collapsed, everything collapsed."
+    },
+    {
+      "start": 5999.49,
+      "end": 6004.32,
+      "text": "So this month, my bank nifty was a little bit dilly-dally."
+    },
+    {
+      "start": 6004.32,
+      "end": 6006.32,
+      "text": "Normally, it won't happen."
+    },
+    {
+      "start": 6006.32,
+      "end": 6007.32,
+      "text": "This month, it was very bad."
+    },
+    {
+      "start": 6007.32,
+      "end": 6009.32,
+      "text": "But now, what we need to understand here is"
+    },
+    {
+      "start": 6028.7,
+      "end": 6035.69,
+      "text": "The same put here, whether the put is also in buy, sell, both are sell."
+    },
+    {
+      "start": 6035.69,
+      "end": 6038.69,
+      "text": "It means what? What market is saying now?"
+    },
+    {
+      "start": 6038.69,
+      "end": 6043.69,
+      "text": "One it is saying buy, one it is saying sell, sir."
+    },
+    {
+      "start": 6043.69,
+      "end": 6045.69,
+      "text": "Both are in sell only, boss."
+    },
+    {
+      "start": 6045.69,
+      "end": 6050.69,
+      "text": "Call also in sell, put also in sell."
+    },
+    {
+      "start": 6050.69,
+      "end": 6053.69,
+      "text": "So it is clearly saying it is in sideways."
+    },
+    {
+      "start": 6053.69,
+      "end": 6061.03,
+      "text": "Now the coming week will decide the trend."
+    },
+    {
+      "start": 6061.03,
+      "end": 6064.03,
+      "text": "The coming week will decide the trend."
+    },
+    {
+      "start": 6064.03,
+      "end": 6066.06,
+      "text": "Now let us go to the range calculation."
+    },
+    {
+      "start": 6066.06,
+      "end": 6068.06,
+      "text": "Let us go to the range calculation."
+    },
+    {
+      "start": 6068.06,
+      "end": 6076.69,
+      "text": "Now what is the range calculation of the monthly?"
+    },
+    {
+      "start": 6076.69,
+      "end": 6078.69,
+      "text": "59802."
+    },
+    {
+      "start": 6078.69,
+      "end": 6080.69,
+      "text": "What is the low for the range calculation?"
+    },
+    {
+      "start": 6080.69,
+      "end": 6081.69,
+      "text": "About 5284."
+    },
+    {
+      "start": 6081.69,
+      "end": 6083.69,
+      "text": "5284."
+    },
+    {
+      "start": 6083.69,
+      "end": 6115.0,
+      "text": "Oh, now."
+    },
+    {
+      "start": 6115.0,
+      "end": 6116.0,
+      "text": "Please, please."
+    },
+    {
+      "start": 6116.0,
+      "end": 6142.19,
+      "text": "There is difference."
+    },
+    {
+      "start": 6142.19,
+      "end": 6145.12,
+      "text": "Okay, okay, okay, okay."
+    },
+    {
+      "start": 6145.12,
+      "end": 6147.12,
+      "text": "Let it go to the VIX actually."
+    },
+    {
+      "start": 6147.12,
+      "end": 6153.08,
+      "text": "VIX is 1391."
+    },
+    {
+      "start": 6153.08,
+      "end": 6155.08,
+      "text": "Okay, exactly match to my number?"
+    },
+    {
+      "start": 6155.08,
+      "end": 6169.2,
+      "text": "Yes."
+    },
+    {
+      "start": 6169.2,
+      "end": 6182.84,
+      "text": "Now, till now, it is trading only within this number."
+    },
+    {
+      "start": 6182.84,
+      "end": 6183.84,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 6183.84,
+      "end": 6185.44,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 6185.44,
+      "end": 6186.44,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 6186.44,
+      "end": 6190.02,
+      "text": "So based on bank of feet is not that great."
+    },
+    {
+      "start": 6190.02,
+      "end": 6194.52,
+      "text": "Once it breaks, fly."
+    },
+    {
+      "start": 6194.52,
+      "end": 6197.52,
+      "text": "Once it breaks below, it will fly, but it will go down."
+    },
+    {
+      "start": 6197.52,
+      "end": 6203.52,
+      "text": "But normally, normally in the range calculation, when it comes to index,"
+    },
+    {
+      "start": 6203.52,
+      "end": 6210.03,
+      "text": "it will try to touch this number or it will try to touch this number."
+    },
+    {
+      "start": 6210.03,
+      "end": 6212.92,
+      "text": "Very rarely it will break out."
+    },
+    {
+      "start": 6212.92,
+      "end": 6216.27,
+      "text": "Very rarely."
+    },
+    {
+      "start": 6216.27,
+      "end": 6220.27,
+      "text": "But in weekly, it will try to match the high number or the low number."
+    },
+    {
+      "start": 6220.27,
+      "end": 6222.27,
+      "text": "95% of the time."
+    },
+    {
+      "start": 6222.27,
+      "end": 6228.08,
+      "text": "95% of the time."
+    },
+    {
+      "start": 6228.08,
+      "end": 6232.08,
+      "text": "So now let us go and check the weekly number, range calculation."
+    },
+    {
+      "start": 6232.08,
+      "end": 6235.49,
+      "text": "Now this is 5."
+    },
+    {
+      "start": 6235.49,
+      "end": 6239.55,
+      "text": "And this is 15."
+    },
+    {
+      "start": 6239.55,
+      "end": 6244.73,
+      "text": "And weekly closing price was 521."
+    },
+    {
+      "start": 6244.73,
+      "end": 6249.81,
+      "text": "So this is my range calculation for the week."
+    },
+    {
+      "start": 6249.81,
+      "end": 6255.59,
+      "text": "For the coming week."
+    },
+    {
+      "start": 6255.59,
+      "end": 6256.59,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 6256.59,
+      "end": 6257.59,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 6257.59,
+      "end": 6260.59,
+      "text": "Now, that number is matching here."
+    },
+    {
+      "start": 6260.59,
+      "end": 6264.96,
+      "text": "57."
+    },
+    {
+      "start": 6264.96,
+      "end": 6265.96,
+      "text": "Right?"
+    },
+    {
+      "start": 6265.96,
+      "end": 6266.96,
+      "text": "Yes."
+    },
+    {
+      "start": 6266.96,
+      "end": 6271.08,
+      "text": "Now, I go to 15 minutes."
+    },
+    {
+      "start": 6271.08,
+      "end": 6273.4,
+      "text": "I open Watson Signals."
+    },
+    {
+      "start": 6273.4,
+      "end": 6276.4,
+      "text": "As of now, whether I need to be in buy or sell?"
+    },
+    {
+      "start": 6276.4,
+      "end": 6277.4,
+      "text": "Buy."
+    },
+    {
+      "start": 6277.4,
+      "end": 6278.4,
+      "text": "That's all."
+    },
+    {
+      "start": 6278.4,
+      "end": 6284.99,
+      "text": "Then tomorrow when the market opens, I am going to check the opening price."
+    },
+    {
+      "start": 6284.99,
+      "end": 6289.53,
+      "text": "If it is above the opening price, possibility that I am going to touch this number."
+    },
+    {
+      "start": 6289.53,
+      "end": 6290.79,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 6290.79,
+      "end": 6295.28,
+      "text": "That's all."
+    },
+    {
+      "start": 6295.28,
+      "end": 6297.28,
+      "text": "The same thing you can go and apply for sensor."
+    },
+    {
+      "start": 6297.28,
+      "end": 6300.28,
+      "text": "The same thing you can apply for nifty, bang nifty, fin nifty and everything."
+    },
+    {
+      "start": 6300.28,
+      "end": 6302.28,
+      "text": "I don't want to talk about intraday today."
+    },
+    {
+      "start": 6302.28,
+      "end": 6305.28,
+      "text": "Because if I talk about intraday, you will get confused."
+    },
+    {
+      "start": 6305.28,
+      "end": 6309.28,
+      "text": "So I want you to do the homework only in monthly."
+    },
+    {
+      "start": 6309.28,
+      "end": 6313.27,
+      "text": "Sir, I have not gone through the FS signal videos."
+    },
+    {
+      "start": 6313.27,
+      "end": 6315.27,
+      "text": "Which one to, sir?"
+    },
+    {
+      "start": 6315.27,
+      "end": 6317.27,
+      "text": "I have already given the video, sir."
+    },
+    {
+      "start": 6317.27,
+      "end": 6318.27,
+      "text": "That was the first video."
+    },
+    {
+      "start": 6318.27,
+      "end": 6319.27,
+      "text": "That basic videos."
+    },
+    {
+      "start": 6319.27,
+      "end": 6321.27,
+      "text": "Everything was given."
+    },
+    {
+      "start": 6321.27,
+      "end": 6322.27,
+      "text": "On the portal."
+    },
+    {
+      "start": 6322.27,
+      "end": 6323.27,
+      "text": "It's all in the portal, sir."
+    },
+    {
+      "start": 6323.27,
+      "end": 6325.27,
+      "text": "Kindly go and watch it, please."
+    },
+    {
+      "start": 6325.27,
+      "end": 6326.27,
+      "text": "Okay?"
+    },
+    {
+      "start": 6326.27,
+      "end": 6327.27,
+      "text": "Sir, one question, sir."
+    },
+    {
+      "start": 6327.27,
+      "end": 6332.27,
+      "text": "Like in the options, as we are trying to buy options like the end of the week,"
+    },
+    {
+      "start": 6332.27,
+      "end": 6334.27,
+      "text": "those are at very high cost, no, sir?"
+    },
+    {
+      "start": 6334.27,
+      "end": 6337.27,
+      "text": "And when, as soon as the week comes near, the options get up."
+    },
+    {
+      "start": 6337.27,
+      "end": 6338.27,
+      "text": "Very simple."
+    },
+    {
+      "start": 6338.27,
+      "end": 6340.27,
+      "text": "No, you know the side price to select, no?"
+    },
+    {
+      "start": 6340.27,
+      "end": 6341.27,
+      "text": "Go and select this, no?"
+    },
+    {
+      "start": 6341.27,
+      "end": 6349.27,
+      "text": "But if we buy it at a higher price and then it will, you know, go lower, lower, lower, then won't be in loss."
+    },
+    {
+      "start": 6349.27,
+      "end": 6350.27,
+      "text": "Stop loss."
+    },
+    {
+      "start": 6350.27,
+      "end": 6351.27,
+      "text": "Okay."
+    },
+    {
+      "start": 6351.27,
+      "end": 6357.32,
+      "text": "Again, I am saying, many people do averaging in option."
+    },
+    {
+      "start": 6357.32,
+      "end": 6359.08,
+      "text": "Right."
+    },
+    {
+      "start": 6359.08,
+      "end": 6362.08,
+      "text": "Averaging in option is a crime."
+    },
+    {
+      "start": 6362.08,
+      "end": 6367.81,
+      "text": "If it closed below our number, we need to exit first."
+    },
+    {
+      "start": 6367.81,
+      "end": 6370.16,
+      "text": "That you need to remember."
+    }
+  ]
+}

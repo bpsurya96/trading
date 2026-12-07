@@ -1,0 +1,805 @@
+{
+  "video": "session_5_POB.mp4",
+  "duration_sec": 5319.05,
+  "fps": 60.0,
+  "total_candidates": 184,
+  "extracted_count": 60,
+  "frames": [
+    {
+      "index": 1,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_001_00-00-00.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_001_00-00-00.jpg",
+      "timestamp_sec": 0.0,
+      "timestamp_hms": "00:00:00",
+      "frame_number": 0,
+      "reasons": [
+        "lecture_start",
+        "scene_change(diff=999.0)",
+        "transcript_trigger:banknifty,candle,timing",
+        "periodic_interval"
+      ],
+      "transcript_context": "BankNifty, I think it is 1050 to 1055 candle of yesterday, combo timing."
+    },
+    {
+      "index": 2,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_002_00-00-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_002_00-00-16.jpg",
+      "timestamp_sec": 16.0,
+      "timestamp_hms": "00:00:16",
+      "frame_number": 960,
+      "reasons": [
+        "scene_change(diff=26.2)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 3,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_003_00-00-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_003_00-00-32.jpg",
+      "timestamp_sec": 32.0,
+      "timestamp_hms": "00:00:32",
+      "frame_number": 1920,
+      "reasons": [
+        "scene_change(diff=132.8)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 4,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_004_00-01-36.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_004_00-01-36.jpg",
+      "timestamp_sec": 96.0,
+      "timestamp_hms": "00:01:36",
+      "frame_number": 5760,
+      "reasons": [
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "1082 points. So, what you can do? Simply, which call you need to buy, that is the candle high."
+    },
+    {
+      "index": 5,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_005_00-02-12.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_005_00-02-12.jpg",
+      "timestamp_sec": 132.0,
+      "timestamp_hms": "00:02:12",
+      "frame_number": 7920,
+      "reasons": [
+        "scene_change(diff=29.8)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 6,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_006_00-02-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_006_00-02-32.jpg",
+      "timestamp_sec": 152.0,
+      "timestamp_hms": "00:02:32",
+      "frame_number": 9120,
+      "reasons": [
+        "transcript_trigger:candle,timing"
+      ],
+      "transcript_context": "And this timing candle is valid. This timing candle is valid till 17th to July, till 105 to 110."
+    },
+    {
+      "index": 7,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_007_00-04-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_007_00-04-20.jpg",
+      "timestamp_sec": 260.0,
+      "timestamp_hms": "00:04:20",
+      "frame_number": 15600,
+      "reasons": [
+        "transcript_trigger:candle,timing"
+      ],
+      "transcript_context": "Guaranteed. You don't need any more timing candle in Bhamnufti for your entire life."
+    },
+    {
+      "index": 8,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_008_00-08-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_008_00-08-20.jpg",
+      "timestamp_sec": 500.0,
+      "timestamp_hms": "00:08:20",
+      "frame_number": 30000,
+      "reasons": [
+        "transcript_trigger:candle,timing"
+      ],
+      "transcript_context": "And you can use this even in timing candle."
+    },
+    {
+      "index": 9,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_009_00-10-56.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_009_00-10-56.jpg",
+      "timestamp_sec": 656.0,
+      "timestamp_hms": "00:10:56",
+      "frame_number": 39360,
+      "reasons": [
+        "scene_change(diff=11.1)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 10,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_010_00-13-48.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_010_00-13-48.jpg",
+      "timestamp_sec": 828.0,
+      "timestamp_hms": "00:13:48",
+      "frame_number": 49680,
+      "reasons": [
+        "scene_change(diff=14.1)",
+        "transcript_trigger:pob,target"
+      ],
+      "transcript_context": "this target. So now I am going to the POB. This is the POB. I am opening here. In this"
+    },
+    {
+      "index": 11,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_011_00-15-40.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_011_00-15-40.jpg",
+      "timestamp_sec": 940.0,
+      "timestamp_hms": "00:15:40",
+      "frame_number": 56400,
+      "reasons": [
+        "scene_change(diff=14.3)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 12,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_012_00-15-56.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_012_00-15-56.jpg",
+      "timestamp_sec": 956.0,
+      "timestamp_hms": "00:15:56",
+      "frame_number": 57360,
+      "reasons": [
+        "transcript_trigger:candle,decider"
+      ],
+      "transcript_context": "once any candle closes above the decider, this is the decider number,"
+    },
+    {
+      "index": 13,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_013_00-18-36.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_013_00-18-36.jpg",
+      "timestamp_sec": 1116.0,
+      "timestamp_hms": "00:18:36",
+      "frame_number": 66960,
+      "reasons": [
+        "transcript_trigger:candle,stop loss,time frame"
+      ],
+      "transcript_context": "stop loss. We are using this in five minutes time frame. Whether any candle close to below"
+    },
+    {
+      "index": 14,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_014_00-19-24.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_014_00-19-24.jpg",
+      "timestamp_sec": 1164.0,
+      "timestamp_hms": "00:19:24",
+      "frame_number": 69840,
+      "reasons": [
+        "scene_change(diff=13.2)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 15,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_015_00-22-00.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_015_00-22-00.jpg",
+      "timestamp_sec": 1320.0,
+      "timestamp_hms": "00:22:00",
+      "frame_number": 79200,
+      "reasons": [
+        "scene_change(diff=10.7)",
+        "transcript_trigger:candle,pob"
+      ],
+      "transcript_context": "mouse. Now this is yesterday's candle iron. Now I am going to the POB. I am taking this I"
+    },
+    {
+      "index": 16,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_016_00-22-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_016_00-22-32.jpg",
+      "timestamp_sec": 1352.0,
+      "timestamp_hms": "00:22:32",
+      "frame_number": 81120,
+      "reasons": [
+        "transcript_trigger:pob"
+      ],
+      "transcript_context": "and it gave me POB on the lower side. Now exactly it opened above the POB level only."
+    },
+    {
+      "index": 17,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_017_00-30-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_017_00-30-20.jpg",
+      "timestamp_sec": 1820.0,
+      "timestamp_hms": "00:30:20",
+      "frame_number": 109200,
+      "reasons": [
+        "scene_change(diff=10.2)",
+        "transcript_trigger:target"
+      ],
+      "transcript_context": "three targets, one target, two target, three target."
+    },
+    {
+      "index": 18,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_018_00-36-12.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_018_00-36-12.jpg",
+      "timestamp_sec": 2172.0,
+      "timestamp_hms": "00:36:12",
+      "frame_number": 130320,
+      "reasons": [
+        "scene_change(diff=10.8)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 19,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_019_00-38-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_019_00-38-08.jpg",
+      "timestamp_sec": 2288.0,
+      "timestamp_hms": "00:38:08",
+      "frame_number": 137280,
+      "reasons": [
+        "scene_change(diff=14.6)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 20,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_020_00-38-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_020_00-38-32.jpg",
+      "timestamp_sec": 2312.0,
+      "timestamp_hms": "00:38:32",
+      "frame_number": 138720,
+      "reasons": [
+        "scene_change(diff=30.5)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 21,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_021_00-38-48.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_021_00-38-48.jpg",
+      "timestamp_sec": 2328.0,
+      "timestamp_hms": "00:38:48",
+      "frame_number": 139680,
+      "reasons": [
+        "scene_change(diff=11.0)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 22,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_022_00-39-04.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_022_00-39-04.jpg",
+      "timestamp_sec": 2344.0,
+      "timestamp_hms": "00:39:04",
+      "frame_number": 140640,
+      "reasons": [
+        "transcript_trigger:target"
+      ],
+      "transcript_context": "All the target achieved, but within $10."
+    },
+    {
+      "index": 23,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_023_00-39-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_023_00-39-20.jpg",
+      "timestamp_sec": 2360.0,
+      "timestamp_hms": "00:39:20",
+      "frame_number": 141600,
+      "reasons": [
+        "transcript_trigger:candle,timing"
+      ],
+      "transcript_context": "Now this is the timing candle."
+    },
+    {
+      "index": 24,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_024_00-41-04.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_024_00-41-04.jpg",
+      "timestamp_sec": 2464.0,
+      "timestamp_hms": "00:41:04",
+      "frame_number": 147840,
+      "reasons": [
+        "transcript_trigger:candle,timing"
+      ],
+      "transcript_context": "I will take the timing candle I and the recent low, but this recent low is very"
+    },
+    {
+      "index": 25,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_025_00-46-12.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_025_00-46-12.jpg",
+      "timestamp_sec": 2772.0,
+      "timestamp_hms": "00:46:12",
+      "frame_number": 166320,
+      "reasons": [
+        "transcript_trigger:pob"
+      ],
+      "transcript_context": "So once it gets rejected, once it gets rejected at the POB level here,"
+    },
+    {
+      "index": 26,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_026_00-46-28.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_026_00-46-28.jpg",
+      "timestamp_sec": 2788.0,
+      "timestamp_hms": "00:46:28",
+      "frame_number": 167280,
+      "reasons": [
+        "transcript_trigger:candle,decider,stop loss"
+      ],
+      "transcript_context": "Stop loss, a decider candle."
+    },
+    {
+      "index": 27,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_027_00-46-52.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_027_00-46-52.jpg",
+      "timestamp_sec": 2812.0,
+      "timestamp_hms": "00:46:52",
+      "frame_number": 168720,
+      "reasons": [
+        "transcript_trigger:example"
+      ],
+      "transcript_context": "For example, you can even go and check this in daily."
+    },
+    {
+      "index": 28,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_028_00-50-04.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_028_00-50-04.jpg",
+      "timestamp_sec": 3004.0,
+      "timestamp_hms": "00:50:04",
+      "frame_number": 180240,
+      "reasons": [
+        "scene_change(diff=10.2)",
+        "transcript_trigger:target"
+      ],
+      "transcript_context": "Here, I will go short. Then, I will enjoy the full target on the downside."
+    },
+    {
+      "index": 29,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_029_00-57-56.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_029_00-57-56.jpg",
+      "timestamp_sec": 3476.0,
+      "timestamp_hms": "00:57:56",
+      "frame_number": 208560,
+      "reasons": [
+        "scene_change(diff=130.5)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 30,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_030_00-58-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_030_00-58-16.jpg",
+      "timestamp_sec": 3496.0,
+      "timestamp_hms": "00:58:16",
+      "frame_number": 209760,
+      "reasons": [
+        "scene_change(diff=135.0)",
+        "transcript_trigger:minute"
+      ],
+      "transcript_context": "That 15 minute line was also valid for this 1 minute or 3 minutes."
+    },
+    {
+      "index": 31,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_031_00-58-44.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_031_00-58-44.jpg",
+      "timestamp_sec": 3524.0,
+      "timestamp_hms": "00:58:44",
+      "frame_number": 211440,
+      "reasons": [
+        "scene_change(diff=100.4)",
+        "transcript_trigger:breakout"
+      ],
+      "transcript_context": "Now period of breakout, intraday trading strategy."
+    },
+    {
+      "index": 32,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_032_00-59-44.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_032_00-59-44.jpg",
+      "timestamp_sec": 3584.0,
+      "timestamp_hms": "00:59:44",
+      "frame_number": 215040,
+      "reasons": [
+        "scene_change(diff=94.6)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 33,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_033_01-00-00.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_033_01-00-00.jpg",
+      "timestamp_sec": 3600.0,
+      "timestamp_hms": "01:00:00",
+      "frame_number": 216000,
+      "reasons": [
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "But I normally go with the first daily candle."
+    },
+    {
+      "index": 34,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_034_01-00-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_034_01-00-20.jpg",
+      "timestamp_sec": 3620.0,
+      "timestamp_hms": "01:00:20",
+      "frame_number": 217200,
+      "reasons": [
+        "scene_change(diff=99.6)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 35,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_035_01-00-36.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_035_01-00-36.jpg",
+      "timestamp_sec": 3636.0,
+      "timestamp_hms": "01:00:36",
+      "frame_number": 218160,
+      "reasons": [
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "candle closes IM law, I clearly mentioned 915 to 920 or 915 to 930, 15 minutes candle,"
+    },
+    {
+      "index": 36,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_036_01-00-56.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_036_01-00-56.jpg",
+      "timestamp_sec": 3656.0,
+      "timestamp_hms": "01:00:56",
+      "frame_number": 219360,
+      "reasons": [
+        "scene_change(diff=22.4)",
+        "transcript_trigger:entry,hour,pob,zigzag"
+      ],
+      "transcript_context": "1 hour, put the zigzag, mark the POB level, take the entry."
+    },
+    {
+      "index": 37,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_037_01-01-12.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_037_01-01-12.jpg",
+      "timestamp_sec": 3672.0,
+      "timestamp_hms": "01:01:12",
+      "frame_number": 220320,
+      "reasons": [
+        "scene_change(diff=34.2)",
+        "transcript_trigger:pob"
+      ],
+      "transcript_context": "which I already taught you, same POB."
+    },
+    {
+      "index": 38,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_038_01-01-28.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_038_01-01-28.jpg",
+      "timestamp_sec": 3688.0,
+      "timestamp_hms": "01:01:28",
+      "frame_number": 221280,
+      "reasons": [
+        "scene_change(diff=27.1)",
+        "transcript_trigger:decider,pob,target"
+      ],
+      "transcript_context": "2 is the second target and the lower decider is the third target and you can enjoy."
+    },
+    {
+      "index": 39,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_039_01-01-44.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_039_01-01-44.jpg",
+      "timestamp_sec": 3704.0,
+      "timestamp_hms": "01:01:44",
+      "frame_number": 222240,
+      "reasons": [
+        "transcript_trigger:pob"
+      ],
+      "transcript_context": "So 6 strategies which you can use it in POB and whichever you want to use, you try to"
+    },
+    {
+      "index": 40,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_040_01-02-00.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_040_01-02-00.jpg",
+      "timestamp_sec": 3720.0,
+      "timestamp_hms": "01:02:00",
+      "frame_number": 223200,
+      "reasons": [
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "I am very happy that many people have done the homework in guru candle, god candle"
+    },
+    {
+      "index": 41,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_041_01-03-44.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_041_01-03-44.jpg",
+      "timestamp_sec": 3824.0,
+      "timestamp_hms": "01:03:44",
+      "frame_number": 229440,
+      "reasons": [
+        "scene_change(diff=14.9)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 42,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_042_01-04-00.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_042_01-04-00.jpg",
+      "timestamp_sec": 3840.0,
+      "timestamp_hms": "01:04:00",
+      "frame_number": 230400,
+      "reasons": [
+        "scene_change(diff=13.6)",
+        "transcript_trigger:example,nifty"
+      ],
+      "transcript_context": "Kindly go, for example let's take Nifty."
+    },
+    {
+      "index": 43,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_043_01-04-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_043_01-04-20.jpg",
+      "timestamp_sec": 3860.0,
+      "timestamp_hms": "01:04:20",
+      "frame_number": 231600,
+      "reasons": [
+        "scene_change(diff=13.6)",
+        "transcript_trigger:decider"
+      ],
+      "transcript_context": "What happens when the index is not crossing and closing above the decider here and the decider here?"
+    },
+    {
+      "index": 44,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_044_01-05-40.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_044_01-05-40.jpg",
+      "timestamp_sec": 3940.0,
+      "timestamp_hms": "01:05:40",
+      "frame_number": 236400,
+      "reasons": [
+        "scene_change(diff=13.8)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 45,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_045_01-06-04.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_045_01-06-04.jpg",
+      "timestamp_sec": 3964.0,
+      "timestamp_hms": "01:06:04",
+      "frame_number": 237840,
+      "reasons": [
+        "scene_change(diff=161.2)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 46,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_046_01-06-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_046_01-06-20.jpg",
+      "timestamp_sec": 3980.0,
+      "timestamp_hms": "01:06:20",
+      "frame_number": 238800,
+      "reasons": [
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "Beginning of the candle."
+    },
+    {
+      "index": 47,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_047_01-07-04.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_047_01-07-04.jpg",
+      "timestamp_sec": 4024.0,
+      "timestamp_hms": "01:07:04",
+      "frame_number": 241440,
+      "reasons": [
+        "scene_change(diff=13.8)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 48,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_048_01-07-28.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_048_01-07-28.jpg",
+      "timestamp_sec": 4048.0,
+      "timestamp_hms": "01:07:28",
+      "frame_number": 242880,
+      "reasons": [
+        "scene_change(diff=13.5)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 49,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_049_01-10-52.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_049_01-10-52.jpg",
+      "timestamp_sec": 4252.0,
+      "timestamp_hms": "01:10:52",
+      "frame_number": 255120,
+      "reasons": [
+        "transcript_trigger:target"
+      ],
+      "transcript_context": "Target go for short."
+    },
+    {
+      "index": 50,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_050_01-11-36.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_050_01-11-36.jpg",
+      "timestamp_sec": 4296.0,
+      "timestamp_hms": "01:11:36",
+      "frame_number": 257760,
+      "reasons": [
+        "transcript_trigger:formula"
+      ],
+      "transcript_context": "Formula?"
+    },
+    {
+      "index": 51,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_051_01-11-52.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_051_01-11-52.jpg",
+      "timestamp_sec": 4312.0,
+      "timestamp_hms": "01:11:52",
+      "frame_number": 258720,
+      "reasons": [
+        "transcript_trigger:formula"
+      ],
+      "transcript_context": "And that is why I stopped the formula."
+    },
+    {
+      "index": 52,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_052_01-14-24.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_052_01-14-24.jpg",
+      "timestamp_sec": 4464.0,
+      "timestamp_hms": "01:14:24",
+      "frame_number": 267840,
+      "reasons": [
+        "scene_change(diff=130.0)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 53,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_053_01-14-40.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_053_01-14-40.jpg",
+      "timestamp_sec": 4480.0,
+      "timestamp_hms": "01:14:40",
+      "frame_number": 268800,
+      "reasons": [
+        "scene_change(diff=15.8)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "First 30 minutes candle iron low and you can trade."
+    },
+    {
+      "index": 54,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_054_01-16-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_054_01-16-16.jpg",
+      "timestamp_sec": 4576.0,
+      "timestamp_hms": "01:16:16",
+      "frame_number": 274560,
+      "reasons": [
+        "transcript_trigger:minute"
+      ],
+      "transcript_context": "Now, what happened again? Till it is going to be here, just a minute, just a minute."
+    },
+    {
+      "index": 55,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_055_01-17-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_055_01-17-32.jpg",
+      "timestamp_sec": 4652.0,
+      "timestamp_hms": "01:17:32",
+      "frame_number": 279120,
+      "reasons": [
+        "scene_change(diff=31.1)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 56,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_056_01-17-56.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_056_01-17-56.jpg",
+      "timestamp_sec": 4676.0,
+      "timestamp_hms": "01:17:56",
+      "frame_number": 280560,
+      "reasons": [
+        "transcript_trigger:time frame"
+      ],
+      "transcript_context": "Simply go to 3 minutes time frame and trade."
+    },
+    {
+      "index": 57,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_057_01-18-56.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_057_01-18-56.jpg",
+      "timestamp_sec": 4736.0,
+      "timestamp_hms": "01:18:56",
+      "frame_number": 284160,
+      "reasons": [
+        "scene_change(diff=10.9)",
+        "transcript_trigger:decider"
+      ],
+      "transcript_context": "Oh, decider only, sir. Right."
+    },
+    {
+      "index": 58,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_058_01-19-40.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_058_01-19-40.jpg",
+      "timestamp_sec": 4780.0,
+      "timestamp_hms": "01:19:40",
+      "frame_number": 286800,
+      "reasons": [
+        "transcript_trigger:zigzag"
+      ],
+      "transcript_context": "See, if I take the swing in this, wait and watch, I will show you. Now, I am going to use POP. No, sorry, zigzag. Now, the zigzag is done."
+    },
+    {
+      "index": 59,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_059_01-27-36.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_059_01-27-36.jpg",
+      "timestamp_sec": 5256.0,
+      "timestamp_hms": "01:27:36",
+      "frame_number": 315360,
+      "reasons": [
+        "transcript_trigger:fake"
+      ],
+      "transcript_context": "That fake sell by sir?"
+    },
+    {
+      "index": 60,
+      "video": "session_5_POB.mp4",
+      "filename": "frame_060_01-28-00.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_5_POB/frame_060_01-28-00.jpg",
+      "timestamp_sec": 5280.0,
+      "timestamp_hms": "01:28:00",
+      "frame_number": 316800,
+      "reasons": [
+        "scene_change(diff=10.8)"
+      ],
+      "transcript_context": ""
+    }
+  ]
+}

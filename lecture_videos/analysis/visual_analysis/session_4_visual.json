@@ -1,0 +1,269 @@
+{
+  "video": "session_4.mp4",
+  "model": "qwen2.5vl:7b",
+  "total_extracted_frames": 60,
+  "frames_analyzed": 18,
+  "frames": [
+    {
+      "index": 1,
+      "filename": "frame_001_00-00-00.jpg",
+      "timestamp_sec": 0.0,
+      "timestamp_hms": "00:00:00",
+      "frame_number": 0,
+      "reasons": [
+        "lecture_start",
+        "scene_change(diff=999.0)",
+        "periodic_interval"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 41.86,
+      "analysis": "The image provided is a screenshot of the OBS (Open Broadcaster Software) interface, not a trading lecture or a trading chart. Therefore, the following details are not visible:\n\n1. Screen Type: Other\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Not visible"
+    },
+    {
+      "index": 5,
+      "filename": "frame_005_00-01-12.jpg",
+      "timestamp_sec": 72.0,
+      "timestamp_hms": "00:01:12",
+      "frame_number": 4320,
+      "reasons": [
+        "scene_change(diff=102.6)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 8.59,
+      "analysis": "1. Screen Type: Other\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Mahesh Anandam"
+    },
+    {
+      "index": 8,
+      "filename": "frame_008_00-02-12.jpg",
+      "timestamp_sec": 132.0,
+      "timestamp_hms": "00:02:12",
+      "frame_number": 7920,
+      "reasons": [
+        "scene_change(diff=101.0)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 8.8,
+      "analysis": "1. Screen Type: Not visible.\n2. Instrument & Timeframe: Not visible.\n3. Indicators & Settings: Not visible.\n4. Key Price Levels / Drawings / SL / Targets: Not visible.\n5. Trade Setup / Pattern / On-Screen Text: Not visible."
+    },
+    {
+      "index": 11,
+      "filename": "frame_011_00-03-00.jpg",
+      "timestamp_sec": 180.0,
+      "timestamp_hms": "00:03:00",
+      "frame_number": 10800,
+      "reasons": [
+        "scene_change(diff=101.4)",
+        "transcript_trigger:chart,indicator"
+      ],
+      "transcript_context": "Kunal, without your monkey mind, market will give you money. That is what market is all about. You have not used any indicator, no SMA, no EMA, no fortune signals, nothing correct. The chart is plain and simple.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 8.48,
+      "analysis": "1. Screen Type: Other\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Kunal Sain"
+    },
+    {
+      "index": 16,
+      "filename": "frame_016_00-04-32.jpg",
+      "timestamp_sec": 272.0,
+      "timestamp_hms": "00:04:32",
+      "frame_number": 16320,
+      "reasons": [
+        "scene_change(diff=25.7)",
+        "transcript_trigger:lot"
+      ],
+      "transcript_context": "But if you buy one lot in the real market tomorrow morning, all the panic will come. Yesterday you would have done backtesting. Some people, you know, would have done, they have done backtesting for the last six months has sent me.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 8.39,
+      "analysis": "1. Screen Type: Not visible.\n2. Instrument & Timeframe: Not visible.\n3. Indicators & Settings: Not visible.\n4. Key Price Levels / Drawings / SL / Targets: Not visible.\n5. Trade Setup / Pattern / On-Screen Text: Not visible."
+    },
+    {
+      "index": 18,
+      "filename": "frame_018_00-05-04.jpg",
+      "timestamp_sec": 304.0,
+      "timestamp_hms": "00:05:04",
+      "frame_number": 18240,
+      "reasons": [
+        "scene_change(diff=12.8)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 8.08,
+      "analysis": "1. Screen Type: Video call\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Not visible"
+    },
+    {
+      "index": 23,
+      "filename": "frame_023_00-06-32.jpg",
+      "timestamp_sec": 392.0,
+      "timestamp_hms": "00:06:32",
+      "frame_number": 23520,
+      "reasons": [
+        "scene_change(diff=11.2)",
+        "transcript_trigger:stop loss"
+      ],
+      "transcript_context": "More or less, it happens. Maybe they would have taken a little bit lower stop loss or a little bit higher stop loss, whatever it is. So, you don't need to worry about it.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 9.01,
+      "analysis": "1. Screen Type: Not visible.\n2. Instrument & Timeframe: Not visible.\n3. Indicators & Settings: Not visible.\n4. Key Price Levels / Drawings / SL / Targets: Not visible.\n5. Trade Setup / Pattern / On-Screen Text: Not visible."
+    },
+    {
+      "index": 27,
+      "filename": "frame_027_00-07-44.jpg",
+      "timestamp_sec": 464.0,
+      "timestamp_hms": "00:07:44",
+      "frame_number": 27840,
+      "reasons": [
+        "scene_change(diff=134.3)",
+        "transcript_trigger:candle,time frame"
+      ],
+      "transcript_context": "Now, forget that. Forget that for a moment. Now, we are going to talk something different. Okay. So, now, first, I am going to five minutes time frame. The first candle started here. Today, the first candle started there.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 20.91,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY 50 Index - 1D - NSE\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: A horizontal line at 24,398.70 is visible, which appears to be a support level. There are no other visible price levels, drawings, stop-loss (SL) levels, or targets.\n5. Trade Setup / Pattern / On-Screen Text: The chart shows a candlestick pattern with a downward trend followed by a slight upward movement. The text \"FS: FREE FROM EMOTIONS\" is visible at the bottom left. There are no visible buy or sell signals, arrows, annotations, or slide/table text related to trade setups."
+    },
+    {
+      "index": 29,
+      "filename": "frame_029_00-30-24.jpg",
+      "timestamp_sec": 1824.0,
+      "timestamp_hms": "00:30:24",
+      "frame_number": 109440,
+      "reasons": [
+        "transcript_trigger:minute"
+      ],
+      "transcript_context": "20 cigarettes in a one minute also, the ITC is not moving sir, I am already having",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 15.05,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY 50 Index - 5 - NSE\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the screenshot.\n5. Trade Setup / Pattern / On-Screen Text: The chart shows a price action with candlesticks, and there are annotations indicating \"21 bars, 1h 45m\" and \"Vol 100.74M\". There are also buy and sell signals visible on the chart."
+    },
+    {
+      "index": 32,
+      "filename": "frame_032_01-05-24.jpg",
+      "timestamp_sec": 3924.0,
+      "timestamp_hms": "01:05:24",
+      "frame_number": 235440,
+      "reasons": [
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "If yes, if yes, then mark this candle iron low.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 17.66,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY 50 Index - 5m\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - Blue horizontal line at 26,321.60\n   - Red horizontal line at 26,269.75\n5. Trade Setup / Pattern / On-Screen Text: \n   - \"BUY\" and \"SELL\" signals are visible.\n   - The chart shows candlestick patterns.\n   - On-screen text includes \"Fortune Advisorz\" and \"batch 25\"."
+    },
+    {
+      "index": 35,
+      "filename": "frame_035_01-16-56.jpg",
+      "timestamp_sec": 4616.0,
+      "timestamp_hms": "01:16:56",
+      "frame_number": 276960,
+      "reasons": [
+        "scene_change(diff=194.8)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 8.47,
+      "analysis": "1. Screen Type: Other\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Not visible"
+    },
+    {
+      "index": 38,
+      "filename": "frame_038_01-21-00.jpg",
+      "timestamp_sec": 4860.0,
+      "timestamp_hms": "01:21:00",
+      "frame_number": 291600,
+      "reasons": [
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "Tell me, sir. First, retrace the first candle.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 19.02,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: Maruti Suzuki India Limited - 1 (1-minute timeframe)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Horizontal lines at 14,450.00, 14,500.00, and 14,550.00.\n5. Trade Setup / Pattern / On-Screen Text: The chart shows candlestick patterns, but no specific buy/sell signals, arrows, or annotations are visible. The on-screen text includes the stock's price and a \"Sell\" and \"Buy\" indicator at 14,538.00."
+    },
+    {
+      "index": 41,
+      "filename": "frame_041_01-34-28.jpg",
+      "timestamp_sec": 5668.0,
+      "timestamp_hms": "01:34:28",
+      "frame_number": 340080,
+      "reasons": [
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "candle closes above the swing high or swing low, that would be the stop-loss.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 17.21,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: ABB India Limited - 1h\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Red and blue horizontal lines at 7,090.05 and 7,012.75, respectively. The price of ABB India Limited is 6,978.00.\n5. Trade Setup / Pattern / On-Screen Text: The chart shows a downtrend with a sell signal at 6,978.00. There are no visible buy signals or annotations in the screenshot."
+    },
+    {
+      "index": 45,
+      "filename": "frame_045_01-46-00.jpg",
+      "timestamp_sec": 6360.0,
+      "timestamp_hms": "01:46:00",
+      "frame_number": 381600,
+      "reasons": [
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "Now, tell me whether any candle closed, the monthly candle, any candle closed below that number?",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 21.55,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: BSE Ltd. - 1M + NSE (1-minute timeframe)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the screenshot.\n5. Trade Setup / Pattern / On-Screen Text: The chart shows a candlestick pattern with a recent sell signal at 3,683.40. There is a buy signal at 3,870.00. The text \"BSE Ltd.\" and \"3,683.40\" are visible, along with a \"SELL\" and \"BUY\" label. The chart also displays a green dashed line, possibly indicating a support or resistance level."
+    },
+    {
+      "index": 50,
+      "filename": "frame_050_01-53-52.jpg",
+      "timestamp_sec": 6832.0,
+      "timestamp_hms": "01:53:52",
+      "frame_number": 409920,
+      "reasons": [
+        "scene_change(diff=10.2)",
+        "transcript_trigger:decider"
+      ],
+      "transcript_context": "And whether it is below the random or the decider.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 20.04,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: BSE 15m (BSE 15-minute chart)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - Decider: 4009\n   - ONM: 3897\n   - Various horizontal lines and price levels are visible, but specific numbers are not clear.\n5. Trade Setup / Pattern / On-Screen Text: \n   - \"FS: FREE FROM EMOTIONS\" is visible at the bottom left.\n   - \"Sell\" and \"Buy\" signals are present at the top left.\n   - \"Decider: 4009\" and \"ONM: 3897\" are annotations on the chart."
+    },
+    {
+      "index": 51,
+      "filename": "frame_051_01-55-44.jpg",
+      "timestamp_sec": 6944.0,
+      "timestamp_hms": "01:55:44",
+      "frame_number": 416640,
+      "reasons": [
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "Was there any candle closed above?",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 16.53,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY 50 Index - 1M - NSE (1-minute timeframe)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the screenshot.\n5. Trade Setup / Pattern / On-Screen Text: The chart shows candlestick patterns, but no specific buy/sell signals, arrows, or annotations are visible. The on-screen text includes \"Fortune Advisorz\" and some technical analysis tools, but no specific trade setups or patterns are highlighted."
+    },
+    {
+      "index": 57,
+      "filename": "frame_057_02-06-56.jpg",
+      "timestamp_sec": 7616.0,
+      "timestamp_hms": "02:06:56",
+      "frame_number": 456960,
+      "reasons": [
+        "scene_change(diff=11.1)",
+        "transcript_trigger:exit"
+      ],
+      "transcript_context": "I will exit, kind of.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 23.56,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY 50 Index - 1D - NSE\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - Horizontal lines: 24,398.70 (current price), 24,464.45, 24,530.90, 24,348.95, 24,398.70, 24,316.55\n   - Trend lines: Blue and red trend lines\n5. Trade Setup / Pattern / On-Screen Text: \n   - Buy/Sell signals: \"SELL\" at 24,398.70\n   - On-Screen Text: \"FS: FREE FROM EMOTIONS\""
+    },
+    {
+      "index": 58,
+      "filename": "frame_058_02-14-00.jpg",
+      "timestamp_sec": 8040.0,
+      "timestamp_hms": "02:14:00",
+      "frame_number": 482400,
+      "reasons": [
+        "scene_change(diff=34.0)",
+        "transcript_trigger:fake"
+      ],
+      "transcript_context": "moment with chain cpr now based on the fortune signals it is a fake cell so you are still",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 20.39,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY (Nifty 50 Index), 1D (Daily)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: A horizontal line is visible near 24,398.70, which appears to be a support level. There are no other visible price levels, drawings, stop-loss (SL) levels, or targets.\n5. Trade Setup / Pattern / On-Screen Text: The chart shows a sell signal with a price of 24,398.70 and a buy signal with a price of 24,398.70. There are no other annotations or trade setups visible."
+    }
+  ]
+}

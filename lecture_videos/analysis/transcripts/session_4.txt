@@ -1,0 +1,1908 @@
+# Transcript: session_4.mp4
+# Detected Language: te (prob=0.51220703125)
+# Model: faster-whisper medium (cuda, int8_float16)
+
+[00:00:03 -> 00:00:18] First and foremost, those who have not done the homework, those who have not done the homework honestly, kindly clap your hands for the people who have done the homework.
+[00:00:18 -> 00:00:33] Clap your hands now. Everyone, those who have not done the homework, clap your hands now. I am not able to hear anything. Unmute yourself and clap.
+[00:00:39 -> 00:00:46] Those who did the homework, raise your collar and say you did a marvellous job.
+[00:00:46 -> 00:00:48] Thank you, sir.
+[00:00:48 -> 00:00:50] Yes, truly, sir. It was an excellent job.
+[00:00:50 -> 00:00:55] I did a marvellous job.
+[00:00:55 -> 00:01:03] I want this to continue till you end the final session.
+[00:01:03 -> 00:01:07] I did a marvellous job.
+[00:01:07 -> 00:01:09] I love you, sir.
+[00:01:09 -> 00:01:11] I did a marvellous job.
+[00:01:11 -> 00:01:12] Thank you, sir.
+[00:01:12 -> 00:01:14] I love you, sir.
+[00:01:14 -> 00:01:16] Okay, thank you.
+[00:01:16 -> 00:01:17] I love you.
+[00:01:17 -> 00:01:21] Tell me what you understood in this touch.
+[00:01:21 -> 00:01:24] Raise your hand. I will take the name one by one.
+[00:01:24 -> 00:01:27] What you understood in this touch?
+[00:01:27 -> 00:01:32] Let's go with Pranav. Pranav, tell me what you understood.
+[00:01:32 -> 00:01:39] Sir, what I understand is everything is simple. We are the only one who makes it complicated.
+[00:01:39 -> 00:01:42] Good. More or less about that, sir.
+[00:01:42 -> 00:02:02] Yes, and one more thing, sir. From my last session, what I understand is now onwards I don't think you need to tell anyone that you need to do back testing because the results are so good and so amazing that even at one o'clock if you tell me that this is the back testing you need to do,
+[00:02:02 -> 00:02:10] you will be able to do that because we are enjoying the success and the kind of results that it has.
+[00:02:11 -> 00:02:33] See, when I am teaching one strategy, it should be number one and number two, that strategy would have, people would have done the back testing already and I think you are, I think more than 5000, already 5000 people have done the homework on these strategies and nobody is able to show me less.
+[00:02:33 -> 00:02:46] See, why I told you to do the homework? I know, I know you need to do this option only, then only you will make money, option will erode, price will erode, you can do it, everything I know.
+[00:02:46 -> 00:03:02] That we are going to talk later. But what you need to understand from this strategy is if you follow one strategy without your monkey, without your monkey, Kunal, will you please be near?
+[00:03:02 -> 00:03:26] Kunal, without your monkey mind, market will give you money. That is what market is all about. You have not used any indicator, no SMA, no EMA, no fortune signals, nothing correct. The chart is plain and simple.
+[00:03:26 -> 00:03:42] Yes sir. And the strategy is also very simple. Yes sir, just like when we were kids. No trend line, no nothing, you know, whether the breakout is happening, breakdown is happening, nothing we are doing, nothing we are doing.
+[00:03:42 -> 00:03:57] But market is giving money. And you all wanted only, you know, 10%, 20%. For people, you know, those who didn't install, it has delivered more than 100% of your capital.
+[00:03:57 -> 00:04:15] Simple strategy, no brainer, no brainer. So market is always like this. The only one thing is when you did the backtesting, there the emotion is not there. You need to understand that.
+[00:04:15 -> 00:04:33] Why it is able to deliver this much return of profit? Because when you are doing the backtesting, the emotion is zero. That is why you are able to sit till 3.15 and you are able to close the trade.
+[00:04:33 -> 00:04:50] But if you buy one lot in the real market tomorrow morning, all the panic will come. Yesterday you would have done backtesting. Some people, you know, would have done, they have done backtesting for the last six months has sent me.
+[00:04:50 -> 00:04:58] I was amazed to see those results. All that is fine. The market will work like that only. It will give you profit only.
+[00:04:59 -> 00:05:15] But how you are going to manage the emotion till 3.15 is the question. For that only, I told you whatever I taught you on the first day of the webinar, that is what you need to follow.
+[00:05:15 -> 00:05:25] If you follow that, then this strategy itself is great for you. You don't need any more strategy. You can even skip now. Sir, bye bye sir. I don't want any more strategies. I am through.
+[00:05:26 -> 00:05:38] I am honestly telling you. Your life is set. You can go back. You don't need to join the webinar again. No need to learn any strategy. You are through.
+[00:05:38 -> 00:05:45] End of the day, you need money. The strategy is giving money. Now, how to keep quiet? That you need to practice.
+[00:05:45 -> 00:06:01] There are a lot of enough and more videos there in my YouTube channel, how to manage your emotion. Do whatever you want to do. But do. Understood? Understood everyone?
+[00:06:01 -> 00:06:05] Yes sir. Yes sir.
+[00:06:05 -> 00:06:19] I will be happy to see more and more. Now, let's go to the third strategy, which is again an intraday strategy. But this strategy is going to be based on. Madhav, I will come back to you.
+[00:06:19 -> 00:06:30] I will come back to you. And some people, they are saying, sir, somebody has shown a bigger profit in Nifty, but I am not able to get the same profit. Why it is happening and all that?
+[00:06:30 -> 00:06:38] More or less, it happens. Maybe they would have taken a little bit lower stop loss or a little bit higher stop loss, whatever it is. So, you don't need to worry about it.
+[00:06:38 -> 00:06:51] In case, if you get a minus. See, out of all the observation, I get only one person. He said, sir, the profit which they showed in Nifty is not matching my profit and the difference was huge.
+[00:06:51 -> 00:07:05] Difference was huge. So, I told him to send the excel sheet. So, I will sit and review that excel sheet and I will tell him where he made the mistake so that he will correct it and then, you know, he can also come near to your number.
+[00:07:05 -> 00:07:16] So, don't think that you will be exactly matching others' perspective. It is not going to happen. End of the day, I want you to understand that if you follow discipline, market will give you money.
+[00:07:16 -> 00:07:24] Thank you so much, sir. Any strategy for that matter. Thank you, sir. Thank you, sir. Yeah, any strategy for that matter. Okay.
+[00:07:24 -> 00:07:44] Okay. Now, we will go and learn one more strategy. Please, please be new. Okay. Now, this is going to be on five minutes time frame. Now, whatever I told last seminar, sir, last session.
+[00:07:44 -> 00:08:12] Now, forget that. Forget that for a moment. Now, we are going to talk something different. Okay. So, now, first, I am going to five minutes time frame. The first candle started here. Today, the first candle started there.
+[00:08:12 -> 00:08:29] Now, tell me one thing. Which is the timing candle here? Raise your hand and tell me. Which is the timing candle here? Don't think about my PPT timing and all. Forget that.
+[00:08:29 -> 00:08:44] No PPT timing. No other timing. Nothing. What is the timing candle here? I don't want the retake batch people to open your mouth. Simply, simply keep quiet. Retake batch people, please keep quiet. I want the answer from the new people, not from the retake. Yeah.
+[00:08:44 -> 00:09:03] Which is the timing candle here? The first candle 915 for God strategy. No, the God strategy Guru candle. Forget it. This is new strategy and this is in five minutes. No. Okay. So, now, tell me which one is the timing candle here?
+[00:09:03 -> 00:09:17] 144. 144. Which one is that? Wow. What a great thinking. I really admire that. Anyway, good, good. You know, one lit. Okay, let's go and do that.
+[00:09:17 -> 00:09:39] I never tried that. Okay. So, now, this is your candle. 140 to 145 where you are getting 144 candle also. And there also, it is giving money. Maybe first the stop loss got it and after that, it gave me. But anyway, that is not the criteria here. Not that 144. That is wrong.
+[00:09:39 -> 00:09:45] Okay. Now, let's take 1240. Huh? 1240.
+[00:09:47 -> 00:09:59] What is the reason behind this 1240 candle? What is the reason? Why you are selecting
+[00:09:59 -> 00:10:05] that particular candle? In the first webinar, like free webinar, you
+[00:10:05 -> 00:10:10] told to have 5 minute candle of 19 June 1240 to 1245.
+[00:10:10 -> 00:10:14] No, no, no, no, no, no, that is only for BankNifty. That is only for BankNifty. That
+[00:10:14 -> 00:10:18] is based on the combination. That is based on the combination cycle. That also I will
+[00:10:18 -> 00:10:21] teach you later, but not that. So, you are wrong. Raju.
+[00:10:22 -> 00:10:24] Hello, sir. Hello.
+[00:10:24 -> 00:10:27] Wait, wait. Raju Patel. Raju Patel.
+[00:10:27 -> 00:10:31] Hello, sir. Namaskar, sir.
+[00:10:31 -> 00:10:33] Tell me the reason I am here.
+[00:10:33 -> 00:10:35] 1140.
+[00:10:35 -> 00:10:39] 1140, yeah. Okay. Now tell me why?
+[00:10:39 -> 00:10:45] Because of Guru candle, I convert into 5 minute.
+[00:10:45 -> 00:10:50] Good. More or less you are good, but that is not the strategy here. We are
+[00:10:50 -> 00:10:52] going to learn something here. Pranav.
+[00:10:52 -> 00:10:53] Okay, sir. Okay.
+[00:10:53 -> 00:10:54] Pranav.
+[00:10:54 -> 00:11:01] Sir, the earlier one which you have selected, I think that the initial price is
+[00:11:01 -> 00:11:02] matching that price.
+[00:11:02 -> 00:11:08] No, this is not the price times by. No, no. See, see Ganesh.
+[00:11:08 -> 00:11:11] Sir, 1139, 1140, sir.
+[00:11:11 -> 00:11:13] That is one minute candle, boss. We are in 5 minute.
+[00:11:13 -> 00:11:18] Boss, we are going to learn new strategy, boss. Okay.
+[00:11:18 -> 00:11:22] Okay, Girish. Girish.
+[00:11:22 -> 00:11:28] Sir, 1140, sir.
+[00:11:28 -> 00:11:29] Reason?
+[00:11:29 -> 00:11:36] Reason, that is the, you know, pivot low which was made, which was broken by
+[00:11:36 -> 00:11:38] the next move.
+[00:11:38 -> 00:11:53] Oh, oh, oh, like that, ah. Okay. Now tell, which one is driving on?
+[00:11:53 -> 00:12:00] Now it will be, now it will be 10.35.
+[00:12:00 -> 00:12:05] Okay, anyway, put the hands down, I understood that. Put the hands down,
+[00:12:05 -> 00:12:11] everyone put the hands down, put the hands down. Now, everyone put the hands down.
+[00:12:11 -> 00:12:18] Now, first and foremost, what you need to understand here is, in a day, from the
+[00:12:18 -> 00:12:25] first candle to the last candle, we have 74 candle. If you count it, if you
+[00:12:25 -> 00:12:34] count it from year to year, it is 75. It is exactly 75 which is equal to 3.
+[00:12:34 -> 00:12:42] But if you put this marker, it will show only 74 because it will take this as
+[00:12:42 -> 00:12:50] a first candle, but actually it is 0. So, totally we have 75 candles in a day.
+[00:12:50 -> 00:12:58] And which one is a timing candle? We don't know. Now, earlier example, I thought
+[00:12:58 -> 00:13:03] that, I told you that the first one minute candle is the guard strategy.
+[00:13:05 -> 00:13:11] That is for the people, those who are trading based on one minute time.
+[00:13:11 -> 00:13:16] Suppose you don't want to do that strategy. You want to do something else.
+[00:13:16 -> 00:13:28] So, according to me, the people, those who are trading before 9.45, from 9.15
+[00:13:28 -> 00:13:50] to 9.45, people, those who are trading, they are called, what we call them?
+[00:13:50 -> 00:13:52] Intels.
+[00:13:52 -> 00:13:57] Are you?
+[00:13:57 -> 00:13:59] No sir, we shouldn't be like that.
+[00:13:59 -> 00:14:02] No sir.
+[00:14:02 -> 00:14:09] Now, the same thing here, the same thing here, people, those who are trading from
+[00:14:09 -> 00:14:14] 3 to 3.30, they are?
+[00:14:14 -> 00:14:20] They are also mentals.
+[00:14:20 -> 00:14:27] Donkeys.
+[00:14:27 -> 00:14:29] Why donkey?
+[00:14:29 -> 00:14:31] No.
+[00:14:31 -> 00:14:36] These donkeys will trade for BTST, yes or no?
+[00:14:36 -> 00:14:38] Yes sir.
+[00:14:38 -> 00:14:45] So, according to me, people, those who are trading BTST, ST, BT, all are donkeys only.
+[00:14:45 -> 00:14:49] Because they don't know what's going to happen tomorrow.
+[00:14:49 -> 00:14:53] Suddenly, let's say, you started here.
+[00:14:53 -> 00:14:55] Example, BTST.
+[00:14:55 -> 00:14:59] Because market is closing at the lowest point of the day today. Yes or no?
+[00:14:59 -> 00:15:02] Yes sir.
+[00:15:02 -> 00:15:06] Because this is the opening, this is the first candle low.
+[00:15:06 -> 00:15:10] And this was the low predominantly for the whole day, correct?
+[00:15:10 -> 00:15:12] Yes sir.
+[00:15:12 -> 00:15:15] But suddenly, this candle broke that low.
+[00:15:15 -> 00:15:17] And it closed at the day's low.
+[00:15:17 -> 00:15:19] So it means what?
+[00:15:19 -> 00:15:27] When a market closing at the day's low, possibility that the market will open negative tomorrow.
+[00:15:27 -> 00:15:29] Understood?
+[00:15:29 -> 00:15:30] Yes sir.
+[00:15:30 -> 00:15:32] It doesn't mean that it is going to happen every time.
+[00:15:32 -> 00:15:38] Then the people, those who are trading BTST will become billionaires.
+[00:15:38 -> 00:15:40] No intellectual leader here.
+[00:15:40 -> 00:15:46] If the market is closing at the day's low or if any stock is closing at the day's low, possibility next day gap down.
+[00:15:46 -> 00:15:50] If that is the case, then all the stock market traders will be billionaires.
+[00:15:50 -> 00:15:56] But the market will not work like that.
+[00:15:56 -> 00:16:01] So, what these people will do, let's say they started here.
+[00:16:01 -> 00:16:09] Tomorrow when the market opened here, these people will jump and close all their trades.
+[00:16:09 -> 00:16:15] They don't analyze what is happening in the market.
+[00:16:15 -> 00:16:18] They will jump and close here.
+[00:16:18 -> 00:16:21] So that is why they are called donkeys.
+[00:16:21 -> 00:16:26] You don't need to cover this position here.
+[00:16:26 -> 00:16:28] You went short, no problem.
+[00:16:28 -> 00:16:35] There is a method to cover this position if it is going against you.
+[00:16:35 -> 00:16:39] For example, when the market closed here, day's high, today, today.
+[00:16:39 -> 00:16:44] So you went BTST long at 310.
+[00:16:44 -> 00:16:45] Understood?
+[00:16:45 -> 00:16:46] You are good.
+[00:16:46 -> 00:16:49] Suddenly market is opening here.
+[00:16:49 -> 00:16:50] Let's say gap down.
+[00:16:50 -> 00:16:56] So what the BTST people will do, all they will become, the donkey will become mental.
+[00:16:56 -> 00:17:00] Morning, they will become mental.
+[00:17:00 -> 00:17:02] Evening, they will become donkey.
+[00:17:02 -> 00:17:08] So the donkey will become mental and they will close all the position within that first 30 minutes.
+[00:17:08 -> 00:17:12] Thinking that market is going to go down, go down, go down.
+[00:17:12 -> 00:17:14] So they will square everything off.
+[00:17:14 -> 00:17:19] So that is why we always say the first 30 minutes belongs to mental.
+[00:17:19 -> 00:17:25] The last 30 minutes belong to donkeys.
+[00:17:25 -> 00:17:33] So this half an hour and this half an hour, we need to neglect.
+[00:17:33 -> 00:17:36] No fresh position should be taken.
+[00:17:36 -> 00:17:39] But when it goes to gap strategy, that is first one minute candle, sir.
+[00:17:39 -> 00:17:41] Now you are telling that you are a mental.
+[00:17:41 -> 00:17:45] But you are telling me to trade that one minute candle, God candle, first one minute candle.
+[00:17:45 -> 00:17:51] Then I am also mental, yes or no?
+[00:17:51 -> 00:17:52] No, no, no, sir.
+[00:17:52 -> 00:17:54] I mean like that is a different strategy actually.
+[00:17:54 -> 00:17:56] That is what you need to understand.
+[00:17:56 -> 00:17:58] That is what you need to understand.
+[00:17:58 -> 00:17:59] That is a different strategy.
+[00:17:59 -> 00:18:00] This is a different strategy.
+[00:18:00 -> 00:18:03] That is a different time frame and this is a different time frame.
+[00:18:03 -> 00:18:04] Correct.
+[00:18:04 -> 00:18:05] Right.
+[00:18:05 -> 00:18:06] Right.
+[00:18:06 -> 00:18:07] Now understand.
+[00:18:07 -> 00:18:14] Now next point is, so now we neglected all these, you know, roughly around one hour we have already thrown out.
+[00:18:14 -> 00:18:17] So now how much candle we have right now?
+[00:18:17 -> 00:18:20] 64 candles to trade.
+[00:18:20 -> 00:18:25] No, within that 64 candles, we need to find the timing gun.
+[00:18:25 -> 00:18:27] That is our job now.
+[00:18:27 -> 00:18:32] For example, let's say we trade at, let's say, 230 here.
+[00:18:32 -> 00:18:34] Let's say 230 is the timing gun.
+[00:18:34 -> 00:18:41] Are we giving enough time for the market to give our momentum because it is intraday?
+[00:18:41 -> 00:18:43] No, sir.
+[00:18:43 -> 00:18:45] We need to make money on an intraday basis.
+[00:18:45 -> 00:18:46] Yes.
+[00:18:46 -> 00:18:48] And we need to close the portion exactly by 315.
+[00:18:49 -> 00:19:00] If you start trading after 3,230 and we need only 45 minutes timing in that 45 minutes, if the market is not doing anything, then we are going to lose money.
+[00:19:00 -> 00:19:02] The options are going to error.
+[00:19:02 -> 00:19:08] So we need to give some time to the market to perform.
+[00:19:08 -> 00:19:09] Let it be on the upper side.
+[00:19:09 -> 00:19:10] Let it be on the lower side.
+[00:19:10 -> 00:19:12] Let it be a sideways, whatever it is.
+[00:19:12 -> 00:19:18] But we need to give some time to the market to perform till 315.
+[00:19:18 -> 00:19:30] So the normal time which we can give to the market to perform is minimum three hours time from the time you enter.
+[00:19:30 -> 00:19:37] For example, our last closing trade is at 315 means we need to give three hours before.
+[00:19:37 -> 00:19:40] So it means we need to go to 1230.
+[00:19:41 -> 00:19:55] So now our question is, may be I will go upto 12.30, I will go upto 12.30.
+[00:19:55 -> 00:20:03] So right now we have only 33 cannon, why we are choosing this because we need to give
+[00:20:03 -> 00:20:08] some kind of a time period for the market to give us a profit otherwise the market is
+[00:20:08 -> 00:20:11] not going to give a profit.
+[00:20:11 -> 00:20:17] So first half an hour we cut, last half an hour we cut and we are reducing the
+[00:20:17 -> 00:20:24] time frame here so that our timing candle should start from 9.45 and it should end within
+[00:20:24 -> 00:20:27] 12.30.
+[00:20:27 -> 00:20:32] We need to, we have only 33 candles, in the 33 candles we need to choose the timing
+[00:20:32 -> 00:20:36] candle, that is our headache now.
+[00:20:36 -> 00:20:40] Now tell me which one I can select within this?
+[00:20:40 -> 00:20:46] 21 candle.
+[00:20:46 -> 00:20:47] 21 candle?
+[00:20:47 -> 00:20:50] In 9.35.
+[00:20:50 -> 00:20:59] So now can I take this as a timing candle?
+[00:20:59 -> 00:21:02] Sir 9.45 itself.
+[00:21:02 -> 00:21:03] 9.45.
+[00:21:03 -> 00:21:07] 9.45 itself, so you need to start from the beginning itself so that you want to give
+[00:21:07 -> 00:21:09] full time to the market, correct?
+[00:21:09 -> 00:21:10] Yes sir.
+[00:21:10 -> 00:21:15] Sir we can select any candle that we have selected on daily basis.
+[00:21:15 -> 00:21:16] Any candle?
+[00:21:16 -> 00:21:17] 18th candle.
+[00:21:17 -> 00:21:18] 18th candle.
+[00:21:18 -> 00:21:21] Any candle or 18th candle?
+[00:21:22 -> 00:21:28] Any one candle that we have decided that we are going to follow for the entire month?
+[00:21:28 -> 00:21:29] 16th candle.
+[00:21:29 -> 00:21:34] Clap the hands.
+[00:21:34 -> 00:21:39] 32 divided by 2, round to the number 16.
+[00:21:39 -> 00:21:45] That is the answer, Mr. Sashank has already given the answer to you.
+[00:21:45 -> 00:21:50] Understand one thing, all the 75 candles are timing candles.
+[00:21:50 -> 00:21:57] Finished, game over.
+[00:21:57 -> 00:22:01] All the 75 candles are timing candles.
+[00:22:01 -> 00:22:03] Because under, the time is stopping?
+[00:22:03 -> 00:22:08] Whether the time is stopping yet?
+[00:22:08 -> 00:22:09] No.
+[00:22:09 -> 00:22:10] No, no.
+[00:22:10 -> 00:22:12] No, no.
+[00:22:12 -> 00:22:16] So all the candles are timing candles.
+[00:22:16 -> 00:22:19] Why we are putting all these regulations here?
+[00:22:19 -> 00:22:24] Because we don't want to get trapped by the mental and we don't want to get trapped
+[00:22:24 -> 00:22:25] by the donkeys.
+[00:22:25 -> 00:22:29] So first we are throwing these two people out.
+[00:22:29 -> 00:22:34] Then we are giving time to the market to perform to give some profit to us because
+[00:22:34 -> 00:22:36] it is intraday.
+[00:22:36 -> 00:22:40] So this we are giving on our own.
+[00:22:40 -> 00:22:45] And in this, you can select any candle as your timing candle.
+[00:22:45 -> 00:22:47] No problem at all.
+[00:22:47 -> 00:22:53] There is no rules and regulation to select the candle here.
+[00:22:53 -> 00:22:57] No need of candlestick pattern, marble soup pattern, doji pattern, gaji pattern,
+[00:22:57 -> 00:22:59] spinning pattern, that pattern, this pattern.
+[00:22:59 -> 00:23:03] No pattern needed.
+[00:23:03 -> 00:23:06] No pattern needed.
+[00:23:07 -> 00:23:14] Now you can select from 9.45, that is after the 9.40 to 9.45 candle is over, that is
+[00:23:14 -> 00:23:21] first 30 minutes over, from here on you can take any candle as a timing candle till
+[00:23:21 -> 00:23:30] 12.30 candle, 12.25 to 12.30 candle and choose any one you like.
+[00:23:30 -> 00:23:33] Sir, what is timing candle?
+[00:23:33 -> 00:23:36] Timing candle means 11.39 to 11.40.
+[00:23:36 -> 00:23:38] It's a timing candle or not?
+[00:23:38 -> 00:23:41] Yes, sir.
+[00:23:41 -> 00:23:43] Kuru standard, the same here.
+[00:23:43 -> 00:23:51] So now let's say if somebody is taking 10.45 to 10.50, this is the timing candle for
+[00:23:51 -> 00:23:52] him.
+[00:23:52 -> 00:23:56] Now he is going to work only on this timing candle daily.
+[00:23:56 -> 00:23:58] He will not see any other timing candle.
+[00:23:58 -> 00:24:01] For him, this is the timing candle.
+[00:24:01 -> 00:24:03] For example, if you are in office go ahead.
+[00:24:03 -> 00:24:05] Sir, morning I will be rushing to the office.
+[00:24:05 -> 00:24:07] Sir, 8.30 I will be rushing to the office.
+[00:24:07 -> 00:24:11] Sometimes there will be huge traffic so I may reach only by 9.30, 9.45, 10 o'clock.
+[00:24:11 -> 00:24:14] So I don't want to keep my timing candle before 10 o'clock.
+[00:24:15 -> 00:24:21] And maybe the lunch time, maybe I will get some time so that I will go to the lunch
+[00:24:21 -> 00:24:24] breakfast room or there I will be having my food.
+[00:24:24 -> 00:24:32] So there I will have time to trade or at least I can allow to see my mobile so that
+[00:24:32 -> 00:24:33] I can trade.
+[00:24:33 -> 00:24:34] So no problem.
+[00:24:34 -> 00:24:38] Whichever time you know that you are going to go and sit in the lunch hall,
+[00:24:38 -> 00:24:43] take that five minute candle as the timing candle.
+[00:24:43 -> 00:24:46] But it shouldn't be within 12.30 pipes, right sir?
+[00:24:47 -> 00:24:51] No problem, but when your professional thing is not giving that opportunity,
+[00:24:51 -> 00:24:53] you can go even upto 12.30.
+[00:24:53 -> 00:24:54] No problem.
+[00:24:54 -> 00:24:57] But it is always better keep it upto 12.30.
+[00:24:57 -> 00:24:58] Yes.
+[00:24:58 -> 00:25:01] So market will always give you time.
+[00:25:01 -> 00:25:07] It says you come and trade whenever you want to trade.
+[00:25:07 -> 00:25:10] I am ready to give you money.
+[00:25:10 -> 00:25:14] Don't force yourself.
+[00:25:14 -> 00:25:16] Don't force yourself.
+[00:25:16 -> 00:25:22] Select any candle and trade that candle every day.
+[00:25:23 -> 00:25:27] I am giving you money.
+[00:25:27 -> 00:25:29] All this will be going in your head.
+[00:25:29 -> 00:25:33] What nonsense he is talking.
+[00:25:33 -> 00:25:35] We thought market is something else.
+[00:25:35 -> 00:25:37] We need to understand the market.
+[00:25:37 -> 00:25:39] But he is saying no need to understand the market.
+[00:25:39 -> 00:25:41] But market will give you money.
+[00:25:41 -> 00:25:44] Sir, your strategy is so simple.
+[00:25:44 -> 00:25:54] So from 9.45 to 12.30, now close your eyes and select a time.
+[00:25:55 -> 00:25:56] You can also select.
+[00:25:56 -> 00:26:00] Sir, I born in the morning, 10.35 to 10.40 I born.
+[00:26:00 -> 00:26:02] So can I take that timing?
+[00:26:02 -> 00:26:03] Yes.
+[00:26:03 -> 00:26:04] Sir, no, no, no.
+[00:26:04 -> 00:26:06] My son born at 11.30 to 11.35, sir.
+[00:26:06 -> 00:26:08] So he is very fortunate for me.
+[00:26:08 -> 00:26:10] Can I take that timing candle?
+[00:26:10 -> 00:26:11] Yes.
+[00:26:11 -> 00:26:18] Sir, my dog, my cat born at this time, 12.05 to 12.10.
+[00:26:18 -> 00:26:21] And that cat is very lucky to me.
+[00:26:21 -> 00:26:23] Can I keep that as a timing candle?
+[00:26:23 -> 00:26:25] Yes.
+[00:26:25 -> 00:26:26] My wife, she is my ultimate.
+[00:26:26 -> 00:26:28] She born at 10 o'clock.
+[00:26:28 -> 00:26:31] So 10 to 10.05 is my timing.
+[00:26:31 -> 00:26:32] Yes.
+[00:26:33 -> 00:26:39] Sir, my maid, my servant maid born at 12 o'clock to 12.05.
+[00:26:39 -> 00:26:41] Can I take that timing?
+[00:26:41 -> 00:26:47] You will be in deep shit.
+[00:26:47 -> 00:26:49] For her, her husband has to do it.
+[00:26:49 -> 00:26:53] You should not do it.
+[00:26:53 -> 00:26:54] Understood?
+[00:26:54 -> 00:27:00] Suppose if your wife timing candle and her timing candle and you are going to do
+[00:27:00 -> 00:27:05] testing and if maid timing candle has given a bigger result and if you are going to share
+[00:27:05 -> 00:27:08] this with your wife, divorce confirmed.
+[00:27:08 -> 00:27:09] Yes or no?
+[00:27:09 -> 00:27:11] Yes.
+[00:27:11 -> 00:27:12] Yes or no?
+[00:27:12 -> 00:27:14] Yes, sir.
+[00:27:14 -> 00:27:16] So never take a chance.
+[00:27:24 -> 00:27:26] My daughter is also sitting in the room.
+[00:27:26 -> 00:27:27] She is also laughing.
+[00:27:27 -> 00:27:29] So never take a chance.
+[00:27:29 -> 00:27:31] Let her husband do.
+[00:27:31 -> 00:27:32] No problem for you.
+[00:27:32 -> 00:27:38] So you try to do within your capacity.
+[00:27:38 -> 00:27:40] Don't jump to other capacity.
+[00:27:40 -> 00:27:41] Okay.
+[00:27:41 -> 00:27:42] Jokes apart.
+[00:27:42 -> 00:27:49] So now from 9.45 to 12.30, now select your timing.
+[00:27:49 -> 00:27:50] Close your eyes.
+[00:27:50 -> 00:27:51] Select your timing.
+[00:27:51 -> 00:27:53] Now you are not going to change.
+[00:27:53 -> 00:27:58] Whatever you have taken now, you have chosen now, you are not going to change
+[00:27:58 -> 00:28:00] for the next two, at least six months.
+[00:28:00 -> 00:28:03] You are going to only work on that particular candle only.
+[00:28:03 -> 00:28:05] Now close your eyes.
+[00:28:05 -> 00:28:06] Select the candle.
+[00:28:06 -> 00:28:11] Everyone, everyone.
+[00:28:11 -> 00:28:15] 10.30.
+[00:28:15 -> 00:28:17] No need to tell me.
+[00:28:17 -> 00:28:18] I don't want.
+[00:28:18 -> 00:28:20] I don't want to hear your timing at all.
+[00:28:20 -> 00:28:23] You tell yourself.
+[00:28:23 -> 00:28:27] I don't want to know the name.
+[00:28:27 -> 00:28:29] Selected?
+[00:28:29 -> 00:28:31] All selected?
+[00:28:31 -> 00:28:32] Yes, sir.
+[00:28:32 -> 00:28:39] Again, the next, the next one is you have chosen.
+[00:28:39 -> 00:28:40] Got it.
+[00:28:40 -> 00:28:43] You have chosen the stock which you are going to trade.
+[00:28:43 -> 00:28:48] Last when God candle, Guru candle itself, I told you, I showed you a few stocks which
+[00:28:48 -> 00:28:49] you can trade.
+[00:28:49 -> 00:28:51] You know, this list.
+[00:28:51 -> 00:28:54] This you already selected.
+[00:28:54 -> 00:28:59] But I thought of people will be doing more work on the stock.
+[00:28:59 -> 00:29:02] But most of the people did the homework only in Nifty.
+[00:29:02 -> 00:29:03] I don't know why.
+[00:29:03 -> 00:29:09] But try to go and do the homework in God candle, in Guru candle, in stocks.
+[00:29:09 -> 00:29:11] You will not touch Nifty tomorrow money.
+[00:29:11 -> 00:29:14] Sir, in these stocks or any stocks?
+[00:29:14 -> 00:29:22] I told very clearly, if you do this strategy in Petro net, it will take another 40 years
+[00:29:22 -> 00:29:23] to make money.
+[00:29:23 -> 00:29:24] Is it okay for you?
+[00:29:27 -> 00:29:37] It doesn't mean that you need to select only this stop, what I am telling you is you need
+[00:29:37 -> 00:29:42] liquidity and you need ECG, if you don't want ECG, no problem, you go and do the thing
+[00:29:42 -> 00:29:46] in ITC, you know, guaranteed you will not make money.
+[00:29:46 -> 00:29:50] Sir, where from we can get this list, sir?
+[00:29:50 -> 00:29:59] You want this list, I will put that list in, wait, see it doesn't mean that you
+[00:29:59 -> 00:30:02] need to select only this stop.
+[00:30:02 -> 00:30:07] What I am telling you is if you do this in stock, these are the stocks which are
+[00:30:07 -> 00:30:09] giving momentum for you.
+[00:30:09 -> 00:30:12] That's why I am telling you to select these stocks.
+[00:30:12 -> 00:30:16] Other stocks you take, I don't care about it, but end of the day you will be in
+[00:30:16 -> 00:30:17] problem.
+[00:30:17 -> 00:30:21] You will not make money and you will come and say, I traded in ITC sir, ITC
+[00:30:21 -> 00:30:25] is not moving sir, what to do sir, I am also smoking sir, even if I am smoking
+[00:30:25 -> 00:30:29] 20 cigarettes in a one minute also, the ITC is not moving sir, I am already having
+[00:30:29 -> 00:30:34] lot of maida sir, I bought maida, I bought sugar, I bought tea, I bought everything
+[00:30:34 -> 00:30:38] from ITC sir, ITC is not moving sir, then I cannot eat.
+[00:30:38 -> 00:30:40] I quit smoking sir.
+[00:30:40 -> 00:30:46] That's up to you, I am not, okay, based on people's, you know, wish,
+[00:30:46 -> 00:30:48] anyway, forget that.
+[00:30:48 -> 00:30:52] Now, so I have already given you the stock, if you want to take some other
+[00:30:52 -> 00:30:56] stock, let's say, you know, the HAL is not here, you can take HAL, you can take
+[00:30:56 -> 00:31:00] you know, mass dog, you can take BDL, you can take any stock, but it should be
+[00:31:00 -> 00:31:02] volatile stock, that is what I am telling you.
+[00:31:02 -> 00:31:04] Understood sir.
+[00:31:04 -> 00:31:05] Correct.
+[00:31:05 -> 00:31:11] Now, the stock also you selected, the timing candle also you selected, I have
+[00:31:11 -> 00:31:16] not selected, yes or no?
+[00:31:16 -> 00:31:17] Yes or no?
+[00:31:17 -> 00:31:19] Yes sir.
+[00:31:20 -> 00:31:38] Challenge, open challenge, show me last, do the homework and show me last.
+[00:31:38 -> 00:31:42] I have not.
+[00:31:42 -> 00:31:44] How could you do sir?
+[00:31:44 -> 00:31:47] One month you do, three months you do, six months you do, one year, who cares,
+[00:31:47 -> 00:31:49] end of the day show me last.
+[00:31:49 -> 00:31:50] How could you sir?
+[00:31:50 -> 00:31:57] Same, how you traded the timing candle in 1139 to 1140, same rule.
+[00:31:57 -> 00:32:02] Mark the high and low of the candle, once it closes above, wait for the
+[00:32:02 -> 00:32:05] retracement, take the trade, recent low is the stop loss, once the stop loss
+[00:32:05 -> 00:32:09] get triggered, ultra the position, wait for the retracement, go short there,
+[00:32:09 -> 00:32:11] the recent high is the stop loss.
+[00:32:11 -> 00:32:16] How you trade 1139 to 1140 candle, the one minute candle, the same rule
+[00:32:16 -> 00:32:18] applicable in five minutes candle finished.
+[00:32:18 -> 00:32:26] 315 you need to close that, that rule you need to keep in mind because that
+[00:32:26 -> 00:32:30] is the rule which we are going to follow for the next 10, 20, 10, 15
+[00:32:30 -> 00:32:35] webinars we are going to follow only the same strategy, how to trade the timing
+[00:32:35 -> 00:32:41] candle, how to trade the timing candle, rules are same.
+[00:32:41 -> 00:32:47] So you selected the timing candle, you selected the stop, condition is you need
+[00:32:47 -> 00:32:55] to close exactly at 315 EOD because it is 100% intraday, show me last.
+[00:32:55 -> 00:33:01] You can go and do this in gold also, no problem.
+[00:33:01 -> 00:33:05] You can do this in gold also, no problem.
+[00:33:05 -> 00:33:07] You can do this in silver also, no problem.
+[00:33:07 -> 00:33:08] Bitcoin also, no problem.
+[00:33:08 -> 00:33:10] Dow Jones also, no problem.
+[00:33:10 -> 00:33:15] Apple, Orange, Pomegranate, whichever is trading in US market also, no problem.
+[00:33:15 -> 00:33:20] The thing is, show me last.
+[00:33:20 -> 00:33:24] Understood.
+[00:33:24 -> 00:33:32] Should we avoid the 15 minutes like first 15 minutes in gold or like?
+[00:33:32 -> 00:33:36] When I am talking about timing candle, you need to talk about timing candle.
+[00:33:36 -> 00:33:38] That is Guru candle, sorry that is God candle.
+[00:33:38 -> 00:33:41] Five minutes opening first 330 to 330 is a God candle.
+[00:33:42 -> 00:33:47] No, like 15 minutes you have to avoid Mendels and all like in gold.
+[00:33:47 -> 00:33:49] It is all up to you.
+[00:33:49 -> 00:33:51] If you want to wait till 15 minutes, wait till 15 minutes.
+[00:33:51 -> 00:33:56] You know, open, wake up at 345 and trade in Brahmamugurta, who cares?
+[00:33:56 -> 00:33:59] But I will not trade that.
+[00:33:59 -> 00:34:01] Mine is very clear.
+[00:34:01 -> 00:34:05] My timing candle 930 to 935 exactly matching my nifty also.
+[00:34:05 -> 00:34:07] So that I will trade, I will make money.
+[00:34:07 -> 00:34:11] Why the hell I should wake up at 345 and do all these kinds of nonsense?
+[00:34:11 -> 00:34:15] Sir, intraday...
+[00:34:15 -> 00:34:17] At 345 you do yoga.
+[00:34:17 -> 00:34:19] That is good for your body.
+[00:34:19 -> 00:34:22] No need to trade gold.
+[00:34:22 -> 00:34:27] Because when the timing candle is there to select, you can select any timing candle.
+[00:34:27 -> 00:34:28] No.
+[00:34:28 -> 00:34:32] You can come and select the timing candle at 12 o'clock.
+[00:34:32 -> 00:34:36] If you are an office goer, you come back and say that every day 8 o'clock,
+[00:34:36 -> 00:34:40] I will mark the high and low of the gold 8 to 805 candle,
+[00:34:40 -> 00:34:43] I will mark the high and low of the candle and then I will trade till 12 o'clock.
+[00:34:43 -> 00:34:44] Who cares?
+[00:34:44 -> 00:34:52] From the morning 315 to night 230, you can select any candle and trade.
+[00:34:52 -> 00:34:54] Market is going to give you money.
+[00:34:54 -> 00:35:04] Sir, one problem I faced while taking option calls in OFSS.
+[00:35:04 -> 00:35:06] The price was not responsive.
+[00:35:06 -> 00:35:08] Is it because of liquidity?
+[00:35:08 -> 00:35:13] I told very clearly right now concentrate only on the spot.
+[00:35:13 -> 00:35:17] Don't check what is happening in option.
+[00:35:17 -> 00:35:20] When I take the option subject, you will say sir,
+[00:35:20 -> 00:35:24] God candle or Guru candle, always only option strategy.
+[00:35:24 -> 00:35:27] Every day this is what is going to happen.
+[00:35:27 -> 00:35:29] Every day I am going to teach one new strategy.
+[00:35:29 -> 00:35:32] You will say sir, the first strategy, second strategy, I don't like sir.
+[00:35:32 -> 00:35:35] The third strategy, you don't know, next level.
+[00:35:35 -> 00:35:37] Then I will take the fourth seminar.
+[00:35:37 -> 00:35:40] Sir, fourth strategy is next to God sir.
+[00:35:40 -> 00:35:43] Every day this is what is going to happen.
+[00:35:43 -> 00:35:49] So after the 16th webinar or 17th webinar, you don't know which one to choose.
+[00:35:49 -> 00:35:53] All the 16 will be looking like Aishwarya Rai only.
+[00:35:53 -> 00:35:59] Sir, there is 5 minutes we can use for intraday, is it?
+[00:35:59 -> 00:36:01] 100% intraday.
+[00:36:01 -> 00:36:11] Because first lesson we were told, who you are, 1 minute and 3 minutes is intraday.
+[00:36:11 -> 00:36:16] This timing candle, that is trading based on the fortune signal.
+[00:36:16 -> 00:36:18] Don't mix both.
+[00:36:18 -> 00:36:22] If you want to follow only fortune signals, then you don't need the course also.
+[00:36:22 -> 00:36:23] You can go back.
+[00:36:23 -> 00:36:25] Go and do the homework in fortune signals.
+[00:36:25 -> 00:36:28] That will do wonder.
+[00:36:28 -> 00:36:33] Because many people have sent me the homework in magical candle.
+[00:36:33 -> 00:36:35] It has done extremely well.
+[00:36:35 -> 00:36:38] So for that there is no need of strategy.
+[00:36:38 -> 00:36:40] Magical candle is done.
+[00:36:40 -> 00:36:41] Life long you can trade magical candle.
+[00:36:41 -> 00:36:45] But the problem there, you need to be a member to get the fortune signal.
+[00:36:45 -> 00:36:46] Yes or no?
+[00:36:46 -> 00:36:49] Yes sir.
+[00:36:49 -> 00:36:50] Waste of time, no?
+[00:36:50 -> 00:36:51] Waste of money, no?
+[00:36:51 -> 00:36:54] Waste of money, no?
+[00:36:54 -> 00:36:55] Why you are doing that?
+[00:36:55 -> 00:36:58] Rather you do this, you don't need fortune signals here.
+[00:36:58 -> 00:37:02] Ram say you can trade on your own.
+[00:37:02 -> 00:37:04] No indicator, nothing.
+[00:37:04 -> 00:37:05] Your life is smooth.
+[00:37:05 -> 00:37:07] Yes sir, this is super.
+[00:37:07 -> 00:37:09] Ok, so it's your decision.
+[00:37:09 -> 00:37:13] So now in this case, suppose let's say I am using fortune signal.
+[00:37:13 -> 00:37:20] So I will go short only here, no?
+[00:37:20 -> 00:37:25] Yes or no?
+[00:37:25 -> 00:37:27] Yes sir.
+[00:37:27 -> 00:37:31] Because in 5 minutes it has given a sell only here and it broke and closed only here, no?
+[00:37:31 -> 00:37:34] Yes sir.
+[00:37:34 -> 00:37:36] Yes or no?
+[00:37:36 -> 00:37:37] Yes sir.
+[00:37:37 -> 00:37:38] Correct sir.
+[00:37:38 -> 00:37:43] But suppose if this candle, let's say this is the candle and previous day the market
+[00:37:43 -> 00:37:45] is in red color.
+[00:37:45 -> 00:37:51] In the sense the candles are red, then this gives more authenticity to go short, no?
+[00:37:51 -> 00:37:52] Yes.
+[00:37:52 -> 00:37:53] Yes.
+[00:37:53 -> 00:37:57] So using fortune signals also is having an advantage that I don't want to talk
+[00:37:57 -> 00:38:01] about now because if I take that chapter then you will be talking only about fortune
+[00:38:01 -> 00:38:02] signal.
+[00:38:02 -> 00:38:03] Now I don't want to go to that.
+[00:38:03 -> 00:38:06] So right now we are going to concentrate only on this.
+[00:38:06 -> 00:38:07] Now the omark is?
+[00:38:07 -> 00:38:09] The omark is?
+[00:38:09 -> 00:38:10] Timing candle.
+[00:38:10 -> 00:38:18] You already selected the candle, do the same omark in your stock and send me the
+[00:38:20 -> 00:38:23] last figure, whether it is profit or loss.
+[00:38:23 -> 00:38:24] Ok sir.
+[00:38:24 -> 00:38:32] So now when you are an intraday player, these three strategies are enough for your
+[00:38:32 -> 00:38:35] lifetime.
+[00:38:35 -> 00:38:37] Lifetime.
+[00:38:37 -> 00:38:40] You don't need any more strategies.
+[00:38:41 -> 00:38:46] For example if your capital is only 1 lakh and whatever strategy which I am going to
+[00:38:46 -> 00:38:49] teach from here on, you need little bit of more capital.
+[00:38:49 -> 00:38:56] So if your capital is only 1 lakh, kindly do the omark again and again and again and
+[00:38:56 -> 00:38:59] again in God candle, Guru candle, God candle, Guru candle, Nola strategy.
+[00:38:59 -> 00:39:03] Do again and again and again and again to get the conviction in your mind that
+[00:39:03 -> 00:39:07] yes this strategy is working and this is what I am going to follow, follow, follow,
+[00:39:07 -> 00:39:09] follow, follow, then follow it.
+[00:39:09 -> 00:39:11] Your life is set.
+[00:39:12 -> 00:39:24] We don't need any more Umarka. As I already told you that Muslim guy, he came and joined, the third webinar I think I took this strategy, the God candle, sorry, yeah, the God candle.
+[00:39:24 -> 00:39:36] After that he didn't attend any of my webinar. He said I am through. I am happy with my wife. I stay with my wife. I don't want Aishwarya Rai.
+[00:39:37 -> 00:39:54] Life is peaceful. Only if you have more alternatives, the lives will become difficult, yes or no? If you go to any shop and they say there is only one jeans available sir, that's all sold and you are desperate to buy now.
+[00:39:54 -> 00:40:12] That is the only jeans available. Your purchase will happen in two minutes. You are done. But if you take the ladies to any shop, they will be happy in this shop and they will select 20.
+[00:40:12 -> 00:40:23] Then they will check the next shop. Sir, keep this, I will come. So they will be roaming around the entire floor without buying even single kerchief also, yes or no?
+[00:40:23 -> 00:40:33] Why I am telling you this only, we people know that we are always standing or sitting outside the shopping mall and then these people will be roaming and wasting all our time.
+[00:40:33 -> 00:40:41] Finally they will come and say that this shopping mall is waste, we will go to the opposite shopping mall. Yes or no?
+[00:40:41 -> 00:40:55] Only blood for us, yes or no? Yes sir. But our things are not like that. We have only four colours. We can go and only four colour jeans, blue, black, maybe some other colour.
+[00:40:55 -> 00:41:09] So we are going to select and finish it in five minutes and come back and we are going to wear it, yes or no? So if you have lesser alternatives, your life will be peaceful? More alternatives problem?
+[00:41:09 -> 00:41:26] Understood. See the market is nothing but life. So you need to correlate everything to life, that's all. That is why I am correlating with your wife, whatever it is, so that you will understand immediately.
+[00:41:26 -> 00:41:46] So now this is the third strategy which you are going to do the focus. Now let's go to the next strategy. Now let's talk about how to trade gap up and gap down.
+[00:41:46 -> 00:41:59] Sir, how to make positional? That also we can tell sir. Positional what? This intraday ritual sir. Positional fifteen minutes.
+[00:41:59 -> 00:42:11] This is timing candle intraday finish. I will go to the positional, don't worry. I will go to the positional, don't worry. Right now it is only for intraday.
+[00:42:11 -> 00:42:21] I want to first finish the intraday ritual. Then I will come to positional, I will give you ten thousand strategies, you select which one you want to select. Now let's talk about gap up and gap down.
+[00:42:21 -> 00:42:41] Sir, one thing before that. So you are asking us to take one candle and it's like a school timing, just get rid of everything and stay with only one so that there won't be any other alternative or no other thought.
+[00:42:41 -> 00:42:55] If you just continue with that, it will give profit. That's it. There is no rule like anything, anything whichever you choose, only one for life.
+[00:42:55 -> 00:43:06] One life, one wife, katham. Stay with that. One strategy, entire market, katham.
+[00:43:06 -> 00:43:09] Thank you sir.
+[00:43:09 -> 00:43:23] Right, now let's talk about gap up and gap down. Very simple strategy I am going to teach you. Whenever the gap up or gap down happens, we need to apply the non-monkey strategy.
+[00:43:23 -> 00:43:42] What is this non-monkey strategy? The monkey will trade first to thirty minutes, yes or no? Yes or no?
+[00:43:42 -> 00:43:43] Yes sir.
+[00:43:43 -> 00:43:57] From 9.15 to 9.45 only monkey will trade. So then your non-monkey means you are going to trade after 9.45, finished gap up and gap down rule. Katham.
+[00:43:57 -> 00:44:10] It means what? If there is a market opens gap up or gap down, let's say tomorrow, I don't know, I think Dow Jones is down roughly around 220 points, I don't know what's going to happen.
+[00:44:10 -> 00:44:31] Let's say the market is opening, gap down 100 points, 200 points tomorrow, first 30 minutes, no trade, enjoy. Then after that mark the high and low of the first 30 minutes high and low, take the trade, finish, game over.
+[00:44:31 -> 00:44:46] If there is no gap up or gap down on that day, you can take the first 5 minutes candle or you can take the first 15 minutes candle, make the POB, that strategy I am going to teach you later, you can do that.
+[00:44:46 -> 00:44:57] But if it is a gap up, if it is a gap down, then first 30 minutes no trade, you can sleep. You can do more pranayama.
+[00:44:57 -> 00:45:02] Sir gap up and gap down means how many minimum points to consider?
+[00:45:02 -> 00:45:10] I will come to that, I will come to that. I know that you will come to that question, I know how to answer that. So first 30 minutes you should know how to keep quiet first.
+[00:45:10 -> 00:45:22] The market will do anything and everything in the first 30 minutes. It will even again jump also. After the 5 minutes gap up, let's say tomorrow, let's say tomorrow, it's going to be a gap down.
+[00:45:22 -> 00:45:34] Because I am holding short now, so I will be thinking only about short. So let's say the market is opening here. So suddenly, the market opened, gap down, go short here. Don't do all that.
+[00:45:34 -> 00:45:55] It may again take back and then it will do this. So after 30 minutes, mark the candle ILO fully. Then if it closes above, wait for the retracement, take the trade. If it closes below, wait for the retracement, take the trade and enjoy the entire day.
+[00:45:55 -> 00:46:20] Suppose if the market is going to trade within this 30 minutes ILO, 100% no trade. Normally now the operators what they are doing is they will keep this till up to 2.30, 2.45. Today that is what happened.
+[00:46:20 -> 00:46:38] Till 3 o'clock there is no movement. Yes or no? In Nifty, till 3 o'clock there is no movement. They are completely eating the premium and I think 24,400 put towards 4 rupees 45 paisa. From there it went to 60 rupees by the last 30 minutes.
+[00:46:38 -> 00:46:53] So after 30 minutes, suddenly they will bring one candle here. Then don't jump here. Your day is over, close the trade. They will again come back here and then they will close everything zero.
+[00:46:53 -> 00:47:12] So if it is going to trade within the 30 minutes ILO, it means it is for option writers, not for option buyers. You need to simply sleep. Learn how to sleep in the stock market. Nobody will teach this.
+[00:47:12 -> 00:47:22] They will always open your eyes fully. If possible keep three binoculars also and see, look out where you are going to get the opportunity.
+[00:47:22 -> 00:47:39] I went to the forex seminar in Dubai and wherever who ever attended that one, the teaching institute, they gave the invitation to come and learn a strategy.
+[00:47:39 -> 00:47:56] But the condition is we should not be a competitor. That is the condition. So me, Bagesh and Vinayak, we didn't represent a fortune signal so we went just like that and then we sat inside the training room.
+[00:47:56 -> 00:48:08] So first one hour he talked only about psychology. Excellent speech. One hour only about psychology. Then he talked about one brilliant strategy which is called SMA.
+[00:48:08 -> 00:48:21] SMA. For them SMA is equivalent to the top most strategy. Then think about their advanced strategy. If they talk about Ichimoku, then it is in Jupiter.
+[00:48:21 -> 00:48:29] If they talk about time cycle, then they are in Pluto itself. Then if they talk about advanced time cycle, they are in Andromeda.
+[00:48:29 -> 00:48:38] So they are thinking SMA itself is Jupiter. For us SMA, even my cat will trade SMA. Much better way.
+[00:48:38 -> 00:48:52] The cat is really very smart. She is here only. So she trades much better SMA. But they are saying that SMA is the top most strategy which you need to do.
+[00:48:52 -> 00:48:59] Then I said Bagesh come, we will leave. We are wasting our time. He said no no sir, lunch time we will leave. We will have the food and leave.
+[00:48:59 -> 00:49:15] So then I was waiting, waiting, waiting. Then to get, it is basically on the forehead. So he said you need, he has given the strategy and he said that we need to apply this strategy in 225 stocks.
+[00:49:17 -> 00:49:26] How many stocks? Including Forex, including you know 3 minutes, 5 minutes, 15 minutes intraday
+[00:49:26 -> 00:49:32] and you need to apply this in gold, silver, whatever commodities available, whatever Dow Jones available, crap available,
+[00:49:32 -> 00:49:36] you know all the US market, Nikkei, Gikai, all the indices you need to apply.
+[00:49:36 -> 00:49:41] Maybe you will get some kind of a trading opportunity, then you need to go and check that
+[00:49:41 -> 00:49:48] and you need to trade to make 20 dollars per day.
+[00:49:48 -> 00:49:57] Then I said Bagesh, right time to run now, because for 20 dollars, why you want to check 220 stocks?
+[00:49:57 -> 00:50:04] Why gold will not give? Gold will not give 20 dollars every day?
+[00:50:04 -> 00:50:14] Then everybody clapped, sir, beautiful sir, 20 dollars per day, marvelous.
+[00:50:14 -> 00:50:21] Okay, course fee 1.5 lakhs, in front of me 7 people joined.
+[00:50:21 -> 00:50:31] Then I came out, till before joining that seminar, I was in dilemma whether to open a, you know,
+[00:50:31 -> 00:50:37] we need to concentrate in Dubai or not or we need to concentrate other, you know, parts of the world or not.
+[00:50:37 -> 00:50:45] But once I attended that seminar, I came and said outside the door, Bagesh, we are doing this for us, full time.
+[00:50:45 -> 00:50:51] When they are thinking, when they are teaching that SMA is equivalent to Jupiter and in front of me,
+[00:50:51 -> 00:50:57] people are ready to pay 1.5 lakhs to learn, you know, this simple strategy.
+[00:50:57 -> 00:51:02] Our strategy is far more better. Yes, sir.
+[00:51:02 -> 00:51:09] So we are going for this. That is what is happening.
+[00:51:09 -> 00:51:17] If I talk about timing, see, when I did the seminar to a few people there and then Bagesh, you know, he has not talked to me.
+[00:51:17 -> 00:51:26] And the entire company people, including the CEO, CFO, those who are from UK, they all attended the introduction.
+[00:51:26 -> 00:51:30] When I conducted an introduction session without telling me, they all attended the introduction session.
+[00:51:30 -> 00:51:34] You all would have gone through my introduction session before I start the batch.
+[00:51:34 -> 00:51:37] So they all attended the introduction batch.
+[00:51:37 -> 00:51:44] They all sat in one room, including Bagesh, Vinayak and all the top most CEOs of that particular company whom we tied up with now.
+[00:51:44 -> 00:51:47] So they all attended the introduction batch.
+[00:51:47 -> 00:51:53] And once I finished the introduction stuff to the people, they gave only one thing to Bagesh.
+[00:51:53 -> 00:51:59] Bagesh, I think these strategies and all, I think it is gifted from alien itself.
+[00:51:59 -> 00:52:02] And this is all very advanced strategy.
+[00:52:02 -> 00:52:08] They are talking about my introduction webinar, not even the course.
+[00:52:10 -> 00:52:18] They are saying this is all very advanced. People cannot understand.
+[00:52:18 -> 00:52:21] What do you want me to say?
+[00:52:21 -> 00:52:28] So our people are much, much, Indians are much, much better than all those foreign people, those who are trading in the market.
+[00:52:28 -> 00:52:31] We are much brilliant.
+[00:52:31 -> 00:52:34] Because we know how to add 250 indicator in one chart.
+[00:52:34 -> 00:52:40] We know how to put the lines across the, you know, chart.
+[00:52:40 -> 00:52:45] And we know, we know how to create the volume profile this side, then, you know, another profile this side.
+[00:52:45 -> 00:52:49] And bottom RSI, Magni, Soccustics, Bollinger Band, you know, ADX, EDX in the Dow.
+[00:52:49 -> 00:52:53] And on the top of it, we will be having another 20 indicators on the top.
+[00:52:53 -> 00:52:55] So we are much, much better, yes or no?
+[00:52:55 -> 00:52:58] Yes, sir.
+[00:52:58 -> 00:53:01] Yes, sir.
+[00:53:01 -> 00:53:03] We are the worst.
+[00:53:03 -> 00:53:05] We are the worst.
+[00:53:05 -> 00:53:07] He is talking only about one SMA.
+[00:53:07 -> 00:53:11] We are adding 25 SMAs here, yes or no?
+[00:53:11 -> 00:53:14] Right? Anyway, fine.
+[00:53:14 -> 00:53:16] Forget that.
+[00:53:16 -> 00:53:19] So now, the gap up and gap down is very simple.
+[00:53:19 -> 00:53:23] People mark the first 30 minutes, high and low, and take the trade.
+[00:53:23 -> 00:53:26] Now, I'll give you one more addition into this.
+[00:53:26 -> 00:53:32] Suppose if the market is, let's say, opening tomorrow, the market opens here.
+[00:53:32 -> 00:53:38] It's a gap down.
+[00:53:38 -> 00:53:43] Now, sir, what is the point you will consider as, you know, gap down?
+[00:53:43 -> 00:53:50] Now, when it comes to index, when it comes to index, now, let's say we are at 25,000.
+[00:53:50 -> 00:53:55] 1% is 250.
+[00:53:55 -> 00:54:03] 0.5% we can consider as gap down or gap up.
+[00:54:03 -> 00:54:09] Understood now?
+[00:54:09 -> 00:54:13] 125 points above or below, we can consider this is gap up or gap down.
+[00:54:13 -> 00:54:16] Now, let's go to stocks.
+[00:54:16 -> 00:54:18] Let's go to stocks.
+[00:54:18 -> 00:54:27] When it comes to stock, the gap up or gap down is minimum 1.5% of the value of the stock.
+[00:54:29 -> 00:54:31] For example, Dixon.
+[00:54:31 -> 00:54:33] Dixon, let's say it is 12,000.
+[00:54:33 -> 00:54:36] What is 1%?
+[00:54:36 -> 00:54:40] What is 1.5%?
+[00:54:40 -> 00:54:45] 180.
+[00:54:45 -> 00:54:49] This is called gap up or gap down when it comes to stock.
+[00:54:49 -> 00:54:51] But you cannot apply the same thing to index.
+[00:54:51 -> 00:54:53] Then you are not going to trade at all.
+[00:54:53 -> 00:54:59] So we are maximum, we are saying 0.5% of the value of the index.
+[00:54:59 -> 00:55:02] We call it as a gap up or gap down.
+[00:55:02 -> 00:55:12] Now, the third point when it comes to gap up or gap down was suppose let's say tomorrow, this is the scenario, gap down.
+[00:55:12 -> 00:55:22] And we are going to analyze this gap down on the first five minutes candle.
+[00:55:22 -> 00:55:26] See, the trade will happen based on the 30 minutes candle.
+[00:55:26 -> 00:55:30] But the observation should happen on the first tick and why?
+[00:55:30 -> 00:55:44] Because if the market opens gap down and the open number is equal to low, then predominantly market bottomed out.
+[00:55:44 -> 00:55:56] If open is equal to low, then market bottomed out.
+[00:55:56 -> 00:56:02] It is not going to go further down.
+[00:56:02 -> 00:56:04] The bottom is going to go further down.
+[00:56:05 -> 00:56:10] The bottom is done, we can buy.
+[00:56:10 -> 00:56:15] When we can buy, only after the 30 minutes, I is crossed.
+[00:56:15 -> 00:56:17] Otherwise, no buy.
+[00:56:17 -> 00:56:20] But this will prevent you from going short.
+[00:56:20 -> 00:56:25] Because most of the people after the gap down, they will jump and sell.
+[00:56:25 -> 00:56:28] They will do whatever nonsense they want to do.
+[00:56:28 -> 00:56:31] That we should not do.
+[00:56:31 -> 00:56:34] If it is going to be the open is equal to low.
+[00:56:34 -> 00:56:37] I will show the example, what is open is equal to low, what is open is equal to high.
+[00:56:37 -> 00:56:38] I will show the example.
+[00:56:38 -> 00:56:44] But if it is going to be open is equal to low, then we should not sell the market.
+[00:56:44 -> 00:56:46] We need to keep quiet.
+[00:56:46 -> 00:56:50] Sir, open is equal to low in very first minute candle.
+[00:56:50 -> 00:56:52] Five minutes candle.
+[00:56:52 -> 00:56:54] Five minutes, right.
+[00:56:54 -> 00:56:55] Okay.
+[00:56:55 -> 00:56:58] Then mark the 30 minutes candle high and low.
+[00:56:58 -> 00:57:02] Maybe the five minutes candle low, maybe another candle here, another candle here, another candle here, another candle here.
+[00:57:02 -> 00:57:06] So then mark the higher low of the first 30 minutes candle, then follow the rule.
+[00:57:06 -> 00:57:08] Now let us say tomorrow gap up.
+[00:57:08 -> 00:57:15] And it is 0.5% of the index value.
+[00:57:15 -> 00:57:18] Let us say it is opening 150 points gap up tomorrow.
+[00:57:18 -> 00:57:23] If open is equal to high, do not buy.
+[00:57:23 -> 00:57:27] Because the top is already happened.
+[00:57:27 -> 00:57:31] Because the top is already happened.
+[00:57:31 -> 00:57:33] So no buy.
+[00:57:33 -> 00:57:34] People what they will do?
+[00:57:34 -> 00:57:37] Once the market open gap up, jump and buy.
+[00:57:37 -> 00:57:38] Yes or no?
+[00:57:38 -> 00:57:41] How many of you made the mistakes in your life like this?
+[00:57:41 -> 00:57:44] The monkey will jump.
+[00:57:44 -> 00:57:45] FOMO.
+[00:57:45 -> 00:57:48] The market is going to go to 500 points.
+[00:57:48 -> 00:57:49] First jump now.
+[00:57:49 -> 00:57:51] Later on we will think anything.
+[00:57:51 -> 00:57:56] The monkey will jump there and buy.
+[00:57:56 -> 00:58:02] After that the market will, monkey will cry.
+[00:58:02 -> 00:58:09] So if open is equal to high, do not buy.
+[00:58:09 -> 00:58:19] If open is equal to low on the gap down, then do not sell.
+[00:58:19 -> 00:58:28] If open is equal to low, sell the puttu.
+[00:58:28 -> 00:58:32] If open is equal to high, sell the call.
+[00:58:32 -> 00:58:33] Finished.
+[00:58:33 -> 00:58:37] Stop loss.
+[00:58:37 -> 00:58:38] Stop loss.
+[00:58:38 -> 00:58:41] Keep quiet.
+[00:58:41 -> 00:58:42] Keep quiet.
+[00:58:42 -> 00:58:52] Once after 30 minutes, if it goes down below this first 5 minutes candle, then close your position.
+[00:58:52 -> 00:58:53] Stop loss trigger.
+[00:58:53 -> 00:59:04] Otherwise, keep quiet and it will automatically try to go above or it will try to do something like this and you are going to make the entire money if you sell the puttu.
+[00:59:09 -> 00:59:16] If you sell the put, so now let us go and check what is open is equal to high or open is equal
+[00:59:16 -> 00:59:17] to low, very simple.
+[00:59:17 -> 00:59:23] Okay, now let us take this, this is the gap up, yes or no?
+[00:59:23 -> 00:59:26] Yes.
+[00:59:26 -> 00:59:27] Yes sir.
+[00:59:27 -> 00:59:35] Now, I am going to put the cursor here, now watch here, watch here, I am going to
+[00:59:35 -> 00:59:45] put the cursor now, what is the open and what is the high, both are same?
+[00:59:45 -> 00:59:46] Same sir.
+[00:59:47 -> 00:59:49] That is called open is equal to high.
+[00:59:49 -> 01:00:02] Now, let us go and check some other option, open is equal to low, you will get this
+[01:00:02 -> 01:00:07] in stocks you know, normally in index very difficult, but if you go to stocks you will
+[01:00:07 -> 01:00:11] get lot of open is equal to high and open is equal to low on the opening candle,
+[01:00:11 -> 01:00:17] so that you can easily trade those candles and okay, this is also open is equal to
+[01:00:17 -> 01:00:21] high, gap up, open is equal to high and.
+[01:00:21 -> 01:00:23] Sir, first June.
+[01:00:23 -> 01:00:24] First June.
+[01:00:24 -> 01:00:43] First June, okay, thank you, thank you, first June, no baba, this is not open is equal
+[01:00:43 -> 01:00:48] to low, no, the wick is there, no, if the wick is there then it is not open is
+[01:00:48 -> 01:00:56] equal to high or open is equal to low, wait, wait, wait, I will get you, don't
+[01:00:56 -> 01:00:57] worry.
+[01:00:57 -> 01:00:59] Sorry, sorry, second June, second June, sorry.
+[01:00:59 -> 01:01:13] No boss, where open is equal to low, open is different, low is different, no?
+[01:01:13 -> 01:01:28] See if you see here, when I put the cursor there, the open is different and the low is
+[01:01:28 -> 01:01:29] different, no?
+[01:01:29 -> 01:01:31] Roughly around 30 rupees difference, no?
+[01:01:31 -> 01:01:34] 30 is not open is equal to higher.
+[01:01:34 -> 01:01:39] Now let's go to BSE, we will click one stock and we will check.
+[01:01:39 -> 01:01:44] We have to see gap up and gap down condition also, right?
+[01:01:44 -> 01:02:05] Yeah, yeah, yeah, okay, maybe even here it is not open is equal to low.
+[01:02:05 -> 01:02:09] It is not open is equal to high.
+[01:02:09 -> 01:02:10] First December.
+[01:02:10 -> 01:02:13] First December of what?
+[01:02:13 -> 01:02:15] Oh, okay, first December of November.
+[01:02:15 -> 01:02:16] 25.
+[01:02:16 -> 01:02:18] 25.
+[01:02:18 -> 01:02:29] Okay, first December, why first December market made the top, you know that?
+[01:02:29 -> 01:02:37] Why first December market made the top?
+[01:02:37 -> 01:02:39] It's my birthday.
+[01:02:39 -> 01:02:48] It's my birthday, okay, but anyway, this is not open is equal to high or open is
+[01:02:48 -> 01:02:49] equal to low.
+[01:02:49 -> 01:02:56] There was a little bit, you know, wick is there, so this is not open is equal to high
+[01:02:56 -> 01:02:57] or low.
+[01:02:57 -> 01:03:02] But anyway, if open is equal to low means then there should not be any low difference
+[01:03:02 -> 01:03:04] between the open and the low.
+[01:03:04 -> 01:03:06] And there are a lot of screeners.com is there.
+[01:03:06 -> 01:03:10] If you go and put open is equal to high, open is equal to low, it will give you
+[01:03:10 -> 01:03:14] at 9.15 itself, which are all the stocks are open is equal to high, which are all
+[01:03:14 -> 01:03:16] the stocks are open is equal to low, you will get it.
+[01:03:16 -> 01:03:19] But anyway, you are going to trade only one.
+[01:03:19 -> 01:03:22] No, you don't need any more, you know.
+[01:03:22 -> 01:03:23] Okay.
+[01:03:23 -> 01:03:25] How did you learn all this?
+[01:03:25 -> 01:03:26] Enough, enough, enough, enough.
+[01:03:26 -> 01:03:28] If you understood your thing, enough.
+[01:03:28 -> 01:03:30] I don't need to go and show the example.
+[01:03:30 -> 01:03:33] So, the gap up and gap down is very simple.
+[01:03:33 -> 01:03:39] If it is going to open gap up or a gap down, first five minutes we are going
+[01:03:39 -> 01:03:43] to check what is open is equal to high or open is equal to low.
+[01:03:43 -> 01:03:48] If open is equal to high, then no buy till it breaks out.
+[01:03:48 -> 01:03:53] If open is equal to low, don't sell till it breaks down the first five minutes
+[01:03:53 -> 01:03:54] candle.
+[01:03:54 -> 01:03:58] Then after that, keep quiet for the first 30 minutes, mark the high and low,
+[01:03:58 -> 01:03:59] take the time.
+[01:03:59 -> 01:04:01] There is one more rule is also there.
+[01:04:01 -> 01:04:04] If is equal to open is equal to high or open is equal to low.
+[01:04:04 -> 01:04:08] So now I will tell this, but sometimes it work.
+[01:04:08 -> 01:04:14] Otherwise, sometimes it doesn't work because after the gap up, after the gap
+[01:04:14 -> 01:04:19] up, our monkey will be running here and there to trade.
+[01:04:19 -> 01:04:25] The monkey will be running here and there to trade.
+[01:04:25 -> 01:04:28] So now I'm going to give you one simple strategy.
+[01:04:28 -> 01:04:30] Check whether it will work or not.
+[01:04:30 -> 01:04:36] If it works, you are able to get the early entry rather than waiting till 9.30
+[01:04:36 -> 01:04:38] or 9.45.
+[01:04:38 -> 01:04:39] Sorry, 9.45.
+[01:04:39 -> 01:04:42] You can get an early entry.
+[01:04:42 -> 01:04:44] Now how to get the early entry?
+[01:04:44 -> 01:04:46] Now this is the first five minutes candle.
+[01:04:46 -> 01:04:47] Correct.
+[01:04:47 -> 01:04:53] And there is a gap up.
+[01:04:53 -> 01:04:58] Now forget the first five minutes candle, concentrate on the second five minutes
+[01:04:58 -> 01:04:59] candle.
+[01:04:59 -> 01:05:09] The second five minutes candle should be within the first five minutes candle.
+[01:05:09 -> 01:05:10] That is the condition.
+[01:05:10 -> 01:05:20] It should be an inside bar within the first five minutes candle.
+[01:05:20 -> 01:05:21] Understood?
+[01:05:21 -> 01:05:22] Yes, sir.
+[01:05:22 -> 01:05:29] If yes, if yes, then mark this candle iron low.
+[01:05:29 -> 01:05:33] Take the entry.
+[01:05:33 -> 01:05:39] But in this case, what happened after that it closed above.
+[01:05:39 -> 01:05:40] Yes or no?
+[01:05:40 -> 01:05:42] Yes, sir.
+[01:05:42 -> 01:05:44] You went long on the retracement.
+[01:05:44 -> 01:05:47] Stop loss triggered.
+[01:05:47 -> 01:05:50] Then again, you went short here.
+[01:05:50 -> 01:05:53] You made entire money.
+[01:05:53 -> 01:05:54] Good.
+[01:05:54 -> 01:05:55] Good.
+[01:05:55 -> 01:06:01] But sometimes what happens, this candle iron low, the market will not break out.
+[01:06:01 -> 01:06:06] So that now the stop loss is only this candle iron low.
+[01:06:06 -> 01:06:10] Yes or no?
+[01:06:10 -> 01:06:14] So we are not going to keep this candle iron low as a stop loss.
+[01:06:14 -> 01:06:17] We can trade the second candle iron low.
+[01:06:17 -> 01:06:24] Condition is this second candle should be within the first candle iron low.
+[01:06:24 -> 01:06:27] That is the condition.
+[01:06:27 -> 01:06:32] If the second candle is below here, then this condition is nullified.
+[01:06:32 -> 01:06:37] You need to keep quiet till 3, sorry, first 30 minutes you need to keep quiet.
+[01:06:37 -> 01:06:43] If the second candle is going to be within the first candle iron low, which we call
+[01:06:43 -> 01:06:48] it as an inside bar pattern, it means what?
+[01:06:48 -> 01:06:50] The inside bar pattern is nothing.
+[01:06:50 -> 01:06:55] This is the mother candle and this is the child candle.
+[01:06:55 -> 01:06:59] The child is always within the mother.
+[01:06:59 -> 01:07:04] So possibility that the child will break out the mother or break down the mother
+[01:07:04 -> 01:07:07] and it will try to go outside.
+[01:07:07 -> 01:07:10] That is the meaning of the inside bar pattern.
+[01:07:10 -> 01:07:19] If the second candle is going to be within the first candle iron low, then mark the
+[01:07:19 -> 01:07:24] second candle iron low and try to take the trade so that your stop loss will be
+[01:07:24 -> 01:07:25] small.
+[01:07:27 -> 01:07:36] But the best of the best is to keep quiet till 9.45 and be with the market and enjoy
+[01:07:36 -> 01:07:37] the show.
+[01:07:37 -> 01:07:42] Now let us say, let us take, this is more or less little bit gap down.
+[01:07:42 -> 01:07:43] Let us take this.
+[01:07:43 -> 01:07:44] Now what happened here?
+[01:07:44 -> 01:07:56] This is the first candle and open is equal to low.
+[01:07:56 -> 01:08:01] Not open is equal to low.
+[01:08:01 -> 01:08:02] Now what happened?
+[01:08:02 -> 01:08:05] After that, the second candle came out.
+[01:08:05 -> 01:08:08] Yes or no?
+[01:08:08 -> 01:08:11] Second candle came out of the first candle.
+[01:08:11 -> 01:08:13] So this is nullified.
+[01:08:13 -> 01:08:14] You cannot trade.
+[01:08:14 -> 01:08:15] So now what you need to do?
+[01:08:15 -> 01:08:19] You need to wait till 9.45 candle.
+[01:08:19 -> 01:08:26] Now mark the iron low and take the trade.
+[01:08:26 -> 01:08:31] In this case, in case if you traded, you would have lost your money because this
+[01:08:31 -> 01:08:35] candle iron low is more than 150 points.
+[01:08:35 -> 01:08:37] No trade.
+[01:08:37 -> 01:08:42] Whenever the candle is very big, immediately close the system.
+[01:08:42 -> 01:08:48] Try to trade only the small gap up and gap down candle.
+[01:08:48 -> 01:08:50] That is where you are going to make money.
+[01:08:50 -> 01:08:55] Hardly you will get four trading days like this in a month.
+[01:08:55 -> 01:09:00] That four trading days in a month will give you more money rather than trading
+[01:09:00 -> 01:09:01] 20 days.
+[01:09:01 -> 01:09:04] Or 22 days in a month.
+[01:09:04 -> 01:09:06] 18 days you can sleep.
+[01:09:06 -> 01:09:12] Without sleeping pill we can sleep.
+[01:09:12 -> 01:09:15] Because market always gives sleeping pills.
+[01:09:15 -> 01:09:17] Free of cost.
+[01:09:17 -> 01:09:20] You don't need to buy.
+[01:09:20 -> 01:09:23] Free of cost it will give you.
+[01:09:23 -> 01:09:25] It will say don't trade today my son.
+[01:09:25 -> 01:09:28] Take rest. Take rest.
+[01:09:28 -> 01:09:30] Whenever I am coming to your condition
+[01:09:30 -> 01:09:32] then trade. Till that time relax yourself.
+[01:09:32 -> 01:09:35] That is what market telling.
+[01:09:35 -> 01:09:37] But we are not here to listen to all that.
+[01:09:37 -> 01:09:39] Bloody I want to jump trade.
+[01:09:39 -> 01:09:41] Here I will go and jump.
+[01:09:41 -> 01:09:43] Second candle below. Jump. Trade.
+[01:09:43 -> 01:09:45] Go short. Go high. Blah blah blah.
+[01:09:45 -> 01:09:47] Finally loop loss.
+[01:09:47 -> 01:09:50] So now let us go and check any other.
+[01:09:50 -> 01:09:52] Now let us take this
+[01:09:52 -> 01:09:54] gap of candle.
+[01:09:54 -> 01:09:56] Wait wait wait.
+[01:09:56 -> 01:09:58] September 2025.
+[01:09:58 -> 01:10:02] I will come to you. Just wait.
+[01:10:02 -> 01:10:04] Now this is the gap of candle.
+[01:10:04 -> 01:10:07] And the second candle rule
+[01:10:07 -> 01:10:09] is nullified here.
+[01:10:09 -> 01:10:11] Because the second candle went outside
+[01:10:11 -> 01:10:13] the first candle. So that candle
+[01:10:13 -> 01:10:15] high and low is nullified.
+[01:10:15 -> 01:10:17] So now we are going to mark
+[01:10:17 -> 01:10:19] the first 30 minutes high and
+[01:10:19 -> 01:10:23] low. This is the first 30
+[01:10:23 -> 01:10:25] minutes high and low. And
+[01:10:25 -> 01:10:28] if you take the difference
+[01:10:28 -> 01:10:30] between this is more or less okay.
+[01:10:30 -> 01:10:32] 60 points is more or less okay.
+[01:10:32 -> 01:10:34] So now you went short. Again
+[01:10:34 -> 01:10:36] it went up and your stop loss got triggered.
+[01:10:36 -> 01:10:41] Fine. No problem.
+[01:10:41 -> 01:10:43] Now again let us go to the next gap up or gap
+[01:10:43 -> 01:10:45] down. So now this one we can take
+[01:10:45 -> 01:10:47] 16th December.
+[01:10:47 -> 01:10:49] Now open is equal to I.
+[01:10:49 -> 01:10:51] So now we know very clearly
+[01:10:51 -> 01:10:53] if open is equal
+[01:10:53 -> 01:10:55] to I we need to trade.
+[01:10:55 -> 01:10:58] We need to trade
+[01:10:58 -> 01:11:00] on the sell side not on the buy
+[01:11:00 -> 01:11:02] side. Because this is open is equal to
+[01:11:02 -> 01:11:04] I. Open is
+[01:11:04 -> 01:11:07] equal to I.
+[01:11:07 -> 01:11:09] Means no buy.
+[01:11:09 -> 01:11:12] Yes or no? Yes or no?
+[01:11:12 -> 01:11:14] Yes sir. Yes sir.
+[01:11:14 -> 01:11:16] And now this candle high and low is roughly around
+[01:11:16 -> 01:11:18] 60 points. Yes or no?
+[01:11:18 -> 01:11:20] Yes. Yes sir. Now what
+[01:11:20 -> 01:11:22] we can do? We are going to check the
+[01:11:22 -> 01:11:24] second candle. The second candle is
+[01:11:24 -> 01:11:26] within the first candle high and low.
+[01:11:26 -> 01:11:28] Yes or no? Yes.
+[01:11:28 -> 01:11:31] Yes. So now
+[01:11:31 -> 01:11:33] we are going to bring down
+[01:11:33 -> 01:11:35] here and
+[01:11:35 -> 01:11:37] we are going to take it up to here.
+[01:11:37 -> 01:11:39] Now we are going to trade this candle. Now the
+[01:11:39 -> 01:11:41] stop loss has come down to 20
+[01:11:41 -> 01:11:43] points. Yes or no? Yes.
+[01:11:43 -> 01:11:46] So now it closed below.
+[01:11:46 -> 01:11:48] Go short. You can keep maybe
+[01:11:48 -> 01:11:50] half candle of this as a stop loss
+[01:11:50 -> 01:11:52] or any candle closest above this as a
+[01:11:52 -> 01:11:54] stop loss and you can enjoy the
+[01:11:54 -> 01:11:56] full trade on the downside and
+[01:11:56 -> 01:11:58] be happy.
+[01:11:58 -> 01:12:01] Up to 315 sir.
+[01:12:01 -> 01:12:03] Of course yes.
+[01:12:03 -> 01:12:05] Okay sir. So what is the reason
+[01:12:05 -> 01:12:07] to be on the sell side because of the
+[01:12:07 -> 01:12:09] moment? What is the reason to be
+[01:12:09 -> 01:12:11] on the sell side not buy?
+[01:12:11 -> 01:12:14] So you are sleeping for the last
+[01:12:14 -> 01:12:16] 45 minutes you are sleeping.
+[01:12:16 -> 01:12:20] 45 minutes you are sleeping.
+[01:12:20 -> 01:12:23] No sir. If open is equal to
+[01:12:23 -> 01:12:25] high you set sell side.
+[01:12:26 -> 01:12:28] That is what I am doing. I am saying.
+[01:12:28 -> 01:12:30] But what is the reason? Any reason particularly?
+[01:12:30 -> 01:12:32] That is what I said. If the open is
+[01:12:32 -> 01:12:34] equal to high market will not go
+[01:12:34 -> 01:12:36] up. It will tends to go down only.
+[01:12:36 -> 01:12:40] Most of the time this happens.
+[01:12:40 -> 01:12:44] If the market
+[01:12:44 -> 01:12:46] is gapped on. If it is giving the open
+[01:12:46 -> 01:12:48] is equal to low it means that all the sellers
+[01:12:48 -> 01:12:50] are arrested there. It is going to go up only.
+[01:12:50 -> 01:12:53] If the gap of open is
+[01:12:53 -> 01:12:55] equal to high all the buyers are trapped
+[01:12:55 -> 01:12:57] there itself. Market will come down.
+[01:12:57 -> 01:13:00] So the first five minutes
+[01:13:00 -> 01:13:02] candle will give you all the indication
+[01:13:02 -> 01:13:06] to trade the whole day.
+[01:13:06 -> 01:13:08] The first five minutes of the month
+[01:13:08 -> 01:13:10] the first five minutes candle
+[01:13:10 -> 01:13:12] of the month will
+[01:13:12 -> 01:13:14] give you the direction for the entire month.
+[01:13:14 -> 01:13:17] Only that first five
+[01:13:17 -> 01:13:21] minutes candle of the month
+[01:13:21 -> 01:13:23] will give the entire direction of the month.
+[01:13:23 -> 01:13:25] If that first five minutes candle of the
+[01:13:25 -> 01:13:27] month if it is going to be
+[01:13:27 -> 01:13:29] open is equal to high or open is
+[01:13:29 -> 01:13:31] equal to low. If it is open is equal
+[01:13:31 -> 01:13:33] to low that is the bottom of the month.
+[01:13:33 -> 01:13:36] If open is equal to high on
+[01:13:36 -> 01:13:38] the first day of the month that will be the top
+[01:13:38 -> 01:13:40] of the month. You can sell it and
+[01:13:40 -> 01:13:43] you can sell it. These are all simple
+[01:13:43 -> 01:13:45] simple ideas market is giving us.
+[01:13:45 -> 01:13:47] But we are not taking it.
+[01:13:47 -> 01:13:49] We want only complicated systems.
+[01:13:49 -> 01:13:52] Sir I have
+[01:13:52 -> 01:13:54] a question sir. Wait
+[01:13:54 -> 01:13:56] now you understood this. Now
+[01:13:56 -> 01:13:58] raise your hand and ask your questions.
+[01:13:58 -> 01:14:00] I am ready to answer.
+[01:14:00 -> 01:14:08] Okay boss go ahead.
+[01:14:08 -> 01:14:10] Yes sir. So this strategy was amazing sir.
+[01:14:10 -> 01:14:12] So I was like wondering to find out
+[01:14:12 -> 01:14:14] like I have an example. So in the
+[01:14:14 -> 01:14:16] 30 April 2026
+[01:14:16 -> 01:14:19] nifty candle
+[01:14:19 -> 01:14:21] if you take that is open
+[01:14:21 -> 01:14:23] is equal to high sir. So in
+[01:14:23 -> 01:14:25] that the market went down.
+[01:14:25 -> 01:14:27] No no wait wait. Which candle?
+[01:14:27 -> 01:14:29] It is 30 April
+[01:14:29 -> 01:14:32] 2026. 30
+[01:14:32 -> 01:14:34] April? Yes sir 30 April sir.
+[01:14:34 -> 01:14:44] Yeah. Yeah. So
+[01:14:44 -> 01:14:46] this one this is like
+[01:14:46 -> 01:14:48] open is equal to high sir. So
+[01:14:48 -> 01:14:50] as per calculations we should
+[01:14:50 -> 01:14:52] not go long. So we
+[01:14:52 -> 01:14:54] should go short. That is what
+[01:14:54 -> 01:14:56] this can you explain like
+[01:14:56 -> 01:14:58] where we can go.
+[01:14:58 -> 01:15:00] Correct. Correct. Now
+[01:15:00 -> 01:15:02] this is the first five minutes candle open is equal to high.
+[01:15:02 -> 01:15:04] Correct? Yes sir.
+[01:15:04 -> 01:15:06] Now in case if I want to trade
+[01:15:06 -> 01:15:08] the second candle also the second candle went
+[01:15:08 -> 01:15:10] outside the first candle. Yes?
+[01:15:10 -> 01:15:12] Yes sir not a child. So that system
+[01:15:12 -> 01:15:14] that way of trading
+[01:15:14 -> 01:15:16] is nullified. So now we need to
+[01:15:16 -> 01:15:18] bring it down to the 30 minutes candle
+[01:15:18 -> 01:15:20] high end. Now this is the 30 minutes candle high end
+[01:15:20 -> 01:15:22] yes or no? Correct sir.
+[01:15:22 -> 01:15:24] Now it closed below
+[01:15:24 -> 01:15:26] wait for it to come and touch the
+[01:15:26 -> 01:15:28] retracement. Go short here
+[01:15:28 -> 01:15:30] your stop loss triggered here. Got it?
+[01:15:30 -> 01:15:32] Yes sir. That's all.
+[01:15:32 -> 01:15:34] So this is what expected from
+[01:15:34 -> 01:15:36] the. No sir but
+[01:15:36 -> 01:15:38] here you know this range is more than
+[01:15:38 -> 01:15:40] 150. So you should not trade
+[01:15:40 -> 01:15:42] this no? If you
+[01:15:42 -> 01:15:44] think that is the condition
+[01:15:44 -> 01:15:46] if you are making as that is the condition
+[01:15:46 -> 01:15:48] then no trade. Yes sir.
+[01:15:48 -> 01:15:50] Now clearly understood the
+[01:15:50 -> 01:15:52] rules sir. Then no trade. Okay.
+[01:15:52 -> 01:15:54] Now let's talk about this one.
+[01:15:54 -> 01:15:56] This is the gap up. But
+[01:15:56 -> 01:15:58] there is no open is equal to high or open
+[01:15:58 -> 01:16:02] is equal to low. Yes or no?
+[01:16:02 -> 01:16:05] Yes sir. No. So in this
+[01:16:05 -> 01:16:07] case what we need to do 100 percent
+[01:16:07 -> 01:16:09] we need to wait for the first 30 minutes candle
+[01:16:09 -> 01:16:13] high and low only and trade. Got it?
+[01:16:13 -> 01:16:15] Yes sir. Thank you sir.
+[01:16:15 -> 01:16:18] Sir
+[01:16:18 -> 01:16:25] before gap
+[01:16:25 -> 01:16:27] up strategy
+[01:16:27 -> 01:16:29] we said we will trade
+[01:16:29 -> 01:16:31] only after 9
+[01:16:31 -> 01:16:33] 45 and select a particular
+[01:16:33 -> 01:16:35] candle. That is separate
+[01:16:35 -> 01:16:37] strategy. This is separate
+[01:16:37 -> 01:16:39] strategy. No. What I wanted to ask
+[01:16:39 -> 01:16:41] is irrespective of a gap up
+[01:16:41 -> 01:16:43] and gap down can we still
+[01:16:43 -> 01:16:45] stick to that same candle
+[01:16:45 -> 01:16:47] and trade? You don't care
+[01:16:47 -> 01:16:49] about that. You care only about your
+[01:16:49 -> 01:16:51] timing candle. You don't care about
+[01:16:51 -> 01:16:55] Yes. That is what I
+[01:16:55 -> 01:16:58] was asking.
+[01:16:58 -> 01:17:00] Thank you.
+[01:17:00 -> 01:17:06] Mandan.
+[01:17:06 -> 01:17:08] So my question is
+[01:17:08 -> 01:17:10] you mentioned that
+[01:17:10 -> 01:17:12] to sell the
+[01:17:12 -> 01:17:14] put and call. I need to know in this strategy
+[01:17:14 -> 01:17:16] we can buy options as well.
+[01:17:16 -> 01:17:18] But if the market is going to do this
+[01:17:18 -> 01:17:23] then what you are going to do? Okay.
+[01:17:23 -> 01:17:25] Only option selling we can do.
+[01:17:25 -> 01:17:28] Are you going to make money?
+[01:17:28 -> 01:17:31] No sir.
+[01:17:31 -> 01:17:33] If it breaks out go and buy the
+[01:17:33 -> 01:17:35] call. If it breaks down go and buy the put.
+[01:17:35 -> 01:17:38] Understood?
+[01:17:38 -> 01:17:40] In between no trade. Otherwise
+[01:17:40 -> 01:17:42] it is for option seller.
+[01:17:42 -> 01:17:44] Sunil.
+[01:17:44 -> 01:17:49] Sunil.
+[01:17:49 -> 01:17:53] Sunil.
+[01:17:53 -> 01:17:57] Ya.
+[01:17:57 -> 01:18:00] Ya boss.
+[01:18:00 -> 01:18:03] Sashank.
+[01:18:03 -> 01:18:05] Sir actually
+[01:18:05 -> 01:18:07] I want to make some points clear
+[01:18:07 -> 01:18:09] that in this gap down opening
+[01:18:09 -> 01:18:11] the first point is that
+[01:18:11 -> 01:18:13] the gap down should not be
+[01:18:13 -> 01:18:15] more than
+[01:18:15 -> 01:18:17] it should be more than 0.5%
+[01:18:17 -> 01:18:19] of the previous recluse.
+[01:18:19 -> 01:18:21] No no no.
+[01:18:21 -> 01:18:23] From the price
+[01:18:23 -> 01:18:25] of the stock.
+[01:18:25 -> 01:18:27] From the price of the stock.
+[01:18:27 -> 01:18:29] Then?
+[01:18:29 -> 01:18:31] And secondly if
+[01:18:31 -> 01:18:33] open is not equal to high or open is
+[01:18:33 -> 01:18:35] not equal to low. Then we
+[01:18:35 -> 01:18:37] have to wait for 30 minutes
+[01:18:37 -> 01:18:39] and mark the high and
+[01:18:39 -> 01:18:41] low of these.
+[01:18:41 -> 01:18:43] What should be
+[01:18:43 -> 01:18:45] the next criteria? What should be the
+[01:18:45 -> 01:18:47] range in which we should trade and
+[01:18:47 -> 01:18:49] what should be that we should not trade?
+[01:18:49 -> 01:18:51] If the range is more than 150 no trade no?
+[01:18:51 -> 01:18:53] Okay.
+[01:18:54 -> 01:19:20] Sir, for the timing candle, in case we achieve a stop loss, how many times could we take
+[01:19:20 -> 01:19:21] the trades?
+[01:19:22 -> 01:19:26] In this case, if it is a five minute candle, maximum three trades alone.
+[01:19:26 -> 01:19:27] Okay, three trades.
+[01:19:27 -> 01:19:28] Okay, sir.
+[01:19:28 -> 01:19:29] Got it, sir.
+[01:19:29 -> 01:19:30] Thank you.
+[01:19:30 -> 01:19:33] Shiva.
+[01:19:33 -> 01:19:36] Shiva.
+[01:19:36 -> 01:19:37] Sir, please explain.
+[01:19:37 -> 01:19:38] Maarthi today trades, sir.
+[01:19:38 -> 01:19:39] Got you strategy.
+[01:19:39 -> 01:19:40] Got strategy, yeah.
+[01:19:40 -> 01:19:41] Yes, sir.
+[01:19:41 -> 01:19:42] My humble request, switch off your video, otherwise put the shirt next time.
+[01:19:42 -> 01:19:43] Video.
+[01:19:43 -> 01:19:44] Because ladies are there.
+[01:19:44 -> 01:19:45] Okay.
+[01:19:45 -> 01:19:46] They should not feel that suddenly it creates a problem.
+[01:19:47 -> 01:19:48] I understood.
+[01:19:48 -> 01:20:06] See, your thing was only for your wife, not for others.
+[01:20:06 -> 01:20:07] That you should understand.
+[01:20:07 -> 01:20:08] Okay.
+[01:20:08 -> 01:20:09] Now, tell me.
+[01:20:09 -> 01:20:12] Which one you want?
+[01:20:12 -> 01:20:14] Sir, from morning to today trades, sir.
+[01:20:14 -> 01:20:15] Okay.
+[01:20:15 -> 01:20:17] Got strategy.
+[01:20:17 -> 01:20:18] Guru strategy.
+[01:20:18 -> 01:20:19] Which strategy you want?
+[01:20:19 -> 01:20:20] Got strategy, sir.
+[01:20:20 -> 01:20:21] Right.
+[01:20:21 -> 01:20:55] Now, tell me. I am not going to teach you anything. Now, you are going to tell me now.
+[01:20:55 -> 01:20:58] Okay. I mark the high and low of the candy. Now, tell me what you will do first.
+[01:21:03 -> 01:21:07] Tell me, sir. First, retrace the first candle.
+[01:21:11 -> 01:21:15] The red candle, cross the red line, bottom of the island.
+[01:21:15 -> 01:21:22] Okay. Then retrace the green line. Go to short.
+[01:21:23 -> 01:21:25] Okay. Go short. Correct. Next.
+[01:21:27 -> 01:21:32] Then, we stop-loss at the blue line.
+[01:21:32 -> 01:21:33] Where are you from?
+[01:21:34 -> 01:21:35] I am from Mahindra, sir.
+[01:21:40 -> 01:21:42] Okay. Overall, carry on.
+[01:21:46 -> 01:21:49] So now, my next question. You went short here.
+[01:21:51 -> 01:21:54] Now, one candle closed above. Whether my stop-loss got hit?
+[01:21:58 -> 01:21:59] Answer my question.
+[01:22:03 -> 01:22:07] Whether my stop-loss got hit? Shiva.
+[01:22:15 -> 01:22:16] Okay. Tejas, what is your doubt?
+[01:22:20 -> 01:22:28] My doubt is when it is a 5-minute candle and we select 945, 30-minute candle,
+[01:22:29 -> 01:22:32] then what will be our stop-loss?
+[01:22:34 -> 01:22:35] What is our stop-loss?
+[01:22:35 -> 01:22:37] Means, sir, 945…
+[01:22:37 -> 01:22:39] 5-minute candle, how will you trade, boss?
+[01:22:39 -> 01:22:43] No, no, no, sir. It is a gap-up and gap-down strategy.
+[01:22:43 -> 01:22:46] Then, obviously, the first 30-minute candle, high and low, is the stop-loss.
+[01:22:51 -> 01:22:52] Lakshmi.
+[01:22:55 -> 01:22:58] Sir, my question is related to guard strategy.
+[01:22:58 -> 01:23:02] If you are trading in index, especially in Nifty or Bank Nifty,
+[01:23:03 -> 01:23:07] after we mark high and low, where is the entry point?
+[01:23:08 -> 01:23:12] Whether it is in futures or option contract based on the high and low?
+[01:23:12 -> 01:23:16] You don't get into all that now. Do the homework only in spot.
+[01:23:16 -> 01:23:18] I will tell you what to do in…
+[01:23:18 -> 01:23:22] When it comes to real trade, I will tell you what to do.
+[01:23:22 -> 01:23:24] Okay. Okay, understood, sir.
+[01:23:24 -> 01:23:27] Till that time, do homework only in spot chart.
+[01:23:28 -> 01:23:29] Okay.
+[01:23:29 -> 01:23:30] Sri Ganesh.
+[01:23:31 -> 01:23:34] Sir, when you say 30-minute,
+[01:23:34 -> 01:23:37] so 30-minute candle only we have to take high and low and then…
+[01:23:37 -> 01:23:45] 930, morning opening 915 to 930, higher low, marked higher low, TPEC, overall.
+[01:23:45 -> 01:23:51] Okay, then if suppose if it is the sub candle is going out,
+[01:23:51 -> 01:23:53] then we will have to wait for the 30-minute candle.
+[01:23:54 -> 01:23:58] So the 30-minute candle only, I will have to take high and low, right?
+[01:23:59 -> 01:24:04] Yeah, from 915 to 945, whatever is the higher low, you need to mark.
+[01:24:04 -> 01:24:07] As a total that half an hour total candle.
+[01:24:09 -> 01:24:10] Okay. Okay, sir. Thank you.
+[01:24:10 -> 01:24:11] Yeah, Sunil.
+[01:24:12 -> 01:24:12] Sir.
+[01:24:14 -> 01:24:19] Yeah, Sunil. Okay, Sasha.
+[01:24:21 -> 01:24:25] Sir, while doing… Hello.
+[01:24:25 -> 01:24:26] Am I audible, sir?
+[01:24:26 -> 01:24:27] Yeah.
+[01:24:27 -> 01:24:29] Yeah. Sir, I have a question in God strategy,
+[01:24:29 -> 01:24:32] that do we need to check for gap up or gap down
+[01:24:32 -> 01:24:36] as well as the range of that one-minute candle in God strategy?
+[01:24:36 -> 01:24:39] Because when you are trading God strategy,
+[01:24:39 -> 01:24:43] don't apply whether it is gap up, gap down, no gap up, no gap.
+[01:24:43 -> 01:24:46] Mark the high and low of the one-minute trade.
+[01:24:46 -> 01:24:48] Okay. And any range for that?
+[01:24:48 -> 01:24:49] Because while I was doing that…
+[01:24:49 -> 01:24:52] I told you already, no, if it is an index,
+[01:24:52 -> 01:24:54] it should not be more than 70 points.
+[01:24:54 -> 01:24:57] If it is in stock, you don't give more than 0.5 percent.
+[01:24:57 -> 01:24:58] I explained, no, already.
+[01:24:58 -> 01:25:01] Yes, sir, because I have taken 50 points.
+[01:25:01 -> 01:25:03] So I was just… Is it okay or…
+[01:25:03 -> 01:25:05] Yes, no problem. You take even 30 points also.
+[01:25:05 -> 01:25:08] Who cares? If it comes within that limit, you trade.
+[01:25:08 -> 01:25:09] Otherwise, no trade.
+[01:25:09 -> 01:25:10] Okay, sir.
+[01:25:10 -> 01:25:12] Decision is always yours.
+[01:25:12 -> 01:25:13] Okay.
+[01:25:13 -> 01:25:14] Good hour.
+[01:25:17 -> 01:25:20] Sir, this is regarding the Guru candle.
+[01:25:21 -> 01:25:24] I sent you the screenshot also.
+[01:25:24 -> 01:25:30] There is a scenario I shot it when it is going below the range.
+[01:25:30 -> 01:25:36] And then it is going up and crossed above the top of the candle.
+[01:25:37 -> 01:25:44] And as the rule of Guru, it has to cross the previous swing high.
+[01:25:44 -> 01:25:46] Then I am making the stop loss.
+[01:25:47 -> 01:25:52] But before that only, before reaching to the previous swing high,
+[01:25:52 -> 01:25:57] it has closed one candle and it has again retested the top.
+[01:25:57 -> 01:25:58] Then it is going up and…
+[01:25:58 -> 01:26:00] Stop loss, not good.
+[01:26:00 -> 01:26:02] It means you are still in the trade.
+[01:26:03 -> 01:26:04] So that is what I am saying.
+[01:26:04 -> 01:26:05] So this is done once.
+[01:26:05 -> 01:26:09] Then it has gone to the swing high and I did the stop loss.
+[01:26:09 -> 01:26:10] No, no, wait, wait, wait, wait.
+[01:26:10 -> 01:26:12] I'll give an example.
+[01:26:12 -> 01:26:15] Now, let's say this is the iron low I mark.
+[01:26:17 -> 01:26:19] It closed below, I went short.
+[01:26:19 -> 01:26:21] But one candle closed above here.
+[01:26:21 -> 01:26:21] Yes or no?
+[01:26:22 -> 01:26:22] Correct.
+[01:26:23 -> 01:26:24] Whether my stop loss got hit?
+[01:26:25 -> 01:26:25] No.
+[01:26:26 -> 01:26:26] Why?
+[01:26:27 -> 01:26:33] No, if it is a Guru, we have to see the previous swing high.
+[01:26:33 -> 01:26:35] Now, I am going to check my previous high.
+[01:26:35 -> 01:26:37] My previous latest high is here.
+[01:26:37 -> 01:26:38] Yes or no?
+[01:26:38 -> 01:26:39] Correct.
+[01:26:39 -> 01:26:42] So now in this case, whether my stop loss got triggered?
+[01:26:44 -> 01:26:47] No, because that is not closed above that.
+[01:26:47 -> 01:26:48] Excellent, excellent.
+[01:26:48 -> 01:26:52] So now again it came down, again it went up, again it came down.
+[01:26:53 -> 01:26:55] Then here my stop loss got hit.
+[01:26:55 -> 01:26:56] Yes or no?
+[01:26:56 -> 01:26:57] Correct, correct.
+[01:26:57 -> 01:26:58] Sir, here is my second question.
+[01:26:58 -> 01:27:00] Wait, wait, wait, wait, wait.
+[01:27:00 -> 01:27:01] Now what I need to do?
+[01:27:01 -> 01:27:05] I need to wait for the retracement again to the blue line.
+[01:27:05 -> 01:27:07] I need to take the long end.
+[01:27:07 -> 01:27:07] Understood.
+[01:27:08 -> 01:27:08] Yes, sir.
+[01:27:09 -> 01:27:14] That is what was my question because previously the candle got retraced
+[01:27:14 -> 01:27:18] but not above the swing high then retraced.
+[01:27:19 -> 01:27:20] No problem, no trade.
+[01:27:21 -> 01:27:23] Yeah, yeah, I understood now.
+[01:27:24 -> 01:27:26] Here I cannot take the second trade here itself.
+[01:27:26 -> 01:27:28] I have to wait for the retracement.
+[01:27:28 -> 01:27:28] That's all.
+[01:27:28 -> 01:27:45] Anand Kumar, Anand Kumar, Anand Kumar, Shiva, I already explained your Marathi now.
+[01:27:46 -> 01:27:46] Hope you understood.
+[01:27:47 -> 01:27:48] Okay, sir.
+[01:27:48 -> 01:27:48] Okay, sir.
+[01:27:48 -> 01:27:49] Pranav.
+[01:27:50 -> 01:27:53] Sir, my doubt is on like the stop loss.
+[01:27:53 -> 01:27:58] So, like I just going through the PPT there is something like 33 points stop loss.
+[01:27:59 -> 01:28:01] That is for fortune signals, boss.
+[01:28:01 -> 01:28:02] Not for this boss.
+[01:28:03 -> 01:28:05] What about like in Nifty also?
+[01:28:05 -> 01:28:08] Like one person.
+[01:28:08 -> 01:28:10] That is for fortune signals.
+[01:28:10 -> 01:28:10] Not for this.
+[01:28:10 -> 01:28:11] Okay.
+[01:28:11 -> 01:28:11] Okay.
+[01:28:13 -> 01:28:19] Sir, in today's strategy, this after inside bar strategy said one more entry,
+[01:28:19 -> 01:28:21] I am not able to capture that.
+[01:28:21 -> 01:28:22] Can you please?
+[01:28:43 -> 01:28:49] Now let's take, today it's a gap up, example, it is not a major gap up, okay, okay, maybe
+[01:28:49 -> 01:28:56] from here to here it is roughly around 20 points, but let's take this as a gap.
+[01:28:56 -> 01:28:57] So now what is a gap up?
+[01:28:57 -> 01:29:04] Gap up means we need to wait for the first 30 minutes iron low, yes or no?
+[01:29:04 -> 01:29:10] Then if I take the 30 minutes iron low, my stop loss is this big.
+[01:29:10 -> 01:29:17] So my next condition, I am going to the next candle iron low, the second candle if
+[01:29:17 -> 01:29:24] it is not, if it is above this first candle I, suppose the second candle is here, then
+[01:29:24 -> 01:29:28] I need to wait for the entire 30 minutes to take that in.
+[01:29:28 -> 01:29:36] Suppose if the second candle is within the first candle iron low, I will mark the
+[01:29:36 -> 01:29:44] second candle iron low, if it closes above, wait for the retracement, I take the end.
+[01:29:44 -> 01:29:50] So that my stop loss is very, very small, rather than keeping my stop loss here, I
+[01:29:50 -> 01:29:57] keep my stop loss here and I will trade this market, understood?
+[01:29:57 -> 01:30:20] Kunjan, Kunjan, Kunjan, Anand Kumar, Anand Kumar, go in that, okay, no doubt,
+[01:30:20 -> 01:30:21] finished.
+[01:30:21 -> 01:30:23] Hello sir, are you able to hear me?
+[01:30:23 -> 01:30:24] Yeah.
+[01:30:24 -> 01:30:28] Actually I was asking you to explain in sensex because it is moving gap up and
+[01:30:28 -> 01:30:32] gap down around 250 points or 200 points.
+[01:30:32 -> 01:30:40] What is the gap up rule for, suppose the sensex is 700, 7800, what is 0.5%?
+[01:30:40 -> 01:30:48] The 0.5% is like around 250 something, 250, yeah, that's all the rule done.
+[01:30:48 -> 01:30:54] But sometimes it is, you know, like the candle is within the range itself, like,
+[01:30:54 -> 01:30:55] you know.
+[01:30:55 -> 01:30:58] What within the range?
+[01:30:58 -> 01:30:59] When you open the sensex.
+[01:30:59 -> 01:31:02] Now, this is the first 30 minutes candle iron low.
+[01:31:02 -> 01:31:09] Yeah, today it was like moving, not today, it was yesterday, now the iron low is roughly
+[01:31:09 -> 01:31:15] around 400 points.
+[01:31:15 -> 01:31:33] Yeah, that's what I was, no trade, no trade, again come here, 250 points, trade,
+[01:31:33 -> 01:31:52] okay, that's all, again go here, within 150 points, trade, okay, that's all, Kunjan.
+[01:31:52 -> 01:31:55] Hello sir, can you hear me?
+[01:31:55 -> 01:31:59] So my question regarding God's strategy, what is the stop-loss?
+[01:31:59 -> 01:32:07] Is the first minute high low or recent high or recent low when it comes to 1139 candle
+[01:32:07 -> 01:32:08] iron low?
+[01:32:08 -> 01:32:11] Wherever you go, the timing candle, this is the rule, Baba.
+[01:32:11 -> 01:32:14] No sir, God's strategy first minute candle iron low.
+[01:32:14 -> 01:32:16] Any strategy for that matter.
+[01:32:16 -> 01:32:18] Okay, swing recent high low.
+[01:32:18 -> 01:32:19] That's all.
+[01:32:19 -> 01:32:20] Okay, thank you.
+[01:32:20 -> 01:32:21] Amitavardhan.
+[01:32:22 -> 01:32:26] Yes sir, please open the ABV chart.
+[01:32:26 -> 01:32:29] Okay.
+[01:32:29 -> 01:32:32] And go to 17th June.
+[01:32:32 -> 01:32:36] Which strategy you are talking about?
+[01:32:36 -> 01:32:41] Sir, God's strategy, on the day of 4th stop-loss heat.
+[01:32:41 -> 01:32:42] No problem.
+[01:32:42 -> 01:32:45] Tell me the date.
+[01:32:45 -> 01:32:48] 17th June, I think, 17th June.
+[01:32:48 -> 01:32:55] This one?
+[01:32:55 -> 01:32:57] Yes sir, yes sir.
+[01:32:57 -> 01:33:08] Sir, it is five minute time frame.
+[01:33:08 -> 01:33:28] Okay, now tell me.
+[01:33:28 -> 01:33:36] Sir, my question is, in the short side, the blue line will be the stop-loss or latest
+[01:33:36 -> 01:33:38] swing high will be the stop-loss?
+[01:33:38 -> 01:33:39] Swing high and swing low.
+[01:33:39 -> 01:33:44] Now let's say, it closed above, the retracement, you took the entry, the stop-loss is the
+[01:33:44 -> 01:33:45] recent low trigger.
+[01:33:45 -> 01:33:47] Then again, you wait for it.
+[01:33:47 -> 01:33:48] Yes sir.
+[01:33:48 -> 01:33:51] In chart, the stop-loss is the recent high year.
+[01:33:51 -> 01:33:56] Again, it went, I'll put the line there, then you will understand.
+[01:33:56 -> 01:33:58] Now this is my stop-loss.
+[01:33:58 -> 01:34:00] It went down, went down, went down, went down.
+[01:34:00 -> 01:34:02] Again.
+[01:34:02 -> 01:34:03] Okay, okay.
+[01:34:03 -> 01:34:05] No stop-loss heat.
+[01:34:05 -> 01:34:10] Then it gave the entry on the long side here.
+[01:34:10 -> 01:34:12] It gave a full move.
+[01:34:12 -> 01:34:13] Yes sir.
+[01:34:13 -> 01:34:15] No stop-loss heat.
+[01:34:15 -> 01:34:16] Okay sir.
+[01:34:16 -> 01:34:18] I have taken the blue line and red line as the stop-loss.
+[01:34:18 -> 01:34:20] That's why I have got the, okay.
+[01:34:20 -> 01:34:21] Okay sir, thank you.
+[01:34:21 -> 01:34:22] Thank you.
+[01:34:22 -> 01:34:23] Thank you.
+[01:34:23 -> 01:34:24] Simpson based.
+[01:34:24 -> 01:34:29] Sir, you said for the God's strategy, the swing high and swing low, once any
+[01:34:29 -> 01:34:34] candle closes above the swing high or swing low, that would be the stop-loss.
+[01:34:34 -> 01:34:37] But for the Guru's strategy, it's, sorry, I'm very sorry sir.
+[01:34:37 -> 01:34:40] For the Guru's strategy, it's the swing high or the swing low.
+[01:34:40 -> 01:34:45] For the God's strategy, it's the first one minute candle, high or low,
+[01:34:45 -> 01:34:47] if any candle closes above what Guruji said.
+[01:34:47 -> 01:34:50] I told just, no, I showed just no one example that go to the
+[01:34:50 -> 01:34:53] previous two days before where there is a recent high, mark that
+[01:34:53 -> 01:34:56] candle as the recent high, and that is the stop-loss.
+[01:34:56 -> 01:34:58] Okay.
+[01:34:58 -> 01:35:00] Go with that.
+[01:35:00 -> 01:35:06] Yeah sir, for identifying this swing low, swing high, can you please
+[01:35:06 -> 01:35:08] help me understand it once again?
+[01:35:08 -> 01:35:12] Should it be always above or below the low and high?
+[01:35:12 -> 01:35:13] Yes.
+[01:35:13 -> 01:35:14] Okay.
+[01:35:14 -> 01:35:17] It should be a recent one.
+[01:35:17 -> 01:35:18] That's all.
+[01:35:18 -> 01:35:19] Go, Bala.
+[01:35:19 -> 01:35:22] Good evening sir.
+[01:35:22 -> 01:35:27] Sir, what you taught today, the gap-up and gap-down,
+[01:35:27 -> 01:35:34] in Trent limited, TRP and Trent limited, the setup is built here.
+[01:35:34 -> 01:35:36] When?
+[01:35:36 -> 01:35:37] Which date?
+[01:35:37 -> 01:35:38] Trent.
+[01:35:38 -> 01:35:40] Today, today sir.
+[01:35:40 -> 01:35:42] Tell me.
+[01:35:42 -> 01:35:43] Today, today.
+[01:35:43 -> 01:35:49] So, there is the inside bar after the big gap-down, there is the inside bar,
+[01:35:49 -> 01:35:50] right?
+[01:35:50 -> 01:35:51] Stop loss figure?
+[01:35:51 -> 01:35:58] Yes, it is, it is closing, first of all, inside bar, it is stop-loss figure.
+[01:35:58 -> 01:36:04] Then, second end is sell side and it is giving again, retracement, so trade given on the
+[01:36:04 -> 01:36:05] short side.
+[01:36:05 -> 01:36:06] No.
+[01:36:06 -> 01:36:07] Okay.
+[01:36:07 -> 01:36:09] But sir.
+[01:36:09 -> 01:36:15] Where is the trade given, boss?
+[01:36:15 -> 01:36:17] This is Trent limited, sir.
+[01:36:17 -> 01:36:20] In my system actually it is giving.
+[01:36:20 -> 01:36:22] This is Trent only, no?
+[01:36:22 -> 01:36:23] Okay.
+[01:36:23 -> 01:36:24] Where is the entry given?
+[01:36:24 -> 01:36:29] But sir, in five minutes, sir, in five minutes, sir, that is one minute, sir.
+[01:36:29 -> 01:36:34] Boss, this is five minutes only, no?
+[01:36:34 -> 01:36:38] Where is the entry given?
+[01:36:38 -> 01:36:42] In here it is not showing, but in my system it is showing.
+[01:36:42 -> 01:36:44] Trent, T-R-E-N-T.
+[01:36:44 -> 01:36:45] Yeah.
+[01:36:45 -> 01:36:48] This is T-R-E-N-T only, boss.
+[01:36:48 -> 01:36:51] Okay, okay sir.
+[01:36:51 -> 01:36:52] Abhinav.
+[01:36:52 -> 01:36:54] Sir, sorry for repeating this question.
+[01:36:54 -> 01:36:59] I have one doubt because in the last session when you taught us the God and Guru
+[01:36:59 -> 01:37:04] strategy, for the God strategy, stop loss was the first minutes, candles high and
+[01:37:04 -> 01:37:07] low and for Guru it was the recent swing high and swing low.
+[01:37:07 -> 01:37:12] Every time it is swing high and swing low, recent swing high and swing low.
+[01:37:12 -> 01:37:14] Okay, sir.
+[01:37:14 -> 01:37:19] If you want, if you want, see now in this case, for example, if it is a gap down,
+[01:37:19 -> 01:37:23] can you keep this as your stop loss?
+[01:37:23 -> 01:37:25] No, we can't keep that, sir.
+[01:37:25 -> 01:37:27] Then one minute candle high and low, that's all.
+[01:37:27 -> 01:37:29] Little bit common sense.
+[01:37:29 -> 01:37:35] Because, sorry for saying this, last session after you taught us, we did the back,
+[01:37:35 -> 01:37:39] at least I did the back test on Guru, God strategy with one minute high low as the
+[01:37:39 -> 01:37:40] stop loss.
+[01:37:40 -> 01:37:41] Boss, it will work, boss.
+[01:37:41 -> 01:37:43] Whether it has given you money or not.
+[01:37:43 -> 01:37:45] It's given money definitely.
+[01:37:45 -> 01:37:46] Follow that.
+[01:37:46 -> 01:37:47] Take it.
+[01:37:47 -> 01:37:48] Thanks.
+[01:37:48 -> 01:37:49] That's it.
+[01:37:49 -> 01:37:50] Follow that.
+[01:37:50 -> 01:37:51] No need to hype it.
+[01:37:51 -> 01:37:52] Okay, now.
+[01:37:52 -> 01:37:53] Yes, sir.
+[01:37:53 -> 01:37:54] That is why I asked this question.
+[01:37:54 -> 01:37:55] No problem.
+[01:37:55 -> 01:37:56] I'm very sorry, sir.
+[01:37:56 -> 01:37:57] You can follow that.
+[01:37:57 -> 01:37:58] You can follow that.
+[01:37:58 -> 01:37:59] But I always take the recent high and recent low.
+[01:37:59 -> 01:38:03] I don't mind giving extra money to the market, but I want to be a, I want to
+[01:38:04 -> 01:38:05] trade in a peaceful mind.
+[01:38:05 -> 01:38:06] That's all.
+[01:38:06 -> 01:38:07] Okay.
+[01:38:07 -> 01:38:09] Now let's go to the positional strategy.
+[01:38:09 -> 01:38:14] Now, whatever we talked till now, it is intraday strategy.
+[01:38:14 -> 01:38:17] Now we are going to talk about the positional strategy.
+[01:38:17 -> 01:38:23] In this positional strategy, this can be applicable for a month strategy or a week
+[01:38:23 -> 01:38:29] strategy or a quarterly strategy or an hourly strategy or a yearly strategy.
+[01:38:31 -> 01:38:43] If you are a high positional player, more or less equivalent to the investor, then you can use this strategy for next one year.
+[01:38:43 -> 01:38:49] If you are a high level positional player, you can use this strategy for next three months.
+[01:38:49 -> 01:39:01] By today, for example, you are entering at July 1st, you can hold this position till September end, three months, quarterly.
+[01:39:01 -> 01:39:09] If you are a monthly player, monthly trade from 1st to 30th, you can jolly, you can enjoy.
+[01:39:09 -> 01:39:14] Positional or swing, whatever you name it, one and the same only.
+[01:39:14 -> 01:39:19] Positional, swing, everything is same only. But they want to sell the course.
+[01:39:19 -> 01:39:23] Every time if I say positional, positional, positional, you will not join.
+[01:39:23 -> 01:39:29] So I need to add one more name, swing. Then you will think, oh, swing is different, positional is different.
+[01:39:29 -> 01:39:34] Okay, we need to understand the swing strategy. Pay another 20,000, learn the same strategy.
+[01:39:34 -> 01:39:40] So there is no difference. It is just to brainwash you.
+[01:39:40 -> 01:39:45] Now, if you are a weekly trader, then Monday to Friday.
+[01:39:45 -> 01:39:52] So this strategy which I am going to teach you, you can apply based on who you are.
+[01:39:52 -> 01:39:58] But this is not intraday. This is 100% positional.
+[01:39:58 -> 01:40:11] Now, how to do it? Very simple. Whether it is weekly or monthly or maybe you can use daily also,
+[01:40:11 -> 01:40:15] but I don't give importance to daily, but you can use this in daily also.
+[01:40:15 -> 01:40:30] But you can use it in monthly, weekly, quarterly, half-yearly and three-fourth or even one-year strategy.
+[01:40:30 -> 01:40:41] What is this strategy? Whether any indicator is needed for this strategy?
+[01:40:41 -> 01:40:52] Nothing needed. No indicator, nothing. Only one number needed. That's all. Game over.
+[01:40:52 -> 01:41:04] Only one number needed. That's all. Game over.
+[01:41:04 -> 01:41:16] So now, what is that one number? What is that one number? Any idea?
+[01:41:16 -> 01:41:22] That open of opening. One number magic. Open price.
+[01:41:22 -> 01:41:29] Magical candala. One number magic, sir.
+[01:41:29 -> 01:41:32] What madam? One number magic.
+[01:41:32 -> 01:41:37] What is that one number magic? I know it is one number magic.
+[01:41:37 -> 01:41:42] What is that one number magic? Open price. Open price.
+[01:41:42 -> 01:41:47] No, no, wait. Madam, you are a new batch member or old batch member?
+[01:41:47 -> 01:41:49] New, sir. New, sir.
+[01:41:49 -> 01:41:59] Then I need to do one namaskaram for you. You are bang on. You are 100% right.
+[01:41:59 -> 01:42:16] So the opening price of the week, of the month, of the quarter, of the year is the dictator for that particular period.
+[01:42:16 -> 01:42:24] Above that number is bullish for the entire week. Below that number is bearish for the entire week.
+[01:42:24 -> 01:42:29] Above that number is bullish for the entire month. Below that number is bearish for the entire month.
+[01:42:29 -> 01:42:34] Above that number is bullish for the entire quarter. Below that number is bearish for the entire quarter.
+[01:42:34 -> 01:42:42] Above that number on the yearly, for example, January starting, if the market is above the opening price, it is bullish for the entire year.
+[01:42:42 -> 01:42:57] Finished chapter. Chapter over. Simple strategy. No complication.
+[01:42:59 -> 01:43:11] Now, the question is, why the opening price? That is the question here. Why not some other price?
+[01:43:11 -> 01:43:16] Now answer this. Madam, Nanda madam, answer this. Why opening price?
+[01:43:16 -> 01:43:19] I don't know, sir. Sorry.
+[01:43:19 -> 01:43:23] Now I will tell you why opening price.
+[01:43:23 -> 01:43:31] Now I think today I built up some huge quantity in, what was the counter? Kochi and Shipya.
+[01:43:31 -> 01:43:39] If only the evening I came to know that they are coming out with N of 4, I feel something like that they are coming out and it was over subscribed and all that.
+[01:43:39 -> 01:43:42] I don't know. Tomorrow it may open gap up also. That and all I don't know.
+[01:43:42 -> 01:43:55] But since I am holding big quantity, do you think I will see tomorrow at 9.07, at 9.07 when the pre-market closes, which stock I will go and check?
+[01:43:55 -> 01:43:59] Whether I will check Nifty or Kochi and Shipya?
+[01:43:59 -> 01:44:09] Kochi and Shipya. Why? Holding a stock. My emotion is still completely with that stock. Yes or no?
+[01:44:09 -> 01:44:24] You are right, sir. So, the opening price of the stock carries lot of emotions. Lot of emotions. Everybody will see.
+[01:44:25 -> 01:44:33] Today Dow Jones gap up, gap down and now it is 200. Hey, tomorrow morning 9.07 what is the opening price of the Nifty?
+[01:44:33 -> 01:44:39] That is what everybody will be looking at. Yes or no? Yes or no?
+[01:44:39 -> 01:44:56] So, that opening price will have lot of energy and it is the key number which will hold the stock for the month or for the week or for the year or for the quarter.
+[01:44:56 -> 01:45:01] Fantastic, sir. Now, how to tell this? That is the question.
+[01:45:01 -> 01:45:12] Now, let's take one example. Let's take Nifty itself. Now, first we will go to the month. Sir, choose some stock please.
+[01:45:12 -> 01:45:22] Okay, you want which stock you tell. No problem. BSC. Okay, BSC. All one and the same, Baba. Don't worry about it.
+[01:45:22 -> 01:45:29] Okay. Now, let's start from yearly. Let's start from yearly, then we will come to monthly, then we will come to weekly. Okay.
+[01:45:29 -> 01:45:48] Now, let's start yearly. Don't ask for this indicator at all. This I made this indicator 15 minutes before this webinar started.
+[01:45:48 -> 01:45:56] Okay. Now, when is the first day of the year? The first day of the year is here.
+[01:45:56 -> 01:46:02] And what is the opening price? The opening price is already mentioned here. That line.
+[01:46:03 -> 01:46:14] Now, tell me whether any candle closed, the monthly candle, any candle closed below that number?
+[01:46:14 -> 01:46:21] No. No. No. No.
+[01:46:21 -> 01:46:27] Full list for the entire year. Finished? No retracement, sir.
+[01:46:27 -> 01:46:36] That's okay. That we can go and check it in a daily time frame and then we can take the entry or we can use fortune signals, we can take the entry and all that. Fine.
+[01:46:36 -> 01:46:48] Now, let's go to the previous year. The previous year was here and this was the first candle of the month.
+[01:46:48 -> 01:46:56] Now, in this, a candle closed below, yes or no? Yes.
+[01:46:56 -> 01:47:04] Now, once it closed below, we can be in short. Based on the first day candle, we can be in short.
+[01:47:04 -> 01:47:13] But once it closed above that candle, we need to be fully long. Enjoy the complete moment.
+[01:47:13 -> 01:47:22] Now, let's go to the previous year. Last third year we will go. 2024.
+[01:47:22 -> 01:47:29] Now, the first January candle is here. Is there any candle closed below that number?
+[01:47:29 -> 01:47:37] Second candle. Second candle closed below or?
+[01:47:37 -> 01:47:41] No, sir. No, sir. It has not closed. It gave the entry actually.
+[01:47:41 -> 01:47:52] Then, full year bullish. Do you need any more strategy than this?
+[01:47:56 -> 01:48:02] Whether it is complicated?
+[01:48:02 -> 01:48:07] Sir, how to select the dates? Now, we are talking about January.
+[01:48:07 -> 01:48:12] Now, I am in July.
+[01:48:12 -> 01:48:14] Wait, wait, wait. I will come. I will come.
+[01:48:14 -> 01:48:19] Now, this is the yearly start. One entry, keep quiet till December.
+[01:48:19 -> 01:48:26] But in between, we will be seeing lot of like this. Yes, sir?
+[01:48:26 -> 01:48:27] Yes, sir.
+[01:48:27 -> 01:48:35] Then it is for quarterly pairs, which is 3 month play.
+[01:48:35 -> 01:48:37] Now let us take this year itself.
+[01:48:37 -> 01:48:45] Now first we will go to the yearly.
+[01:48:45 -> 01:48:55] Now this is the yearly and this is the first candle of the year and none of the candle
+[01:48:55 -> 01:48:56] closed below.
+[01:48:56 -> 01:49:04] So now this candle, the first candle, the January candle opening price is valid till
+[01:49:04 -> 01:49:09] March end, till March end, first quarter.
+[01:49:09 -> 01:49:10] Next March end.
+[01:49:10 -> 01:49:16] Arey, this March end, bhava, March, January, February, March, over, quarter.
+[01:49:16 -> 01:49:19] Got it sir, got it.
+[01:49:19 -> 01:49:23] Now we are going to trade the next quarter.
+[01:49:23 -> 01:49:31] Now next quarter means again you come here and go to the quarterly.
+[01:49:31 -> 01:49:35] Now the next quarter number is here, yes or no?
+[01:49:35 -> 01:49:36] Yes sir.
+[01:49:36 -> 01:49:41] It is above fully bullish for the next full quarter.
+[01:49:41 -> 01:49:42] Yes sir.
+[01:49:42 -> 01:49:43] It means what?
+[01:49:43 -> 01:49:47] April, May, June, bullish.
+[01:49:47 -> 01:49:52] Then the next quarter started, yes or no?
+[01:49:52 -> 01:49:53] Yes sir.
+[01:49:53 -> 01:49:54] The next quarter started where?
+[01:49:54 -> 01:49:56] Here.
+[01:49:56 -> 01:49:57] What is the number?
+[01:49:57 -> 01:50:01] Now tell me whether it is bullish or bearish?
+[01:50:01 -> 01:50:02] It's bearish.
+[01:50:02 -> 01:50:03] Bearish.
+[01:50:03 -> 01:50:07] Go sharp.
+[01:50:07 -> 01:50:08] Ninja.
+[01:50:08 -> 01:50:12] Sir, can you repeat last statement please?
+[01:50:12 -> 01:50:13] Pass.
+[01:50:14 -> 01:50:21] January, April, July, September, over.
+[01:50:21 -> 01:50:27] Three months, three months, three months.
+[01:50:27 -> 01:50:31] January opening price you can trade till March end.
+[01:50:31 -> 01:50:37] The April opening price you can trade till June end.
+[01:50:37 -> 01:50:41] The July opening price you can trade till September end.
+[01:50:41 -> 01:50:45] The October opening price you can trade till December end.
+[01:50:45 -> 01:50:46] Finished.
+[01:50:46 -> 01:50:49] Above that number is bullish, below that number is bearish for the entire quarter.
+[01:50:49 -> 01:50:50] Finished.
+[01:50:50 -> 01:50:54] Sir, but you see this July month is not closing, is it?
+[01:50:54 -> 01:50:57] If say next week.
+[01:50:57 -> 01:51:00] Now what you can do, now let's go to daily.
+[01:51:00 -> 01:51:03] Now let's go to daily.
+[01:51:03 -> 01:51:04] Now how to trade this?
+[01:51:04 -> 01:51:07] Now go to the first day of the month.
+[01:51:07 -> 01:51:12] This is the first day of the month.
+[01:51:12 -> 01:51:17] Now after the first day, the opening price is here, yes or no?
+[01:51:17 -> 01:51:20] Yes sir.
+[01:51:20 -> 01:51:22] Wait for the first day, don't do anything.
+[01:51:23 -> 01:51:26] Now the next day it closed below.
+[01:51:26 -> 01:51:30] Very much sir.
+[01:51:30 -> 01:51:31] Yes sir.
+[01:51:31 -> 01:51:33] It gave the retracement to go short?
+[01:51:33 -> 01:51:35] Yes.
+[01:51:35 -> 01:51:36] Yes sir.
+[01:51:36 -> 01:51:37] Yes sir.
+[01:51:37 -> 01:51:39] Go short and enjoy the fall, that's all.
+[01:51:39 -> 01:51:44] Monthly strategy.
+[01:51:44 -> 01:51:45] Top loss?
+[01:51:45 -> 01:51:46] Top loss sir.
+[01:51:46 -> 01:51:49] This candle high, that's all.
+[01:51:49 -> 01:51:51] The first day candle high.
+[01:51:51 -> 01:51:52] Okay.
+[01:51:52 -> 01:51:55] Now let's go to weekly.
+[01:51:55 -> 01:52:03] Normally I don't use weekly but still okay, no problem.
+[01:52:03 -> 01:52:06] Let's go to this week opening price.
+[01:52:06 -> 01:52:12] This week is started on 6th.
+[01:52:12 -> 01:52:17] Now what is the opening price?
+[01:52:17 -> 01:52:19] 3829.
+[01:52:19 -> 01:52:20] 3829.
+[01:52:20 -> 01:52:21] 3829.
+[01:52:21 -> 01:52:24] Are you able to see 3829 here?
+[01:52:24 -> 01:52:25] Very much sir.
+[01:52:25 -> 01:52:29] Now open is equal to high.
+[01:52:29 -> 01:52:31] First day itself go short.
+[01:52:31 -> 01:52:32] Yes.
+[01:52:32 -> 01:52:34] Be happy with your target.
+[01:52:34 -> 01:52:37] That's all.
+[01:52:37 -> 01:52:42] One number magic, swing trading, positional trading, yearly trading, whatever nonsense trading you can trade.
+[01:52:43 -> 01:52:46] Only one number which dictates the entire market.
+[01:52:46 -> 01:52:52] No trend line, no green line, nothing.
+[01:52:52 -> 01:52:53] You don't need anything.
+[01:52:53 -> 01:53:03] But if you use fortune signals in this case, it will give you lot of emotional balance.
+[01:53:03 -> 01:53:07] So now we know it is 3829.
+[01:53:07 -> 01:53:09] I will put a line also here.
+[01:53:09 -> 01:53:10] 3829.
+[01:53:10 -> 01:53:19] So now I will close the indicator because there are lot of lines are available.
+[01:53:19 -> 01:53:21] Now I close the indicator.
+[01:53:22 -> 01:53:30] Now I am going to trade the first day and this is the first day.
+[01:53:30 -> 01:53:31] 3870.
+[01:53:31 -> 01:53:33] Sorry.
+[01:53:33 -> 01:53:34] No no no.
+[01:53:34 -> 01:53:35] This week no.
+[01:53:35 -> 01:53:36] Yeah.
+[01:53:36 -> 01:53:37] This is the 6th.
+[01:53:37 -> 01:53:38] Yeah 6th.
+[01:53:38 -> 01:53:41] Okay.
+[01:53:41 -> 01:53:42] Okay.
+[01:53:42 -> 01:53:45] Now let's go to 15 minutes.
+[01:53:45 -> 01:53:49] Whether it is in sell or buy.
+[01:53:49 -> 01:53:51] It is in sell sir.
+[01:53:51 -> 01:53:52] Go short end.
+[01:53:52 -> 01:53:56] And whether it is below the random or the decider.
+[01:53:56 -> 01:53:59] Above or below?
+[01:53:59 -> 01:54:00] Below sir.
+[01:54:00 -> 01:54:01] Go short end.
+[01:54:01 -> 01:54:05] Game over.
+[01:54:06 -> 01:54:12] Simple strategy.
+[01:54:12 -> 01:54:14] Can we use this to nifty sir?
+[01:54:14 -> 01:54:16] Anything and everything boss.
+[01:54:16 -> 01:54:17] Now let's go to nifty.
+[01:54:17 -> 01:54:23] That is why nifty you people you say you only said I want only you know.
+[01:54:23 -> 01:54:28] Sir this month is pharma so can we take simpler?
+[01:54:28 -> 01:54:30] You can take anything boss.
+[01:54:30 -> 01:54:35] Now let's go and let's go and start from monthly.
+[01:54:35 -> 01:54:39] Sir till the end of the month we need to stay in that.
+[01:54:39 -> 01:54:40] No no.
+[01:54:40 -> 01:54:45] How to get the profit I am going to teach you the next strategy in the next seminar.
+[01:54:45 -> 01:54:48] With that strategy we are going to get the profits.
+[01:54:48 -> 01:54:49] Okay.
+[01:54:49 -> 01:54:51] If you want to sit quiet you can sit quiet.
+[01:54:51 -> 01:54:55] But I am going to teach you P.O.B. based on P.O.B. we are going to get the targets.
+[01:54:55 -> 01:54:57] And we are going to exit based on the targets.
+[01:54:57 -> 01:54:58] Okay.
+[01:54:58 -> 01:55:04] Now let's do the plain vanilla saying that I am going to wait till the month
+[01:55:04 -> 01:55:05] end.
+[01:55:05 -> 01:55:06] I am going to wait till the weekend.
+[01:55:06 -> 01:55:08] I am going to wait till the quarterly end.
+[01:55:09 -> 01:55:12] I am going to wait till the year end by using only one number.
+[01:55:12 -> 01:55:13] Okay.
+[01:55:13 -> 01:55:20] Now let's go to nifty.
+[01:55:20 -> 01:55:39] Now let's go to yearly open.
+[01:55:39 -> 01:55:46] The yearly open was?
+[01:55:46 -> 01:55:51] Was there any candle closed above?
+[01:55:51 -> 01:55:53] No sir.
+[01:55:53 -> 01:55:58] Then it is shot only.
+[01:55:58 -> 01:56:00] From 26,000 it came down to 22,000.
+[01:56:00 -> 01:56:03] 4,000 points is not a good money in nifty.
+[01:56:03 -> 01:56:08] Sir was it this year the open high also?
+[01:56:08 -> 01:56:12] Yes boss 26,173 is the opening price boss.
+[01:56:12 -> 01:56:19] Are you not able to see here?
+[01:56:20 -> 01:56:21] We can sir.
+[01:56:21 -> 01:56:24] Open your eyes and see boss.
+[01:56:24 -> 01:56:34] The monkey will not accept if anything is you know normal.
+[01:56:34 -> 01:56:36] You mark on the February that's why.
+[01:56:36 -> 01:56:38] No no the candle is here.
+[01:56:38 -> 01:56:40] This is February candle.
+[01:56:40 -> 01:56:42] This is the monthly you know January.
+[01:56:42 -> 01:56:44] Right.
+[01:56:44 -> 01:56:48] Now based on the quarterly you got 4,000 points.
+[01:56:48 -> 01:56:50] Okay now first quarter is good.
+[01:56:50 -> 01:56:52] Now let's go into start the next quarter.
+[01:56:52 -> 01:56:55] Now let's go to the next quarter.
+[01:56:55 -> 01:56:57] Now we are going to trade from which month April.
+[01:56:57 -> 01:57:01] Yes or no?
+[01:57:01 -> 01:57:03] Yes sir.
+[01:57:03 -> 01:57:06] Which is the opening price 22,899.
+[01:57:06 -> 01:57:09] Whether the market was bullish for the next three months.
+[01:57:09 -> 01:57:11] It closed above that number or below the number?
+[01:57:11 -> 01:57:13] Above the number.
+[01:57:13 -> 01:57:15] Bullish.
+[01:57:15 -> 01:57:17] Now let's come to July.
+[01:57:17 -> 01:57:20] The July opening price is here.
+[01:57:20 -> 01:57:22] Whether it is bullish or bearish.
+[01:57:22 -> 01:57:24] Bullish.
+[01:57:24 -> 01:57:26] Now let's come to July.
+[01:57:26 -> 01:57:28] The July opening price is here.
+[01:57:28 -> 01:57:31] Whether it is bullish or bearish.
+[01:57:31 -> 01:57:37] Bullish.
+[01:57:37 -> 01:57:40] That's all.
+[01:57:40 -> 01:57:42] Now I am going to give you one more trick in this.
+[01:57:42 -> 01:57:44] What is the trick?
+[01:57:44 -> 01:57:46] But before Covid till before Covid
+[01:57:46 -> 01:57:48] this strategy was
+[01:57:48 -> 01:57:50] I need to put my stop loss in gold.
+[01:57:50 -> 01:57:55] Just a minute.
+[01:57:55 -> 01:57:57] Gold is bullish or bearish sir?
+[01:57:57 -> 01:57:59] As of now I went short.
+[01:57:59 -> 01:58:01] I am in the short for the last three hours.
+[01:58:01 -> 01:58:03] Just a minute I will put my stop loss.
+[01:58:25 -> 01:58:36] What I was talking? Covid was like bearish or bullish.
+[01:58:36 -> 01:59:02] Till before Covid, the market was running with one pattern. What was the pattern? The pattern was, if January month is the high, then the market will make a low on December.
+[01:59:02 -> 01:59:20] It means full year market is bullish. If January month is the low, then the market will make a top on December and it will make a high.
+[01:59:20 -> 01:59:33] So, based on this, what we are able to understand is, if the January month is going to be the low, then we can hold the position till December. Understood or not?
+[01:59:35 -> 01:59:36] Got it, sir.
+[01:59:36 -> 01:59:47] How much money we are going to make? And this rule is still applicable in stocks, but not in index.
+[01:59:47 -> 01:59:57] Once the Covid came, the market start to make a new bottom in the month of March and that pattern is continuing now.
+[01:59:57 -> 02:00:07] So, predominantly market will try to make a bottom in the month of March and will try to make the top in the month of December.
+[02:00:07 -> 02:00:19] For the stocks, no problem, because stocks are individual entities. So, if the market is going to make a low in January, the top will happen in December.
+[02:00:19 -> 02:00:26] If the top happens in January, then the low will happen in December. Simple.
+[02:00:26 -> 02:00:39] Then apply the POB, apply range calculator, anything and everything. If you want, you can apply Fibonacci, then Fibonacci, Fibonacci. Calculate the profit and enjoy the show.
+[02:00:39 -> 02:00:48] So, from this year, it has started like this pattern, from January it is?
+[02:00:48 -> 02:00:56] No, 2020. Now, in this, as of now, if you see, the market made the top in January.
+[02:00:56 -> 02:00:59] Yes, sir.
+[02:00:59 -> 02:01:01] The bottom made in March.
+[02:01:01 -> 02:01:04] Correct.
+[02:01:04 -> 02:01:11] If the market is going to hold this bottom, the top will happen in December. Understood.
+[02:01:11 -> 02:01:17] Yeah, this year, like all the stocks are doing same, like January, they were like at the top and now middle.
+[02:01:17 -> 02:01:22] Now, let's go to the last year. Let's go to the last year. Now, what happened last year? Now, let's go and check last year.
+[02:01:22 -> 02:01:39] January month, the low happened in March.
+[02:01:39 -> 02:01:43] Yes.
+[02:01:43 -> 02:01:45] Sir, no.
+[02:01:45 -> 02:01:46] Yes, sir.
+[02:01:46 -> 02:01:47] Where the peak happened?
+[02:01:47 -> 02:01:51] In December.
+[02:01:51 -> 02:01:54] Who is going to teach this kind of a simple technique for swing trading?
+[02:01:54 -> 02:02:02] That's very good, sir.
+[02:02:02 -> 02:02:09] I just want to talk, just to check for CIPLA also, like last year, January it was high and the low went.
+[02:02:09 -> 02:02:13] CIPLA. Okay, CIPLA, CIPLA, CIPLA. Okay, now let's go to CIPLA.
+[02:02:13 -> 02:02:21] Okay, now this is January made the high, March made the bottom.
+[02:02:21 -> 02:02:25] So, now we are going to make the top in the month of December.
+[02:02:25 -> 02:02:27] Enjoy.
+[02:02:27 -> 02:02:35] I took it in October when it was very high, around 1600 and then now it is like almost low.
+[02:02:35 -> 02:02:38] I took it at the peak. Now, it is going up.
+[02:02:38 -> 02:02:43] So, simple rule to make money in swing positional investment and all that.
+[02:02:43 -> 02:02:47] Earlier, you are putting 10,000 things inside this.
+[02:02:47 -> 02:02:53] Now, quarterly wise, you can trade.
+[02:02:53 -> 02:02:54] Right, sir.
+[02:02:54 -> 02:02:57] So, you can trade.
+[02:02:57 -> 02:03:06] In this chart, this green candle of October month is the top one?
+[02:03:06 -> 02:03:14] No, for example, now, let's say, this is the January.
+[02:03:14 -> 02:03:20] Now, if you go to the March month, this is March month low.
+[02:03:20 -> 02:03:22] Now, you are going to post the position of March month.
+[02:03:22 -> 02:03:25] Now, we are going to start the trade for April month.
+[02:03:25 -> 02:03:30] The April month opening price was 1255.
+[02:03:30 -> 02:03:42] Till it is going to close below this number, you can be in long for the next three months.
+[02:03:42 -> 02:03:43] Now, let's go to July.
+[02:03:43 -> 02:03:45] Three months we made money.
+[02:03:45 -> 02:03:46] Now, let's go to July.
+[02:03:46 -> 02:03:48] The July opening price was 1468.
+[02:03:48 -> 02:03:55] Now, till it is below, it is weak only for this quarter.
+[02:03:55 -> 02:04:00] Finished. That's all.
+[02:04:00 -> 02:04:02] But how to trade, sir?
+[02:04:02 -> 02:04:06] Ma, go to the daily. If it is close below that candle, go short, boss.
+[02:04:06 -> 02:04:10] If you want, then change it to 15 minutes in fortune signal, go shorter.
+[02:04:10 -> 02:04:16] Sir, this applies to commodities also, sir.
+[02:04:16 -> 02:04:18] Anything and everything, boss.
+[02:04:18 -> 02:04:20] Don't ask me, boss.
+[02:04:20 -> 02:04:24] Whatever I am teaching, except your wife, you can apply everywhere.
+[02:04:24 -> 02:04:27] It will work.
+[02:04:27 -> 02:04:29] Thousand times I am telling this.
+[02:04:29 -> 02:04:31] Don't ask this doubt again.
+[02:04:31 -> 02:04:34] I get irritated if you ask the same doubt again and again.
+[02:04:34 -> 02:04:40] Whatever I am teaching, you can apply anywhere.
+[02:04:40 -> 02:04:41] It will work.
+[02:04:41 -> 02:04:45] Please.
+[02:04:45 -> 02:04:48] So, now let's go to January.
+[02:04:48 -> 02:04:50] Sorry, let's go to July.
+[02:04:50 -> 02:04:52] The July first day.
+[02:04:52 -> 02:04:54] The July first day was here.
+[02:04:54 -> 02:04:56] And the opening price was 1468.
+[02:04:56 -> 02:04:58] And we marked the 1468.
+[02:04:58 -> 02:05:02] And one candle, if you take, this is the I.
+[02:05:02 -> 02:05:05] 1468.
+[02:05:05 -> 02:05:07] Okay, this is the I.
+[02:05:07 -> 02:05:09] 1472.15.
+[02:05:09 -> 02:05:13] Whatever.
+[02:05:13 -> 02:05:18] The low was 1446.
+[02:05:18 -> 02:05:20] O&M number is 1408, sir.
+[02:05:20 -> 02:05:22] I know, I know. No, no, no. Wrong.
+[02:05:22 -> 02:05:24] Forget the O&M number, boss.
+[02:05:24 -> 02:05:27] Forget the O&M number as of now.
+[02:05:27 -> 02:05:30] We are going to trade this.
+[02:05:30 -> 02:05:36] So, now, within this, it is going to do daily daily.
+[02:05:36 -> 02:05:38] If it breaks here, go short for the month.
+[02:05:38 -> 02:05:40] If it breaks above, go long for the month.
+[02:05:40 -> 02:05:41] Finished.
+[02:05:41 -> 02:05:47] And till it is below, till it is below 1468,
+[02:05:47 -> 02:05:53] which is the opening price of the month, it is bearish only.
+[02:05:53 -> 02:05:55] Now, if you go to 15 minutes time frame,
+[02:05:55 -> 02:05:57] and if you open fortune signals,
+[02:05:57 -> 02:05:59] whether it is bullish or bearish, you can understand.
+[02:05:59 -> 02:06:01] If it is bearish, you can go short.
+[02:06:01 -> 02:06:03] But as of now, it is not bearish.
+[02:06:03 -> 02:06:07] No problem. Wait.
+[02:06:07 -> 02:06:12] Understood.
+[02:06:12 -> 02:06:17] Sameer, what is your doubt?
+[02:06:17 -> 02:06:21] Sir, suppose we have a monthly candle,
+[02:06:21 -> 02:06:23] and we are checking that on a daily candle,
+[02:06:23 -> 02:06:25] whether if it closes below that level,
+[02:06:25 -> 02:06:27] then what about the yearly?
+[02:06:27 -> 02:06:29] Early, we will check on the monthly one?
+[02:06:29 -> 02:06:32] July month. Jan month I&O. Finished.
+[02:06:32 -> 02:06:34] Okay. Okay.
+[02:06:34 -> 02:06:36] Okay, sir. Thank you.
+[02:06:36 -> 02:06:38] Thank you.
+[02:06:38 -> 02:06:41] Thank you.
+[02:06:41 -> 02:06:43] So, I have thought of checking the rule,
+[02:06:43 -> 02:06:45] like what your magical number,
+[02:06:45 -> 02:06:47] like the one number opening price.
+[02:06:47 -> 02:06:49] So, it was amazing.
+[02:06:49 -> 02:06:51] But when I try to see the nifty chart,
+[02:06:51 -> 02:06:54] it is like from, I have thought of like trading,
+[02:06:54 -> 02:06:57] taking quarterly and do the trade like weekly,
+[02:06:57 -> 02:06:59] one day I will put and then end of the week,
+[02:06:59 -> 02:07:01] I will exit, kind of.
+[02:07:01 -> 02:07:03] So, when I try to see that, it is...
+[02:07:03 -> 02:07:05] No. Wrong.
+[02:07:05 -> 02:07:06] Okay.
+[02:07:06 -> 02:07:08] You want to trade weekly, then weekly I&O.
+[02:07:08 -> 02:07:10] Don't go to Kotali I&O.
+[02:07:10 -> 02:07:12] Okay. So, it should be what we want to trade,
+[02:07:12 -> 02:07:14] based on that we need to take.
+[02:07:14 -> 02:07:16] If we want to trade weekly,
+[02:07:16 -> 02:07:18] from the start of the week to the end of the week,
+[02:07:18 -> 02:07:20] I am going to hold something,
+[02:07:20 -> 02:07:23] weekly chart and apply the start of the week,
+[02:07:23 -> 02:07:25] and then see from there if it is going above,
+[02:07:25 -> 02:07:27] going down below.
+[02:07:27 -> 02:07:29] And option writers can do it.
+[02:07:29 -> 02:07:31] If it is above the opening price,
+[02:07:31 -> 02:07:33] go and sell the puttu.
+[02:07:33 -> 02:07:35] If it is below the opening price,
+[02:07:35 -> 02:07:38] go and sell the call, finished, for the week.
+[02:07:38 -> 02:07:39] Okay.
+[02:07:39 -> 02:07:41] Sure, sir. Thank you, sir.
+[02:07:41 -> 02:07:43] Right. So, now I am winding off now.
+[02:07:43 -> 02:07:45] I have another webinar I need to attend.
+[02:07:45 -> 02:07:47] I am working on some strategy.
+[02:07:47 -> 02:07:49] Now, mostly based on that strategy,
+[02:07:49 -> 02:07:51] mostly from next month, I am going to pinpoint
+[02:07:51 -> 02:07:53] the low of the market,
+[02:07:53 -> 02:07:55] where you can enter the stock.
+[02:07:55 -> 02:07:57] I already have that strategy with me.
+[02:07:57 -> 02:07:59] Now, I am putting it in the algo.
+[02:07:59 -> 02:08:01] So, we are going to work now
+[02:08:01 -> 02:08:03] for at least 45 minutes to make that as an algo,
+[02:08:03 -> 02:08:05] and then it will give the alert automatically,
+[02:08:05 -> 02:08:07] so that it will be beneficial for you.
+[02:08:07 -> 02:08:09] So, now three homework I have given now.
+[02:08:09 -> 02:08:11] One is 15 minutes, sorry,
+[02:08:11 -> 02:08:13] five minutes, timing candle,
+[02:08:13 -> 02:08:15] based on your selection and your stock.
+[02:08:15 -> 02:08:17] You need to know that.
+[02:08:17 -> 02:08:19] And in that, what do you need to write?
+[02:08:19 -> 02:08:21] For example, Nifty.
+[02:08:21 -> 02:08:23] Nifty.
+[02:08:27 -> 02:08:31] No Laws, Strategy.
+[02:08:31 -> 02:08:34] The strategy name is No Laws Strategy.
+[02:08:34 -> 02:08:37] What you learnt yesterday it was Guru Strategy and God Strategy.
+[02:08:37 -> 02:08:41] So now Nifty, No Laws Strategy, Profit, loss.
+[02:08:41 -> 02:08:44] Divi, No Laws Strategy, Profit, loss.
+[02:08:44 -> 02:08:45] Finished.
+[02:08:45 -> 02:08:46] One is over.
+[02:08:46 -> 02:08:50] And second what we know what we understood, gap up and gap down, there is no homework.
+[02:08:50 -> 02:08:52] No need to do the homework.
+[02:08:52 -> 02:08:58] you can go and select you know one stock and you can go and analyze whatever I taught you if you
+[02:08:58 -> 02:09:03] traded based on the gap up and gap down rule whether you made money or not no need to do the homework
+[02:09:03 -> 02:09:08] that's for your simple observation and again the third thing what we learned today was opening
+[02:09:08 -> 02:09:12] price of the month opening price of the week opening price of the quarter opening price of
+[02:09:12 -> 02:09:18] the year so now in case you take randomly any two three five ten stocks also in case if you
+[02:09:18 -> 02:09:23] traded what money you made that is also based on the seeing and then assumption no need to write and
+[02:09:23 -> 02:09:28] no need to do the homework and all this is for your observation which you need to do but the
+[02:09:28 -> 02:09:34] only homework was based on the five minutes timing candle which you have chosen now condition number
+[02:09:34 -> 02:09:38] one when you are going to do the homework based on the five minutes candle which you have
+[02:09:38 -> 02:09:44] chosen maybe the first seven days eight days ten days there will be a loss oh yo yo ten
+[02:09:44 -> 02:09:50] days loss i think the timing candle which i have chosen is wrong so can we select you know change
+[02:09:50 -> 02:09:57] it to some other candle no and you should not mention when you are sending me the homework
+[02:09:57 -> 02:10:03] you should not mention the timing candle which you have chosen don't mention the timing candle
+[02:10:05 -> 02:10:11] otherwise everybody will copy your timing don't do that you keep something for yourself don't
+[02:10:11 -> 02:10:19] even tell me so don't write the timing candle that's 11.30 to 11.35 candle sir this is the
+[02:10:19 -> 02:10:28] profit sir this is the last sir i don't want that candle is for you i don't need to mention
+[02:10:28 -> 02:10:33] simply mention nifty no-loss strategy profit nifty no-loss strategy last katham finished
+[02:10:33 -> 02:10:40] so that is the omer and today it is uh seventh so today was uh tuesday
+[02:10:42 -> 02:10:46] correct no tuesday yes sir oh we will try to
+[02:10:47 -> 02:10:53] Thursday my all my sisters are coming so we will try to sit on friday again those who have not
+[02:10:53 -> 02:10:59] done the omer in any of the god strategy guru strategy uh you know this timing strategy kindly
+[02:10:59 -> 02:11:07] do the homework my humble humble request it is for your benefit i'm telling you if you don't do
+[02:11:07 -> 02:11:15] the homework i'm not going to lose anything i already got my 21 thousand it's up to you
+[02:11:15 -> 02:11:22] yeah grish gopindath fast uh we said your commodities uh should we uh uh see this uh
+[02:11:22 -> 02:11:28] positional strategy opening price of our uh international market or mcx
+[02:11:29 -> 02:11:37] boss anything you do boss it will work boss okay okay anything i'm already sir one question
+[02:11:37 -> 02:11:46] maybe my ignorance uh whenever you give a stop loss suddenly if there is a spike and it has
+[02:11:46 -> 02:11:53] crossed your number and came down directly uh during that time also stop loss will hit or
+[02:11:53 -> 02:11:58] it will ignore what happens it happened you know the stop loss is it for example now let's
+[02:11:58 -> 02:12:04] say this is the buy number this is sell number you bought here okay and this is your stop
+[02:12:04 -> 02:12:09] loss line not the stop loss stop loss line yes suddenly the market will come down and
+[02:12:09 -> 02:12:15] then the next candle will close here okay okay this is where you are going to get the push
+[02:12:17 -> 02:12:26] okay okay till that time you need to wait no other no okay saitha right sir my query is not
+[02:12:26 -> 02:12:31] related to this so is there any group where all the people are sharing their homework because
+[02:12:31 -> 02:12:38] i am not able to view others homework or anything all in telegram telegram we are in one group
+[02:12:38 -> 02:12:44] normal telegram group okay which where we get the messages when the lecture is and everything
+[02:12:44 -> 02:12:53] yeah 46 signals 369 okay yeah okay thank you sir sir which are the tobacco stocks which are
+[02:12:53 -> 02:13:00] which we should watch for if you ask me uh godfrey phillips because this is the only stock
+[02:13:00 -> 02:13:09] which is there in ephedra right thank you nothing else satish kumar sir uh my own doubt
+[02:13:09 -> 02:13:14] related uh the chart you should see you only trading view or we can see in the grow
+[02:13:15 -> 02:13:20] and brought in that or any that uh chart you can use sir it is my wife
+[02:13:23 -> 02:13:30] grow is your wife go and check in group um but i'm seeing a little difference sir in
+[02:13:30 -> 02:13:39] first week that uh you take zaroda you take flyers you take grow you take any nonsense all
+[02:13:39 -> 02:13:48] are using only trading view chart okay last question please yes thanks sir
+[02:13:48 -> 02:13:54] so a bit underrated but coaching cpr is it onm based or so can you say 100 percent
+[02:13:58 -> 02:14:02] not the opening price now now let's go and do the homework in that let's do go into the
+[02:14:02 -> 02:14:14] moment with chain cpr now based on the fortune signals it is a fake cell so you are still
+[02:14:14 -> 02:14:20] in the trade now forget that now we are going to the first daily candle of the uh sorry not
+[02:14:20 -> 02:14:26] daily candle the opening price of the month now what is the opening price of the month
+[02:14:27 -> 02:14:45] 1451 correct yes close to below right so now the stop loss if you take you can even take
+[02:14:45 -> 02:14:52] 1468 correct that is the high right right you can keep that as an eye but why i went shot
+[02:14:54 -> 02:15:02] in 15 minutes it gave a cell g cell and it went back and rejected at my number
+[02:15:05 -> 02:15:10] it gave an opportunity for me to go short so i took a short position and i kept this as my
+[02:15:10 -> 02:15:15] stoppers and this is my stoppers for tomorrow i don't know whether it's going to open here
+[02:15:15 -> 02:15:21] open here all that i don't know based on my number i went yes sir thanks sir
+[02:15:26 -> 02:15:30] can you teach this number this number i will not teach even my wife also
+[02:15:33 -> 02:15:40] i want to keep it for myself oh good night good night thank you sir thank you

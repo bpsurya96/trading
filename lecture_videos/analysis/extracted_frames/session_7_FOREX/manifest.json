@@ -1,0 +1,839 @@
+{
+  "video": "session_7_FOREX.mp4",
+  "duration_sec": 11829.433333,
+  "fps": 60.0,
+  "total_candidates": 256,
+  "extracted_count": 60,
+  "frames": [
+    {
+      "index": 1,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_001_00-00-00.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_001_00-00-00.jpg",
+      "timestamp_sec": 0.0,
+      "timestamp_hms": "00:00:00",
+      "frame_number": 0,
+      "reasons": [
+        "lecture_start",
+        "scene_change(diff=999.0)",
+        "periodic_interval"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 2,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_002_00-00-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_002_00-00-16.jpg",
+      "timestamp_sec": 16.0,
+      "timestamp_hms": "00:00:16",
+      "frame_number": 960,
+      "reasons": [
+        "scene_change(diff=34.1)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 3,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_003_00-01-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_003_00-01-16.jpg",
+      "timestamp_sec": 76.0,
+      "timestamp_hms": "00:01:16",
+      "frame_number": 4560,
+      "reasons": [
+        "scene_change(diff=168.2)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 4,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_004_00-20-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_004_00-20-20.jpg",
+      "timestamp_sec": 1220.0,
+      "timestamp_hms": "00:20:20",
+      "frame_number": 73200,
+      "reasons": [
+        "scene_change(diff=59.5)",
+        "transcript_trigger:example"
+      ],
+      "transcript_context": "And just to give you an example, I am also a common man, I am not a god, I am also part of student of"
+    },
+    {
+      "index": 5,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_005_00-22-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_005_00-22-08.jpg",
+      "timestamp_sec": 1328.0,
+      "timestamp_hms": "00:22:08",
+      "frame_number": 79680,
+      "reasons": [
+        "scene_change(diff=168.5)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 6,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_006_00-43-28.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_006_00-43-28.jpg",
+      "timestamp_sec": 2608.0,
+      "timestamp_hms": "00:43:28",
+      "frame_number": 156480,
+      "reasons": [
+        "scene_change(diff=32.6)",
+        "transcript_trigger:forex"
+      ],
+      "transcript_context": "What is meant by Forex?"
+    },
+    {
+      "index": 7,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_007_00-44-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_007_00-44-16.jpg",
+      "timestamp_sec": 2656.0,
+      "timestamp_hms": "00:44:16",
+      "frame_number": 159360,
+      "reasons": [
+        "scene_change(diff=44.6)",
+        "transcript_trigger:forex"
+      ],
+      "transcript_context": "Okay, so now we will see what are the key characteristics of this Forex."
+    },
+    {
+      "index": 8,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_008_00-47-52.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_008_00-47-52.jpg",
+      "timestamp_sec": 2872.0,
+      "timestamp_hms": "00:47:52",
+      "frame_number": 172320,
+      "reasons": [
+        "scene_change(diff=168.8)",
+        "transcript_trigger:forex",
+        "periodic_interval"
+      ],
+      "transcript_context": "Many people get attracted to the, you know, this forex market."
+    },
+    {
+      "index": 9,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_009_00-48-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_009_00-48-08.jpg",
+      "timestamp_sec": 2888.0,
+      "timestamp_hms": "00:48:08",
+      "frame_number": 173280,
+      "reasons": [
+        "scene_change(diff=30.9)",
+        "transcript_trigger:forex"
+      ],
+      "transcript_context": "Looking at the history of forex, as you are aware that, you know, olden days, you know, with the start trading, golden standard is the monetary system."
+    },
+    {
+      "index": 10,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_010_00-51-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_010_00-51-32.jpg",
+      "timestamp_sec": 3092.0,
+      "timestamp_hms": "00:51:32",
+      "frame_number": 185520,
+      "reasons": [
+        "scene_change(diff=203.2)",
+        "transcript_trigger:forex"
+      ],
+      "transcript_context": "know see the trading view or anything you see that forex market or any forex you know currency"
+    },
+    {
+      "index": 11,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_011_00-52-40.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_011_00-52-40.jpg",
+      "timestamp_sec": 3160.0,
+      "timestamp_hms": "00:52:40",
+      "frame_number": 189600,
+      "reasons": [
+        "scene_change(diff=164.1)",
+        "transcript_trigger:minute"
+      ],
+      "transcript_context": "allow me to see the screen over here right okay not have a pay in one minute take the"
+    },
+    {
+      "index": 12,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_012_00-56-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_012_00-56-20.jpg",
+      "timestamp_sec": 3380.0,
+      "timestamp_hms": "00:56:20",
+      "frame_number": 202800,
+      "reasons": [
+        "scene_change(diff=125.0)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 13,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_013_00-59-36.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_013_00-59-36.jpg",
+      "timestamp_sec": 3576.0,
+      "timestamp_hms": "00:59:36",
+      "frame_number": 214560,
+      "reasons": [
+        "scene_change(diff=131.1)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 14,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_014_01-00-24.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_014_01-00-24.jpg",
+      "timestamp_sec": 3624.0,
+      "timestamp_hms": "01:00:24",
+      "frame_number": 217440,
+      "reasons": [
+        "scene_change(diff=163.0)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 15,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_015_01-05-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_015_01-05-08.jpg",
+      "timestamp_sec": 3908.0,
+      "timestamp_hms": "01:05:08",
+      "frame_number": 234480,
+      "reasons": [
+        "scene_change(diff=176.5)",
+        "transcript_trigger:lot"
+      ],
+      "transcript_context": "you know dollar in that effects whatever the you select the lot size again that will also"
+    },
+    {
+      "index": 16,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_016_01-05-48.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_016_01-05-48.jpg",
+      "timestamp_sec": 3948.0,
+      "timestamp_hms": "01:05:48",
+      "frame_number": 236880,
+      "reasons": [
+        "scene_change(diff=165.8)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 17,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_017_01-07-36.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_017_01-07-36.jpg",
+      "timestamp_sec": 4056.0,
+      "timestamp_hms": "01:07:36",
+      "frame_number": 243360,
+      "reasons": [
+        "scene_change(diff=56.8)",
+        "transcript_trigger:forex"
+      ],
+      "transcript_context": "things which one has to understand that entire forex market is divided into four sessions okay"
+    },
+    {
+      "index": 18,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_018_01-09-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_018_01-09-16.jpg",
+      "timestamp_sec": 4156.0,
+      "timestamp_hms": "01:09:16",
+      "frame_number": 249360,
+      "reasons": [
+        "scene_change(diff=176.8)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 19,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_019_01-11-52.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_019_01-11-52.jpg",
+      "timestamp_sec": 4312.0,
+      "timestamp_hms": "01:11:52",
+      "frame_number": 258720,
+      "reasons": [
+        "scene_change(diff=24.7)",
+        "transcript_trigger:time frame"
+      ],
+      "transcript_context": "So accordingly, you can switch whatever the time frame you are, you know, residing"
+    },
+    {
+      "index": 20,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_020_01-13-52.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_020_01-13-52.jpg",
+      "timestamp_sec": 4432.0,
+      "timestamp_hms": "01:13:52",
+      "frame_number": 265920,
+      "reasons": [
+        "scene_change(diff=19.5)",
+        "transcript_trigger:hour"
+      ],
+      "transcript_context": "There's a gap is there one hour because yeah, I just make it big."
+    },
+    {
+      "index": 21,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_021_01-16-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_021_01-16-32.jpg",
+      "timestamp_sec": 4592.0,
+      "timestamp_hms": "01:16:32",
+      "frame_number": 275520,
+      "reasons": [
+        "scene_change(diff=14.6)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "nice to see that this candle itself, you know, gives very big moment and, you know,"
+    },
+    {
+      "index": 22,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_022_01-16-48.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_022_01-16-48.jpg",
+      "timestamp_sec": 4608.0,
+      "timestamp_hms": "01:16:48",
+      "frame_number": 276480,
+      "reasons": [
+        "scene_change(diff=10.3)",
+        "transcript_trigger:timing"
+      ],
+      "transcript_context": "So this is basically about the timing of sessions."
+    },
+    {
+      "index": 23,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_023_01-17-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_023_01-17-08.jpg",
+      "timestamp_sec": 4628.0,
+      "timestamp_hms": "01:17:08",
+      "frame_number": 277680,
+      "reasons": [
+        "scene_change(diff=195.0)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 24,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_024_01-21-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_024_01-21-20.jpg",
+      "timestamp_sec": 4880.0,
+      "timestamp_hms": "01:21:20",
+      "frame_number": 292800,
+      "reasons": [
+        "scene_change(diff=28.6)",
+        "transcript_trigger:timing"
+      ],
+      "transcript_context": "Basically, they consider that when a particular session is on, that institutional players have their office timing, they will get more active into that particular zone."
+    },
+    {
+      "index": 25,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_025_01-21-52.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_025_01-21-52.jpg",
+      "timestamp_sec": 4912.0,
+      "timestamp_hms": "01:21:52",
+      "frame_number": 294720,
+      "reasons": [
+        "scene_change(diff=52.1)",
+        "transcript_trigger:indicator"
+      ],
+      "transcript_context": "So coming to this trading practical, I will show you basically that indicator."
+    },
+    {
+      "index": 26,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_026_01-22-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_026_01-22-08.jpg",
+      "timestamp_sec": 4928.0,
+      "timestamp_hms": "01:22:08",
+      "frame_number": 295680,
+      "reasons": [
+        "scene_change(diff=48.2)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 27,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_027_01-24-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_027_01-24-16.jpg",
+      "timestamp_sec": 5056.0,
+      "timestamp_hms": "01:24:16",
+      "frame_number": 303360,
+      "reasons": [
+        "scene_change(diff=112.8)",
+        "transcript_trigger:timing"
+      ],
+      "transcript_context": "So anyone wants to know what is the timing of Asia market, wants to play on Asia market."
+    },
+    {
+      "index": 28,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_028_01-31-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_028_01-31-08.jpg",
+      "timestamp_sec": 5468.0,
+      "timestamp_hms": "01:31:08",
+      "frame_number": 328080,
+      "reasons": [
+        "scene_change(diff=52.3)",
+        "transcript_trigger:forex,lot"
+      ],
+      "transcript_context": "Okay, now which is very very important, what is the lot size in the board?"
+    },
+    {
+      "index": 29,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_029_01-34-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_029_01-34-16.jpg",
+      "timestamp_sec": 5656.0,
+      "timestamp_hms": "01:34:16",
+      "frame_number": 339360,
+      "reasons": [
+        "scene_change(diff=81.9)",
+        "transcript_trigger:lot",
+        "periodic_interval"
+      ],
+      "transcript_context": "Moving to that, you know, other lot size we see very quickly that standard"
+    },
+    {
+      "index": 30,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_030_01-36-48.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_030_01-36-48.jpg",
+      "timestamp_sec": 5808.0,
+      "timestamp_hms": "01:36:48",
+      "frame_number": 348480,
+      "reasons": [
+        "scene_change(diff=77.4)",
+        "transcript_trigger:lot"
+      ],
+      "transcript_context": "the lot side you can open again for the, you know,"
+    },
+    {
+      "index": 31,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_031_01-41-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_031_01-41-08.jpg",
+      "timestamp_sec": 6068.0,
+      "timestamp_hms": "01:41:08",
+      "frame_number": 364080,
+      "reasons": [
+        "scene_change(diff=29.4)",
+        "periodic_interval"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 32,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_032_01-42-12.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_032_01-42-12.jpg",
+      "timestamp_sec": 6132.0,
+      "timestamp_hms": "01:42:12",
+      "frame_number": 367920,
+      "reasons": [
+        "scene_change(diff=28.3)",
+        "transcript_trigger:forex"
+      ],
+      "transcript_context": "forex particular market, you will have the similar moment into your P&L, basically,"
+    },
+    {
+      "index": 33,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_033_02-05-12.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_033_02-05-12.jpg",
+      "timestamp_sec": 7512.0,
+      "timestamp_hms": "02:05:12",
+      "frame_number": 450720,
+      "reasons": [
+        "scene_change(diff=61.0)",
+        "transcript_trigger:forex,stop loss"
+      ],
+      "transcript_context": "is very, very important, you know, for you in the forex, I don't think your stop loss"
+    },
+    {
+      "index": 34,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_034_02-10-24.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_034_02-10-24.jpg",
+      "timestamp_sec": 7824.0,
+      "timestamp_hms": "02:10:24",
+      "frame_number": 469440,
+      "reasons": [
+        "scene_change(diff=69.2)",
+        "periodic_interval"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 35,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_035_02-15-28.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_035_02-15-28.jpg",
+      "timestamp_sec": 8128.0,
+      "timestamp_hms": "02:15:28",
+      "frame_number": 487680,
+      "reasons": [
+        "scene_change(diff=41.4)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "it will, this, you will get this candle automatically, or"
+    },
+    {
+      "index": 36,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_036_02-16-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_036_02-16-16.jpg",
+      "timestamp_sec": 8176.0,
+      "timestamp_hms": "02:16:16",
+      "frame_number": 490560,
+      "reasons": [
+        "scene_change(diff=20.3)",
+        "transcript_trigger:timing"
+      ],
+      "transcript_context": "3.30 timing here, down here, you just see here, can you"
+    },
+    {
+      "index": 37,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_037_02-16-56.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_037_02-16-56.jpg",
+      "timestamp_sec": 8216.0,
+      "timestamp_hms": "02:16:56",
+      "frame_number": 492960,
+      "reasons": [
+        "scene_change(diff=23.6)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "here, that is this is a 4.30 candle start, so this is"
+    },
+    {
+      "index": 38,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_038_02-17-12.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_038_02-17-12.jpg",
+      "timestamp_sec": 8232.0,
+      "timestamp_hms": "02:17:12",
+      "frame_number": 493920,
+      "reasons": [
+        "scene_change(diff=18.9)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "just dragging down, I got my candle mark, so can"
+    },
+    {
+      "index": 39,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_039_02-17-52.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_039_02-17-52.jpg",
+      "timestamp_sec": 8272.0,
+      "timestamp_hms": "02:17:52",
+      "frame_number": 496320,
+      "reasons": [
+        "scene_change(diff=24.9)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "price has went up, so can you see this candle"
+    },
+    {
+      "index": 40,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_040_02-20-04.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_040_02-20-04.jpg",
+      "timestamp_sec": 8404.0,
+      "timestamp_hms": "02:20:04",
+      "frame_number": 504240,
+      "reasons": [
+        "scene_change(diff=17.3)",
+        "transcript_trigger:candle,minute"
+      ],
+      "transcript_context": "big candle, suddenly in that one minute itself that was very high and it was very surprising"
+    },
+    {
+      "index": 41,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_041_02-20-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_041_02-20-20.jpg",
+      "timestamp_sec": 8420.0,
+      "timestamp_hms": "02:20:20",
+      "frame_number": 505200,
+      "reasons": [
+        "scene_change(diff=21.3)",
+        "transcript_trigger:candle,magical"
+      ],
+      "transcript_context": "for a magical candle. Again, I am telling you nothing but a first day, working day again,"
+    },
+    {
+      "index": 42,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_042_02-21-24.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_042_02-21-24.jpg",
+      "timestamp_sec": 8484.0,
+      "timestamp_hms": "02:21:24",
+      "frame_number": 509040,
+      "reasons": [
+        "scene_change(diff=10.4)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "mark, lines, vertical for you to understand. This is our candle, first candle. Again,"
+    },
+    {
+      "index": 43,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_043_02-22-28.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_043_02-22-28.jpg",
+      "timestamp_sec": 8548.0,
+      "timestamp_hms": "02:22:28",
+      "frame_number": 512880,
+      "reasons": [
+        "scene_change(diff=10.7)",
+        "transcript_trigger:stop loss"
+      ],
+      "transcript_context": "this level when you are entering your stop loss will be at this level, where I can say"
+    },
+    {
+      "index": 44,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_044_02-29-56.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_044_02-29-56.jpg",
+      "timestamp_sec": 8996.0,
+      "timestamp_hms": "02:29:56",
+      "frame_number": 539760,
+      "reasons": [
+        "scene_change(diff=147.2)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 45,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_045_02-30-12.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_045_02-30-12.jpg",
+      "timestamp_sec": 9012.0,
+      "timestamp_hms": "02:30:12",
+      "frame_number": 540720,
+      "reasons": [
+        "scene_change(diff=36.1)",
+        "transcript_trigger:candle,magical"
+      ],
+      "transcript_context": "What candle?"
+    },
+    {
+      "index": 46,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_046_02-31-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_046_02-31-20.jpg",
+      "timestamp_sec": 9080.0,
+      "timestamp_hms": "02:31:20",
+      "frame_number": 544800,
+      "reasons": [
+        "scene_change(diff=18.7)",
+        "transcript_trigger:example"
+      ],
+      "transcript_context": "So quickly moving to the further example, I will show you again."
+    },
+    {
+      "index": 47,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_047_02-32-12.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_047_02-32-12.jpg",
+      "timestamp_sec": 9132.0,
+      "timestamp_hms": "02:32:12",
+      "frame_number": 547920,
+      "reasons": [
+        "scene_change(diff=23.3)",
+        "transcript_trigger:candle,forex,minute"
+      ],
+      "transcript_context": "Many people say that it's very difficult to trade on one minute candle into the Forex"
+    },
+    {
+      "index": 48,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_048_02-38-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_048_02-38-20.jpg",
+      "timestamp_sec": 9500.0,
+      "timestamp_hms": "02:38:20",
+      "frame_number": 570000,
+      "reasons": [
+        "scene_change(diff=162.5)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 49,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_049_02-39-36.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_049_02-39-36.jpg",
+      "timestamp_sec": 9576.0,
+      "timestamp_hms": "02:39:36",
+      "frame_number": 574560,
+      "reasons": [
+        "scene_change(diff=24.1)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "Okay, I'll say don't sell. Okay, I'll just. Sir, I have made a program for this God Candle and"
+    },
+    {
+      "index": 50,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_050_02-41-56.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_050_02-41-56.jpg",
+      "timestamp_sec": 9716.0,
+      "timestamp_hms": "02:41:56",
+      "frame_number": 582960,
+      "reasons": [
+        "scene_change(diff=12.0)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "candle high and low. I am just going here, taking, I know your magnet is on,"
+    },
+    {
+      "index": 51,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_051_02-42-52.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_051_02-42-52.jpg",
+      "timestamp_sec": 9772.0,
+      "timestamp_hms": "02:42:52",
+      "frame_number": 586320,
+      "reasons": [
+        "scene_change(diff=16.1)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "Okay. Again, you know, you can take the trade from this particular candle to this particular"
+    },
+    {
+      "index": 52,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_052_02-43-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_052_02-43-32.jpg",
+      "timestamp_sec": 9812.0,
+      "timestamp_hms": "02:43:32",
+      "frame_number": 588720,
+      "reasons": [
+        "scene_change(diff=12.9)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "similar results. Again, here is can say very small candle initiative has given up more might"
+    },
+    {
+      "index": 53,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_053_02-45-04.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_053_02-45-04.jpg",
+      "timestamp_sec": 9904.0,
+      "timestamp_hms": "02:45:04",
+      "frame_number": 594240,
+      "reasons": [
+        "scene_change(diff=13.4)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "on a regular basis on the, you know, candle, this is you can say the ACI session start,"
+    },
+    {
+      "index": 54,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_054_02-49-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_054_02-49-16.jpg",
+      "timestamp_sec": 10156.0,
+      "timestamp_hms": "02:49:16",
+      "frame_number": 609360,
+      "reasons": [
+        "scene_change(diff=61.2)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "Yes, sir. 930 to 935 candle."
+    },
+    {
+      "index": 55,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_055_02-51-56.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_055_02-51-56.jpg",
+      "timestamp_sec": 10316.0,
+      "timestamp_hms": "02:51:56",
+      "frame_number": 618960,
+      "reasons": [
+        "scene_change(diff=16.0)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "You can see that particularly you mark high of the particular candle."
+    },
+    {
+      "index": 56,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_056_02-52-28.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_056_02-52-28.jpg",
+      "timestamp_sec": 10348.0,
+      "timestamp_hms": "02:52:28",
+      "frame_number": 620880,
+      "reasons": [
+        "scene_change(diff=20.3)",
+        "transcript_trigger:hour"
+      ],
+      "transcript_context": "Eighteen time is just one hour before the New York session. Okay."
+    },
+    {
+      "index": 57,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_057_02-58-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_057_02-58-20.jpg",
+      "timestamp_sec": 10700.0,
+      "timestamp_hms": "02:58:20",
+      "frame_number": 642000,
+      "reasons": [
+        "scene_change(diff=158.7)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 58,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_058_03-01-12.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_058_03-01-12.jpg",
+      "timestamp_sec": 10872.0,
+      "timestamp_hms": "03:01:12",
+      "frame_number": 652320,
+      "reasons": [
+        "scene_change(diff=39.1)",
+        "transcript_trigger:stop loss"
+      ],
+      "transcript_context": "Price range, you know, day range, price range means it will move price, you can calculate the price, yeah, loss, you know, stop loss and all that and then day range basically calculating bars from one year to the year, that way."
+    },
+    {
+      "index": 59,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_059_03-13-12.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_059_03-13-12.jpg",
+      "timestamp_sec": 11592.0,
+      "timestamp_hms": "03:13:12",
+      "frame_number": 695520,
+      "reasons": [
+        "scene_change(diff=10.5)",
+        "transcript_trigger:candle,minute"
+      ],
+      "transcript_context": "Can you see here one minute candle?"
+    },
+    {
+      "index": 60,
+      "video": "session_7_FOREX.mp4",
+      "filename": "frame_060_03-13-44.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/session_7_FOREX/frame_060_03-13-44.jpg",
+      "timestamp_sec": 11624.0,
+      "timestamp_hms": "03:13:44",
+      "frame_number": 697440,
+      "reasons": [
+        "scene_change(diff=18.8)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "When the candle gets complete, after completing candle, another candle starts wherever it"
+    }
+  ]
+}

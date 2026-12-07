@@ -1,0 +1,3307 @@
+{
+  "video": "Session_11_Combo.mp4",
+  "language": "English",
+  "language_code": "en",
+  "language_probability": 0.9052734375,
+  "model": "medium",
+  "device": "cuda",
+  "compute_type": "int8_float16",
+  "segments_count": 659,
+  "segments": [
+    {
+      "start": 16.75,
+      "end": 21.49,
+      "text": "Hello, sir."
+    },
+    {
+      "start": 21.49,
+      "end": 22.62,
+      "text": "Yeah."
+    },
+    {
+      "start": 22.62,
+      "end": 24.67,
+      "text": "So don't."
+    },
+    {
+      "start": 24.67,
+      "end": 25.67,
+      "text": "Recording in progress."
+    },
+    {
+      "start": 25.67,
+      "end": 31.27,
+      "text": "Please don't talk for next 15 minutes, I will take the doubt clearing session a little"
+    },
+    {
+      "start": 31.27,
+      "end": 32.27,
+      "text": "later."
+    },
+    {
+      "start": 32.27,
+      "end": 35.27,
+      "text": "Now just watch the webinar, okay."
+    },
+    {
+      "start": 35.27,
+      "end": 44.75,
+      "text": "Okay."
+    },
+    {
+      "start": 44.75,
+      "end": 53.68,
+      "text": "Now, let's say we are going to trade this candle, which is yesterday's candle."
+    },
+    {
+      "start": 53.68,
+      "end": 56.48,
+      "text": "Now how to predict the timing candle?"
+    },
+    {
+      "start": 56.48,
+      "end": 69.42,
+      "text": "Okay."
+    },
+    {
+      "start": 69.42,
+      "end": 70.48,
+      "text": "Okay."
+    },
+    {
+      "start": 70.64,
+      "end": 85.84,
+      "text": "On this day, the timing candle was 25th candle, 25th candle from the beginning of the first"
+    },
+    {
+      "start": 85.84,
+      "end": 88.49,
+      "text": "to five minutes candle."
+    },
+    {
+      "start": 88.49,
+      "end": 93.41,
+      "text": "This strategy is based on five minutes candle only."
+    },
+    {
+      "start": 93.41,
+      "end": 100.85,
+      "text": "You can use the same strategy for Nifty, BankNifty, FinNifty, Dixen, Divi, Gold,"
+    },
+    {
+      "start": 101.41,
+      "end": 106.13,
+      "text": "you know, Bitcoin, NASDAQ, anything and everything."
+    },
+    {
+      "start": 106.13,
+      "end": 108.53,
+      "text": "So from the beginning of the day, sir?"
+    },
+    {
+      "start": 108.53,
+      "end": 109.53,
+      "text": "Beginning of the day."
+    },
+    {
+      "start": 109.53,
+      "end": 110.53,
+      "text": "I will show you."
+    },
+    {
+      "start": 110.53,
+      "end": 117.23,
+      "text": "So you need to use this only in five minutes time frame, not in any other time frame."
+    },
+    {
+      "start": 117.23,
+      "end": 124.27,
+      "text": "Now on this day, the timing candle was 25th candle."
+    },
+    {
+      "start": 124.27,
+      "end": 127.11,
+      "text": "How I am deriving this 25th candle, I will tell you later."
+    },
+    {
+      "start": 127.11,
+      "end": 132.67,
+      "text": "Now let's go and check whether it worked or not, okay."
+    },
+    {
+      "start": 132.67,
+      "end": 137.18,
+      "text": "Now I am going to five minutes."
+    },
+    {
+      "start": 137.18,
+      "end": 140.26,
+      "text": "Now this is the first candle, where is the first candle?"
+    },
+    {
+      "start": 140.26,
+      "end": 146.37,
+      "text": "The first candle is here, okay."
+    },
+    {
+      "start": 146.37,
+      "end": 150.86,
+      "text": "First five minutes candle, from here 25th candle."
+    },
+    {
+      "start": 150.86,
+      "end": 159.49,
+      "text": "So from here 25th candle."
+    },
+    {
+      "start": 159.49,
+      "end": 166.8,
+      "text": "Now you need to mark that particular candle high and low and take the trade."
+    },
+    {
+      "start": 166.8,
+      "end": 180.42,
+      "text": "So last day of the month candle was 25th candle."
+    },
+    {
+      "start": 180.42,
+      "end": 191.26,
+      "text": "Just to watch, lest I will tell you later, okay."
+    },
+    {
+      "start": 191.26,
+      "end": 196.7,
+      "text": "So now a candle closed above, wait for the retracement and take the entry."
+    },
+    {
+      "start": 196.7,
+      "end": 203.44,
+      "text": "Now on the same day, on the same day, the next timing candle was the cyclic line."
+    },
+    {
+      "start": 203.44,
+      "end": 206.08,
+      "text": "From here to here put the cyclic line."
+    },
+    {
+      "start": 206.08,
+      "end": 208.76,
+      "text": "The next candle is this candle."
+    },
+    {
+      "start": 212.85,
+      "end": 221.13,
+      "text": "This is what I have given in your WhatsApp in the morning that 125 to 130 candle will"
+    },
+    {
+      "start": 221.13,
+      "end": 223.93,
+      "text": "be the timing candle of the day."
+    },
+    {
+      "start": 223.93,
+      "end": 230.22,
+      "text": "Exactly it made the top in that candle only."
+    },
+    {
+      "start": 230.22,
+      "end": 238.41,
+      "text": "So now how I am able to get the idea that 25th candle from the beginning of the day"
+    },
+    {
+      "start": 238.41,
+      "end": 241.42,
+      "text": "will be the time cycle candle."
+    },
+    {
+      "start": 241.46,
+      "end": 248.14,
+      "text": "So every 25th candle from the beginning of the day will be the time cycle candle."
+    },
+    {
+      "start": 248.14,
+      "end": 249.82,
+      "text": "So now how to trade?"
+    },
+    {
+      "start": 249.82,
+      "end": 255.98,
+      "text": "Enter based on this candle and exit based on this candle, then go short again here."
+    },
+    {
+      "start": 255.98,
+      "end": 259.19,
+      "text": "You can enjoy this downfall."
+    },
+    {
+      "start": 259.19,
+      "end": 262.03,
+      "text": "So now how I got this 25th candle?"
+    },
+    {
+      "start": 262.03,
+      "end": 264.35,
+      "text": "What is the calculation behind this?"
+    },
+    {
+      "start": 264.35,
+      "end": 266.03,
+      "text": "That is what we need to understand."
+    },
+    {
+      "start": 266.03,
+      "end": 268.79,
+      "text": "Trading everything you know, mark the high and low, take the trade and all that"
+    },
+    {
+      "start": 268.79,
+      "end": 269.79,
+      "text": "you will know."
+    },
+    {
+      "start": 270.11,
+      "end": 272.83,
+      "text": "How I predicted this 25th candle?"
+    },
+    {
+      "start": 272.83,
+      "end": 282.28,
+      "text": "Now for that, what we need to do here is simply go to daily, then click here."
+    },
+    {
+      "start": 282.28,
+      "end": 285.32,
+      "text": "What is the opening price?"
+    },
+    {
+      "start": 285.32,
+      "end": 291.42,
+      "text": "24361.45, correct?"
+    },
+    {
+      "start": 291.42,
+      "end": 297.31,
+      "text": "24361.45, correct?"
+    },
+    {
+      "start": 297.35,
+      "end": 308.47,
+      "text": "Now I am going to put that number in here."
+    },
+    {
+      "start": 308.47,
+      "end": 315.78,
+      "text": "24361.45."
+    },
+    {
+      "start": 315.78,
+      "end": 320.73,
+      "text": "I got 25th candle."
+    },
+    {
+      "start": 320.73,
+      "end": 323.61,
+      "text": "So why 61 for the first entry?"
+    },
+    {
+      "start": 323.61,
+      "end": 328.33,
+      "text": "That is without decimal and normally I go with decimal."
+    },
+    {
+      "start": 328.33,
+      "end": 329.84,
+      "text": "Okay sir."
+    },
+    {
+      "start": 329.84,
+      "end": 332.04,
+      "text": "Now in this what you need to understand?"
+    },
+    {
+      "start": 332.04,
+      "end": 335.58,
+      "text": "You need to understand three things in this one."
+    },
+    {
+      "start": 335.58,
+      "end": 341.75,
+      "text": "You can trade this decimal candle, which is 25."
+    },
+    {
+      "start": 341.75,
+      "end": 349.42,
+      "text": "Sometimes what happens, the decimal will not be there."
+    },
+    {
+      "start": 349.42,
+      "end": 358.59,
+      "text": "It means without the decimal means this, for example, let's say if I am going to"
+    },
+    {
+      "start": 358.59,
+      "end": 364.79,
+      "text": "take there is no decimal, then 16th candle is the combination candle."
+    },
+    {
+      "start": 364.79,
+      "end": 366.94,
+      "text": "Are you understood?"
+    },
+    {
+      "start": 366.94,
+      "end": 373.06,
+      "text": "In decimal also in the opening price there is no decimal, here also it is only 00, there"
+    },
+    {
+      "start": 373.06,
+      "end": 374.06,
+      "text": "is no decimal."
+    },
+    {
+      "start": 374.06,
+      "end": 375.34,
+      "text": "So it means combo."
+    },
+    {
+      "start": 375.34,
+      "end": 376.34,
+      "text": "It means what?"
+    },
+    {
+      "start": 376.34,
+      "end": 383.89,
+      "text": "Every 16th candle is the powerful candle to trade of the day, understood?"
+    },
+    {
+      "start": 383.89,
+      "end": 384.89,
+      "text": "Because it is combo."
+    },
+    {
+      "start": 384.89,
+      "end": 392.84,
+      "text": "If there is a decimal, it is not combo, correct?"
+    },
+    {
+      "start": 392.84,
+      "end": 394.84,
+      "text": "Both are not matching, correct?"
+    },
+    {
+      "start": 394.84,
+      "end": 396.84,
+      "text": "So combo means very powerful."
+    },
+    {
+      "start": 396.84,
+      "end": 398.93,
+      "text": "Combo is very powerful."
+    },
+    {
+      "start": 398.93,
+      "end": 401.33,
+      "text": "Now there are another combo is also there."
+    },
+    {
+      "start": 401.33,
+      "end": 402.33,
+      "text": "What is another combo?"
+    },
+    {
+      "start": 402.33,
+      "end": 405.8,
+      "text": "For example, now this is 16."
+    },
+    {
+      "start": 405.8,
+      "end": 429.81,
+      "text": "Now let's say this is 40, 52, okay, whatever, 32, okay, for example, if it is going to"
+    },
+    {
+      "start": 429.81,
+      "end": 433.58,
+      "text": "be like this, it means what?"
+    },
+    {
+      "start": 433.58,
+      "end": 438.62,
+      "text": "The non decimal is 16 and if you add the decimal it is 32."
+    },
+    {
+      "start": 438.62,
+      "end": 443.83,
+      "text": "Now 16 into 2 is 32, correct?"
+    },
+    {
+      "start": 443.83,
+      "end": 448.1,
+      "text": "This is also combo."
+    },
+    {
+      "start": 448.1,
+      "end": 455.22,
+      "text": "If it comes like this, ignore the first one and trade the second one."
+    },
+    {
+      "start": 455.22,
+      "end": 458.02,
+      "text": "Ignore the first one and trade the second one."
+    },
+    {
+      "start": 458.02,
+      "end": 459.94,
+      "text": "So two combos will happen."
+    },
+    {
+      "start": 459.94,
+      "end": 469.55,
+      "text": "If there is no decimal at all, that is also combo, which is the must trade day."
+    },
+    {
+      "start": 470.55,
+      "end": 478.18,
+      "text": "If the decimal is also there and it is doubling of this, that is also combo, powerful candle"
+    },
+    {
+      "start": 478.18,
+      "end": 480.2,
+      "text": "to trade."
+    },
+    {
+      "start": 480.2,
+      "end": 489.89,
+      "text": "Normally in index, normally in index, you will not get non decimal candle, not more"
+    },
+    {
+      "start": 489.89,
+      "end": 501.7,
+      "text": "than two days in a month, normally, very rarely you will get, very rarely you will"
+    },
+    {
+      "start": 501.7,
+      "end": 510.6,
+      "text": "get non, you know, non decimal candle in indices, non decimal candle in indices."
+    },
+    {
+      "start": 510.6,
+      "end": 515.38,
+      "text": "One second."
+    },
+    {
+      "start": 515.38,
+      "end": 518.94,
+      "text": "Sir, how we calculate this number, candle number?"
+    },
+    {
+      "start": 518.94,
+      "end": 519.94,
+      "text": "Opening price boss."
+    },
+    {
+      "start": 519.94,
+      "end": 522.16,
+      "text": "It is 16 and 25."
+    },
+    {
+      "start": 522.16,
+      "end": 527.16,
+      "text": "That is what no 2 plus 2 plus 4 plus 3 plus 6 plus 1 is 16."
+    },
+    {
+      "start": 527.16,
+      "end": 529.0,
+      "text": "It is a total, okay."
+    },
+    {
+      "start": 529.0,
+      "end": 532.32,
+      "text": "The total of this number is this one."
+    },
+    {
+      "start": 532.32,
+      "end": 536.17,
+      "text": "I am going to share this excel cheat, so don't worry about it."
+    },
+    {
+      "start": 536.17,
+      "end": 546.2,
+      "text": "But when you trade this method in stocks, that is going to give you phenomenal money."
+    },
+    {
+      "start": 546.2,
+      "end": 547.2,
+      "text": "Why?"
+    },
+    {
+      "start": 547.2,
+      "end": 553.87,
+      "text": "Because the stocks most of the time, there won't be any decimal at all."
+    },
+    {
+      "start": 553.87,
+      "end": 560.66,
+      "text": "So most of the stocks, they open with combo only."
+    },
+    {
+      "start": 560.66,
+      "end": 565.78,
+      "text": "Very rarely index will get no decimal candle, maybe two times in a month or three times"
+    },
+    {
+      "start": 565.78,
+      "end": 566.78,
+      "text": "in a month."
+    },
+    {
+      "start": 566.86,
+      "end": 577.61,
+      "text": "If you go to stocks, 16 days out of 20 trading days, 16 days, there won't be any decimal."
+    },
+    {
+      "start": 577.61,
+      "end": 579.33,
+      "text": "Now let's go and check the stock."
+    },
+    {
+      "start": 579.33,
+      "end": 581.45,
+      "text": "Let's take madam stock, Dixit."
+    },
+    {
+      "start": 581.45,
+      "end": 590.19,
+      "text": "Sir, irrespective of where it opens, it is 25th, 25th or in this case 16th."
+    },
+    {
+      "start": 590.19,
+      "end": 593.35,
+      "text": "If it was not even 16 totally, it is still 16."
+    },
+    {
+      "start": 593.35,
+      "end": 594.35,
+      "text": "No."
+    },
+    {
+      "start": 594.65,
+      "end": 599.87,
+      "text": "Now for example, let's take Dixen. Now Dixen, what is the opening price on this day?"
+    },
+    {
+      "start": 599.87,
+      "end": 602.87,
+      "text": "14335. Whether you got any decimal there?"
+    },
+    {
+      "start": 602.87,
+      "end": 611.77,
+      "text": "No, but it will be 16. No, whatever it is, whatever number is coming, that is the time cycle."
+    },
+    {
+      "start": 611.77,
+      "end": 616.77,
+      "text": "That's what I asked sir. Even if it doesn't come 16, it was 336, even then it will have to take."
+    },
+    {
+      "start": 616.77,
+      "end": 623.57,
+      "text": "Whatever number it is coming, it may be 14, it may be 12, it may be 2, it may be 10, whatever."
+    },
+    {
+      "start": 623.57,
+      "end": 627.57,
+      "text": "That is the time cycle for Dixen on that day. Next day the 16 will not be there."
+    },
+    {
+      "start": 627.57,
+      "end": 635.29,
+      "text": "Because next day, for example, if it opens here, what is next day timing candle?"
+    },
+    {
+      "start": 635.29,
+      "end": 640.35,
+      "text": "12. But the other one is 25 only. No, boss."
+    },
+    {
+      "start": 640.35,
+      "end": 648.03,
+      "text": "Okay, in this case 12th calendar. Based on the opening, it will be this one."
+    },
+    {
+      "start": 648.03,
+      "end": 651.03,
+      "text": "So we can't assume index Nifty is always 25. No."
+    },
+    {
+      "start": 651.03,
+      "end": 655.03,
+      "text": "We will know only when the market opens. Okay."
+    },
+    {
+      "start": 655.03,
+      "end": 660.03,
+      "text": "Now, we don't need to wait till 9.15. We don't need to wait till 9.15."
+    },
+    {
+      "start": 660.03,
+      "end": 666.03,
+      "text": "Because we are getting the opening price at 9.07 itself, yes or no?"
+    },
+    {
+      "start": 666.03,
+      "end": 672.99,
+      "text": "The 9.07 number is the opening price of the day. Yes, yes."
+    },
+    {
+      "start": 672.99,
+      "end": 677.99,
+      "text": "So, you will get to know this timing candle before the market opens."
+    },
+    {
+      "start": 677.99,
+      "end": 682.92,
+      "text": "You can go and mark the timing candle before the market opens."
+    },
+    {
+      "start": 682.92,
+      "end": 687.92,
+      "text": "So now, in this case, now let's say there is no decimal, so we got 12 candles."
+    },
+    {
+      "start": 687.92,
+      "end": 693.33,
+      "text": "And totally we have 75 candles in a day. Correct?"
+    },
+    {
+      "start": 693.33,
+      "end": 700.33,
+      "text": "So now, 12th candle, 24th candle, 36th candle, 48th candle, 54th candle, blah blah blah blah."
+    },
+    {
+      "start": 700.33,
+      "end": 704.52,
+      "text": "Can you trade all these candles? Intraday? No."
+    },
+    {
+      "start": 704.52,
+      "end": 713.07,
+      "text": "So now what you can do, very simple. If it is less than 20, if the total is less than 20,"
+    },
+    {
+      "start": 713.07,
+      "end": 721.38,
+      "text": "try to trade the second time cycle. It means, let's say this is 12. Put into 3."
+    },
+    {
+      "start": 721.38,
+      "end": 728.4,
+      "text": "So, 36. Mark the 36th candle high and low and trade for the day."
+    },
+    {
+      "start": 728.4,
+      "end": 732.56,
+      "text": "See to that, you will get only one timing candle for the day."
+    },
+    {
+      "start": 732.56,
+      "end": 737.56,
+      "text": "Don't try to add more and more candle. One timing candle of the day is more than important."
+    },
+    {
+      "start": 737.56,
+      "end": 741.56,
+      "text": "For example, in this case, for example, let's say the total is coming to 9."
+    },
+    {
+      "start": 741.56,
+      "end": 750.98,
+      "text": "For example, I am just saying, the total is coming to 9, whatever it is."
+    },
+    {
+      "start": 750.98,
+      "end": 761.07,
+      "text": "Let's say this is the opening price of Dixson tomorrow. What is happening? 9."
+    },
+    {
+      "start": 761.07,
+      "end": 766.07,
+      "text": "Can you trade all the 9th candle, 9th candle, 18th candle, 27th candle, 36th candle, 40th candle?"
+    },
+    {
+      "start": 766.07,
+      "end": 769.19,
+      "text": "Can you trade? No. Because it is not going to give us the trade."
+    },
+    {
+      "start": 769.19,
+      "end": 776.64,
+      "text": "So what you can do, you need to trade only one timing candle. So, into 4, which is 36."
+    },
+    {
+      "start": 776.64,
+      "end": 781.6,
+      "text": "So, why into 4? Then only you will get one timing candle in a day, no?"
+    },
+    {
+      "start": 781.6,
+      "end": 783.6,
+      "text": "Below 10, below 10. Okay, okay."
+    },
+    {
+      "start": 783.6,
+      "end": 789.08,
+      "text": "So, one timing candle, 36th candle, you trade that candle for the entire day."
+    },
+    {
+      "start": 789.08,
+      "end": 791.08,
+      "text": "Till that time, you can keep quiet, sleep."
+    },
+    {
+      "start": 791.08,
+      "end": 797.46,
+      "text": "This timing candle will allow you to sleep most of the time. And that is what you want."
+    },
+    {
+      "start": 797.46,
+      "end": 803.0,
+      "text": "Sir, how to calculate this for gold? Same opening price, boss."
+    },
+    {
+      "start": 803.0,
+      "end": 809.09,
+      "text": "Same opening price. At 330, what is the opening price? Put it. That's all."
+    },
+    {
+      "start": 809.09,
+      "end": 812.09,
+      "text": "Now, we are going to see the example. Don't worry. We are going to see the example."
+    },
+    {
+      "start": 812.09,
+      "end": 815.09,
+      "text": "Sir, you mentioned for 20."
+    },
+    {
+      "start": 815.09,
+      "end": 818.09,
+      "text": "If you talk in between, you are not going to learn anything."
+    },
+    {
+      "start": 818.09,
+      "end": 822.09,
+      "text": "When I say ask the question, you ask the question. That time I will explain everything."
+    },
+    {
+      "start": 822.09,
+      "end": 826.09,
+      "text": "Now, watch the Dixson now. Now, what is the Dixson opening price?"
+    },
+    {
+      "start": 826.09,
+      "end": 836.11,
+      "text": "The opening price was 13, 4, 13, sorry, 14, 3, 3, 5. No decimal. So, 14, 3, 3, 5."
+    },
+    {
+      "start": 836.11,
+      "end": 840.11,
+      "text": "So, now I got 16 candle and I need to trade only one candle."
+    },
+    {
+      "start": 840.11,
+      "end": 845.11,
+      "text": "If I trade 16 candle, every 16th candle, okay, now I will go to the Dixson. I will go to 5 minutes."
+    },
+    {
+      "start": 845.11,
+      "end": 853.07,
+      "text": "Now, let's take the first candle of the day. The first candle of the day was here."
+    },
+    {
+      "start": 853.07,
+      "end": 871.2,
+      "text": "Now, I need to put first 16 candles. Now, I mark the high and low and take the trade."
+    },
+    {
+      "start": 871.2,
+      "end": 880.71,
+      "text": "But if I trade the 16th candle, I am going to trade one time, two time, three time, four time."
+    },
+    {
+      "start": 880.71,
+      "end": 887.07,
+      "text": "Four trades I am going to do. I want to avoid. But all the four trades have given money."
+    },
+    {
+      "start": 887.07,
+      "end": 894.85,
+      "text": "None of the candle closed above. Remember that. In this case, it gave a buy."
+    },
+    {
+      "start": 894.85,
+      "end": 901.39,
+      "text": "And all the three candles were the top. Yes or no? Yes or no?"
+    },
+    {
+      "start": 901.39,
+      "end": 911.28,
+      "text": "If you mark the high and low, none of the candle closed above the timing candle. Yes or no?"
+    },
+    {
+      "start": 911.28,
+      "end": 916.28,
+      "text": "Yes, sir. Yes, sir. Perfectly. But we are going to trade only this candle."
+    },
+    {
+      "start": 916.28,
+      "end": 923.56,
+      "text": "Because this is the 32nd candle. Correct? Yes. From here, this is the 32nd candle. Correct?"
+    },
+    {
+      "start": 923.56,
+      "end": 934.23,
+      "text": "So, mark the high and low and take the trade. How much money would have made?"
+    },
+    {
+      "start": 934.23,
+      "end": 940.0,
+      "text": "Sir, it should be 16 plus 2 into 16. No, sir. 16 into 2, boss."
+    },
+    {
+      "start": 940.0,
+      "end": 946.0,
+      "text": "Okay. Because last example you mentioned, it was 12 plus 12 into 2."
+    },
+    {
+      "start": 946.0,
+      "end": 951.29,
+      "text": "Whatever number is coming, you need to see that you get only one candle to trade."
+    },
+    {
+      "start": 951.29,
+      "end": 954.29,
+      "text": "You put 12 into 2, then you will get two timings in a day."
+    },
+    {
+      "start": 954.29,
+      "end": 960.15,
+      "text": "12 into 3, you will get only one timing in a day. Understood or not?"
+    },
+    {
+      "start": 960.15,
+      "end": 964.15,
+      "text": "Yeah, understood, sir. But why 32 and not 48?"
+    },
+    {
+      "start": 964.15,
+      "end": 968.91,
+      "text": "Boss, it is 75 candles are there in the fold. No, no, no. Wait, wait, wait."
+    },
+    {
+      "start": 968.91,
+      "end": 972.91,
+      "text": "You take even this candle, but you will get only five candles to trade. Is it okay?"
+    },
+    {
+      "start": 972.91,
+      "end": 975.91,
+      "text": "Got you, got you. So, try to commit in the middle of the day."
+    },
+    {
+      "start": 975.91,
+      "end": 980.91,
+      "text": "Middle of the day, where I will give some time to the market to perform."
+    },
+    {
+      "start": 980.91,
+      "end": 983.91,
+      "text": "Correct, correct, correct. Get it. I get it. So, yeah."
+    },
+    {
+      "start": 983.91,
+      "end": 987.91,
+      "text": "So now, if I trade this, put the hands down. Whoever it is, put the hands down."
+    },
+    {
+      "start": 987.91,
+      "end": 989.91,
+      "text": "Pankaj, put the hands down. I will come to you. I will answer that."
+    },
+    {
+      "start": 989.91,
+      "end": 994.91,
+      "text": "So now, try to trade this particular candle. Again, you know how to trade the candle."
+    },
+    {
+      "start": 994.91,
+      "end": 997.91,
+      "text": "Close to below, wait for the retracement, go short, stop loss."
+    },
+    {
+      "start": 997.91,
+      "end": 999.91,
+      "text": "You can take the reason high and then you can enjoy it."
+    },
+    {
+      "start": 999.91,
+      "end": 1001.91,
+      "text": "But now, let us go and check the Dixon again."
+    },
+    {
+      "start": 1001.91,
+      "end": 1013.18,
+      "text": "Now, I am going to put the cursor here. Check the opening price."
+    },
+    {
+      "start": 1013.18,
+      "end": 1018.88,
+      "text": "This cursor, no opening, no decimal. This, no decimal."
+    },
+    {
+      "start": 1018.88,
+      "end": 1022.88,
+      "text": "This, no decimal. This, no decimal. This, no decimal."
+    },
+    {
+      "start": 1022.88,
+      "end": 1026.88,
+      "text": "This, no decimal. No decimal. No decimal. No decimal. No decimal. No decimal."
+    },
+    {
+      "start": 1026.88,
+      "end": 1033.35,
+      "text": "See, how many candles in the last 20 days. Do you see any decimal candle?"
+    },
+    {
+      "start": 1033.35,
+      "end": 1038.35,
+      "text": "No sir. That is why this is very powerful when you trade this particular method."
+    },
+    {
+      "start": 1038.35,
+      "end": 1043.71,
+      "text": "One is to 5, one is to 10, one is to 20, one is to 40, you will get."
+    },
+    {
+      "start": 1043.71,
+      "end": 1047.63,
+      "text": "One 5 minutes candle will decide everything."
+    },
+    {
+      "start": 1047.63,
+      "end": 1050.31,
+      "text": "Sir, call buy, put buy."
+    },
+    {
+      "start": 1050.31,
+      "end": 1053.43,
+      "text": "That and all you do whatever you want to do. Mark the candle, I can load, take the trade."
+    },
+    {
+      "start": 1053.43,
+      "end": 1057.82,
+      "text": "If it close above, buy the call. If it close below, buy the put."
+    },
+    {
+      "start": 1057.82,
+      "end": 1058.82,
+      "text": "Yes sir."
+    },
+    {
+      "start": 1058.82,
+      "end": 1062.82,
+      "text": "Don't ask me how to trade this. I have already taught you 10,000 times."
+    },
+    {
+      "start": 1062.82,
+      "end": 1066.2,
+      "text": "Now, I am teaching you how to get the timing candle. That's all."
+    },
+    {
+      "start": 1066.2,
+      "end": 1069.2,
+      "text": "Can you again repeat that place once?"
+    },
+    {
+      "start": 1069.2,
+      "end": 1071.2,
+      "text": "What repeat, boss?"
+    },
+    {
+      "start": 1071.2,
+      "end": 1077.2,
+      "text": "Just tell the steps, sir. I don't show the steps."
+    },
+    {
+      "start": 1077.2,
+      "end": 1084.87,
+      "text": "If everybody is talking no, then sir will explain better way. Everybody is jumping."
+    },
+    {
+      "start": 1084.87,
+      "end": 1094.03,
+      "text": "907, you will get the opening price. Put the opening price here."
+    },
+    {
+      "start": 1094.03,
+      "end": 1104.07,
+      "text": "If the stock is not going to have a decimal value like this, then it is called combo."
+    },
+    {
+      "start": 1104.07,
+      "end": 1110.07,
+      "text": "If stock is going to have a decimal value, then try to trade only the decimal value time cycle."
+    },
+    {
+      "start": 1110.07,
+      "end": 1114.51,
+      "text": "Not the non-decimal. Avoid this."
+    },
+    {
+      "start": 1114.51,
+      "end": 1119.51,
+      "text": "If both are going to be same. For example, this is 16 and this is 32."
+    },
+    {
+      "start": 1119.51,
+      "end": 1122.51,
+      "text": "When you add, this is also called combo."
+    },
+    {
+      "start": 1122.51,
+      "end": 1126.87,
+      "text": "If there is no decimal, that is also called combo."
+    },
+    {
+      "start": 1126.87,
+      "end": 1133.47,
+      "text": "If there is no combo, then try to trade the candle which is having decimal."
+    },
+    {
+      "start": 1133.47,
+      "end": 1138.83,
+      "text": "And see to that, you will get only one timing candle in a day to trade."
+    },
+    {
+      "start": 1138.83,
+      "end": 1144.65,
+      "text": "For example, if it is less than 9 into 4."
+    },
+    {
+      "start": 1144.65,
+      "end": 1148.87,
+      "text": "If it is less than 15 into 3."
+    },
+    {
+      "start": 1148.87,
+      "end": 1155.27,
+      "text": "If it is less than 20 or 20 and 25 into 2."
+    },
+    {
+      "start": 1155.27,
+      "end": 1165.37,
+      "text": "So 40th candle, then here whatever, 45th candle or here I think 9 into 4, it is roughly around 36th candle."
+    },
+    {
+      "start": 1165.37,
+      "end": 1171.37,
+      "text": "See to that, you are going to trade the candle from 30th to 40th candle in a day."
+    },
+    {
+      "start": 1171.37,
+      "end": 1174.91,
+      "text": "From the first 5 minutes candle."
+    },
+    {
+      "start": 1174.91,
+      "end": 1183.19,
+      "text": "Simple method. And try to concentrate on your stock rather than indices."
+    },
+    {
+      "start": 1183.19,
+      "end": 1185.19,
+      "text": "I only do indices, so I have taken that."
+    },
+    {
+      "start": 1185.19,
+      "end": 1189.19,
+      "text": "You can take ABB, you can take Ultratech, you can take gold."
+    },
+    {
+      "start": 1189.19,
+      "end": 1194.19,
+      "text": "In the sense, the stock will have a bigger price so that you are going to get the momentum."
+    },
+    {
+      "start": 1194.19,
+      "end": 1199.19,
+      "text": "Don't try to trade this in Dabare, ITC, Hindustan, LeverA, Reliance, HDFC Bank."
+    },
+    {
+      "start": 1199.19,
+      "end": 1201.19,
+      "text": "You will never make money."
+    },
+    {
+      "start": 1202.5,
+      "end": 1209.5,
+      "text": "Try to use the stock, the algo list which I gave, try to take one stock and do this and trade every day."
+    },
+    {
+      "start": 1211.01,
+      "end": 1214.3,
+      "text": "Now let's go to gold. Now let's go to gold."
+    },
+    {
+      "start": 1217.16,
+      "end": 1222.44,
+      "text": "Now, opening price of the day, which was 3.30 in the morning."
+    },
+    {
+      "start": 1223.76,
+      "end": 1243.78,
+      "text": "So, now what was the opening price? 4103360, 4103, 4103, 4103.360. Now 17th candle."
+    },
+    {
+      "start": 1245.04,
+      "end": 1247.04,
+      "text": "Sir, 360."
+    },
+    {
+      "start": 1248.04,
+      "end": 1256.08,
+      "text": "360? Both same only boss. Just for addition only I am doing. Now, 17th candle."
+    },
+    {
+      "start": 1257.08,
+      "end": 1266.36,
+      "text": "Now, the gold is trading from 3.30 to night to 3.30. But when it comes to Indian market, it is trading from 9.50 to 3.30."
+    },
+    {
+      "start": 1267.36,
+      "end": 1272.4,
+      "text": "We have only 6 and half hours maximum. So, in that the middle candle, 30th to 40th is the viable thing to trade."
+    },
+    {
+      "start": 1272.4,
+      "end": 1280.0,
+      "text": "But, if I put the 17th candle in gold, I will go mad. Every 17th candle I will be trading."
+    },
+    {
+      "start": 1281.0,
+      "end": 1288.44,
+      "text": "I don't want. I want to restrict my timing candle. So, now what I will do? The maximum extent I will go."
+    },
+    {
+      "start": 1289.44,
+      "end": 1296.44,
+      "text": "So, I will go even 4 or I will go even 5. I don't mind. I want only one timing candle of the day."
+    },
+    {
+      "start": 1296.44,
+      "end": 1304.08,
+      "text": "I can even go up to 6. It depends on you. But, whichever you are selecting into 6 means only into 6 every day."
+    },
+    {
+      "start": 1305.08,
+      "end": 1312.62,
+      "text": "So, now let's go to the gold. I am taking the gold chart. Now, let's go to 5 minutes."
+    },
+    {
+      "start": 1314.8,
+      "end": 1324.5,
+      "text": "Now, I will go to the first 5 minutes candle which is 3.30 candle. 31st to July. 31st to July. 3.30 candle."
+    },
+    {
+      "start": 1325.5,
+      "end": 1341.72,
+      "text": "It's 15 minutes chart sir. Oh, sorry boss. Okay. This is my first candle."
+    },
+    {
+      "start": 1341.72,
+      "end": 1348.27,
+      "text": "Now, I am going to put 17 candles. That was my calculation. So, now I will take 17 candles."
+    },
+    {
+      "start": 1349.27,
+      "end": 1358.64,
+      "text": "Now, I am going to put the cyclic line. Now, how many candles I got if I want to trade gold on that day?"
+    },
+    {
+      "start": 1361.01,
+      "end": 1371.26,
+      "text": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, whatever it is. 18 candles I will trade. So, I don't want 18 candles."
+    },
+    {
+      "start": 1371.26,
+      "end": 1381.3,
+      "text": "So, 18 divided by 2 which is 9. Totally 18 time cycles are coming. I don't want to trade 18 time cycles."
+    },
+    {
+      "start": 1382.3,
+      "end": 1391.3,
+      "text": "So, I am dividing this 18 by 2. So, now I am getting 9 time cycles. So, from the beginning 9th candle I will trade."
+    },
+    {
+      "start": 1392.3,
+      "end": 1406.77,
+      "text": "So, now what is the 9th candle? 1, 2, 3, 4, 5, 6, 7, 8, 9. Now, this is my timing candle to trade."
+    },
+    {
+      "start": 1408.0,
+      "end": 1416.64,
+      "text": "So, there I will go. I will put that line. Now, I will delete this. Now, this is my timing candle to trade."
+    },
+    {
+      "start": 1417.64,
+      "end": 1440.94,
+      "text": "I will mark the high and low and I will try to take the trade. Understood? Very simple. FDB challenge, you can trade this."
+    },
+    {
+      "start": 1443.16,
+      "end": 1448.16,
+      "text": "Simple one candle you can come and trade. What time you are going to trade? Morning and all, no trade."
+    },
+    {
+      "start": 1449.16,
+      "end": 1456.24,
+      "text": "Around 4.15 I will mark the candle high and low and take the trade. Finish. Same thing for Bitcoin."
+    },
+    {
+      "start": 1457.24,
+      "end": 1465.51,
+      "text": "Bitcoin is 24 hours. So, try to take only one candle. Let's say you are going 20 cycles."
+    },
+    {
+      "start": 1466.51,
+      "end": 1477.54,
+      "text": "Come to the 10th cycle, mark the high and low, take the trade for the day. It will do miracle. It will do miracle."
+    },
+    {
+      "start": 1478.54,
+      "end": 1487.36,
+      "text": "The simple concept will do wonders. You may be thinking, sir, why sir? Why opening price, sir?"
+    },
+    {
+      "start": 1487.36,
+      "end": 1494.64,
+      "text": "What is there in that opening price? The opening price will carry your emotions and that is why it is dictating the market."
+    },
+    {
+      "start": 1495.64,
+      "end": 1503.78,
+      "text": "That is why it is dictating the market. That is why I said the range calculation, the opening price will be the key."
+    },
+    {
+      "start": 1504.78,
+      "end": 1509.78,
+      "text": "To ride the entire month, the opening price is the key. Above that number, it is bullish. Below that number, it is bearish."
+    },
+    {
+      "start": 1510.78,
+      "end": 1516.91,
+      "text": "The yearly opening price is the key for the entire year. Above that number, it is bullish for the year. Below that number, it is bearish for the year."
+    },
+    {
+      "start": 1516.91,
+      "end": 1524.99,
+      "text": "for the year. So, the opening price will have lot of energy with it. So, now where to get"
+    },
+    {
+      "start": 1524.99,
+      "end": 1531.42,
+      "text": "this opening price? If you are using Zeroda, it is giving pucca opening price, otherwise"
+    },
+    {
+      "start": 1531.42,
+      "end": 1537.95,
+      "text": "nowadays trading view also is giving pucca opening price for all the Indian market."
+    },
+    {
+      "start": 1537.95,
+      "end": 1544.15,
+      "text": "Once 907, once the 907 ends, 907 time ends, the trading view is updating the"
+    },
+    {
+      "start": 1544.15,
+      "end": 1550.64,
+      "text": "opening price of the day. Take this excel sheet, put the number. Go and draw the"
+    },
+    {
+      "start": 1550.64,
+      "end": 1556.22,
+      "text": "number in the sheet. Whenever the timing candle comes, whenever the candle"
+    },
+    {
+      "start": 1556.22,
+      "end": 1563.83,
+      "text": "comes, mark the high and low and take the trade. Finished. Now, raise your hand if you"
+    },
+    {
+      "start": 1563.83,
+      "end": 1571.24,
+      "text": "have any doubt, I will answer. Sir, if anyone is getting hit stop loss, then?"
+    },
+    {
+      "start": 1571.24,
+      "end": 1579.64,
+      "text": "For example, let's say, okay, now let's go. This is actually, okay, now in"
+    },
+    {
+      "start": 1579.64,
+      "end": 1589.96,
+      "text": "this case itself we'll take, okay. Now, more or less, it closed above. My stop loss"
+    },
+    {
+      "start": 1589.96,
+      "end": 1595.23,
+      "text": "got hit. Then again, I need to go short. My stop loss is the recent time. That's"
+    },
+    {
+      "start": 1595.23,
+      "end": 1603.9,
+      "text": "all. You can trade both sides. Okay, sir. But only on that content only."
+    },
+    {
+      "start": 1603.9,
+      "end": 1607.5,
+      "text": "Yeah, suppose, let's say. Not any next candle. We'll try. No, no, no, no, no."
+    },
+    {
+      "start": 1607.5,
+      "end": 1619.23,
+      "text": "Always the rule is a rule. Okay. Yeah, Sunil, what is your doubt? Sunil, Saurabh?"
+    },
+    {
+      "start": 1619.23,
+      "end": 1626.35,
+      "text": "Yes, sir. Sir, actually, for index, say for example, 16 and 32 exactly multiplied"
+    },
+    {
+      "start": 1626.35,
+      "end": 1630.27,
+      "text": "by 2. But if it is not exactly multiplied by 2, then how to take"
+    },
+    {
+      "start": 1630.27,
+      "end": 1636.16,
+      "text": "decision? How you will not get the multiply by 2, boss? 15 into 2, you will not"
+    },
+    {
+      "start": 1636.16,
+      "end": 1643.04,
+      "text": "get up. No. 40 into 2, you will not get up. No, no, sir. That I meant to say that"
+    },
+    {
+      "start": 1643.04,
+      "end": 1648.2,
+      "text": "decimal places and without decimal places. Whatever decimal, boss, you are going to get the round number only here, no?"
+    },
+    {
+      "start": 1648.28,
+      "end": 1658.55,
+      "text": "Yes. Then into 2. Then sir, here it is 16 and 25, not multiplied by 2, then it is not combo candle."
+    },
+    {
+      "start": 1658.55,
+      "end": 1663.55,
+      "text": "It is not combo, no? I already told you that the difference between these two, it is not combo."
+    },
+    {
+      "start": 1663.55,
+      "end": 1671.58,
+      "text": "Okay, sir. It is not combo. And sir, for how many times? Okay, we need to trade only one time, based on one."
+    },
+    {
+      "start": 1671.58,
+      "end": 1680.7,
+      "text": "Always try for one time. Okay, okay. Tejas. Thank you, sir. Tejas. Sir, target? POB."
+    },
+    {
+      "start": 1680.78,
+      "end": 1689.91,
+      "text": "Okay, and I am sorry, but if not subscribe for POB, then we can use Fibonacci extension."
+    },
+    {
+      "start": 1689.91,
+      "end": 1696.91,
+      "text": "You can do that. You can go and use the POB level is there in the website, no?"
+    },
+    {
+      "start": 1696.91,
+      "end": 1701.48,
+      "text": "Oh, yes, yes. Sorry, sorry. You can use that. MC. Thank you."
+    },
+    {
+      "start": 1701.48,
+      "end": 1705.93,
+      "text": "Sir, how do you calculate this 16 and 25?"
+    },
+    {
+      "start": 1706.01,
+      "end": 1709.08,
+      "text": "How do you calculate this 16 and 25?"
+    },
+    {
+      "start": 1709.08,
+      "end": 1714.08,
+      "text": "Boss, 2 plus 4 plus 3 plus 1, 6 plus 1 is 16, no?"
+    },
+    {
+      "start": 1714.08,
+      "end": 1718.77,
+      "text": "Okay. Understood, sir."
+    },
+    {
+      "start": 1718.77,
+      "end": 1720.77,
+      "text": "Understood, sir."
+    },
+    {
+      "start": 1720.77,
+      "end": 1726.77,
+      "text": "Now, wait, wait, wait. MC, will you please put the mute?"
+    },
+    {
+      "start": 1726.85,
+      "end": 1729.84,
+      "text": "Yeah."
+    },
+    {
+      "start": 1729.84,
+      "end": 1749.0,
+      "text": "Now, 2, 4, 3, 6, 1, no decimal. If you add, it is 16. 2, 4, 3, 6, 1, 4, 5. If you add, 25. Understood?"
+    },
+    {
+      "start": 1749.0,
+      "end": 1754.27,
+      "text": "Yes, sir. Understood. Clear."
+    },
+    {
+      "start": 1754.27,
+      "end": 1756.27,
+      "text": "Yeah, Viral Shah."
+    },
+    {
+      "start": 1756.27,
+      "end": 1761.35,
+      "text": "Hello, sir. Hi, yes."
+    },
+    {
+      "start": 1761.35,
+      "end": 1763.54,
+      "text": "Sir, sorry."
+    },
+    {
+      "start": 1763.62,
+      "end": 1766.72,
+      "text": "Viral, I am getting some disturbance in your..."
+    },
+    {
+      "start": 1766.72,
+      "end": 1768.72,
+      "text": "Viral, I am getting some disturbance in your..."
+    },
+    {
+      "start": 1768.72,
+      "end": 1770.72,
+      "text": "I don't know who is that, yeah."
+    },
+    {
+      "start": 1770.72,
+      "end": 1772.81,
+      "text": "Sir, I have a question. May I ask?"
+    },
+    {
+      "start": 1772.81,
+      "end": 1774.81,
+      "text": "It is Padmini Ara."
+    },
+    {
+      "start": 1774.81,
+      "end": 1785.74,
+      "text": "Sir, sometimes in WhatsApp, you have given for 10 minutes duration. For example, Bank Nifty 1145 to 1155. May I know like what does that mean, sir?"
+    },
+    {
+      "start": 1785.74,
+      "end": 1788.74,
+      "text": "Okay. Now, I will give you that answer."
+    },
+    {
+      "start": 1788.74,
+      "end": 1790.12,
+      "text": "I will give you that."
+    },
+    {
+      "start": 1790.12,
+      "end": 1792.12,
+      "text": "I don't know who is that having that echo, yeah."
+    },
+    {
+      "start": 1792.12,
+      "end": 1793.44,
+      "text": "Yeah."
+    },
+    {
+      "start": 1793.44,
+      "end": 1811.72,
+      "text": "Now, this is on 31st July."
+    },
+    {
+      "start": 1812.55,
+      "end": 1819.95,
+      "text": "We calculated the 31st July, it said 125 to 130 is the candle, based on that calculation"
+    },
+    {
+      "start": 1819.95,
+      "end": 1820.95,
+      "text": "which we did."
+    },
+    {
+      "start": 1820.95,
+      "end": 1821.95,
+      "text": "You remember?"
+    },
+    {
+      "start": 1821.95,
+      "end": 1828.11,
+      "text": "24, 316.45, if we added, we got one candle."
+    },
+    {
+      "start": 1828.11,
+      "end": 1830.26,
+      "text": "Correct?"
+    },
+    {
+      "start": 1830.26,
+      "end": 1831.26,
+      "text": "Yes sir."
+    },
+    {
+      "start": 1831.26,
+      "end": 1832.26,
+      "text": "Yes sir."
+    },
+    {
+      "start": 1832.26,
+      "end": 1836.48,
+      "text": "That candle was 125 to 130."
+    },
+    {
+      "start": 1836.48,
+      "end": 1841.36,
+      "text": "But I already predicted one candle which is 120 to 125 and I published you on the"
+    },
+    {
+      "start": 1841.36,
+      "end": 1843.56,
+      "text": "night before the evening itself I published."
+    },
+    {
+      "start": 1843.56,
+      "end": 1845.2,
+      "text": "Yes or no?"
+    },
+    {
+      "start": 1845.52,
+      "end": 1846.58,
+      "text": "Yes sir."
+    },
+    {
+      "start": 1846.58,
+      "end": 1852.29,
+      "text": "This excel, this PDF, PPT you are getting in the evening itself, no?"
+    },
+    {
+      "start": 1852.29,
+      "end": 1853.29,
+      "text": "Yes sir."
+    },
+    {
+      "start": 1853.29,
+      "end": 1854.29,
+      "text": "Yes sir."
+    },
+    {
+      "start": 1854.29,
+      "end": 1858.29,
+      "text": "So, I am mentioning one candle here, 120 to 125."
+    },
+    {
+      "start": 1858.29,
+      "end": 1859.29,
+      "text": "Yes sir."
+    },
+    {
+      "start": 1859.29,
+      "end": 1865.57,
+      "text": "So, if these two are matching, then that is mega combo."
+    },
+    {
+      "start": 1865.57,
+      "end": 1870.6,
+      "text": "That is why on that day I gave 10 minutes candle, remember that?"
+    },
+    {
+      "start": 1870.6,
+      "end": 1872.2,
+      "text": "I said 120 to 130."
+    },
+    {
+      "start": 1872.2,
+      "end": 1875.68,
+      "text": "How did we derive on the day and closing, sir?"
+    },
+    {
+      "start": 1875.76,
+      "end": 1879.56,
+      "text": "This one you forget it, even if you ask me, give me 1 lakh also, I will not teach."
+    },
+    {
+      "start": 1879.56,
+      "end": 1884.61,
+      "text": "No, no, not the timing sir, but how did we derive based on the closure price?"
+    },
+    {
+      "start": 1884.61,
+      "end": 1888.7,
+      "text": "Yes boss, this one now."
+    },
+    {
+      "start": 1888.7,
+      "end": 1890.46,
+      "text": "This one you need to go and ask GAN only."
+    },
+    {
+      "start": 1890.46,
+      "end": 1895.34,
+      "text": "No, no, this we did on closing price, because we now we spoke on the opening."
+    },
+    {
+      "start": 1895.34,
+      "end": 1899.96,
+      "text": "This is nothing to do with closing price, forget it."
+    },
+    {
+      "start": 1899.96,
+      "end": 1903.8,
+      "text": "This number, this timing candle is from the opening price."
+    },
+    {
+      "start": 1903.8,
+      "end": 1904.8,
+      "text": "Opening price on 31st."
+    },
+    {
+      "start": 1904.8,
+      "end": 1905.8,
+      "text": "31st."
+    },
+    {
+      "start": 1905.8,
+      "end": 1911.09,
+      "text": "This you derived, but I predicted in the evening itself, no?"
+    },
+    {
+      "start": 1911.09,
+      "end": 1914.05,
+      "text": "That is what, okay, that you are saying is GAN."
+    },
+    {
+      "start": 1914.05,
+      "end": 1915.05,
+      "text": "Okay."
+    },
+    {
+      "start": 1915.05,
+      "end": 1916.15,
+      "text": "Advanced GAN."
+    },
+    {
+      "start": 1916.15,
+      "end": 1917.15,
+      "text": "Okay."
+    },
+    {
+      "start": 1917.15,
+      "end": 1920.55,
+      "text": "So, you can do based on the closing price also is what you are saying."
+    },
+    {
+      "start": 1920.55,
+      "end": 1923.55,
+      "text": "No, this is nothing to do with closing price, that is what I am telling, this is some"
+    },
+    {
+      "start": 1923.55,
+      "end": 1924.55,
+      "text": "other calculation."
+    },
+    {
+      "start": 1924.55,
+      "end": 1925.55,
+      "text": "Okay, okay sir."
+    },
+    {
+      "start": 1925.55,
+      "end": 1926.55,
+      "text": "Nothing to do with opening price also."
+    },
+    {
+      "start": 1926.55,
+      "end": 1927.55,
+      "text": "This is nothing to do with closing price."
+    },
+    {
+      "start": 1927.55,
+      "end": 1928.55,
+      "text": "If you want, you can try."
+    },
+    {
+      "start": 1928.55,
+      "end": 1932.55,
+      "text": "You try closing price and check whether you are getting that, 100% you will not get"
+    },
+    {
+      "start": 1932.55,
+      "end": 1933.55,
+      "text": "it."
+    },
+    {
+      "start": 1933.55,
+      "end": 1934.55,
+      "text": "No, it's okay sir."
+    },
+    {
+      "start": 1934.55,
+      "end": 1935.55,
+      "text": "No, you try."
+    },
+    {
+      "start": 1935.55,
+      "end": 1936.55,
+      "text": "You need to try."
+    },
+    {
+      "start": 1936.55,
+      "end": 1937.55,
+      "text": "You need to try."
+    },
+    {
+      "start": 1937.55,
+      "end": 1938.55,
+      "text": "Okay."
+    },
+    {
+      "start": 1938.55,
+      "end": 1941.55,
+      "text": "Try that and you will not match it, because this is something advanced."
+    },
+    {
+      "start": 1941.55,
+      "end": 1948.23,
+      "text": "So, when my timing is matching with your timing, your opening timing, then that is"
+    },
+    {
+      "start": 1948.23,
+      "end": 1949.23,
+      "text": "also combo."
+    },
+    {
+      "start": 1949.23,
+      "end": 1952.05,
+      "text": "Understood?"
+    },
+    {
+      "start": 1952.05,
+      "end": 1961.04,
+      "text": "Sir, as you say, one candle, bank nifty candle make you 3000 to 4000 points."
+    },
+    {
+      "start": 1961.04,
+      "end": 1962.96,
+      "text": "Is it this system or it's?"
+    },
+    {
+      "start": 1962.96,
+      "end": 1964.52,
+      "text": "No, no, no, no, no, no."
+    },
+    {
+      "start": 1965.12,
+      "end": 1970.52,
+      "text": "That is actually combination timing, which I am going to teach you after this."
+    },
+    {
+      "start": 1970.52,
+      "end": 1971.52,
+      "text": "Okay."
+    },
+    {
+      "start": 1971.52,
+      "end": 1974.37,
+      "text": "Okay, Pranav."
+    },
+    {
+      "start": 1974.37,
+      "end": 1978.61,
+      "text": "Sir, what about the timing?"
+    },
+    {
+      "start": 1978.61,
+      "end": 1982.61,
+      "text": "Sir, what about the timing in Bitcoin, like the first?"
+    },
+    {
+      "start": 1982.61,
+      "end": 1983.61,
+      "text": "Same thing, boss."
+    },
+    {
+      "start": 1983.61,
+      "end": 1984.61,
+      "text": "Opening price, do that, no."
+    },
+    {
+      "start": 1984.61,
+      "end": 1987.61,
+      "text": "No, I mean the timing, like 12 o'clock, 5 minutes."
+    },
+    {
+      "start": 1987.61,
+      "end": 1991.61,
+      "text": "That and all, don't know whether Bitcoin is opening at 12 o'clock or 3, Bitcoin"
+    },
+    {
+      "start": 1991.61,
+      "end": 1992.61,
+      "text": "is opening at 12 o'clock."
+    },
+    {
+      "start": 1992.61,
+      "end": 1997.61,
+      "text": "Maybe somebody people will say it's at 3.30, someone will say 5.30, someone will"
+    },
+    {
+      "start": 1997.61,
+      "end": 1998.61,
+      "text": "say 5.34 hours."
+    },
+    {
+      "start": 1998.61,
+      "end": 1999.61,
+      "text": "Yes."
+    },
+    {
+      "start": 1999.61,
+      "end": 2000.61,
+      "text": "Whichever you want to take, you take."
+    },
+    {
+      "start": 2000.61,
+      "end": 2003.61,
+      "text": "But according to me, the opening price candle, you go and check in Google, which"
+    },
+    {
+      "start": 2003.61,
+      "end": 2005.61,
+      "text": "is the opening price of Bitcoin."
+    },
+    {
+      "start": 2005.61,
+      "end": 2009.61,
+      "text": "Then you take that particular opening price, pull it in the Excel sheet."
+    },
+    {
+      "start": 2009.61,
+      "end": 2010.74,
+      "text": "Okay."
+    },
+    {
+      "start": 2010.74,
+      "end": 2011.74,
+      "text": "Thank you."
+    },
+    {
+      "start": 2011.74,
+      "end": 2012.74,
+      "text": "Sir, I missed."
+    },
+    {
+      "start": 2012.74,
+      "end": 2013.74,
+      "text": "I'm sorry to tell you, sir."
+    },
+    {
+      "start": 2013.74,
+      "end": 2015.74,
+      "text": "I missed the initial part of 5-6 minutes."
+    },
+    {
+      "start": 2015.74,
+      "end": 2017.74,
+      "text": "Can you explain it again, sir, if you don't mind?"
+    },
+    {
+      "start": 2017.74,
+      "end": 2018.74,
+      "text": "I'm sorry, sir."
+    },
+    {
+      "start": 2018.74,
+      "end": 2019.74,
+      "text": "Little bit difficult."
+    },
+    {
+      "start": 2019.74,
+      "end": 2021.64,
+      "text": "Venkatesan."
+    },
+    {
+      "start": 2021.64,
+      "end": 2023.64,
+      "text": "My question is also that, sir."
+    },
+    {
+      "start": 2023.64,
+      "end": 2032.09,
+      "text": "Please give the gist of today's 45 minutes teaching, sir."
+    },
+    {
+      "start": 2032.09,
+      "end": 2037.09,
+      "text": "Let me tell you that, Guruji, you have to take the opening price of the day."
+    },
+    {
+      "start": 2037.09,
+      "end": 2044.27,
+      "text": "Put the opening price here, you will get the candle you try to trade."
+    },
+    {
+      "start": 2044.27,
+      "end": 2048.27,
+      "text": "Exactly match that candle to the mid of the day."
+    },
+    {
+      "start": 2048.27,
+      "end": 2049.88,
+      "text": "Yeah."
+    },
+    {
+      "start": 2050.88,
+      "end": 2053.2,
+      "text": "If the candle is very small, then?"
+    },
+    {
+      "start": 2053.2,
+      "end": 2054.2,
+      "text": "Huh?"
+    },
+    {
+      "start": 2054.2,
+      "end": 2056.2,
+      "text": "If the candle is very small, then?"
+    },
+    {
+      "start": 2056.2,
+      "end": 2057.2,
+      "text": "Be happy, no?"
+    },
+    {
+      "start": 2057.2,
+      "end": 2059.2,
+      "text": "It's very good, no?"
+    },
+    {
+      "start": 2059.2,
+      "end": 2062.2,
+      "text": "But the target and that POB will be very small, no?"
+    },
+    {
+      "start": 2062.2,
+      "end": 2067.2,
+      "text": "Then you use the previous high if it close below, otherwise previous low if it close above."
+    },
+    {
+      "start": 2067.2,
+      "end": 2068.2,
+      "text": "POB."
+    },
+    {
+      "start": 2068.2,
+      "end": 2069.33,
+      "text": "Okay."
+    },
+    {
+      "start": 2069.33,
+      "end": 2071.33,
+      "text": "Abhinandan, otherwise wait till 3.15 and close the system."
+    },
+    {
+      "start": 2071.33,
+      "end": 2072.33,
+      "text": "Abhinandan."
+    },
+    {
+      "start": 2072.33,
+      "end": 2077.33,
+      "text": "Sir, Dhan, does he give the 907 number, sir?"
+    },
+    {
+      "start": 2077.33,
+      "end": 2078.84,
+      "text": "Dhan, ah?"
+    },
+    {
+      "start": 2078.84,
+      "end": 2079.84,
+      "text": "Ah, sir."
+    },
+    {
+      "start": 2079.84,
+      "end": 2080.84,
+      "text": "Dhan is a broker."
+    },
+    {
+      "start": 2080.84,
+      "end": 2081.84,
+      "text": "Yeah."
+    },
+    {
+      "start": 2081.84,
+      "end": 2082.84,
+      "text": "I think it will give."
+    },
+    {
+      "start": 2082.84,
+      "end": 2083.84,
+      "text": "Trading we only know it will give."
+    },
+    {
+      "start": 2083.84,
+      "end": 2084.84,
+      "text": "Okay, sir."
+    },
+    {
+      "start": 2084.84,
+      "end": 2087.28,
+      "text": "Okay."
+    },
+    {
+      "start": 2087.28,
+      "end": 2088.28,
+      "text": "Yeah."
+    },
+    {
+      "start": 2088.28,
+      "end": 2089.28,
+      "text": "Darshan."
+    },
+    {
+      "start": 2089.28,
+      "end": 2090.28,
+      "text": "Sir, this calculation sheet is not with us, sir."
+    },
+    {
+      "start": 2090.28,
+      "end": 2091.28,
+      "text": "I am sending you, boss."
+    },
+    {
+      "start": 2091.28,
+      "end": 2092.28,
+      "text": "Don't worry, boss."
+    },
+    {
+      "start": 2092.28,
+      "end": 2093.34,
+      "text": "Okay, sir."
+    },
+    {
+      "start": 2093.34,
+      "end": 2094.34,
+      "text": "Fine, sir."
+    },
+    {
+      "start": 2094.34,
+      "end": 2096.49,
+      "text": "Vairaksha."
+    },
+    {
+      "start": 2096.49,
+      "end": 2097.49,
+      "text": "Hello, sir."
+    },
+    {
+      "start": 2097.49,
+      "end": 2098.49,
+      "text": "Ah."
+    },
+    {
+      "start": 2098.49,
+      "end": 2101.49,
+      "text": "It is a intraday strategy only."
+    },
+    {
+      "start": 2101.49,
+      "end": 2102.49,
+      "text": "Am I right?"
+    },
+    {
+      "start": 2102.49,
+      "end": 2103.49,
+      "text": "Intraday."
+    },
+    {
+      "start": 2103.49,
+      "end": 2104.49,
+      "text": "Okay."
+    },
+    {
+      "start": 2104.49,
+      "end": 2108.49,
+      "text": "And how to trade if combo is come is 16 and 32 is nifty."
+    },
+    {
+      "start": 2108.49,
+      "end": 2110.49,
+      "text": "So, we trade on 32 candles?"
+    },
+    {
+      "start": 2110.49,
+      "end": 2116.49,
+      "text": "I, whenever I get combo, I will watch 16 and 32, but my predominant candle is 32."
+    },
+    {
+      "start": 2116.49,
+      "end": 2118.04,
+      "text": "Okay."
+    },
+    {
+      "start": 2118.04,
+      "end": 2119.58,
+      "text": "Thank you."
+    },
+    {
+      "start": 2119.58,
+      "end": 2120.58,
+      "text": "Because it is center point."
+    },
+    {
+      "start": 2120.58,
+      "end": 2122.54,
+      "text": "Okay, sir."
+    },
+    {
+      "start": 2122.54,
+      "end": 2123.54,
+      "text": "Yeah."
+    },
+    {
+      "start": 2123.54,
+      "end": 2124.54,
+      "text": "Govindesh."
+    },
+    {
+      "start": 2124.54,
+      "end": 2127.56,
+      "text": "Sir, sorry."
+    },
+    {
+      "start": 2127.56,
+      "end": 2132.56,
+      "text": "Sir, in one of the previous discussion you had told to consider the timings before"
+    },
+    {
+      "start": 2132.56,
+      "end": 2137.56,
+      "text": "12.30 or something so that we get some, we give some time to the market to move."
+    },
+    {
+      "start": 2137.56,
+      "end": 2139.56,
+      "text": "Now, in the previous example we discussed."
+    },
+    {
+      "start": 2139.56,
+      "end": 2140.56,
+      "text": "The same thing you can do."
+    },
+    {
+      "start": 2140.56,
+      "end": 2141.56,
+      "text": "The same thing you can do."
+    },
+    {
+      "start": 2141.56,
+      "end": 2142.56,
+      "text": "Yeah, 120 to 125."
+    },
+    {
+      "start": 2142.56,
+      "end": 2146.56,
+      "text": "In that case, how to consider that time, sir?"
+    },
+    {
+      "start": 2146.56,
+      "end": 2147.56,
+      "text": "That's okay, boss."
+    },
+    {
+      "start": 2147.56,
+      "end": 2148.56,
+      "text": "Not a problem, boss."
+    },
+    {
+      "start": 2148.56,
+      "end": 2149.56,
+      "text": "This is another method."
+    },
+    {
+      "start": 2149.56,
+      "end": 2150.56,
+      "text": "That is different method."
+    },
+    {
+      "start": 2150.56,
+      "end": 2152.55,
+      "text": "This is different method."
+    },
+    {
+      "start": 2152.55,
+      "end": 2154.55,
+      "text": "You need to give at least two and a half hour to market, boss."
+    },
+    {
+      "start": 2154.55,
+      "end": 2155.55,
+      "text": "That's all."
+    },
+    {
+      "start": 2155.55,
+      "end": 2157.61,
+      "text": "Thank you."
+    },
+    {
+      "start": 2157.61,
+      "end": 2158.61,
+      "text": "Yeah."
+    },
+    {
+      "start": 2158.61,
+      "end": 2162.07,
+      "text": "Nanda."
+    },
+    {
+      "start": 2162.07,
+      "end": 2163.23,
+      "text": "Nanda."
+    },
+    {
+      "start": 2163.23,
+      "end": 2169.23,
+      "text": "You had, sir, you had said only two or three trades enough for the whole"
+    },
+    {
+      "start": 2169.23,
+      "end": 2171.23,
+      "text": "month, that combo candle."
+    },
+    {
+      "start": 2171.23,
+      "end": 2173.23,
+      "text": "Which one is that, sir?"
+    },
+    {
+      "start": 2173.23,
+      "end": 2174.23,
+      "text": "Which one?"
+    },
+    {
+      "start": 2174.23,
+      "end": 2177.49,
+      "text": "Only two or three trades in Bank Nifty."
+    },
+    {
+      "start": 2177.49,
+      "end": 2179.49,
+      "text": "The whole month is over."
+    },
+    {
+      "start": 2179.49,
+      "end": 2180.49,
+      "text": "That I will show you."
+    },
+    {
+      "start": 2180.49,
+      "end": 2181.49,
+      "text": "That I will show you."
+    },
+    {
+      "start": 2181.49,
+      "end": 2182.49,
+      "text": "Don't worry."
+    },
+    {
+      "start": 2182.49,
+      "end": 2183.49,
+      "text": "Makesh."
+    },
+    {
+      "start": 2183.49,
+      "end": 2184.49,
+      "text": "Okay."
+    },
+    {
+      "start": 2184.49,
+      "end": 2185.52,
+      "text": "Makesh."
+    },
+    {
+      "start": 2185.52,
+      "end": 2186.52,
+      "text": "Hello, sir."
+    },
+    {
+      "start": 2186.52,
+      "end": 2188.52,
+      "text": "Here you mentioned 16 and 25, sir."
+    },
+    {
+      "start": 2188.52,
+      "end": 2191.52,
+      "text": "So, 25 into 2 we have to multiply, sir?"
+    },
+    {
+      "start": 2191.52,
+      "end": 2196.09,
+      "text": "No, you can take 25 into 2, but if you take the 50th candle you are going to"
+    },
+    {
+      "start": 2196.09,
+      "end": 2200.09,
+      "text": "give only less, you know, trading opportunity."
+    },
+    {
+      "start": 2200.09,
+      "end": 2202.09,
+      "text": "No, you can take even 25."
+    },
+    {
+      "start": 2202.09,
+      "end": 2203.09,
+      "text": "25 and 50."
+    },
+    {
+      "start": 2203.09,
+      "end": 2206.32,
+      "text": "What is the most number here?"
+    },
+    {
+      "start": 2206.32,
+      "end": 2207.32,
+      "text": "We can consider 25."
+    },
+    {
+      "start": 2207.32,
+      "end": 2209.32,
+      "text": "That is what I am telling you, boss."
+    },
+    {
+      "start": 2209.32,
+      "end": 2210.32,
+      "text": "You can take 25 or 50."
+    },
+    {
+      "start": 2210.32,
+      "end": 2211.32,
+      "text": "50 is the best."
+    },
+    {
+      "start": 2211.32,
+      "end": 2213.79,
+      "text": "Okay, sir."
+    },
+    {
+      "start": 2213.79,
+      "end": 2215.08,
+      "text": "Venkatesan."
+    },
+    {
+      "start": 2215.08,
+      "end": 2216.08,
+      "text": "Sorry, Pranav."
+    },
+    {
+      "start": 2216.08,
+      "end": 2217.08,
+      "text": "Viji."
+    },
+    {
+      "start": 2217.08,
+      "end": 2218.53,
+      "text": "Pranav."
+    },
+    {
+      "start": 2218.53,
+      "end": 2219.72,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 2219.72,
+      "end": 2225.04,
+      "text": "Sir, the predominant candle we are choosing is like the decimal one, isn't it?"
+    },
+    {
+      "start": 2225.04,
+      "end": 2227.04,
+      "text": "Like if it is not a combo candle."
+    },
+    {
+      "start": 2227.04,
+      "end": 2229.04,
+      "text": "Trade only the decimal candle."
+    },
+    {
+      "start": 2229.04,
+      "end": 2230.04,
+      "text": "Okay."
+    },
+    {
+      "start": 2230.04,
+      "end": 2231.04,
+      "text": "Okay."
+    },
+    {
+      "start": 2231.04,
+      "end": 2232.04,
+      "text": "Thank you."
+    },
+    {
+      "start": 2232.04,
+      "end": 2233.04,
+      "text": "Gresh."
+    },
+    {
+      "start": 2233.04,
+      "end": 2234.04,
+      "text": "It has the first part."
+    },
+    {
+      "start": 2234.04,
+      "end": 2237.49,
+      "text": "Sir, my question is regarding that pitchfork, sir."
+    },
+    {
+      "start": 2237.49,
+      "end": 2239.49,
+      "text": "Will you be taking that one?"
+    },
+    {
+      "start": 2239.49,
+      "end": 2241.49,
+      "text": "Pitchfork is a little difficult, boss."
+    },
+    {
+      "start": 2241.49,
+      "end": 2242.49,
+      "text": "Today it will be difficult."
+    },
+    {
+      "start": 2242.49,
+      "end": 2245.49,
+      "text": "Maybe I will try for tomorrow night."
+    },
+    {
+      "start": 2245.49,
+      "end": 2246.49,
+      "text": "Abhinav."
+    },
+    {
+      "start": 2246.49,
+      "end": 2253.49,
+      "text": "Sir, you mentioned that we put the, once we get this 25th candle, you also plotted"
+    },
+    {
+      "start": 2253.49,
+      "end": 2255.49,
+      "text": "the cyclical time on that."
+    },
+    {
+      "start": 2255.49,
+      "end": 2256.61,
+      "text": "Correct, sir?"
+    },
+    {
+      "start": 2256.61,
+      "end": 2260.61,
+      "text": "And you said we can trade more trades based on the cyclical candles also."
+    },
+    {
+      "start": 2260.61,
+      "end": 2262.61,
+      "text": "First candle happened on 25th candle."
+    },
+    {
+      "start": 2262.61,
+      "end": 2264.61,
+      "text": "Second candle happened on 50th candle."
+    },
+    {
+      "start": 2264.61,
+      "end": 2265.61,
+      "text": "Here it made the bottom."
+    },
+    {
+      "start": 2265.61,
+      "end": 2266.61,
+      "text": "Here it made the top."
+    },
+    {
+      "start": 2266.61,
+      "end": 2267.61,
+      "text": "Okay."
+    },
+    {
+      "start": 2267.61,
+      "end": 2269.61,
+      "text": "So, we can take both the trades, sir?"
+    },
+    {
+      "start": 2269.61,
+      "end": 2270.61,
+      "text": "Yes, you can take."
+    },
+    {
+      "start": 2270.61,
+      "end": 2271.61,
+      "text": "Thank you, sir."
+    },
+    {
+      "start": 2271.61,
+      "end": 2272.61,
+      "text": "Not a problem."
+    },
+    {
+      "start": 2272.61,
+      "end": 2273.61,
+      "text": "Amruta."
+    },
+    {
+      "start": 2273.61,
+      "end": 2276.92,
+      "text": "Amruta."
+    },
+    {
+      "start": 2276.92,
+      "end": 2277.92,
+      "text": "Okay."
+    },
+    {
+      "start": 2277.92,
+      "end": 2278.92,
+      "text": "Ari."
+    },
+    {
+      "start": 2278.92,
+      "end": 2279.95,
+      "text": "Hello."
+    },
+    {
+      "start": 2279.95,
+      "end": 2280.95,
+      "text": "Wait, wait, wait, Ari."
+    },
+    {
+      "start": 2280.95,
+      "end": 2281.95,
+      "text": "Wait, Ari."
+    },
+    {
+      "start": 2281.95,
+      "end": 2282.95,
+      "text": "Amruta."
+    },
+    {
+      "start": 2282.95,
+      "end": 2284.95,
+      "text": "Sir, sorry to trouble you again."
+    },
+    {
+      "start": 2284.95,
+      "end": 2287.95,
+      "text": "I searched the excel sheet in both this time trending and fortune."
+    },
+    {
+      "start": 2287.95,
+      "end": 2289.95,
+      "text": "Can you please recent, sir?"
+    },
+    {
+      "start": 2289.95,
+      "end": 2293.95,
+      "text": "The excel sheet of the stocks of the O&M, which you mentioned."
+    },
+    {
+      "start": 2293.95,
+      "end": 2294.95,
+      "text": "Okay, I'll send you."
+    },
+    {
+      "start": 2294.95,
+      "end": 2295.95,
+      "text": "Not a problem."
+    },
+    {
+      "start": 2295.95,
+      "end": 2296.95,
+      "text": "Please."
+    },
+    {
+      "start": 2296.95,
+      "end": 2301.01,
+      "text": "I take the volatility and time cycles, but other than if there, then please, sir."
+    },
+    {
+      "start": 2301.01,
+      "end": 2302.01,
+      "text": "I'll send you."
+    },
+    {
+      "start": 2302.01,
+      "end": 2303.01,
+      "text": "Ari P."
+    },
+    {
+      "start": 2303.01,
+      "end": 2304.01,
+      "text": "Thank you, sir."
+    },
+    {
+      "start": 2304.01,
+      "end": 2305.01,
+      "text": "Yeah."
+    },
+    {
+      "start": 2305.01,
+      "end": 2307.01,
+      "text": "So, at 9.07 candle, I have to just check the opening price."
+    },
+    {
+      "start": 2307.01,
+      "end": 2311.01,
+      "text": "But will it be visible in Zerodha Trading View, sir?"
+    },
+    {
+      "start": 2311.01,
+      "end": 2312.01,
+      "text": "100%."
+    },
+    {
+      "start": 2312.01,
+      "end": 2313.01,
+      "text": "100%."
+    },
+    {
+      "start": 2313.01,
+      "end": 2314.05,
+      "text": "Okay, sir."
+    },
+    {
+      "start": 2314.05,
+      "end": 2315.05,
+      "text": "Chaitanya."
+    },
+    {
+      "start": 2315.05,
+      "end": 2320.21,
+      "text": "Can you hear me?"
+    },
+    {
+      "start": 2320.21,
+      "end": 2321.21,
+      "text": "Hello."
+    },
+    {
+      "start": 2321.21,
+      "end": 2322.21,
+      "text": "Chaitanya."
+    },
+    {
+      "start": 2322.21,
+      "end": 2332.21,
+      "text": "As you mentioned, if it is like 16 and 32, let's say if it is, if the price is matching,"
+    },
+    {
+      "start": 2332.21,
+      "end": 2342.21,
+      "text": "like if in the 16th candle, it is like 24,000 and in the 32, 32 minute, like five"
+    },
+    {
+      "start": 2342.21,
+      "end": 2348.31,
+      "text": "minutes candle, if it is again 24, can we expect a blast on either side?"
+    },
+    {
+      "start": 2348.31,
+      "end": 2350.31,
+      "text": "No, no, it's not like that."
+    },
+    {
+      "start": 2350.31,
+      "end": 2354.31,
+      "text": "It has nothing to do with the blast or blast and whatever it is, it's price time square."
+    },
+    {
+      "start": 2354.31,
+      "end": 2357.31,
+      "text": "This is just a timing combination."
+    },
+    {
+      "start": 2357.31,
+      "end": 2359.89,
+      "text": "This is not price time square."
+    },
+    {
+      "start": 2359.89,
+      "end": 2362.89,
+      "text": "For example, let's say tomorrow the Nifty is opening here."
+    },
+    {
+      "start": 2362.89,
+      "end": 2365.74,
+      "text": "What you will do?"
+    },
+    {
+      "start": 2365.74,
+      "end": 2368.74,
+      "text": "Six, six, six candle."
+    },
+    {
+      "start": 2368.74,
+      "end": 2371.74,
+      "text": "Five into three or four into four."
+    },
+    {
+      "start": 2371.74,
+      "end": 2375.03,
+      "text": "Six into four."
+    },
+    {
+      "start": 2375.03,
+      "end": 2378.83,
+      "text": "Six into five or six into six."
+    },
+    {
+      "start": 2378.83,
+      "end": 2381.62,
+      "text": "Got it?"
+    },
+    {
+      "start": 2381.62,
+      "end": 2383.2,
+      "text": "Okay."
+    },
+    {
+      "start": 2383.2,
+      "end": 2384.2,
+      "text": "Amul Joshi."
+    },
+    {
+      "start": 2384.2,
+      "end": 2391.2,
+      "text": "Just for curiosity, can we take this strategy as a monthly beginning of the January month"
+    },
+    {
+      "start": 2391.2,
+      "end": 2394.2,
+      "text": "and check for the whole year?"
+    },
+    {
+      "start": 2394.2,
+      "end": 2395.2,
+      "text": "No?"
+    },
+    {
+      "start": 2395.2,
+      "end": 2396.2,
+      "text": "Yeah."
+    },
+    {
+      "start": 2396.2,
+      "end": 2397.2,
+      "text": "This is 100% internal."
+    },
+    {
+      "start": 2397.2,
+      "end": 2398.2,
+      "text": "Okay."
+    },
+    {
+      "start": 2398.2,
+      "end": 2399.2,
+      "text": "Thank you."
+    },
+    {
+      "start": 2399.2,
+      "end": 2400.2,
+      "text": "Right."
+    },
+    {
+      "start": 2400.2,
+      "end": 2402.2,
+      "text": "Now, I am giving you Bank Nifty timing candle."
+    },
+    {
+      "start": 2402.2,
+      "end": 2404.2,
+      "text": "I am giving you Bank Nifty timing candle."
+    },
+    {
+      "start": 2404.2,
+      "end": 2407.2,
+      "text": "That is advanced cyclic line."
+    },
+    {
+      "start": 2407.2,
+      "end": 2409.2,
+      "text": "The recent candle is here."
+    },
+    {
+      "start": 2409.2,
+      "end": 2415.2,
+      "text": "Kindly go and mark this as a recent combination candle and trade for the entire year by"
+    },
+    {
+      "start": 2415.2,
+      "end": 2416.2,
+      "text": "using cyclic line."
+    },
+    {
+      "start": 2416.2,
+      "end": 2418.2,
+      "text": "Connect these two."
+    },
+    {
+      "start": 2418.2,
+      "end": 2422.2,
+      "text": "For example, I will connect now, I will go to Bank Nifty."
+    },
+    {
+      "start": 2426.04,
+      "end": 2472.7,
+      "text": "5 minutes, now 17th July, 1 0 5 to 1 10, 17th July, 17th July, 27th July, 3 20 to 3 25,"
+    },
+    {
+      "start": 2473.7,
+      "end": 2494.21,
+      "text": "27th July. Now, keep this as a cyclic line, mark it in cyclic line and save it and use"
+    },
+    {
+      "start": 2494.21,
+      "end": 2500.21,
+      "text": "this time cycle for your entire life. Maybe this time it has not given the return, but"
+    },
+    {
+      "start": 2500.21,
+      "end": 2505.66,
+      "text": "we have checked, I am using this timing candle for the last 4 years, the same combination."
+    },
+    {
+      "start": 2505.66,
+      "end": 2510.66,
+      "text": "I am not giving the old one because you will not get the data, since you don't have..."
+    },
+    {
+      "start": 2510.66,
+      "end": 2514.66,
+      "text": "How do you do the dates, sir? Is it going to be same always, 17th and 27th?"
+    },
+    {
+      "start": 2514.66,
+      "end": 2520.98,
+      "text": "No, no, this cyclic line advance combination happened 4 years back."
+    },
+    {
+      "start": 2520.98,
+      "end": 2521.98,
+      "text": "Ok, sir."
+    },
+    {
+      "start": 2521.98,
+      "end": 2524.98,
+      "text": "But why I am giving this candle now is if I go back, you will not get the candle"
+    },
+    {
+      "start": 2524.98,
+      "end": 2527.98,
+      "text": "because most of the people doesn't have the paid version."
+    },
+    {
+      "start": 2528.98,
+      "end": 2533.98,
+      "text": "And that is why I am giving, simply mark this candle and you are going to get the timing candle for your life."
+    },
+    {
+      "start": 2533.98,
+      "end": 2539.98,
+      "text": "Trade only this candle for 750,000 points in Bank Nifty, but from year to year, it is 9 days duration."
+    },
+    {
+      "start": 2539.98,
+      "end": 2547.5,
+      "text": "Sir, can you provide for Nifty also, sir? Something of this kind."
+    },
+    {
+      "start": 2547.5,
+      "end": 2552.5,
+      "text": "Nifty, there is no combination. Nifty, there is no combination. So, use Bank Nifty, it is working pucca."
+    },
+    {
+      "start": 2552.5,
+      "end": 2554.5,
+      "text": "Bad cap sense, mid cap sense, sir?"
+    },
+    {
+      "start": 2554.5,
+      "end": 2555.5,
+      "text": "No, it is not."
+    },
+    {
+      "start": 2555.5,
+      "end": 2557.5,
+      "text": "Sir, show the date again, sir."
+    },
+    {
+      "start": 2557.5,
+      "end": 2560.5,
+      "text": "The date is already here, madam. I am going to share this excel sheet, madam, don't worry."
+    },
+    {
+      "start": 2560.5,
+      "end": 2564.46,
+      "text": "This excel sheet will be given to you, don't worry."
+    },
+    {
+      "start": 2565.58,
+      "end": 2567.58,
+      "text": "The 4th cycle keeps like this."
+    },
+    {
+      "start": 2567.58,
+      "end": 2571.58,
+      "text": "You can trade the 4th cycle also. 4th cycle cannot be traded only in daily."
+    },
+    {
+      "start": 2572.62,
+      "end": 2576.62,
+      "text": "Right. The second one, the last one which is very powerful."
+    },
+    {
+      "start": 2576.62,
+      "end": 2584.18,
+      "text": "In Nifty, we have 369 combination candle. Remember in the introduction webinar which I showed you."
+    },
+    {
+      "start": 2584.18,
+      "end": 2586.18,
+      "text": "See, in Nifty..."
+    },
+    {
+      "start": 2586.18,
+      "end": 2587.18,
+      "text": "No war."
+    },
+    {
+      "start": 2587.18,
+      "end": 2588.18,
+      "text": "Yes, sir."
+    },
+    {
+      "start": 2588.18,
+      "end": 2590.18,
+      "text": "Then watch the advanced cyclic line video."
+    },
+    {
+      "start": 2590.18,
+      "end": 2608.66,
+      "text": "In Nifty, we said 19th October 2021, 20th December 2021 and 18th January 2022."
+    },
+    {
+      "start": 2608.66,
+      "end": 2611.66,
+      "text": "This is the combination of Nifty. Correct, remember?"
+    },
+    {
+      "start": 2611.66,
+      "end": 2614.82,
+      "text": "Yes, half cycle."
+    },
+    {
+      "start": 2614.82,
+      "end": 2619.88,
+      "text": "Half cycle. The same happened in gold."
+    },
+    {
+      "start": 2619.88,
+      "end": 2622.19,
+      "text": "Okay."
+    },
+    {
+      "start": 2622.19,
+      "end": 2629.3,
+      "text": "This is the old combination. In 2008, it happened."
+    },
+    {
+      "start": 2629.3,
+      "end": 2634.2,
+      "text": "In case if you are not able to get to this date, the recent one is this."
+    },
+    {
+      "start": 2634.2,
+      "end": 2639.2,
+      "text": "Mark this candle high and low, whichever candle is matching this."
+    },
+    {
+      "start": 2639.2,
+      "end": 2643.49,
+      "text": "This is called mother candle of the year for gold."
+    },
+    {
+      "start": 2643.49,
+      "end": 2647.22,
+      "text": "Now I will go to the gold and I will show you."
+    },
+    {
+      "start": 2647.22,
+      "end": 2663.33,
+      "text": "Let us go to gold. What was the date? 31st Jan."
+    },
+    {
+      "start": 2663.33,
+      "end": 2666.33,
+      "text": "3025."
+    },
+    {
+      "start": 2666.33,
+      "end": 2674.04,
+      "text": "Please keep quiet."
+    },
+    {
+      "start": 2674.04,
+      "end": 2677.04,
+      "text": "31st Jan 2025."
+    },
+    {
+      "start": 2677.04,
+      "end": 2709.68,
+      "text": "Then 29th July 2025."
+    },
+    {
+      "start": 2709.68,
+      "end": 2713.68,
+      "text": "29th July 2025."
+    },
+    {
+      "start": 2713.68,
+      "end": 2724.14,
+      "text": "Now mark the cyclic line."
+    },
+    {
+      "start": 2724.14,
+      "end": 2736.81,
+      "text": "So now from year to year, 126 days, which is nothing but 63 x 2."
+    },
+    {
+      "start": 2736.81,
+      "end": 2742.51,
+      "text": "So this is actually a combination of 21, 42 and 63 which happened in 2008."
+    },
+    {
+      "start": 2742.51,
+      "end": 2746.51,
+      "text": "I have already given the date here also. If you want, you can go and mark."
+    },
+    {
+      "start": 2746.51,
+      "end": 2751.06,
+      "text": "The old date I have given for gold, the old date I have given for Nifty."
+    },
+    {
+      "start": 2751.06,
+      "end": 2755.06,
+      "text": "If you want, you can do. Otherwise, you can mark the recent one to get the mother candle."
+    },
+    {
+      "start": 2756.06,
+      "end": 2761.06,
+      "text": "Now this is the mother candle for gold and you can use it for your entire life."
+    },
+    {
+      "start": 2761.06,
+      "end": 2769.7,
+      "text": "Now the mother candle in gold happened recently here."
+    },
+    {
+      "start": 2769.7,
+      "end": 2775.33,
+      "text": "This is the mother candle of the year."
+    },
+    {
+      "start": 2775.33,
+      "end": 2777.33,
+      "text": "This is for life, no sir?"
+    },
+    {
+      "start": 2777.33,
+      "end": 2779.36,
+      "text": "For the entire life."
+    },
+    {
+      "start": 2779.36,
+      "end": 2785.21,
+      "text": "So till it is closed above, it gave the retracement."
+    },
+    {
+      "start": 2785.21,
+      "end": 2792.21,
+      "text": "Till it is going to be above this candle, it is going to be bullish till 13th Jan 2027."
+    },
+    {
+      "start": 2792.21,
+      "end": 2799.57,
+      "text": "13th Jan 2027. So now this is the mother candle which you can use."
+    },
+    {
+      "start": 2799.57,
+      "end": 2803.57,
+      "text": "So in this, I have given you the timing candle of Nifty,"
+    },
+    {
+      "start": 2803.57,
+      "end": 2809.57,
+      "text": "the combination candle of Bank Nifty, the God candle of gold,"
+    },
+    {
+      "start": 2809.57,
+      "end": 2815.46,
+      "text": "the God candle of Nifty. I am going to give this to you."
+    },
+    {
+      "start": 2815.46,
+      "end": 2821.46,
+      "text": "Sir, it should be always on daily, that marking of timing."
+    },
+    {
+      "start": 2821.46,
+      "end": 2824.74,
+      "text": "Always boss. This is in 5 minutes boss."
+    },
+    {
+      "start": 2824.74,
+      "end": 2828.74,
+      "text": "This is also positional. Everything is positional. This is intraday."
+    },
+    {
+      "start": 2828.74,
+      "end": 2836.11,
+      "text": "This is intraday. Before asking any doubt, just think boss."
+    },
+    {
+      "start": 2836.11,
+      "end": 2838.11,
+      "text": "Please. Okay."
+    },
+    {
+      "start": 2838.11,
+      "end": 2840.11,
+      "text": "Jatin, what is the doubt?"
+    },
+    {
+      "start": 2840.11,
+      "end": 2845.88,
+      "text": "Sir, how to mark cyclic lines if there are 3 dates?"
+    },
+    {
+      "start": 2845.88,
+      "end": 2852.88,
+      "text": "First connect one date. How I thought you the advanced cyclic line."
+    },
+    {
+      "start": 2852.88,
+      "end": 2855.88,
+      "text": "Go and watch the advanced cyclic line. You will understand."
+    },
+    {
+      "start": 2855.88,
+      "end": 2857.88,
+      "text": "One more thing. Please put the hands down."
+    },
+    {
+      "start": 2857.88,
+      "end": 2861.88,
+      "text": "We will have the doubt clearing session on Monday, tomorrow night."
+    },
+    {
+      "start": 2861.88,
+      "end": 2867.01,
+      "text": "And first thing I want to tell you is, in case I was angry with you"
+    },
+    {
+      "start": 2867.01,
+      "end": 2871.01,
+      "text": "when I was teaching all the sessions, I am extremely sorry for that."
+    },
+    {
+      "start": 2871.01,
+      "end": 2875.01,
+      "text": "I don't want to hurt you from my heart."
+    },
+    {
+      "start": 2875.01,
+      "end": 2878.01,
+      "text": "Maybe sometimes I would have even lost my control"
+    },
+    {
+      "start": 2878.01,
+      "end": 2883.01,
+      "text": "because maybe somebody would have interrupted in the beginning when I was talking."
+    },
+    {
+      "start": 2883.01,
+      "end": 2885.01,
+      "text": "So, maybe I would have got some angry because of that."
+    },
+    {
+      "start": 2885.01,
+      "end": 2890.01,
+      "text": "So, in case if I hurt your feelings, I am extremely sorry for that."
+    },
+    {
+      "start": 2890.01,
+      "end": 2893.01,
+      "text": "Never sir. Never sir. Never."
+    },
+    {
+      "start": 2893.01,
+      "end": 2895.01,
+      "text": "No, no, no. Wait, wait, wait."
+    },
+    {
+      "start": 2895.01,
+      "end": 2898.01,
+      "text": "No sir. Wait, wait, wait. Let me finish. Let me finish."
+    },
+    {
+      "start": 2898.01,
+      "end": 2900.01,
+      "text": "Okay. Number 1. Number 2."
+    },
+    {
+      "start": 2900.01,
+      "end": 2902.17,
+      "text": "I told you already, if you want to stay..."
+    }
+  ]
+}

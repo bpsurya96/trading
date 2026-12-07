@@ -1,0 +1,663 @@
+# Transcript: Session_11_Combo.mp4
+# Detected Language: en (prob=0.9052734375)
+# Model: faster-whisper medium (cuda, int8_float16)
+
+[00:00:16 -> 00:00:21] Hello, sir.
+[00:00:21 -> 00:00:22] Yeah.
+[00:00:22 -> 00:00:24] So don't.
+[00:00:24 -> 00:00:25] Recording in progress.
+[00:00:25 -> 00:00:31] Please don't talk for next 15 minutes, I will take the doubt clearing session a little
+[00:00:31 -> 00:00:32] later.
+[00:00:32 -> 00:00:35] Now just watch the webinar, okay.
+[00:00:35 -> 00:00:44] Okay.
+[00:00:44 -> 00:00:53] Now, let's say we are going to trade this candle, which is yesterday's candle.
+[00:00:53 -> 00:00:56] Now how to predict the timing candle?
+[00:00:56 -> 00:01:09] Okay.
+[00:01:09 -> 00:01:10] Okay.
+[00:01:10 -> 00:01:25] On this day, the timing candle was 25th candle, 25th candle from the beginning of the first
+[00:01:25 -> 00:01:28] to five minutes candle.
+[00:01:28 -> 00:01:33] This strategy is based on five minutes candle only.
+[00:01:33 -> 00:01:40] You can use the same strategy for Nifty, BankNifty, FinNifty, Dixen, Divi, Gold,
+[00:01:41 -> 00:01:46] you know, Bitcoin, NASDAQ, anything and everything.
+[00:01:46 -> 00:01:48] So from the beginning of the day, sir?
+[00:01:48 -> 00:01:49] Beginning of the day.
+[00:01:49 -> 00:01:50] I will show you.
+[00:01:50 -> 00:01:57] So you need to use this only in five minutes time frame, not in any other time frame.
+[00:01:57 -> 00:02:04] Now on this day, the timing candle was 25th candle.
+[00:02:04 -> 00:02:07] How I am deriving this 25th candle, I will tell you later.
+[00:02:07 -> 00:02:12] Now let's go and check whether it worked or not, okay.
+[00:02:12 -> 00:02:17] Now I am going to five minutes.
+[00:02:17 -> 00:02:20] Now this is the first candle, where is the first candle?
+[00:02:20 -> 00:02:26] The first candle is here, okay.
+[00:02:26 -> 00:02:30] First five minutes candle, from here 25th candle.
+[00:02:30 -> 00:02:39] So from here 25th candle.
+[00:02:39 -> 00:02:46] Now you need to mark that particular candle high and low and take the trade.
+[00:02:46 -> 00:03:00] So last day of the month candle was 25th candle.
+[00:03:00 -> 00:03:11] Just to watch, lest I will tell you later, okay.
+[00:03:11 -> 00:03:16] So now a candle closed above, wait for the retracement and take the entry.
+[00:03:16 -> 00:03:23] Now on the same day, on the same day, the next timing candle was the cyclic line.
+[00:03:23 -> 00:03:26] From here to here put the cyclic line.
+[00:03:26 -> 00:03:28] The next candle is this candle.
+[00:03:32 -> 00:03:41] This is what I have given in your WhatsApp in the morning that 125 to 130 candle will
+[00:03:41 -> 00:03:43] be the timing candle of the day.
+[00:03:43 -> 00:03:50] Exactly it made the top in that candle only.
+[00:03:50 -> 00:03:58] So now how I am able to get the idea that 25th candle from the beginning of the day
+[00:03:58 -> 00:04:01] will be the time cycle candle.
+[00:04:01 -> 00:04:08] So every 25th candle from the beginning of the day will be the time cycle candle.
+[00:04:08 -> 00:04:09] So now how to trade?
+[00:04:09 -> 00:04:15] Enter based on this candle and exit based on this candle, then go short again here.
+[00:04:15 -> 00:04:19] You can enjoy this downfall.
+[00:04:19 -> 00:04:22] So now how I got this 25th candle?
+[00:04:22 -> 00:04:24] What is the calculation behind this?
+[00:04:24 -> 00:04:26] That is what we need to understand.
+[00:04:26 -> 00:04:28] Trading everything you know, mark the high and low, take the trade and all that
+[00:04:28 -> 00:04:29] you will know.
+[00:04:30 -> 00:04:32] How I predicted this 25th candle?
+[00:04:32 -> 00:04:42] Now for that, what we need to do here is simply go to daily, then click here.
+[00:04:42 -> 00:04:45] What is the opening price?
+[00:04:45 -> 00:04:51] 24361.45, correct?
+[00:04:51 -> 00:04:57] 24361.45, correct?
+[00:04:57 -> 00:05:08] Now I am going to put that number in here.
+[00:05:08 -> 00:05:15] 24361.45.
+[00:05:15 -> 00:05:20] I got 25th candle.
+[00:05:20 -> 00:05:23] So why 61 for the first entry?
+[00:05:23 -> 00:05:28] That is without decimal and normally I go with decimal.
+[00:05:28 -> 00:05:29] Okay sir.
+[00:05:29 -> 00:05:32] Now in this what you need to understand?
+[00:05:32 -> 00:05:35] You need to understand three things in this one.
+[00:05:35 -> 00:05:41] You can trade this decimal candle, which is 25.
+[00:05:41 -> 00:05:49] Sometimes what happens, the decimal will not be there.
+[00:05:49 -> 00:05:58] It means without the decimal means this, for example, let's say if I am going to
+[00:05:58 -> 00:06:04] take there is no decimal, then 16th candle is the combination candle.
+[00:06:04 -> 00:06:06] Are you understood?
+[00:06:06 -> 00:06:13] In decimal also in the opening price there is no decimal, here also it is only 00, there
+[00:06:13 -> 00:06:14] is no decimal.
+[00:06:14 -> 00:06:15] So it means combo.
+[00:06:15 -> 00:06:16] It means what?
+[00:06:16 -> 00:06:23] Every 16th candle is the powerful candle to trade of the day, understood?
+[00:06:23 -> 00:06:24] Because it is combo.
+[00:06:24 -> 00:06:32] If there is a decimal, it is not combo, correct?
+[00:06:32 -> 00:06:34] Both are not matching, correct?
+[00:06:34 -> 00:06:36] So combo means very powerful.
+[00:06:36 -> 00:06:38] Combo is very powerful.
+[00:06:38 -> 00:06:41] Now there are another combo is also there.
+[00:06:41 -> 00:06:42] What is another combo?
+[00:06:42 -> 00:06:45] For example, now this is 16.
+[00:06:45 -> 00:07:09] Now let's say this is 40, 52, okay, whatever, 32, okay, for example, if it is going to
+[00:07:09 -> 00:07:13] be like this, it means what?
+[00:07:13 -> 00:07:18] The non decimal is 16 and if you add the decimal it is 32.
+[00:07:18 -> 00:07:23] Now 16 into 2 is 32, correct?
+[00:07:23 -> 00:07:28] This is also combo.
+[00:07:28 -> 00:07:35] If it comes like this, ignore the first one and trade the second one.
+[00:07:35 -> 00:07:38] Ignore the first one and trade the second one.
+[00:07:38 -> 00:07:39] So two combos will happen.
+[00:07:39 -> 00:07:49] If there is no decimal at all, that is also combo, which is the must trade day.
+[00:07:50 -> 00:07:58] If the decimal is also there and it is doubling of this, that is also combo, powerful candle
+[00:07:58 -> 00:08:00] to trade.
+[00:08:00 -> 00:08:09] Normally in index, normally in index, you will not get non decimal candle, not more
+[00:08:09 -> 00:08:21] than two days in a month, normally, very rarely you will get, very rarely you will
+[00:08:21 -> 00:08:30] get non, you know, non decimal candle in indices, non decimal candle in indices.
+[00:08:30 -> 00:08:35] One second.
+[00:08:35 -> 00:08:38] Sir, how we calculate this number, candle number?
+[00:08:38 -> 00:08:39] Opening price boss.
+[00:08:39 -> 00:08:42] It is 16 and 25.
+[00:08:42 -> 00:08:47] That is what no 2 plus 2 plus 4 plus 3 plus 6 plus 1 is 16.
+[00:08:47 -> 00:08:49] It is a total, okay.
+[00:08:49 -> 00:08:52] The total of this number is this one.
+[00:08:52 -> 00:08:56] I am going to share this excel cheat, so don't worry about it.
+[00:08:56 -> 00:09:06] But when you trade this method in stocks, that is going to give you phenomenal money.
+[00:09:06 -> 00:09:07] Why?
+[00:09:07 -> 00:09:13] Because the stocks most of the time, there won't be any decimal at all.
+[00:09:13 -> 00:09:20] So most of the stocks, they open with combo only.
+[00:09:20 -> 00:09:25] Very rarely index will get no decimal candle, maybe two times in a month or three times
+[00:09:25 -> 00:09:26] in a month.
+[00:09:26 -> 00:09:37] If you go to stocks, 16 days out of 20 trading days, 16 days, there won't be any decimal.
+[00:09:37 -> 00:09:39] Now let's go and check the stock.
+[00:09:39 -> 00:09:41] Let's take madam stock, Dixit.
+[00:09:41 -> 00:09:50] Sir, irrespective of where it opens, it is 25th, 25th or in this case 16th.
+[00:09:50 -> 00:09:53] If it was not even 16 totally, it is still 16.
+[00:09:53 -> 00:09:54] No.
+[00:09:54 -> 00:09:59] Now for example, let's take Dixen. Now Dixen, what is the opening price on this day?
+[00:09:59 -> 00:10:02] 14335. Whether you got any decimal there?
+[00:10:02 -> 00:10:11] No, but it will be 16. No, whatever it is, whatever number is coming, that is the time cycle.
+[00:10:11 -> 00:10:16] That's what I asked sir. Even if it doesn't come 16, it was 336, even then it will have to take.
+[00:10:16 -> 00:10:23] Whatever number it is coming, it may be 14, it may be 12, it may be 2, it may be 10, whatever.
+[00:10:23 -> 00:10:27] That is the time cycle for Dixen on that day. Next day the 16 will not be there.
+[00:10:27 -> 00:10:35] Because next day, for example, if it opens here, what is next day timing candle?
+[00:10:35 -> 00:10:40] 12. But the other one is 25 only. No, boss.
+[00:10:40 -> 00:10:48] Okay, in this case 12th calendar. Based on the opening, it will be this one.
+[00:10:48 -> 00:10:51] So we can't assume index Nifty is always 25. No.
+[00:10:51 -> 00:10:55] We will know only when the market opens. Okay.
+[00:10:55 -> 00:11:00] Now, we don't need to wait till 9.15. We don't need to wait till 9.15.
+[00:11:00 -> 00:11:06] Because we are getting the opening price at 9.07 itself, yes or no?
+[00:11:06 -> 00:11:12] The 9.07 number is the opening price of the day. Yes, yes.
+[00:11:12 -> 00:11:17] So, you will get to know this timing candle before the market opens.
+[00:11:17 -> 00:11:22] You can go and mark the timing candle before the market opens.
+[00:11:22 -> 00:11:27] So now, in this case, now let's say there is no decimal, so we got 12 candles.
+[00:11:27 -> 00:11:33] And totally we have 75 candles in a day. Correct?
+[00:11:33 -> 00:11:40] So now, 12th candle, 24th candle, 36th candle, 48th candle, 54th candle, blah blah blah blah.
+[00:11:40 -> 00:11:44] Can you trade all these candles? Intraday? No.
+[00:11:44 -> 00:11:53] So now what you can do, very simple. If it is less than 20, if the total is less than 20,
+[00:11:53 -> 00:12:01] try to trade the second time cycle. It means, let's say this is 12. Put into 3.
+[00:12:01 -> 00:12:08] So, 36. Mark the 36th candle high and low and trade for the day.
+[00:12:08 -> 00:12:12] See to that, you will get only one timing candle for the day.
+[00:12:12 -> 00:12:17] Don't try to add more and more candle. One timing candle of the day is more than important.
+[00:12:17 -> 00:12:21] For example, in this case, for example, let's say the total is coming to 9.
+[00:12:21 -> 00:12:30] For example, I am just saying, the total is coming to 9, whatever it is.
+[00:12:30 -> 00:12:41] Let's say this is the opening price of Dixson tomorrow. What is happening? 9.
+[00:12:41 -> 00:12:46] Can you trade all the 9th candle, 9th candle, 18th candle, 27th candle, 36th candle, 40th candle?
+[00:12:46 -> 00:12:49] Can you trade? No. Because it is not going to give us the trade.
+[00:12:49 -> 00:12:56] So what you can do, you need to trade only one timing candle. So, into 4, which is 36.
+[00:12:56 -> 00:13:01] So, why into 4? Then only you will get one timing candle in a day, no?
+[00:13:01 -> 00:13:03] Below 10, below 10. Okay, okay.
+[00:13:03 -> 00:13:09] So, one timing candle, 36th candle, you trade that candle for the entire day.
+[00:13:09 -> 00:13:11] Till that time, you can keep quiet, sleep.
+[00:13:11 -> 00:13:17] This timing candle will allow you to sleep most of the time. And that is what you want.
+[00:13:17 -> 00:13:23] Sir, how to calculate this for gold? Same opening price, boss.
+[00:13:23 -> 00:13:29] Same opening price. At 330, what is the opening price? Put it. That's all.
+[00:13:29 -> 00:13:32] Now, we are going to see the example. Don't worry. We are going to see the example.
+[00:13:32 -> 00:13:35] Sir, you mentioned for 20.
+[00:13:35 -> 00:13:38] If you talk in between, you are not going to learn anything.
+[00:13:38 -> 00:13:42] When I say ask the question, you ask the question. That time I will explain everything.
+[00:13:42 -> 00:13:46] Now, watch the Dixson now. Now, what is the Dixson opening price?
+[00:13:46 -> 00:13:56] The opening price was 13, 4, 13, sorry, 14, 3, 3, 5. No decimal. So, 14, 3, 3, 5.
+[00:13:56 -> 00:14:00] So, now I got 16 candle and I need to trade only one candle.
+[00:14:00 -> 00:14:05] If I trade 16 candle, every 16th candle, okay, now I will go to the Dixson. I will go to 5 minutes.
+[00:14:05 -> 00:14:13] Now, let's take the first candle of the day. The first candle of the day was here.
+[00:14:13 -> 00:14:31] Now, I need to put first 16 candles. Now, I mark the high and low and take the trade.
+[00:14:31 -> 00:14:40] But if I trade the 16th candle, I am going to trade one time, two time, three time, four time.
+[00:14:40 -> 00:14:47] Four trades I am going to do. I want to avoid. But all the four trades have given money.
+[00:14:47 -> 00:14:54] None of the candle closed above. Remember that. In this case, it gave a buy.
+[00:14:54 -> 00:15:01] And all the three candles were the top. Yes or no? Yes or no?
+[00:15:01 -> 00:15:11] If you mark the high and low, none of the candle closed above the timing candle. Yes or no?
+[00:15:11 -> 00:15:16] Yes, sir. Yes, sir. Perfectly. But we are going to trade only this candle.
+[00:15:16 -> 00:15:23] Because this is the 32nd candle. Correct? Yes. From here, this is the 32nd candle. Correct?
+[00:15:23 -> 00:15:34] So, mark the high and low and take the trade. How much money would have made?
+[00:15:34 -> 00:15:40] Sir, it should be 16 plus 2 into 16. No, sir. 16 into 2, boss.
+[00:15:40 -> 00:15:46] Okay. Because last example you mentioned, it was 12 plus 12 into 2.
+[00:15:46 -> 00:15:51] Whatever number is coming, you need to see that you get only one candle to trade.
+[00:15:51 -> 00:15:54] You put 12 into 2, then you will get two timings in a day.
+[00:15:54 -> 00:16:00] 12 into 3, you will get only one timing in a day. Understood or not?
+[00:16:00 -> 00:16:04] Yeah, understood, sir. But why 32 and not 48?
+[00:16:04 -> 00:16:08] Boss, it is 75 candles are there in the fold. No, no, no. Wait, wait, wait.
+[00:16:08 -> 00:16:12] You take even this candle, but you will get only five candles to trade. Is it okay?
+[00:16:12 -> 00:16:15] Got you, got you. So, try to commit in the middle of the day.
+[00:16:15 -> 00:16:20] Middle of the day, where I will give some time to the market to perform.
+[00:16:20 -> 00:16:23] Correct, correct, correct. Get it. I get it. So, yeah.
+[00:16:23 -> 00:16:27] So now, if I trade this, put the hands down. Whoever it is, put the hands down.
+[00:16:27 -> 00:16:29] Pankaj, put the hands down. I will come to you. I will answer that.
+[00:16:29 -> 00:16:34] So now, try to trade this particular candle. Again, you know how to trade the candle.
+[00:16:34 -> 00:16:37] Close to below, wait for the retracement, go short, stop loss.
+[00:16:37 -> 00:16:39] You can take the reason high and then you can enjoy it.
+[00:16:39 -> 00:16:41] But now, let us go and check the Dixon again.
+[00:16:41 -> 00:16:53] Now, I am going to put the cursor here. Check the opening price.
+[00:16:53 -> 00:16:58] This cursor, no opening, no decimal. This, no decimal.
+[00:16:58 -> 00:17:02] This, no decimal. This, no decimal. This, no decimal.
+[00:17:02 -> 00:17:06] This, no decimal. No decimal. No decimal. No decimal. No decimal. No decimal.
+[00:17:06 -> 00:17:13] See, how many candles in the last 20 days. Do you see any decimal candle?
+[00:17:13 -> 00:17:18] No sir. That is why this is very powerful when you trade this particular method.
+[00:17:18 -> 00:17:23] One is to 5, one is to 10, one is to 20, one is to 40, you will get.
+[00:17:23 -> 00:17:27] One 5 minutes candle will decide everything.
+[00:17:27 -> 00:17:30] Sir, call buy, put buy.
+[00:17:30 -> 00:17:33] That and all you do whatever you want to do. Mark the candle, I can load, take the trade.
+[00:17:33 -> 00:17:37] If it close above, buy the call. If it close below, buy the put.
+[00:17:37 -> 00:17:38] Yes sir.
+[00:17:38 -> 00:17:42] Don't ask me how to trade this. I have already taught you 10,000 times.
+[00:17:42 -> 00:17:46] Now, I am teaching you how to get the timing candle. That's all.
+[00:17:46 -> 00:17:49] Can you again repeat that place once?
+[00:17:49 -> 00:17:51] What repeat, boss?
+[00:17:51 -> 00:17:57] Just tell the steps, sir. I don't show the steps.
+[00:17:57 -> 00:18:04] If everybody is talking no, then sir will explain better way. Everybody is jumping.
+[00:18:04 -> 00:18:14] 907, you will get the opening price. Put the opening price here.
+[00:18:14 -> 00:18:24] If the stock is not going to have a decimal value like this, then it is called combo.
+[00:18:24 -> 00:18:30] If stock is going to have a decimal value, then try to trade only the decimal value time cycle.
+[00:18:30 -> 00:18:34] Not the non-decimal. Avoid this.
+[00:18:34 -> 00:18:39] If both are going to be same. For example, this is 16 and this is 32.
+[00:18:39 -> 00:18:42] When you add, this is also called combo.
+[00:18:42 -> 00:18:46] If there is no decimal, that is also called combo.
+[00:18:46 -> 00:18:53] If there is no combo, then try to trade the candle which is having decimal.
+[00:18:53 -> 00:18:58] And see to that, you will get only one timing candle in a day to trade.
+[00:18:58 -> 00:19:04] For example, if it is less than 9 into 4.
+[00:19:04 -> 00:19:08] If it is less than 15 into 3.
+[00:19:08 -> 00:19:15] If it is less than 20 or 20 and 25 into 2.
+[00:19:15 -> 00:19:25] So 40th candle, then here whatever, 45th candle or here I think 9 into 4, it is roughly around 36th candle.
+[00:19:25 -> 00:19:31] See to that, you are going to trade the candle from 30th to 40th candle in a day.
+[00:19:31 -> 00:19:34] From the first 5 minutes candle.
+[00:19:34 -> 00:19:43] Simple method. And try to concentrate on your stock rather than indices.
+[00:19:43 -> 00:19:45] I only do indices, so I have taken that.
+[00:19:45 -> 00:19:49] You can take ABB, you can take Ultratech, you can take gold.
+[00:19:49 -> 00:19:54] In the sense, the stock will have a bigger price so that you are going to get the momentum.
+[00:19:54 -> 00:19:59] Don't try to trade this in Dabare, ITC, Hindustan, LeverA, Reliance, HDFC Bank.
+[00:19:59 -> 00:20:01] You will never make money.
+[00:20:02 -> 00:20:09] Try to use the stock, the algo list which I gave, try to take one stock and do this and trade every day.
+[00:20:11 -> 00:20:14] Now let's go to gold. Now let's go to gold.
+[00:20:17 -> 00:20:22] Now, opening price of the day, which was 3.30 in the morning.
+[00:20:23 -> 00:20:43] So, now what was the opening price? 4103360, 4103, 4103, 4103.360. Now 17th candle.
+[00:20:45 -> 00:20:47] Sir, 360.
+[00:20:48 -> 00:20:56] 360? Both same only boss. Just for addition only I am doing. Now, 17th candle.
+[00:20:57 -> 00:21:06] Now, the gold is trading from 3.30 to night to 3.30. But when it comes to Indian market, it is trading from 9.50 to 3.30.
+[00:21:07 -> 00:21:12] We have only 6 and half hours maximum. So, in that the middle candle, 30th to 40th is the viable thing to trade.
+[00:21:12 -> 00:21:20] But, if I put the 17th candle in gold, I will go mad. Every 17th candle I will be trading.
+[00:21:21 -> 00:21:28] I don't want. I want to restrict my timing candle. So, now what I will do? The maximum extent I will go.
+[00:21:29 -> 00:21:36] So, I will go even 4 or I will go even 5. I don't mind. I want only one timing candle of the day.
+[00:21:36 -> 00:21:44] I can even go up to 6. It depends on you. But, whichever you are selecting into 6 means only into 6 every day.
+[00:21:45 -> 00:21:52] So, now let's go to the gold. I am taking the gold chart. Now, let's go to 5 minutes.
+[00:21:54 -> 00:22:04] Now, I will go to the first 5 minutes candle which is 3.30 candle. 31st to July. 31st to July. 3.30 candle.
+[00:22:05 -> 00:22:21] It's 15 minutes chart sir. Oh, sorry boss. Okay. This is my first candle.
+[00:22:21 -> 00:22:28] Now, I am going to put 17 candles. That was my calculation. So, now I will take 17 candles.
+[00:22:29 -> 00:22:38] Now, I am going to put the cyclic line. Now, how many candles I got if I want to trade gold on that day?
+[00:22:41 -> 00:22:51] 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, whatever it is. 18 candles I will trade. So, I don't want 18 candles.
+[00:22:51 -> 00:23:01] So, 18 divided by 2 which is 9. Totally 18 time cycles are coming. I don't want to trade 18 time cycles.
+[00:23:02 -> 00:23:11] So, I am dividing this 18 by 2. So, now I am getting 9 time cycles. So, from the beginning 9th candle I will trade.
+[00:23:12 -> 00:23:26] So, now what is the 9th candle? 1, 2, 3, 4, 5, 6, 7, 8, 9. Now, this is my timing candle to trade.
+[00:23:28 -> 00:23:36] So, there I will go. I will put that line. Now, I will delete this. Now, this is my timing candle to trade.
+[00:23:37 -> 00:24:00] I will mark the high and low and I will try to take the trade. Understood? Very simple. FDB challenge, you can trade this.
+[00:24:03 -> 00:24:08] Simple one candle you can come and trade. What time you are going to trade? Morning and all, no trade.
+[00:24:09 -> 00:24:16] Around 4.15 I will mark the candle high and low and take the trade. Finish. Same thing for Bitcoin.
+[00:24:17 -> 00:24:25] Bitcoin is 24 hours. So, try to take only one candle. Let's say you are going 20 cycles.
+[00:24:26 -> 00:24:37] Come to the 10th cycle, mark the high and low, take the trade for the day. It will do miracle. It will do miracle.
+[00:24:38 -> 00:24:47] The simple concept will do wonders. You may be thinking, sir, why sir? Why opening price, sir?
+[00:24:47 -> 00:24:54] What is there in that opening price? The opening price will carry your emotions and that is why it is dictating the market.
+[00:24:55 -> 00:25:03] That is why it is dictating the market. That is why I said the range calculation, the opening price will be the key.
+[00:25:04 -> 00:25:09] To ride the entire month, the opening price is the key. Above that number, it is bullish. Below that number, it is bearish.
+[00:25:10 -> 00:25:16] The yearly opening price is the key for the entire year. Above that number, it is bullish for the year. Below that number, it is bearish for the year.
+[00:25:16 -> 00:25:24] for the year. So, the opening price will have lot of energy with it. So, now where to get
+[00:25:24 -> 00:25:31] this opening price? If you are using Zeroda, it is giving pucca opening price, otherwise
+[00:25:31 -> 00:25:37] nowadays trading view also is giving pucca opening price for all the Indian market.
+[00:25:37 -> 00:25:44] Once 907, once the 907 ends, 907 time ends, the trading view is updating the
+[00:25:44 -> 00:25:50] opening price of the day. Take this excel sheet, put the number. Go and draw the
+[00:25:50 -> 00:25:56] number in the sheet. Whenever the timing candle comes, whenever the candle
+[00:25:56 -> 00:26:03] comes, mark the high and low and take the trade. Finished. Now, raise your hand if you
+[00:26:03 -> 00:26:11] have any doubt, I will answer. Sir, if anyone is getting hit stop loss, then?
+[00:26:11 -> 00:26:19] For example, let's say, okay, now let's go. This is actually, okay, now in
+[00:26:19 -> 00:26:29] this case itself we'll take, okay. Now, more or less, it closed above. My stop loss
+[00:26:29 -> 00:26:35] got hit. Then again, I need to go short. My stop loss is the recent time. That's
+[00:26:35 -> 00:26:43] all. You can trade both sides. Okay, sir. But only on that content only.
+[00:26:43 -> 00:26:47] Yeah, suppose, let's say. Not any next candle. We'll try. No, no, no, no, no.
+[00:26:47 -> 00:26:59] Always the rule is a rule. Okay. Yeah, Sunil, what is your doubt? Sunil, Saurabh?
+[00:26:59 -> 00:27:06] Yes, sir. Sir, actually, for index, say for example, 16 and 32 exactly multiplied
+[00:27:06 -> 00:27:10] by 2. But if it is not exactly multiplied by 2, then how to take
+[00:27:10 -> 00:27:16] decision? How you will not get the multiply by 2, boss? 15 into 2, you will not
+[00:27:16 -> 00:27:23] get up. No. 40 into 2, you will not get up. No, no, sir. That I meant to say that
+[00:27:23 -> 00:27:28] decimal places and without decimal places. Whatever decimal, boss, you are going to get the round number only here, no?
+[00:27:28 -> 00:27:38] Yes. Then into 2. Then sir, here it is 16 and 25, not multiplied by 2, then it is not combo candle.
+[00:27:38 -> 00:27:43] It is not combo, no? I already told you that the difference between these two, it is not combo.
+[00:27:43 -> 00:27:51] Okay, sir. It is not combo. And sir, for how many times? Okay, we need to trade only one time, based on one.
+[00:27:51 -> 00:28:00] Always try for one time. Okay, okay. Tejas. Thank you, sir. Tejas. Sir, target? POB.
+[00:28:00 -> 00:28:09] Okay, and I am sorry, but if not subscribe for POB, then we can use Fibonacci extension.
+[00:28:09 -> 00:28:16] You can do that. You can go and use the POB level is there in the website, no?
+[00:28:16 -> 00:28:21] Oh, yes, yes. Sorry, sorry. You can use that. MC. Thank you.
+[00:28:21 -> 00:28:25] Sir, how do you calculate this 16 and 25?
+[00:28:26 -> 00:28:29] How do you calculate this 16 and 25?
+[00:28:29 -> 00:28:34] Boss, 2 plus 4 plus 3 plus 1, 6 plus 1 is 16, no?
+[00:28:34 -> 00:28:38] Okay. Understood, sir.
+[00:28:38 -> 00:28:40] Understood, sir.
+[00:28:40 -> 00:28:46] Now, wait, wait, wait. MC, will you please put the mute?
+[00:28:46 -> 00:28:49] Yeah.
+[00:28:49 -> 00:29:09] Now, 2, 4, 3, 6, 1, no decimal. If you add, it is 16. 2, 4, 3, 6, 1, 4, 5. If you add, 25. Understood?
+[00:29:09 -> 00:29:14] Yes, sir. Understood. Clear.
+[00:29:14 -> 00:29:16] Yeah, Viral Shah.
+[00:29:16 -> 00:29:21] Hello, sir. Hi, yes.
+[00:29:21 -> 00:29:23] Sir, sorry.
+[00:29:23 -> 00:29:26] Viral, I am getting some disturbance in your...
+[00:29:26 -> 00:29:28] Viral, I am getting some disturbance in your...
+[00:29:28 -> 00:29:30] I don't know who is that, yeah.
+[00:29:30 -> 00:29:32] Sir, I have a question. May I ask?
+[00:29:32 -> 00:29:34] It is Padmini Ara.
+[00:29:34 -> 00:29:45] Sir, sometimes in WhatsApp, you have given for 10 minutes duration. For example, Bank Nifty 1145 to 1155. May I know like what does that mean, sir?
+[00:29:45 -> 00:29:48] Okay. Now, I will give you that answer.
+[00:29:48 -> 00:29:50] I will give you that.
+[00:29:50 -> 00:29:52] I don't know who is that having that echo, yeah.
+[00:29:52 -> 00:29:53] Yeah.
+[00:29:53 -> 00:30:11] Now, this is on 31st July.
+[00:30:12 -> 00:30:19] We calculated the 31st July, it said 125 to 130 is the candle, based on that calculation
+[00:30:19 -> 00:30:20] which we did.
+[00:30:20 -> 00:30:21] You remember?
+[00:30:21 -> 00:30:28] 24, 316.45, if we added, we got one candle.
+[00:30:28 -> 00:30:30] Correct?
+[00:30:30 -> 00:30:31] Yes sir.
+[00:30:31 -> 00:30:32] Yes sir.
+[00:30:32 -> 00:30:36] That candle was 125 to 130.
+[00:30:36 -> 00:30:41] But I already predicted one candle which is 120 to 125 and I published you on the
+[00:30:41 -> 00:30:43] night before the evening itself I published.
+[00:30:43 -> 00:30:45] Yes or no?
+[00:30:45 -> 00:30:46] Yes sir.
+[00:30:46 -> 00:30:52] This excel, this PDF, PPT you are getting in the evening itself, no?
+[00:30:52 -> 00:30:53] Yes sir.
+[00:30:53 -> 00:30:54] Yes sir.
+[00:30:54 -> 00:30:58] So, I am mentioning one candle here, 120 to 125.
+[00:30:58 -> 00:30:59] Yes sir.
+[00:30:59 -> 00:31:05] So, if these two are matching, then that is mega combo.
+[00:31:05 -> 00:31:10] That is why on that day I gave 10 minutes candle, remember that?
+[00:31:10 -> 00:31:12] I said 120 to 130.
+[00:31:12 -> 00:31:15] How did we derive on the day and closing, sir?
+[00:31:15 -> 00:31:19] This one you forget it, even if you ask me, give me 1 lakh also, I will not teach.
+[00:31:19 -> 00:31:24] No, no, not the timing sir, but how did we derive based on the closure price?
+[00:31:24 -> 00:31:28] Yes boss, this one now.
+[00:31:28 -> 00:31:30] This one you need to go and ask GAN only.
+[00:31:30 -> 00:31:35] No, no, this we did on closing price, because we now we spoke on the opening.
+[00:31:35 -> 00:31:39] This is nothing to do with closing price, forget it.
+[00:31:39 -> 00:31:43] This number, this timing candle is from the opening price.
+[00:31:43 -> 00:31:44] Opening price on 31st.
+[00:31:44 -> 00:31:45] 31st.
+[00:31:45 -> 00:31:51] This you derived, but I predicted in the evening itself, no?
+[00:31:51 -> 00:31:54] That is what, okay, that you are saying is GAN.
+[00:31:54 -> 00:31:55] Okay.
+[00:31:55 -> 00:31:56] Advanced GAN.
+[00:31:56 -> 00:31:57] Okay.
+[00:31:57 -> 00:32:00] So, you can do based on the closing price also is what you are saying.
+[00:32:00 -> 00:32:03] No, this is nothing to do with closing price, that is what I am telling, this is some
+[00:32:03 -> 00:32:04] other calculation.
+[00:32:04 -> 00:32:05] Okay, okay sir.
+[00:32:05 -> 00:32:06] Nothing to do with opening price also.
+[00:32:06 -> 00:32:07] This is nothing to do with closing price.
+[00:32:07 -> 00:32:08] If you want, you can try.
+[00:32:08 -> 00:32:12] You try closing price and check whether you are getting that, 100% you will not get
+[00:32:12 -> 00:32:13] it.
+[00:32:13 -> 00:32:14] No, it's okay sir.
+[00:32:14 -> 00:32:15] No, you try.
+[00:32:15 -> 00:32:16] You need to try.
+[00:32:16 -> 00:32:17] You need to try.
+[00:32:17 -> 00:32:18] Okay.
+[00:32:18 -> 00:32:21] Try that and you will not match it, because this is something advanced.
+[00:32:21 -> 00:32:28] So, when my timing is matching with your timing, your opening timing, then that is
+[00:32:28 -> 00:32:29] also combo.
+[00:32:29 -> 00:32:32] Understood?
+[00:32:32 -> 00:32:41] Sir, as you say, one candle, bank nifty candle make you 3000 to 4000 points.
+[00:32:41 -> 00:32:42] Is it this system or it's?
+[00:32:42 -> 00:32:44] No, no, no, no, no, no.
+[00:32:45 -> 00:32:50] That is actually combination timing, which I am going to teach you after this.
+[00:32:50 -> 00:32:51] Okay.
+[00:32:51 -> 00:32:54] Okay, Pranav.
+[00:32:54 -> 00:32:58] Sir, what about the timing?
+[00:32:58 -> 00:33:02] Sir, what about the timing in Bitcoin, like the first?
+[00:33:02 -> 00:33:03] Same thing, boss.
+[00:33:03 -> 00:33:04] Opening price, do that, no.
+[00:33:04 -> 00:33:07] No, I mean the timing, like 12 o'clock, 5 minutes.
+[00:33:07 -> 00:33:11] That and all, don't know whether Bitcoin is opening at 12 o'clock or 3, Bitcoin
+[00:33:11 -> 00:33:12] is opening at 12 o'clock.
+[00:33:12 -> 00:33:17] Maybe somebody people will say it's at 3.30, someone will say 5.30, someone will
+[00:33:17 -> 00:33:18] say 5.34 hours.
+[00:33:18 -> 00:33:19] Yes.
+[00:33:19 -> 00:33:20] Whichever you want to take, you take.
+[00:33:20 -> 00:33:23] But according to me, the opening price candle, you go and check in Google, which
+[00:33:23 -> 00:33:25] is the opening price of Bitcoin.
+[00:33:25 -> 00:33:29] Then you take that particular opening price, pull it in the Excel sheet.
+[00:33:29 -> 00:33:30] Okay.
+[00:33:30 -> 00:33:31] Thank you.
+[00:33:31 -> 00:33:32] Sir, I missed.
+[00:33:32 -> 00:33:33] I'm sorry to tell you, sir.
+[00:33:33 -> 00:33:35] I missed the initial part of 5-6 minutes.
+[00:33:35 -> 00:33:37] Can you explain it again, sir, if you don't mind?
+[00:33:37 -> 00:33:38] I'm sorry, sir.
+[00:33:38 -> 00:33:39] Little bit difficult.
+[00:33:39 -> 00:33:41] Venkatesan.
+[00:33:41 -> 00:33:43] My question is also that, sir.
+[00:33:43 -> 00:33:52] Please give the gist of today's 45 minutes teaching, sir.
+[00:33:52 -> 00:33:57] Let me tell you that, Guruji, you have to take the opening price of the day.
+[00:33:57 -> 00:34:04] Put the opening price here, you will get the candle you try to trade.
+[00:34:04 -> 00:34:08] Exactly match that candle to the mid of the day.
+[00:34:08 -> 00:34:09] Yeah.
+[00:34:10 -> 00:34:13] If the candle is very small, then?
+[00:34:13 -> 00:34:14] Huh?
+[00:34:14 -> 00:34:16] If the candle is very small, then?
+[00:34:16 -> 00:34:17] Be happy, no?
+[00:34:17 -> 00:34:19] It's very good, no?
+[00:34:19 -> 00:34:22] But the target and that POB will be very small, no?
+[00:34:22 -> 00:34:27] Then you use the previous high if it close below, otherwise previous low if it close above.
+[00:34:27 -> 00:34:28] POB.
+[00:34:28 -> 00:34:29] Okay.
+[00:34:29 -> 00:34:31] Abhinandan, otherwise wait till 3.15 and close the system.
+[00:34:31 -> 00:34:32] Abhinandan.
+[00:34:32 -> 00:34:37] Sir, Dhan, does he give the 907 number, sir?
+[00:34:37 -> 00:34:38] Dhan, ah?
+[00:34:38 -> 00:34:39] Ah, sir.
+[00:34:39 -> 00:34:40] Dhan is a broker.
+[00:34:40 -> 00:34:41] Yeah.
+[00:34:41 -> 00:34:42] I think it will give.
+[00:34:42 -> 00:34:43] Trading we only know it will give.
+[00:34:43 -> 00:34:44] Okay, sir.
+[00:34:44 -> 00:34:47] Okay.
+[00:34:47 -> 00:34:48] Yeah.
+[00:34:48 -> 00:34:49] Darshan.
+[00:34:49 -> 00:34:50] Sir, this calculation sheet is not with us, sir.
+[00:34:50 -> 00:34:51] I am sending you, boss.
+[00:34:51 -> 00:34:52] Don't worry, boss.
+[00:34:52 -> 00:34:53] Okay, sir.
+[00:34:53 -> 00:34:54] Fine, sir.
+[00:34:54 -> 00:34:56] Vairaksha.
+[00:34:56 -> 00:34:57] Hello, sir.
+[00:34:57 -> 00:34:58] Ah.
+[00:34:58 -> 00:35:01] It is a intraday strategy only.
+[00:35:01 -> 00:35:02] Am I right?
+[00:35:02 -> 00:35:03] Intraday.
+[00:35:03 -> 00:35:04] Okay.
+[00:35:04 -> 00:35:08] And how to trade if combo is come is 16 and 32 is nifty.
+[00:35:08 -> 00:35:10] So, we trade on 32 candles?
+[00:35:10 -> 00:35:16] I, whenever I get combo, I will watch 16 and 32, but my predominant candle is 32.
+[00:35:16 -> 00:35:18] Okay.
+[00:35:18 -> 00:35:19] Thank you.
+[00:35:19 -> 00:35:20] Because it is center point.
+[00:35:20 -> 00:35:22] Okay, sir.
+[00:35:22 -> 00:35:23] Yeah.
+[00:35:23 -> 00:35:24] Govindesh.
+[00:35:24 -> 00:35:27] Sir, sorry.
+[00:35:27 -> 00:35:32] Sir, in one of the previous discussion you had told to consider the timings before
+[00:35:32 -> 00:35:37] 12.30 or something so that we get some, we give some time to the market to move.
+[00:35:37 -> 00:35:39] Now, in the previous example we discussed.
+[00:35:39 -> 00:35:40] The same thing you can do.
+[00:35:40 -> 00:35:41] The same thing you can do.
+[00:35:41 -> 00:35:42] Yeah, 120 to 125.
+[00:35:42 -> 00:35:46] In that case, how to consider that time, sir?
+[00:35:46 -> 00:35:47] That's okay, boss.
+[00:35:47 -> 00:35:48] Not a problem, boss.
+[00:35:48 -> 00:35:49] This is another method.
+[00:35:49 -> 00:35:50] That is different method.
+[00:35:50 -> 00:35:52] This is different method.
+[00:35:52 -> 00:35:54] You need to give at least two and a half hour to market, boss.
+[00:35:54 -> 00:35:55] That's all.
+[00:35:55 -> 00:35:57] Thank you.
+[00:35:57 -> 00:35:58] Yeah.
+[00:35:58 -> 00:36:02] Nanda.
+[00:36:02 -> 00:36:03] Nanda.
+[00:36:03 -> 00:36:09] You had, sir, you had said only two or three trades enough for the whole
+[00:36:09 -> 00:36:11] month, that combo candle.
+[00:36:11 -> 00:36:13] Which one is that, sir?
+[00:36:13 -> 00:36:14] Which one?
+[00:36:14 -> 00:36:17] Only two or three trades in Bank Nifty.
+[00:36:17 -> 00:36:19] The whole month is over.
+[00:36:19 -> 00:36:20] That I will show you.
+[00:36:20 -> 00:36:21] That I will show you.
+[00:36:21 -> 00:36:22] Don't worry.
+[00:36:22 -> 00:36:23] Makesh.
+[00:36:23 -> 00:36:24] Okay.
+[00:36:24 -> 00:36:25] Makesh.
+[00:36:25 -> 00:36:26] Hello, sir.
+[00:36:26 -> 00:36:28] Here you mentioned 16 and 25, sir.
+[00:36:28 -> 00:36:31] So, 25 into 2 we have to multiply, sir?
+[00:36:31 -> 00:36:36] No, you can take 25 into 2, but if you take the 50th candle you are going to
+[00:36:36 -> 00:36:40] give only less, you know, trading opportunity.
+[00:36:40 -> 00:36:42] No, you can take even 25.
+[00:36:42 -> 00:36:43] 25 and 50.
+[00:36:43 -> 00:36:46] What is the most number here?
+[00:36:46 -> 00:36:47] We can consider 25.
+[00:36:47 -> 00:36:49] That is what I am telling you, boss.
+[00:36:49 -> 00:36:50] You can take 25 or 50.
+[00:36:50 -> 00:36:51] 50 is the best.
+[00:36:51 -> 00:36:53] Okay, sir.
+[00:36:53 -> 00:36:55] Venkatesan.
+[00:36:55 -> 00:36:56] Sorry, Pranav.
+[00:36:56 -> 00:36:57] Viji.
+[00:36:57 -> 00:36:58] Pranav.
+[00:36:58 -> 00:36:59] Yes, sir.
+[00:36:59 -> 00:37:05] Sir, the predominant candle we are choosing is like the decimal one, isn't it?
+[00:37:05 -> 00:37:07] Like if it is not a combo candle.
+[00:37:07 -> 00:37:09] Trade only the decimal candle.
+[00:37:09 -> 00:37:10] Okay.
+[00:37:10 -> 00:37:11] Okay.
+[00:37:11 -> 00:37:12] Thank you.
+[00:37:12 -> 00:37:13] Gresh.
+[00:37:13 -> 00:37:14] It has the first part.
+[00:37:14 -> 00:37:17] Sir, my question is regarding that pitchfork, sir.
+[00:37:17 -> 00:37:19] Will you be taking that one?
+[00:37:19 -> 00:37:21] Pitchfork is a little difficult, boss.
+[00:37:21 -> 00:37:22] Today it will be difficult.
+[00:37:22 -> 00:37:25] Maybe I will try for tomorrow night.
+[00:37:25 -> 00:37:26] Abhinav.
+[00:37:26 -> 00:37:33] Sir, you mentioned that we put the, once we get this 25th candle, you also plotted
+[00:37:33 -> 00:37:35] the cyclical time on that.
+[00:37:35 -> 00:37:36] Correct, sir?
+[00:37:36 -> 00:37:40] And you said we can trade more trades based on the cyclical candles also.
+[00:37:40 -> 00:37:42] First candle happened on 25th candle.
+[00:37:42 -> 00:37:44] Second candle happened on 50th candle.
+[00:37:44 -> 00:37:45] Here it made the bottom.
+[00:37:45 -> 00:37:46] Here it made the top.
+[00:37:46 -> 00:37:47] Okay.
+[00:37:47 -> 00:37:49] So, we can take both the trades, sir?
+[00:37:49 -> 00:37:50] Yes, you can take.
+[00:37:50 -> 00:37:51] Thank you, sir.
+[00:37:51 -> 00:37:52] Not a problem.
+[00:37:52 -> 00:37:53] Amruta.
+[00:37:53 -> 00:37:56] Amruta.
+[00:37:56 -> 00:37:57] Okay.
+[00:37:57 -> 00:37:58] Ari.
+[00:37:58 -> 00:37:59] Hello.
+[00:37:59 -> 00:38:00] Wait, wait, wait, Ari.
+[00:38:00 -> 00:38:01] Wait, Ari.
+[00:38:01 -> 00:38:02] Amruta.
+[00:38:02 -> 00:38:04] Sir, sorry to trouble you again.
+[00:38:04 -> 00:38:07] I searched the excel sheet in both this time trending and fortune.
+[00:38:07 -> 00:38:09] Can you please recent, sir?
+[00:38:09 -> 00:38:13] The excel sheet of the stocks of the O&M, which you mentioned.
+[00:38:13 -> 00:38:14] Okay, I'll send you.
+[00:38:14 -> 00:38:15] Not a problem.
+[00:38:15 -> 00:38:16] Please.
+[00:38:16 -> 00:38:21] I take the volatility and time cycles, but other than if there, then please, sir.
+[00:38:21 -> 00:38:22] I'll send you.
+[00:38:22 -> 00:38:23] Ari P.
+[00:38:23 -> 00:38:24] Thank you, sir.
+[00:38:24 -> 00:38:25] Yeah.
+[00:38:25 -> 00:38:27] So, at 9.07 candle, I have to just check the opening price.
+[00:38:27 -> 00:38:31] But will it be visible in Zerodha Trading View, sir?
+[00:38:31 -> 00:38:32] 100%.
+[00:38:32 -> 00:38:33] 100%.
+[00:38:33 -> 00:38:34] Okay, sir.
+[00:38:34 -> 00:38:35] Chaitanya.
+[00:38:35 -> 00:38:40] Can you hear me?
+[00:38:40 -> 00:38:41] Hello.
+[00:38:41 -> 00:38:42] Chaitanya.
+[00:38:42 -> 00:38:52] As you mentioned, if it is like 16 and 32, let's say if it is, if the price is matching,
+[00:38:52 -> 00:39:02] like if in the 16th candle, it is like 24,000 and in the 32, 32 minute, like five
+[00:39:02 -> 00:39:08] minutes candle, if it is again 24, can we expect a blast on either side?
+[00:39:08 -> 00:39:10] No, no, it's not like that.
+[00:39:10 -> 00:39:14] It has nothing to do with the blast or blast and whatever it is, it's price time square.
+[00:39:14 -> 00:39:17] This is just a timing combination.
+[00:39:17 -> 00:39:19] This is not price time square.
+[00:39:19 -> 00:39:22] For example, let's say tomorrow the Nifty is opening here.
+[00:39:22 -> 00:39:25] What you will do?
+[00:39:25 -> 00:39:28] Six, six, six candle.
+[00:39:28 -> 00:39:31] Five into three or four into four.
+[00:39:31 -> 00:39:35] Six into four.
+[00:39:35 -> 00:39:38] Six into five or six into six.
+[00:39:38 -> 00:39:41] Got it?
+[00:39:41 -> 00:39:43] Okay.
+[00:39:43 -> 00:39:44] Amul Joshi.
+[00:39:44 -> 00:39:51] Just for curiosity, can we take this strategy as a monthly beginning of the January month
+[00:39:51 -> 00:39:54] and check for the whole year?
+[00:39:54 -> 00:39:55] No?
+[00:39:55 -> 00:39:56] Yeah.
+[00:39:56 -> 00:39:57] This is 100% internal.
+[00:39:57 -> 00:39:58] Okay.
+[00:39:58 -> 00:39:59] Thank you.
+[00:39:59 -> 00:40:00] Right.
+[00:40:00 -> 00:40:02] Now, I am giving you Bank Nifty timing candle.
+[00:40:02 -> 00:40:04] I am giving you Bank Nifty timing candle.
+[00:40:04 -> 00:40:07] That is advanced cyclic line.
+[00:40:07 -> 00:40:09] The recent candle is here.
+[00:40:09 -> 00:40:15] Kindly go and mark this as a recent combination candle and trade for the entire year by
+[00:40:15 -> 00:40:16] using cyclic line.
+[00:40:16 -> 00:40:18] Connect these two.
+[00:40:18 -> 00:40:22] For example, I will connect now, I will go to Bank Nifty.
+[00:40:26 -> 00:41:12] 5 minutes, now 17th July, 1 0 5 to 1 10, 17th July, 17th July, 27th July, 3 20 to 3 25,
+[00:41:13 -> 00:41:34] 27th July. Now, keep this as a cyclic line, mark it in cyclic line and save it and use
+[00:41:34 -> 00:41:40] this time cycle for your entire life. Maybe this time it has not given the return, but
+[00:41:40 -> 00:41:45] we have checked, I am using this timing candle for the last 4 years, the same combination.
+[00:41:45 -> 00:41:50] I am not giving the old one because you will not get the data, since you don't have...
+[00:41:50 -> 00:41:54] How do you do the dates, sir? Is it going to be same always, 17th and 27th?
+[00:41:54 -> 00:42:00] No, no, this cyclic line advance combination happened 4 years back.
+[00:42:00 -> 00:42:01] Ok, sir.
+[00:42:01 -> 00:42:04] But why I am giving this candle now is if I go back, you will not get the candle
+[00:42:04 -> 00:42:07] because most of the people doesn't have the paid version.
+[00:42:08 -> 00:42:13] And that is why I am giving, simply mark this candle and you are going to get the timing candle for your life.
+[00:42:13 -> 00:42:19] Trade only this candle for 750,000 points in Bank Nifty, but from year to year, it is 9 days duration.
+[00:42:19 -> 00:42:27] Sir, can you provide for Nifty also, sir? Something of this kind.
+[00:42:27 -> 00:42:32] Nifty, there is no combination. Nifty, there is no combination. So, use Bank Nifty, it is working pucca.
+[00:42:32 -> 00:42:34] Bad cap sense, mid cap sense, sir?
+[00:42:34 -> 00:42:35] No, it is not.
+[00:42:35 -> 00:42:37] Sir, show the date again, sir.
+[00:42:37 -> 00:42:40] The date is already here, madam. I am going to share this excel sheet, madam, don't worry.
+[00:42:40 -> 00:42:44] This excel sheet will be given to you, don't worry.
+[00:42:45 -> 00:42:47] The 4th cycle keeps like this.
+[00:42:47 -> 00:42:51] You can trade the 4th cycle also. 4th cycle cannot be traded only in daily.
+[00:42:52 -> 00:42:56] Right. The second one, the last one which is very powerful.
+[00:42:56 -> 00:43:04] In Nifty, we have 369 combination candle. Remember in the introduction webinar which I showed you.
+[00:43:04 -> 00:43:06] See, in Nifty...
+[00:43:06 -> 00:43:07] No war.
+[00:43:07 -> 00:43:08] Yes, sir.
+[00:43:08 -> 00:43:10] Then watch the advanced cyclic line video.
+[00:43:10 -> 00:43:28] In Nifty, we said 19th October 2021, 20th December 2021 and 18th January 2022.
+[00:43:28 -> 00:43:31] This is the combination of Nifty. Correct, remember?
+[00:43:31 -> 00:43:34] Yes, half cycle.
+[00:43:34 -> 00:43:39] Half cycle. The same happened in gold.
+[00:43:39 -> 00:43:42] Okay.
+[00:43:42 -> 00:43:49] This is the old combination. In 2008, it happened.
+[00:43:49 -> 00:43:54] In case if you are not able to get to this date, the recent one is this.
+[00:43:54 -> 00:43:59] Mark this candle high and low, whichever candle is matching this.
+[00:43:59 -> 00:44:03] This is called mother candle of the year for gold.
+[00:44:03 -> 00:44:07] Now I will go to the gold and I will show you.
+[00:44:07 -> 00:44:23] Let us go to gold. What was the date? 31st Jan.
+[00:44:23 -> 00:44:26] 3025.
+[00:44:26 -> 00:44:34] Please keep quiet.
+[00:44:34 -> 00:44:37] 31st Jan 2025.
+[00:44:37 -> 00:45:09] Then 29th July 2025.
+[00:45:09 -> 00:45:13] 29th July 2025.
+[00:45:13 -> 00:45:24] Now mark the cyclic line.
+[00:45:24 -> 00:45:36] So now from year to year, 126 days, which is nothing but 63 x 2.
+[00:45:36 -> 00:45:42] So this is actually a combination of 21, 42 and 63 which happened in 2008.
+[00:45:42 -> 00:45:46] I have already given the date here also. If you want, you can go and mark.
+[00:45:46 -> 00:45:51] The old date I have given for gold, the old date I have given for Nifty.
+[00:45:51 -> 00:45:55] If you want, you can do. Otherwise, you can mark the recent one to get the mother candle.
+[00:45:56 -> 00:46:01] Now this is the mother candle for gold and you can use it for your entire life.
+[00:46:01 -> 00:46:09] Now the mother candle in gold happened recently here.
+[00:46:09 -> 00:46:15] This is the mother candle of the year.
+[00:46:15 -> 00:46:17] This is for life, no sir?
+[00:46:17 -> 00:46:19] For the entire life.
+[00:46:19 -> 00:46:25] So till it is closed above, it gave the retracement.
+[00:46:25 -> 00:46:32] Till it is going to be above this candle, it is going to be bullish till 13th Jan 2027.
+[00:46:32 -> 00:46:39] 13th Jan 2027. So now this is the mother candle which you can use.
+[00:46:39 -> 00:46:43] So in this, I have given you the timing candle of Nifty,
+[00:46:43 -> 00:46:49] the combination candle of Bank Nifty, the God candle of gold,
+[00:46:49 -> 00:46:55] the God candle of Nifty. I am going to give this to you.
+[00:46:55 -> 00:47:01] Sir, it should be always on daily, that marking of timing.
+[00:47:01 -> 00:47:04] Always boss. This is in 5 minutes boss.
+[00:47:04 -> 00:47:08] This is also positional. Everything is positional. This is intraday.
+[00:47:08 -> 00:47:16] This is intraday. Before asking any doubt, just think boss.
+[00:47:16 -> 00:47:18] Please. Okay.
+[00:47:18 -> 00:47:20] Jatin, what is the doubt?
+[00:47:20 -> 00:47:25] Sir, how to mark cyclic lines if there are 3 dates?
+[00:47:25 -> 00:47:32] First connect one date. How I thought you the advanced cyclic line.
+[00:47:32 -> 00:47:35] Go and watch the advanced cyclic line. You will understand.
+[00:47:35 -> 00:47:37] One more thing. Please put the hands down.
+[00:47:37 -> 00:47:41] We will have the doubt clearing session on Monday, tomorrow night.
+[00:47:41 -> 00:47:47] And first thing I want to tell you is, in case I was angry with you
+[00:47:47 -> 00:47:51] when I was teaching all the sessions, I am extremely sorry for that.
+[00:47:51 -> 00:47:55] I don't want to hurt you from my heart.
+[00:47:55 -> 00:47:58] Maybe sometimes I would have even lost my control
+[00:47:58 -> 00:48:03] because maybe somebody would have interrupted in the beginning when I was talking.
+[00:48:03 -> 00:48:05] So, maybe I would have got some angry because of that.
+[00:48:05 -> 00:48:10] So, in case if I hurt your feelings, I am extremely sorry for that.
+[00:48:10 -> 00:48:13] Never sir. Never sir. Never.
+[00:48:13 -> 00:48:15] No, no, no. Wait, wait, wait.
+[00:48:15 -> 00:48:18] No sir. Wait, wait, wait. Let me finish. Let me finish.
+[00:48:18 -> 00:48:20] Okay. Number 1. Number 2.
+[00:48:20 -> 00:48:22] I told you already, if you want to stay...

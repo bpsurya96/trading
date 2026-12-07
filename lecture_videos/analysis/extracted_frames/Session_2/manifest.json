@@ -1,0 +1,799 @@
+{
+  "video": "Session_2.mp4",
+  "duration_sec": 5132.883333,
+  "fps": 60.0,
+  "total_candidates": 140,
+  "extracted_count": 60,
+  "frames": [
+    {
+      "index": 1,
+      "video": "Session_2.mp4",
+      "filename": "frame_001_00-00-00.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_001_00-00-00.jpg",
+      "timestamp_sec": 0.0,
+      "timestamp_hms": "00:00:00",
+      "frame_number": 0,
+      "reasons": [
+        "lecture_start",
+        "scene_change(diff=999.0)",
+        "periodic_interval"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 2,
+      "video": "Session_2.mp4",
+      "filename": "frame_002_00-00-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_002_00-00-16.jpg",
+      "timestamp_sec": 16.0,
+      "timestamp_hms": "00:00:16",
+      "frame_number": 960,
+      "reasons": [
+        "scene_change(diff=28.2)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 3,
+      "video": "Session_2.mp4",
+      "filename": "frame_003_00-00-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_003_00-00-32.jpg",
+      "timestamp_sec": 32.0,
+      "timestamp_hms": "00:00:32",
+      "frame_number": 1920,
+      "reasons": [
+        "scene_change(diff=16.9)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 4,
+      "video": "Session_2.mp4",
+      "filename": "frame_004_00-00-48.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_004_00-00-48.jpg",
+      "timestamp_sec": 48.0,
+      "timestamp_hms": "00:00:48",
+      "frame_number": 2880,
+      "reasons": [
+        "scene_change(diff=11.5)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 5,
+      "video": "Session_2.mp4",
+      "filename": "frame_005_00-01-04.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_005_00-01-04.jpg",
+      "timestamp_sec": 64.0,
+      "timestamp_hms": "00:01:04",
+      "frame_number": 3840,
+      "reasons": [
+        "scene_change(diff=21.5)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 6,
+      "video": "Session_2.mp4",
+      "filename": "frame_006_00-01-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_006_00-01-20.jpg",
+      "timestamp_sec": 80.0,
+      "timestamp_hms": "00:01:20",
+      "frame_number": 4800,
+      "reasons": [
+        "scene_change(diff=15.5)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 7,
+      "video": "Session_2.mp4",
+      "filename": "frame_007_00-01-40.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_007_00-01-40.jpg",
+      "timestamp_sec": 100.0,
+      "timestamp_hms": "00:01:40",
+      "frame_number": 6000,
+      "reasons": [
+        "scene_change(diff=35.2)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 8,
+      "video": "Session_2.mp4",
+      "filename": "frame_008_00-01-56.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_008_00-01-56.jpg",
+      "timestamp_sec": 116.0,
+      "timestamp_hms": "00:01:56",
+      "frame_number": 6960,
+      "reasons": [
+        "scene_change(diff=32.7)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 9,
+      "video": "Session_2.mp4",
+      "filename": "frame_009_00-02-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_009_00-02-20.jpg",
+      "timestamp_sec": 140.0,
+      "timestamp_hms": "00:02:20",
+      "frame_number": 8400,
+      "reasons": [
+        "scene_change(diff=32.3)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 10,
+      "video": "Session_2.mp4",
+      "filename": "frame_010_00-02-36.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_010_00-02-36.jpg",
+      "timestamp_sec": 156.0,
+      "timestamp_hms": "00:02:36",
+      "frame_number": 9360,
+      "reasons": [
+        "scene_change(diff=117.8)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 11,
+      "video": "Session_2.mp4",
+      "filename": "frame_011_00-03-04.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_011_00-03-04.jpg",
+      "timestamp_sec": 184.0,
+      "timestamp_hms": "00:03:04",
+      "frame_number": 11040,
+      "reasons": [
+        "scene_change(diff=24.0)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 12,
+      "video": "Session_2.mp4",
+      "filename": "frame_012_00-03-44.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_012_00-03-44.jpg",
+      "timestamp_sec": 224.0,
+      "timestamp_hms": "00:03:44",
+      "frame_number": 13440,
+      "reasons": [
+        "scene_change(diff=16.3)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 13,
+      "video": "Session_2.mp4",
+      "filename": "frame_013_00-05-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_013_00-05-08.jpg",
+      "timestamp_sec": 308.0,
+      "timestamp_hms": "00:05:08",
+      "frame_number": 18480,
+      "reasons": [
+        "scene_change(diff=23.9)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 14,
+      "video": "Session_2.mp4",
+      "filename": "frame_014_00-18-56.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_014_00-18-56.jpg",
+      "timestamp_sec": 1136.0,
+      "timestamp_hms": "00:18:56",
+      "frame_number": 68160,
+      "reasons": [
+        "transcript_trigger:hour,time frame"
+      ],
+      "transcript_context": "It's in one hour time frame."
+    },
+    {
+      "index": 15,
+      "video": "Session_2.mp4",
+      "filename": "frame_015_00-19-12.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_015_00-19-12.jpg",
+      "timestamp_sec": 1152.0,
+      "timestamp_hms": "00:19:12",
+      "frame_number": 69120,
+      "reasons": [
+        "transcript_trigger:candle,magical"
+      ],
+      "transcript_context": "How to trade the magical candle?"
+    },
+    {
+      "index": 16,
+      "video": "Session_2.mp4",
+      "filename": "frame_016_00-29-28.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_016_00-29-28.jpg",
+      "timestamp_sec": 1768.0,
+      "timestamp_hms": "00:29:28",
+      "frame_number": 106080,
+      "reasons": [
+        "scene_change(diff=42.8)",
+        "transcript_trigger:candle,magical"
+      ],
+      "transcript_context": "So now let's watch. Let's watch today. Whether you got any magical candle? Yes,"
+    },
+    {
+      "index": 17,
+      "video": "Session_2.mp4",
+      "filename": "frame_017_00-29-44.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_017_00-29-44.jpg",
+      "timestamp_sec": 1784.0,
+      "timestamp_hms": "00:29:44",
+      "frame_number": 107040,
+      "reasons": [
+        "transcript_trigger:candle,magical"
+      ],
+      "transcript_context": "Where is the magical candle? The magical candle was here. So I mark the high and low. One"
+    },
+    {
+      "index": 18,
+      "video": "Session_2.mp4",
+      "filename": "frame_018_00-30-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_018_00-30-16.jpg",
+      "timestamp_sec": 1816.0,
+      "timestamp_hms": "00:30:16",
+      "frame_number": 108960,
+      "reasons": [
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "any candle closes below that, even one rupee also, this signal will come on the"
+    },
+    {
+      "index": 19,
+      "video": "Session_2.mp4",
+      "filename": "frame_019_00-30-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_019_00-30-32.jpg",
+      "timestamp_sec": 1832.0,
+      "timestamp_hms": "00:30:32",
+      "frame_number": 109920,
+      "reasons": [
+        "transcript_trigger:stop loss"
+      ],
+      "transcript_context": "here on the retracement, but your stop loss got hit. Yes or no? Yes or no? Yes,"
+    },
+    {
+      "index": 20,
+      "video": "Session_2.mp4",
+      "filename": "frame_020_00-31-04.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_020_00-31-04.jpg",
+      "timestamp_sec": 1864.0,
+      "timestamp_hms": "00:31:04",
+      "frame_number": 111840,
+      "reasons": [
+        "scene_change(diff=13.0)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 21,
+      "video": "Session_2.mp4",
+      "filename": "frame_021_00-31-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_021_00-31-20.jpg",
+      "timestamp_sec": 1880.0,
+      "timestamp_hms": "00:31:20",
+      "frame_number": 112800,
+      "reasons": [
+        "scene_change(diff=30.6)",
+        "transcript_trigger:stop loss"
+      ],
+      "transcript_context": "you know, the market is, it's my stop loss. I made the loss and after that the market was"
+    },
+    {
+      "index": 22,
+      "video": "Session_2.mp4",
+      "filename": "frame_022_00-33-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_022_00-33-08.jpg",
+      "timestamp_sec": 1988.0,
+      "timestamp_hms": "00:33:08",
+      "frame_number": 119280,
+      "reasons": [
+        "scene_change(diff=10.8)",
+        "transcript_trigger:bank nifty,candle,magical"
+      ],
+      "transcript_context": "Now Bank Nifty, it started here. It went up. No magical candle. No magical candle. No magical"
+    },
+    {
+      "index": 23,
+      "video": "Session_2.mp4",
+      "filename": "frame_023_00-33-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_023_00-33-32.jpg",
+      "timestamp_sec": 2012.0,
+      "timestamp_hms": "00:33:32",
+      "frame_number": 120720,
+      "reasons": [
+        "scene_change(diff=53.1)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 24,
+      "video": "Session_2.mp4",
+      "filename": "frame_024_00-33-48.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_024_00-33-48.jpg",
+      "timestamp_sec": 2028.0,
+      "timestamp_hms": "00:33:48",
+      "frame_number": 121680,
+      "reasons": [
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "iron room. Right. After that a candle closed above. Then it gave the retracement here."
+    },
+    {
+      "index": 25,
+      "video": "Session_2.mp4",
+      "filename": "frame_025_00-37-00.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_025_00-37-00.jpg",
+      "timestamp_sec": 2220.0,
+      "timestamp_hms": "00:37:00",
+      "frame_number": 133200,
+      "reasons": [
+        "transcript_trigger:bank nifty,candle,magical"
+      ],
+      "transcript_context": "If the magical candle in Bank Nifty, if the Bank Nifty is roughly around let's say 55,000,"
+    },
+    {
+      "index": 26,
+      "video": "Session_2.mp4",
+      "filename": "frame_026_00-38-12.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_026_00-38-12.jpg",
+      "timestamp_sec": 2292.0,
+      "timestamp_hms": "00:38:12",
+      "frame_number": 137520,
+      "reasons": [
+        "transcript_trigger:candle,magical"
+      ],
+      "transcript_context": "the magical candle here. It gave a magical candle. It came down below and you enjoyed the entire"
+    },
+    {
+      "index": 27,
+      "video": "Session_2.mp4",
+      "filename": "frame_027_00-39-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_027_00-39-08.jpg",
+      "timestamp_sec": 2348.0,
+      "timestamp_hms": "00:39:08",
+      "frame_number": 140880,
+      "reasons": [
+        "transcript_trigger:nifty"
+      ],
+      "transcript_context": "Believe me, they are not able to make 250 points in Nifty per week and they are not able to make"
+    },
+    {
+      "index": 28,
+      "video": "Session_2.mp4",
+      "filename": "frame_028_00-39-40.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_028_00-39-40.jpg",
+      "timestamp_sec": 2380.0,
+      "timestamp_hms": "00:39:40",
+      "frame_number": 142800,
+      "reasons": [
+        "scene_change(diff=25.2)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 29,
+      "video": "Session_2.mp4",
+      "filename": "frame_029_00-40-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_029_00-40-08.jpg",
+      "timestamp_sec": 2408.0,
+      "timestamp_hms": "00:40:08",
+      "frame_number": 144480,
+      "reasons": [
+        "transcript_trigger:formula,nifty"
+      ],
+      "transcript_context": "And based on my teaching, he derived one, you know, Nifty formula for himself."
+    },
+    {
+      "index": 30,
+      "video": "Session_2.mp4",
+      "filename": "frame_030_00-50-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_030_00-50-08.jpg",
+      "timestamp_sec": 3008.0,
+      "timestamp_hms": "00:50:08",
+      "frame_number": 180480,
+      "reasons": [
+        "transcript_trigger:candle,lot,magical"
+      ],
+      "transcript_context": "So now, in this, again, you are seeing a lot of, you know, magical candle, you"
+    },
+    {
+      "index": 31,
+      "video": "Session_2.mp4",
+      "filename": "frame_031_00-52-52.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_031_00-52-52.jpg",
+      "timestamp_sec": 3172.0,
+      "timestamp_hms": "00:52:52",
+      "frame_number": 190320,
+      "reasons": [
+        "scene_change(diff=10.8)",
+        "transcript_trigger:fake"
+      ],
+      "transcript_context": "You got a fake sell here?"
+    },
+    {
+      "index": 32,
+      "video": "Session_2.mp4",
+      "filename": "frame_032_00-53-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_032_00-53-08.jpg",
+      "timestamp_sec": 3188.0,
+      "timestamp_hms": "00:53:08",
+      "frame_number": 191280,
+      "reasons": [
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "If any candle closes below, it should be in G cell because we are in daily."
+    },
+    {
+      "index": 33,
+      "video": "Session_2.mp4",
+      "filename": "frame_033_00-57-52.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_033_00-57-52.jpg",
+      "timestamp_sec": 3472.0,
+      "timestamp_hms": "00:57:52",
+      "frame_number": 208320,
+      "reasons": [
+        "scene_change(diff=20.9)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 34,
+      "video": "Session_2.mp4",
+      "filename": "frame_034_00-58-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_034_00-58-08.jpg",
+      "timestamp_sec": 3488.0,
+      "timestamp_hms": "00:58:08",
+      "frame_number": 209280,
+      "reasons": [
+        "scene_change(diff=12.0)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 35,
+      "video": "Session_2.mp4",
+      "filename": "frame_035_00-58-48.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_035_00-58-48.jpg",
+      "timestamp_sec": 3528.0,
+      "timestamp_hms": "00:58:48",
+      "frame_number": 211680,
+      "reasons": [
+        "transcript_trigger:candle,magical"
+      ],
+      "transcript_context": "the high of magical candle is broken."
+    },
+    {
+      "index": 36,
+      "video": "Session_2.mp4",
+      "filename": "frame_036_00-59-24.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_036_00-59-24.jpg",
+      "timestamp_sec": 3564.0,
+      "timestamp_hms": "00:59:24",
+      "frame_number": 213840,
+      "reasons": [
+        "scene_change(diff=10.3)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 37,
+      "video": "Session_2.mp4",
+      "filename": "frame_037_00-59-56.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_037_00-59-56.jpg",
+      "timestamp_sec": 3596.0,
+      "timestamp_hms": "00:59:56",
+      "frame_number": 215760,
+      "reasons": [
+        "scene_change(diff=10.5)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 38,
+      "video": "Session_2.mp4",
+      "filename": "frame_038_01-03-28.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_038_01-03-28.jpg",
+      "timestamp_sec": 3808.0,
+      "timestamp_hms": "01:03:28",
+      "frame_number": 228480,
+      "reasons": [
+        "scene_change(diff=28.0)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 39,
+      "video": "Session_2.mp4",
+      "filename": "frame_039_01-04-36.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_039_01-04-36.jpg",
+      "timestamp_sec": 3876.0,
+      "timestamp_hms": "01:04:36",
+      "frame_number": 232560,
+      "reasons": [
+        "scene_change(diff=40.3)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 40,
+      "video": "Session_2.mp4",
+      "filename": "frame_040_01-05-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_040_01-05-32.jpg",
+      "timestamp_sec": 3932.0,
+      "timestamp_hms": "01:05:32",
+      "frame_number": 235920,
+      "reasons": [
+        "scene_change(diff=17.5)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 41,
+      "video": "Session_2.mp4",
+      "filename": "frame_041_01-06-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_041_01-06-32.jpg",
+      "timestamp_sec": 3992.0,
+      "timestamp_hms": "01:06:32",
+      "frame_number": 239520,
+      "reasons": [
+        "scene_change(diff=53.5)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 42,
+      "video": "Session_2.mp4",
+      "filename": "frame_042_01-12-36.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_042_01-12-36.jpg",
+      "timestamp_sec": 4356.0,
+      "timestamp_hms": "01:12:36",
+      "frame_number": 261360,
+      "reasons": [
+        "transcript_trigger:nifty",
+        "periodic_interval"
+      ],
+      "transcript_context": "sir. Please index options. Nifty. Oh, now you want to go only two rupees top loss or 200 rupees"
+    },
+    {
+      "index": 43,
+      "video": "Session_2.mp4",
+      "filename": "frame_043_01-13-00.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_043_01-13-00.jpg",
+      "timestamp_sec": 4380.0,
+      "timestamp_hms": "01:13:00",
+      "frame_number": 262800,
+      "reasons": [
+        "transcript_trigger:candle,chart,magical"
+      ],
+      "transcript_context": "chart, you said that after the G, this magical candle is formed, it should touch the blue line."
+    },
+    {
+      "index": 44,
+      "video": "Session_2.mp4",
+      "filename": "frame_044_01-13-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_044_01-13-16.jpg",
+      "timestamp_sec": 4396.0,
+      "timestamp_hms": "01:13:16",
+      "frame_number": 263760,
+      "reasons": [
+        "transcript_trigger:candle,entry,magical,stop loss"
+      ],
+      "transcript_context": "it touched here, you are taking entry, you are stop loss ticket. No, but my question is,"
+    },
+    {
+      "index": 45,
+      "video": "Session_2.mp4",
+      "filename": "frame_045_01-14-04.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_045_01-14-04.jpg",
+      "timestamp_sec": 4444.0,
+      "timestamp_hms": "01:14:04",
+      "frame_number": 266640,
+      "reasons": [
+        "transcript_trigger:candle,magical"
+      ],
+      "transcript_context": "you know, holding me as undone, you know, screwing our happiness. Magical candle is done"
+    },
+    {
+      "index": 46,
+      "video": "Session_2.mp4",
+      "filename": "frame_046_01-14-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_046_01-14-20.jpg",
+      "timestamp_sec": 4460.0,
+      "timestamp_hms": "01:14:20",
+      "frame_number": 267600,
+      "reasons": [
+        "scene_change(diff=31.2)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 47,
+      "video": "Session_2.mp4",
+      "filename": "frame_047_01-15-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_047_01-15-20.jpg",
+      "timestamp_sec": 4520.0,
+      "timestamp_hms": "01:15:20",
+      "frame_number": 271200,
+      "reasons": [
+        "transcript_trigger:minute"
+      ],
+      "transcript_context": "One minute. One minute."
+    },
+    {
+      "index": 48,
+      "video": "Session_2.mp4",
+      "filename": "frame_048_01-18-04.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_048_01-18-04.jpg",
+      "timestamp_sec": 4684.0,
+      "timestamp_hms": "01:18:04",
+      "frame_number": 281040,
+      "reasons": [
+        "scene_change(diff=11.5)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 49,
+      "video": "Session_2.mp4",
+      "filename": "frame_049_01-18-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_049_01-18-20.jpg",
+      "timestamp_sec": 4700.0,
+      "timestamp_hms": "01:18:20",
+      "frame_number": 282000,
+      "reasons": [
+        "scene_change(diff=11.4)",
+        "transcript_trigger:stop loss,time frame"
+      ],
+      "transcript_context": "it went to 340. But this is 15 minutes time frame. Unfortunately, again, it came down"
+    },
+    {
+      "index": 50,
+      "video": "Session_2.mp4",
+      "filename": "frame_050_01-21-48.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_050_01-21-48.jpg",
+      "timestamp_sec": 4908.0,
+      "timestamp_hms": "01:21:48",
+      "frame_number": 294480,
+      "reasons": [
+        "transcript_trigger:candle,entry,magical"
+      ],
+      "transcript_context": "No problem. Do the homework. But I strongly believe or I strongly suggest trade the magical candle based on the spot and take the entry based on the spot."
+    },
+    {
+      "index": 51,
+      "video": "Session_2.mp4",
+      "filename": "frame_051_01-22-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_051_01-22-32.jpg",
+      "timestamp_sec": 4952.0,
+      "timestamp_hms": "01:22:32",
+      "frame_number": 297120,
+      "reasons": [
+        "scene_change(diff=31.4)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 52,
+      "video": "Session_2.mp4",
+      "filename": "frame_052_01-23-04.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_052_01-23-04.jpg",
+      "timestamp_sec": 4984.0,
+      "timestamp_hms": "01:23:04",
+      "frame_number": 299040,
+      "reasons": [
+        "scene_change(diff=215.2)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 53,
+      "video": "Session_2.mp4",
+      "filename": "frame_053_01-23-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_053_01-23-20.jpg",
+      "timestamp_sec": 5000.0,
+      "timestamp_hms": "01:23:20",
+      "frame_number": 300000,
+      "reasons": [
+        "scene_change(diff=139.8)",
+        "transcript_trigger:magical"
+      ],
+      "transcript_context": "So, what you understood basically from the magical buy and magical sale, right?"
+    },
+    {
+      "index": 54,
+      "video": "Session_2.mp4",
+      "filename": "frame_054_01-23-36.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_054_01-23-36.jpg",
+      "timestamp_sec": 5016.0,
+      "timestamp_hms": "01:23:36",
+      "frame_number": 300960,
+      "reasons": [
+        "scene_change(diff=136.5)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 55,
+      "video": "Session_2.mp4",
+      "filename": "frame_055_01-23-52.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_055_01-23-52.jpg",
+      "timestamp_sec": 5032.0,
+      "timestamp_hms": "01:23:52",
+      "frame_number": 301920,
+      "reasons": [
+        "scene_change(diff=132.4)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 56,
+      "video": "Session_2.mp4",
+      "filename": "frame_056_01-24-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_056_01-24-08.jpg",
+      "timestamp_sec": 5048.0,
+      "timestamp_hms": "01:24:08",
+      "frame_number": 302880,
+      "reasons": [
+        "transcript_trigger:candle,magical"
+      ],
+      "transcript_context": "Whenever the magical candle comes, in trading premium view, we have any option"
+    },
+    {
+      "index": 57,
+      "video": "Session_2.mp4",
+      "filename": "frame_057_01-24-24.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_057_01-24-24.jpg",
+      "timestamp_sec": 5064.0,
+      "timestamp_hms": "01:24:24",
+      "frame_number": 303840,
+      "reasons": [
+        "scene_change(diff=134.2)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 58,
+      "video": "Session_2.mp4",
+      "filename": "frame_058_01-24-40.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_058_01-24-40.jpg",
+      "timestamp_sec": 5080.0,
+      "timestamp_hms": "01:24:40",
+      "frame_number": 304800,
+      "reasons": [
+        "scene_change(diff=134.5)",
+        "transcript_trigger:magical"
+      ],
+      "transcript_context": "He is telling that if magical can arise, then we get a…"
+    },
+    {
+      "index": 59,
+      "video": "Session_2.mp4",
+      "filename": "frame_059_01-25-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_059_01-25-08.jpg",
+      "timestamp_sec": 5108.0,
+      "timestamp_hms": "01:25:08",
+      "frame_number": 306480,
+      "reasons": [
+        "scene_change(diff=133.1)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 60,
+      "video": "Session_2.mp4",
+      "filename": "frame_060_01-25-24.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_2/frame_060_01-25-24.jpg",
+      "timestamp_sec": 5124.0,
+      "timestamp_hms": "01:25:24",
+      "frame_number": 307440,
+      "reasons": [
+        "transcript_trigger:chart"
+      ],
+      "transcript_context": "He was showing the option chart."
+    }
+  ]
+}

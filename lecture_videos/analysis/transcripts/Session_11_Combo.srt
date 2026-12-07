@@ -1,0 +1,2636 @@
+1
+00:00:16,750 --> 00:00:21,490
+Hello, sir.
+
+2
+00:00:21,490 --> 00:00:22,620
+Yeah.
+
+3
+00:00:22,620 --> 00:00:24,670
+So don't.
+
+4
+00:00:24,670 --> 00:00:25,670
+Recording in progress.
+
+5
+00:00:25,670 --> 00:00:31,270
+Please don't talk for next 15 minutes, I will take the doubt clearing session a little
+
+6
+00:00:31,270 --> 00:00:32,270
+later.
+
+7
+00:00:32,270 --> 00:00:35,270
+Now just watch the webinar, okay.
+
+8
+00:00:35,270 --> 00:00:44,750
+Okay.
+
+9
+00:00:44,750 --> 00:00:53,680
+Now, let's say we are going to trade this candle, which is yesterday's candle.
+
+10
+00:00:53,680 --> 00:00:56,480
+Now how to predict the timing candle?
+
+11
+00:00:56,480 --> 00:01:09,420
+Okay.
+
+12
+00:01:09,420 --> 00:01:10,480
+Okay.
+
+13
+00:01:10,640 --> 00:01:25,840
+On this day, the timing candle was 25th candle, 25th candle from the beginning of the first
+
+14
+00:01:25,840 --> 00:01:28,490
+to five minutes candle.
+
+15
+00:01:28,490 --> 00:01:33,410
+This strategy is based on five minutes candle only.
+
+16
+00:01:33,410 --> 00:01:40,850
+You can use the same strategy for Nifty, BankNifty, FinNifty, Dixen, Divi, Gold,
+
+17
+00:01:41,410 --> 00:01:46,130
+you know, Bitcoin, NASDAQ, anything and everything.
+
+18
+00:01:46,130 --> 00:01:48,530
+So from the beginning of the day, sir?
+
+19
+00:01:48,530 --> 00:01:49,530
+Beginning of the day.
+
+20
+00:01:49,530 --> 00:01:50,530
+I will show you.
+
+21
+00:01:50,530 --> 00:01:57,230
+So you need to use this only in five minutes time frame, not in any other time frame.
+
+22
+00:01:57,230 --> 00:02:04,270
+Now on this day, the timing candle was 25th candle.
+
+23
+00:02:04,270 --> 00:02:07,110
+How I am deriving this 25th candle, I will tell you later.
+
+24
+00:02:07,110 --> 00:02:12,670
+Now let's go and check whether it worked or not, okay.
+
+25
+00:02:12,670 --> 00:02:17,180
+Now I am going to five minutes.
+
+26
+00:02:17,180 --> 00:02:20,260
+Now this is the first candle, where is the first candle?
+
+27
+00:02:20,260 --> 00:02:26,370
+The first candle is here, okay.
+
+28
+00:02:26,370 --> 00:02:30,860
+First five minutes candle, from here 25th candle.
+
+29
+00:02:30,860 --> 00:02:39,490
+So from here 25th candle.
+
+30
+00:02:39,490 --> 00:02:46,800
+Now you need to mark that particular candle high and low and take the trade.
+
+31
+00:02:46,800 --> 00:03:00,420
+So last day of the month candle was 25th candle.
+
+32
+00:03:00,420 --> 00:03:11,260
+Just to watch, lest I will tell you later, okay.
+
+33
+00:03:11,260 --> 00:03:16,700
+So now a candle closed above, wait for the retracement and take the entry.
+
+34
+00:03:16,700 --> 00:03:23,440
+Now on the same day, on the same day, the next timing candle was the cyclic line.
+
+35
+00:03:23,440 --> 00:03:26,080
+From here to here put the cyclic line.
+
+36
+00:03:26,080 --> 00:03:28,760
+The next candle is this candle.
+
+37
+00:03:32,850 --> 00:03:41,130
+This is what I have given in your WhatsApp in the morning that 125 to 130 candle will
+
+38
+00:03:41,130 --> 00:03:43,930
+be the timing candle of the day.
+
+39
+00:03:43,930 --> 00:03:50,220
+Exactly it made the top in that candle only.
+
+40
+00:03:50,220 --> 00:03:58,410
+So now how I am able to get the idea that 25th candle from the beginning of the day
+
+41
+00:03:58,410 --> 00:04:01,420
+will be the time cycle candle.
+
+42
+00:04:01,460 --> 00:04:08,140
+So every 25th candle from the beginning of the day will be the time cycle candle.
+
+43
+00:04:08,140 --> 00:04:09,820
+So now how to trade?
+
+44
+00:04:09,820 --> 00:04:15,980
+Enter based on this candle and exit based on this candle, then go short again here.
+
+45
+00:04:15,980 --> 00:04:19,190
+You can enjoy this downfall.
+
+46
+00:04:19,190 --> 00:04:22,030
+So now how I got this 25th candle?
+
+47
+00:04:22,030 --> 00:04:24,350
+What is the calculation behind this?
+
+48
+00:04:24,350 --> 00:04:26,030
+That is what we need to understand.
+
+49
+00:04:26,030 --> 00:04:28,790
+Trading everything you know, mark the high and low, take the trade and all that
+
+50
+00:04:28,790 --> 00:04:29,790
+you will know.
+
+51
+00:04:30,110 --> 00:04:32,830
+How I predicted this 25th candle?
+
+52
+00:04:32,830 --> 00:04:42,280
+Now for that, what we need to do here is simply go to daily, then click here.
+
+53
+00:04:42,280 --> 00:04:45,320
+What is the opening price?
+
+54
+00:04:45,320 --> 00:04:51,420
+24361.45, correct?
+
+55
+00:04:51,420 --> 00:04:57,310
+24361.45, correct?
+
+56
+00:04:57,350 --> 00:05:08,470
+Now I am going to put that number in here.
+
+57
+00:05:08,470 --> 00:05:15,780
+24361.45.
+
+58
+00:05:15,780 --> 00:05:20,730
+I got 25th candle.
+
+59
+00:05:20,730 --> 00:05:23,610
+So why 61 for the first entry?
+
+60
+00:05:23,610 --> 00:05:28,330
+That is without decimal and normally I go with decimal.
+
+61
+00:05:28,330 --> 00:05:29,840
+Okay sir.
+
+62
+00:05:29,840 --> 00:05:32,040
+Now in this what you need to understand?
+
+63
+00:05:32,040 --> 00:05:35,580
+You need to understand three things in this one.
+
+64
+00:05:35,580 --> 00:05:41,750
+You can trade this decimal candle, which is 25.
+
+65
+00:05:41,750 --> 00:05:49,420
+Sometimes what happens, the decimal will not be there.
+
+66
+00:05:49,420 --> 00:05:58,590
+It means without the decimal means this, for example, let's say if I am going to
+
+67
+00:05:58,590 --> 00:06:04,790
+take there is no decimal, then 16th candle is the combination candle.
+
+68
+00:06:04,790 --> 00:06:06,940
+Are you understood?
+
+69
+00:06:06,940 --> 00:06:13,060
+In decimal also in the opening price there is no decimal, here also it is only 00, there
+
+70
+00:06:13,060 --> 00:06:14,060
+is no decimal.
+
+71
+00:06:14,060 --> 00:06:15,340
+So it means combo.
+
+72
+00:06:15,340 --> 00:06:16,340
+It means what?
+
+73
+00:06:16,340 --> 00:06:23,890
+Every 16th candle is the powerful candle to trade of the day, understood?
+
+74
+00:06:23,890 --> 00:06:24,890
+Because it is combo.
+
+75
+00:06:24,890 --> 00:06:32,840
+If there is a decimal, it is not combo, correct?
+
+76
+00:06:32,840 --> 00:06:34,840
+Both are not matching, correct?
+
+77
+00:06:34,840 --> 00:06:36,840
+So combo means very powerful.
+
+78
+00:06:36,840 --> 00:06:38,930
+Combo is very powerful.
+
+79
+00:06:38,930 --> 00:06:41,330
+Now there are another combo is also there.
+
+80
+00:06:41,330 --> 00:06:42,330
+What is another combo?
+
+81
+00:06:42,330 --> 00:06:45,800
+For example, now this is 16.
+
+82
+00:06:45,800 --> 00:07:09,810
+Now let's say this is 40, 52, okay, whatever, 32, okay, for example, if it is going to
+
+83
+00:07:09,810 --> 00:07:13,580
+be like this, it means what?
+
+84
+00:07:13,580 --> 00:07:18,620
+The non decimal is 16 and if you add the decimal it is 32.
+
+85
+00:07:18,620 --> 00:07:23,830
+Now 16 into 2 is 32, correct?
+
+86
+00:07:23,830 --> 00:07:28,100
+This is also combo.
+
+87
+00:07:28,100 --> 00:07:35,220
+If it comes like this, ignore the first one and trade the second one.
+
+88
+00:07:35,220 --> 00:07:38,020
+Ignore the first one and trade the second one.
+
+89
+00:07:38,020 --> 00:07:39,940
+So two combos will happen.
+
+90
+00:07:39,940 --> 00:07:49,550
+If there is no decimal at all, that is also combo, which is the must trade day.
+
+91
+00:07:50,550 --> 00:07:58,180
+If the decimal is also there and it is doubling of this, that is also combo, powerful candle
+
+92
+00:07:58,180 --> 00:08:00,200
+to trade.
+
+93
+00:08:00,200 --> 00:08:09,890
+Normally in index, normally in index, you will not get non decimal candle, not more
+
+94
+00:08:09,890 --> 00:08:21,700
+than two days in a month, normally, very rarely you will get, very rarely you will
+
+95
+00:08:21,700 --> 00:08:30,600
+get non, you know, non decimal candle in indices, non decimal candle in indices.
+
+96
+00:08:30,600 --> 00:08:35,380
+One second.
+
+97
+00:08:35,380 --> 00:08:38,940
+Sir, how we calculate this number, candle number?
+
+98
+00:08:38,940 --> 00:08:39,940
+Opening price boss.
+
+99
+00:08:39,940 --> 00:08:42,160
+It is 16 and 25.
+
+100
+00:08:42,160 --> 00:08:47,160
+That is what no 2 plus 2 plus 4 plus 3 plus 6 plus 1 is 16.
+
+101
+00:08:47,160 --> 00:08:49,000
+It is a total, okay.
+
+102
+00:08:49,000 --> 00:08:52,320
+The total of this number is this one.
+
+103
+00:08:52,320 --> 00:08:56,170
+I am going to share this excel cheat, so don't worry about it.
+
+104
+00:08:56,170 --> 00:09:06,200
+But when you trade this method in stocks, that is going to give you phenomenal money.
+
+105
+00:09:06,200 --> 00:09:07,200
+Why?
+
+106
+00:09:07,200 --> 00:09:13,870
+Because the stocks most of the time, there won't be any decimal at all.
+
+107
+00:09:13,870 --> 00:09:20,660
+So most of the stocks, they open with combo only.
+
+108
+00:09:20,660 --> 00:09:25,780
+Very rarely index will get no decimal candle, maybe two times in a month or three times
+
+109
+00:09:25,780 --> 00:09:26,780
+in a month.
+
+110
+00:09:26,860 --> 00:09:37,610
+If you go to stocks, 16 days out of 20 trading days, 16 days, there won't be any decimal.
+
+111
+00:09:37,610 --> 00:09:39,330
+Now let's go and check the stock.
+
+112
+00:09:39,330 --> 00:09:41,450
+Let's take madam stock, Dixit.
+
+113
+00:09:41,450 --> 00:09:50,190
+Sir, irrespective of where it opens, it is 25th, 25th or in this case 16th.
+
+114
+00:09:50,190 --> 00:09:53,350
+If it was not even 16 totally, it is still 16.
+
+115
+00:09:53,350 --> 00:09:54,350
+No.
+
+116
+00:09:54,650 --> 00:09:59,870
+Now for example, let's take Dixen. Now Dixen, what is the opening price on this day?
+
+117
+00:09:59,870 --> 00:10:02,870
+14335. Whether you got any decimal there?
+
+118
+00:10:02,870 --> 00:10:11,770
+No, but it will be 16. No, whatever it is, whatever number is coming, that is the time cycle.
+
+119
+00:10:11,770 --> 00:10:16,770
+That's what I asked sir. Even if it doesn't come 16, it was 336, even then it will have to take.
+
+120
+00:10:16,770 --> 00:10:23,570
+Whatever number it is coming, it may be 14, it may be 12, it may be 2, it may be 10, whatever.
+
+121
+00:10:23,570 --> 00:10:27,570
+That is the time cycle for Dixen on that day. Next day the 16 will not be there.
+
+122
+00:10:27,570 --> 00:10:35,290
+Because next day, for example, if it opens here, what is next day timing candle?
+
+123
+00:10:35,290 --> 00:10:40,350
+12. But the other one is 25 only. No, boss.
+
+124
+00:10:40,350 --> 00:10:48,030
+Okay, in this case 12th calendar. Based on the opening, it will be this one.
+
+125
+00:10:48,030 --> 00:10:51,030
+So we can't assume index Nifty is always 25. No.
+
+126
+00:10:51,030 --> 00:10:55,030
+We will know only when the market opens. Okay.
+
+127
+00:10:55,030 --> 00:11:00,030
+Now, we don't need to wait till 9.15. We don't need to wait till 9.15.
+
+128
+00:11:00,030 --> 00:11:06,030
+Because we are getting the opening price at 9.07 itself, yes or no?
+
+129
+00:11:06,030 --> 00:11:12,990
+The 9.07 number is the opening price of the day. Yes, yes.
+
+130
+00:11:12,990 --> 00:11:17,990
+So, you will get to know this timing candle before the market opens.
+
+131
+00:11:17,990 --> 00:11:22,920
+You can go and mark the timing candle before the market opens.
+
+132
+00:11:22,920 --> 00:11:27,920
+So now, in this case, now let's say there is no decimal, so we got 12 candles.
+
+133
+00:11:27,920 --> 00:11:33,330
+And totally we have 75 candles in a day. Correct?
+
+134
+00:11:33,330 --> 00:11:40,330
+So now, 12th candle, 24th candle, 36th candle, 48th candle, 54th candle, blah blah blah blah.
+
+135
+00:11:40,330 --> 00:11:44,520
+Can you trade all these candles? Intraday? No.
+
+136
+00:11:44,520 --> 00:11:53,070
+So now what you can do, very simple. If it is less than 20, if the total is less than 20,
+
+137
+00:11:53,070 --> 00:12:01,380
+try to trade the second time cycle. It means, let's say this is 12. Put into 3.
+
+138
+00:12:01,380 --> 00:12:08,400
+So, 36. Mark the 36th candle high and low and trade for the day.
+
+139
+00:12:08,400 --> 00:12:12,560
+See to that, you will get only one timing candle for the day.
+
+140
+00:12:12,560 --> 00:12:17,560
+Don't try to add more and more candle. One timing candle of the day is more than important.
+
+141
+00:12:17,560 --> 00:12:21,560
+For example, in this case, for example, let's say the total is coming to 9.
+
+142
+00:12:21,560 --> 00:12:30,980
+For example, I am just saying, the total is coming to 9, whatever it is.
+
+143
+00:12:30,980 --> 00:12:41,070
+Let's say this is the opening price of Dixson tomorrow. What is happening? 9.
+
+144
+00:12:41,070 --> 00:12:46,070
+Can you trade all the 9th candle, 9th candle, 18th candle, 27th candle, 36th candle, 40th candle?
+
+145
+00:12:46,070 --> 00:12:49,190
+Can you trade? No. Because it is not going to give us the trade.
+
+146
+00:12:49,190 --> 00:12:56,640
+So what you can do, you need to trade only one timing candle. So, into 4, which is 36.
+
+147
+00:12:56,640 --> 00:13:01,600
+So, why into 4? Then only you will get one timing candle in a day, no?
+
+148
+00:13:01,600 --> 00:13:03,600
+Below 10, below 10. Okay, okay.
+
+149
+00:13:03,600 --> 00:13:09,080
+So, one timing candle, 36th candle, you trade that candle for the entire day.
+
+150
+00:13:09,080 --> 00:13:11,080
+Till that time, you can keep quiet, sleep.
+
+151
+00:13:11,080 --> 00:13:17,460
+This timing candle will allow you to sleep most of the time. And that is what you want.
+
+152
+00:13:17,460 --> 00:13:23,000
+Sir, how to calculate this for gold? Same opening price, boss.
+
+153
+00:13:23,000 --> 00:13:29,090
+Same opening price. At 330, what is the opening price? Put it. That's all.
+
+154
+00:13:29,090 --> 00:13:32,090
+Now, we are going to see the example. Don't worry. We are going to see the example.
+
+155
+00:13:32,090 --> 00:13:35,090
+Sir, you mentioned for 20.
+
+156
+00:13:35,090 --> 00:13:38,090
+If you talk in between, you are not going to learn anything.
+
+157
+00:13:38,090 --> 00:13:42,090
+When I say ask the question, you ask the question. That time I will explain everything.
+
+158
+00:13:42,090 --> 00:13:46,090
+Now, watch the Dixson now. Now, what is the Dixson opening price?
+
+159
+00:13:46,090 --> 00:13:56,110
+The opening price was 13, 4, 13, sorry, 14, 3, 3, 5. No decimal. So, 14, 3, 3, 5.
+
+160
+00:13:56,110 --> 00:14:00,110
+So, now I got 16 candle and I need to trade only one candle.
+
+161
+00:14:00,110 --> 00:14:05,110
+If I trade 16 candle, every 16th candle, okay, now I will go to the Dixson. I will go to 5 minutes.
+
+162
+00:14:05,110 --> 00:14:13,070
+Now, let's take the first candle of the day. The first candle of the day was here.
+
+163
+00:14:13,070 --> 00:14:31,200
+Now, I need to put first 16 candles. Now, I mark the high and low and take the trade.
+
+164
+00:14:31,200 --> 00:14:40,710
+But if I trade the 16th candle, I am going to trade one time, two time, three time, four time.
+
+165
+00:14:40,710 --> 00:14:47,070
+Four trades I am going to do. I want to avoid. But all the four trades have given money.
+
+166
+00:14:47,070 --> 00:14:54,850
+None of the candle closed above. Remember that. In this case, it gave a buy.
+
+167
+00:14:54,850 --> 00:15:01,390
+And all the three candles were the top. Yes or no? Yes or no?
+
+168
+00:15:01,390 --> 00:15:11,280
+If you mark the high and low, none of the candle closed above the timing candle. Yes or no?
+
+169
+00:15:11,280 --> 00:15:16,280
+Yes, sir. Yes, sir. Perfectly. But we are going to trade only this candle.
+
+170
+00:15:16,280 --> 00:15:23,560
+Because this is the 32nd candle. Correct? Yes. From here, this is the 32nd candle. Correct?
+
+171
+00:15:23,560 --> 00:15:34,230
+So, mark the high and low and take the trade. How much money would have made?
+
+172
+00:15:34,230 --> 00:15:40,000
+Sir, it should be 16 plus 2 into 16. No, sir. 16 into 2, boss.
+
+173
+00:15:40,000 --> 00:15:46,000
+Okay. Because last example you mentioned, it was 12 plus 12 into 2.
+
+174
+00:15:46,000 --> 00:15:51,290
+Whatever number is coming, you need to see that you get only one candle to trade.
+
+175
+00:15:51,290 --> 00:15:54,290
+You put 12 into 2, then you will get two timings in a day.
+
+176
+00:15:54,290 --> 00:16:00,150
+12 into 3, you will get only one timing in a day. Understood or not?
+
+177
+00:16:00,150 --> 00:16:04,150
+Yeah, understood, sir. But why 32 and not 48?
+
+178
+00:16:04,150 --> 00:16:08,910
+Boss, it is 75 candles are there in the fold. No, no, no. Wait, wait, wait.
+
+179
+00:16:08,910 --> 00:16:12,910
+You take even this candle, but you will get only five candles to trade. Is it okay?
+
+180
+00:16:12,910 --> 00:16:15,910
+Got you, got you. So, try to commit in the middle of the day.
+
+181
+00:16:15,910 --> 00:16:20,910
+Middle of the day, where I will give some time to the market to perform.
+
+182
+00:16:20,910 --> 00:16:23,910
+Correct, correct, correct. Get it. I get it. So, yeah.
+
+183
+00:16:23,910 --> 00:16:27,910
+So now, if I trade this, put the hands down. Whoever it is, put the hands down.
+
+184
+00:16:27,910 --> 00:16:29,910
+Pankaj, put the hands down. I will come to you. I will answer that.
+
+185
+00:16:29,910 --> 00:16:34,910
+So now, try to trade this particular candle. Again, you know how to trade the candle.
+
+186
+00:16:34,910 --> 00:16:37,910
+Close to below, wait for the retracement, go short, stop loss.
+
+187
+00:16:37,910 --> 00:16:39,910
+You can take the reason high and then you can enjoy it.
+
+188
+00:16:39,910 --> 00:16:41,910
+But now, let us go and check the Dixon again.
+
+189
+00:16:41,910 --> 00:16:53,180
+Now, I am going to put the cursor here. Check the opening price.
+
+190
+00:16:53,180 --> 00:16:58,880
+This cursor, no opening, no decimal. This, no decimal.
+
+191
+00:16:58,880 --> 00:17:02,880
+This, no decimal. This, no decimal. This, no decimal.
+
+192
+00:17:02,880 --> 00:17:06,880
+This, no decimal. No decimal. No decimal. No decimal. No decimal. No decimal.
+
+193
+00:17:06,880 --> 00:17:13,350
+See, how many candles in the last 20 days. Do you see any decimal candle?
+
+194
+00:17:13,350 --> 00:17:18,350
+No sir. That is why this is very powerful when you trade this particular method.
+
+195
+00:17:18,350 --> 00:17:23,710
+One is to 5, one is to 10, one is to 20, one is to 40, you will get.
+
+196
+00:17:23,710 --> 00:17:27,630
+One 5 minutes candle will decide everything.
+
+197
+00:17:27,630 --> 00:17:30,310
+Sir, call buy, put buy.
+
+198
+00:17:30,310 --> 00:17:33,430
+That and all you do whatever you want to do. Mark the candle, I can load, take the trade.
+
+199
+00:17:33,430 --> 00:17:37,820
+If it close above, buy the call. If it close below, buy the put.
+
+200
+00:17:37,820 --> 00:17:38,820
+Yes sir.
+
+201
+00:17:38,820 --> 00:17:42,820
+Don't ask me how to trade this. I have already taught you 10,000 times.
+
+202
+00:17:42,820 --> 00:17:46,200
+Now, I am teaching you how to get the timing candle. That's all.
+
+203
+00:17:46,200 --> 00:17:49,200
+Can you again repeat that place once?
+
+204
+00:17:49,200 --> 00:17:51,200
+What repeat, boss?
+
+205
+00:17:51,200 --> 00:17:57,200
+Just tell the steps, sir. I don't show the steps.
+
+206
+00:17:57,200 --> 00:18:04,870
+If everybody is talking no, then sir will explain better way. Everybody is jumping.
+
+207
+00:18:04,870 --> 00:18:14,030
+907, you will get the opening price. Put the opening price here.
+
+208
+00:18:14,030 --> 00:18:24,070
+If the stock is not going to have a decimal value like this, then it is called combo.
+
+209
+00:18:24,070 --> 00:18:30,070
+If stock is going to have a decimal value, then try to trade only the decimal value time cycle.
+
+210
+00:18:30,070 --> 00:18:34,510
+Not the non-decimal. Avoid this.
+
+211
+00:18:34,510 --> 00:18:39,510
+If both are going to be same. For example, this is 16 and this is 32.
+
+212
+00:18:39,510 --> 00:18:42,510
+When you add, this is also called combo.
+
+213
+00:18:42,510 --> 00:18:46,870
+If there is no decimal, that is also called combo.
+
+214
+00:18:46,870 --> 00:18:53,470
+If there is no combo, then try to trade the candle which is having decimal.
+
+215
+00:18:53,470 --> 00:18:58,830
+And see to that, you will get only one timing candle in a day to trade.
+
+216
+00:18:58,830 --> 00:19:04,650
+For example, if it is less than 9 into 4.
+
+217
+00:19:04,650 --> 00:19:08,870
+If it is less than 15 into 3.
+
+218
+00:19:08,870 --> 00:19:15,270
+If it is less than 20 or 20 and 25 into 2.
+
+219
+00:19:15,270 --> 00:19:25,370
+So 40th candle, then here whatever, 45th candle or here I think 9 into 4, it is roughly around 36th candle.
+
+220
+00:19:25,370 --> 00:19:31,370
+See to that, you are going to trade the candle from 30th to 40th candle in a day.
+
+221
+00:19:31,370 --> 00:19:34,910
+From the first 5 minutes candle.
+
+222
+00:19:34,910 --> 00:19:43,190
+Simple method. And try to concentrate on your stock rather than indices.
+
+223
+00:19:43,190 --> 00:19:45,190
+I only do indices, so I have taken that.
+
+224
+00:19:45,190 --> 00:19:49,190
+You can take ABB, you can take Ultratech, you can take gold.
+
+225
+00:19:49,190 --> 00:19:54,190
+In the sense, the stock will have a bigger price so that you are going to get the momentum.
+
+226
+00:19:54,190 --> 00:19:59,190
+Don't try to trade this in Dabare, ITC, Hindustan, LeverA, Reliance, HDFC Bank.
+
+227
+00:19:59,190 --> 00:20:01,190
+You will never make money.
+
+228
+00:20:02,500 --> 00:20:09,500
+Try to use the stock, the algo list which I gave, try to take one stock and do this and trade every day.
+
+229
+00:20:11,010 --> 00:20:14,300
+Now let's go to gold. Now let's go to gold.
+
+230
+00:20:17,160 --> 00:20:22,440
+Now, opening price of the day, which was 3.30 in the morning.
+
+231
+00:20:23,760 --> 00:20:43,780
+So, now what was the opening price? 4103360, 4103, 4103, 4103.360. Now 17th candle.
+
+232
+00:20:45,040 --> 00:20:47,040
+Sir, 360.
+
+233
+00:20:48,040 --> 00:20:56,080
+360? Both same only boss. Just for addition only I am doing. Now, 17th candle.
+
+234
+00:20:57,080 --> 00:21:06,360
+Now, the gold is trading from 3.30 to night to 3.30. But when it comes to Indian market, it is trading from 9.50 to 3.30.
+
+235
+00:21:07,360 --> 00:21:12,400
+We have only 6 and half hours maximum. So, in that the middle candle, 30th to 40th is the viable thing to trade.
+
+236
+00:21:12,400 --> 00:21:20,000
+But, if I put the 17th candle in gold, I will go mad. Every 17th candle I will be trading.
+
+237
+00:21:21,000 --> 00:21:28,440
+I don't want. I want to restrict my timing candle. So, now what I will do? The maximum extent I will go.
+
+238
+00:21:29,440 --> 00:21:36,440
+So, I will go even 4 or I will go even 5. I don't mind. I want only one timing candle of the day.
+
+239
+00:21:36,440 --> 00:21:44,080
+I can even go up to 6. It depends on you. But, whichever you are selecting into 6 means only into 6 every day.
+
+240
+00:21:45,080 --> 00:21:52,620
+So, now let's go to the gold. I am taking the gold chart. Now, let's go to 5 minutes.
+
+241
+00:21:54,800 --> 00:22:04,500
+Now, I will go to the first 5 minutes candle which is 3.30 candle. 31st to July. 31st to July. 3.30 candle.
+
+242
+00:22:05,500 --> 00:22:21,720
+It's 15 minutes chart sir. Oh, sorry boss. Okay. This is my first candle.
+
+243
+00:22:21,720 --> 00:22:28,270
+Now, I am going to put 17 candles. That was my calculation. So, now I will take 17 candles.
+
+244
+00:22:29,270 --> 00:22:38,640
+Now, I am going to put the cyclic line. Now, how many candles I got if I want to trade gold on that day?
+
+245
+00:22:41,010 --> 00:22:51,260
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, whatever it is. 18 candles I will trade. So, I don't want 18 candles.
+
+246
+00:22:51,260 --> 00:23:01,300
+So, 18 divided by 2 which is 9. Totally 18 time cycles are coming. I don't want to trade 18 time cycles.
+
+247
+00:23:02,300 --> 00:23:11,300
+So, I am dividing this 18 by 2. So, now I am getting 9 time cycles. So, from the beginning 9th candle I will trade.
+
+248
+00:23:12,300 --> 00:23:26,770
+So, now what is the 9th candle? 1, 2, 3, 4, 5, 6, 7, 8, 9. Now, this is my timing candle to trade.
+
+249
+00:23:28,000 --> 00:23:36,640
+So, there I will go. I will put that line. Now, I will delete this. Now, this is my timing candle to trade.
+
+250
+00:23:37,640 --> 00:24:00,940
+I will mark the high and low and I will try to take the trade. Understood? Very simple. FDB challenge, you can trade this.
+
+251
+00:24:03,160 --> 00:24:08,160
+Simple one candle you can come and trade. What time you are going to trade? Morning and all, no trade.
+
+252
+00:24:09,160 --> 00:24:16,240
+Around 4.15 I will mark the candle high and low and take the trade. Finish. Same thing for Bitcoin.
+
+253
+00:24:17,240 --> 00:24:25,510
+Bitcoin is 24 hours. So, try to take only one candle. Let's say you are going 20 cycles.
+
+254
+00:24:26,510 --> 00:24:37,540
+Come to the 10th cycle, mark the high and low, take the trade for the day. It will do miracle. It will do miracle.
+
+255
+00:24:38,540 --> 00:24:47,360
+The simple concept will do wonders. You may be thinking, sir, why sir? Why opening price, sir?
+
+256
+00:24:47,360 --> 00:24:54,640
+What is there in that opening price? The opening price will carry your emotions and that is why it is dictating the market.
+
+257
+00:24:55,640 --> 00:25:03,780
+That is why it is dictating the market. That is why I said the range calculation, the opening price will be the key.
+
+258
+00:25:04,780 --> 00:25:09,780
+To ride the entire month, the opening price is the key. Above that number, it is bullish. Below that number, it is bearish.
+
+259
+00:25:10,780 --> 00:25:16,910
+The yearly opening price is the key for the entire year. Above that number, it is bullish for the year. Below that number, it is bearish for the year.
+
+260
+00:25:16,910 --> 00:25:24,990
+for the year. So, the opening price will have lot of energy with it. So, now where to get
+
+261
+00:25:24,990 --> 00:25:31,420
+this opening price? If you are using Zeroda, it is giving pucca opening price, otherwise
+
+262
+00:25:31,420 --> 00:25:37,950
+nowadays trading view also is giving pucca opening price for all the Indian market.
+
+263
+00:25:37,950 --> 00:25:44,150
+Once 907, once the 907 ends, 907 time ends, the trading view is updating the
+
+264
+00:25:44,150 --> 00:25:50,640
+opening price of the day. Take this excel sheet, put the number. Go and draw the
+
+265
+00:25:50,640 --> 00:25:56,220
+number in the sheet. Whenever the timing candle comes, whenever the candle
+
+266
+00:25:56,220 --> 00:26:03,830
+comes, mark the high and low and take the trade. Finished. Now, raise your hand if you
+
+267
+00:26:03,830 --> 00:26:11,240
+have any doubt, I will answer. Sir, if anyone is getting hit stop loss, then?
+
+268
+00:26:11,240 --> 00:26:19,640
+For example, let's say, okay, now let's go. This is actually, okay, now in
+
+269
+00:26:19,640 --> 00:26:29,960
+this case itself we'll take, okay. Now, more or less, it closed above. My stop loss
+
+270
+00:26:29,960 --> 00:26:35,230
+got hit. Then again, I need to go short. My stop loss is the recent time. That's
+
+271
+00:26:35,230 --> 00:26:43,900
+all. You can trade both sides. Okay, sir. But only on that content only.
+
+272
+00:26:43,900 --> 00:26:47,500
+Yeah, suppose, let's say. Not any next candle. We'll try. No, no, no, no, no.
+
+273
+00:26:47,500 --> 00:26:59,230
+Always the rule is a rule. Okay. Yeah, Sunil, what is your doubt? Sunil, Saurabh?
+
+274
+00:26:59,230 --> 00:27:06,350
+Yes, sir. Sir, actually, for index, say for example, 16 and 32 exactly multiplied
+
+275
+00:27:06,350 --> 00:27:10,270
+by 2. But if it is not exactly multiplied by 2, then how to take
+
+276
+00:27:10,270 --> 00:27:16,160
+decision? How you will not get the multiply by 2, boss? 15 into 2, you will not
+
+277
+00:27:16,160 --> 00:27:23,040
+get up. No. 40 into 2, you will not get up. No, no, sir. That I meant to say that
+
+278
+00:27:23,040 --> 00:27:28,200
+decimal places and without decimal places. Whatever decimal, boss, you are going to get the round number only here, no?
+
+279
+00:27:28,280 --> 00:27:38,550
+Yes. Then into 2. Then sir, here it is 16 and 25, not multiplied by 2, then it is not combo candle.
+
+280
+00:27:38,550 --> 00:27:43,550
+It is not combo, no? I already told you that the difference between these two, it is not combo.
+
+281
+00:27:43,550 --> 00:27:51,580
+Okay, sir. It is not combo. And sir, for how many times? Okay, we need to trade only one time, based on one.
+
+282
+00:27:51,580 --> 00:28:00,700
+Always try for one time. Okay, okay. Tejas. Thank you, sir. Tejas. Sir, target? POB.
+
+283
+00:28:00,780 --> 00:28:09,910
+Okay, and I am sorry, but if not subscribe for POB, then we can use Fibonacci extension.
+
+284
+00:28:09,910 --> 00:28:16,910
+You can do that. You can go and use the POB level is there in the website, no?
+
+285
+00:28:16,910 --> 00:28:21,480
+Oh, yes, yes. Sorry, sorry. You can use that. MC. Thank you.
+
+286
+00:28:21,480 --> 00:28:25,930
+Sir, how do you calculate this 16 and 25?
+
+287
+00:28:26,010 --> 00:28:29,080
+How do you calculate this 16 and 25?
+
+288
+00:28:29,080 --> 00:28:34,080
+Boss, 2 plus 4 plus 3 plus 1, 6 plus 1 is 16, no?
+
+289
+00:28:34,080 --> 00:28:38,770
+Okay. Understood, sir.
+
+290
+00:28:38,770 --> 00:28:40,770
+Understood, sir.
+
+291
+00:28:40,770 --> 00:28:46,770
+Now, wait, wait, wait. MC, will you please put the mute?
+
+292
+00:28:46,850 --> 00:28:49,840
+Yeah.
+
+293
+00:28:49,840 --> 00:29:09,000
+Now, 2, 4, 3, 6, 1, no decimal. If you add, it is 16. 2, 4, 3, 6, 1, 4, 5. If you add, 25. Understood?
+
+294
+00:29:09,000 --> 00:29:14,270
+Yes, sir. Understood. Clear.
+
+295
+00:29:14,270 --> 00:29:16,270
+Yeah, Viral Shah.
+
+296
+00:29:16,270 --> 00:29:21,350
+Hello, sir. Hi, yes.
+
+297
+00:29:21,350 --> 00:29:23,540
+Sir, sorry.
+
+298
+00:29:23,620 --> 00:29:26,720
+Viral, I am getting some disturbance in your...
+
+299
+00:29:26,720 --> 00:29:28,720
+Viral, I am getting some disturbance in your...
+
+300
+00:29:28,720 --> 00:29:30,720
+I don't know who is that, yeah.
+
+301
+00:29:30,720 --> 00:29:32,810
+Sir, I have a question. May I ask?
+
+302
+00:29:32,810 --> 00:29:34,810
+It is Padmini Ara.
+
+303
+00:29:34,810 --> 00:29:45,740
+Sir, sometimes in WhatsApp, you have given for 10 minutes duration. For example, Bank Nifty 1145 to 1155. May I know like what does that mean, sir?
+
+304
+00:29:45,740 --> 00:29:48,740
+Okay. Now, I will give you that answer.
+
+305
+00:29:48,740 --> 00:29:50,120
+I will give you that.
+
+306
+00:29:50,120 --> 00:29:52,120
+I don't know who is that having that echo, yeah.
+
+307
+00:29:52,120 --> 00:29:53,440
+Yeah.
+
+308
+00:29:53,440 --> 00:30:11,720
+Now, this is on 31st July.
+
+309
+00:30:12,550 --> 00:30:19,950
+We calculated the 31st July, it said 125 to 130 is the candle, based on that calculation
+
+310
+00:30:19,950 --> 00:30:20,950
+which we did.
+
+311
+00:30:20,950 --> 00:30:21,950
+You remember?
+
+312
+00:30:21,950 --> 00:30:28,110
+24, 316.45, if we added, we got one candle.
+
+313
+00:30:28,110 --> 00:30:30,260
+Correct?
+
+314
+00:30:30,260 --> 00:30:31,260
+Yes sir.
+
+315
+00:30:31,260 --> 00:30:32,260
+Yes sir.
+
+316
+00:30:32,260 --> 00:30:36,480
+That candle was 125 to 130.
+
+317
+00:30:36,480 --> 00:30:41,360
+But I already predicted one candle which is 120 to 125 and I published you on the
+
+318
+00:30:41,360 --> 00:30:43,560
+night before the evening itself I published.
+
+319
+00:30:43,560 --> 00:30:45,200
+Yes or no?
+
+320
+00:30:45,520 --> 00:30:46,580
+Yes sir.
+
+321
+00:30:46,580 --> 00:30:52,290
+This excel, this PDF, PPT you are getting in the evening itself, no?
+
+322
+00:30:52,290 --> 00:30:53,290
+Yes sir.
+
+323
+00:30:53,290 --> 00:30:54,290
+Yes sir.
+
+324
+00:30:54,290 --> 00:30:58,290
+So, I am mentioning one candle here, 120 to 125.
+
+325
+00:30:58,290 --> 00:30:59,290
+Yes sir.
+
+326
+00:30:59,290 --> 00:31:05,570
+So, if these two are matching, then that is mega combo.
+
+327
+00:31:05,570 --> 00:31:10,600
+That is why on that day I gave 10 minutes candle, remember that?
+
+328
+00:31:10,600 --> 00:31:12,200
+I said 120 to 130.
+
+329
+00:31:12,200 --> 00:31:15,680
+How did we derive on the day and closing, sir?
+
+330
+00:31:15,760 --> 00:31:19,560
+This one you forget it, even if you ask me, give me 1 lakh also, I will not teach.
+
+331
+00:31:19,560 --> 00:31:24,610
+No, no, not the timing sir, but how did we derive based on the closure price?
+
+332
+00:31:24,610 --> 00:31:28,700
+Yes boss, this one now.
+
+333
+00:31:28,700 --> 00:31:30,460
+This one you need to go and ask GAN only.
+
+334
+00:31:30,460 --> 00:31:35,340
+No, no, this we did on closing price, because we now we spoke on the opening.
+
+335
+00:31:35,340 --> 00:31:39,960
+This is nothing to do with closing price, forget it.
+
+336
+00:31:39,960 --> 00:31:43,800
+This number, this timing candle is from the opening price.
+
+337
+00:31:43,800 --> 00:31:44,800
+Opening price on 31st.
+
+338
+00:31:44,800 --> 00:31:45,800
+31st.
+
+339
+00:31:45,800 --> 00:31:51,090
+This you derived, but I predicted in the evening itself, no?
+
+340
+00:31:51,090 --> 00:31:54,050
+That is what, okay, that you are saying is GAN.
+
+341
+00:31:54,050 --> 00:31:55,050
+Okay.
+
+342
+00:31:55,050 --> 00:31:56,150
+Advanced GAN.
+
+343
+00:31:56,150 --> 00:31:57,150
+Okay.
+
+344
+00:31:57,150 --> 00:32:00,550
+So, you can do based on the closing price also is what you are saying.
+
+345
+00:32:00,550 --> 00:32:03,550
+No, this is nothing to do with closing price, that is what I am telling, this is some
+
+346
+00:32:03,550 --> 00:32:04,550
+other calculation.
+
+347
+00:32:04,550 --> 00:32:05,550
+Okay, okay sir.
+
+348
+00:32:05,550 --> 00:32:06,550
+Nothing to do with opening price also.
+
+349
+00:32:06,550 --> 00:32:07,550
+This is nothing to do with closing price.
+
+350
+00:32:07,550 --> 00:32:08,550
+If you want, you can try.
+
+351
+00:32:08,550 --> 00:32:12,550
+You try closing price and check whether you are getting that, 100% you will not get
+
+352
+00:32:12,550 --> 00:32:13,550
+it.
+
+353
+00:32:13,550 --> 00:32:14,550
+No, it's okay sir.
+
+354
+00:32:14,550 --> 00:32:15,550
+No, you try.
+
+355
+00:32:15,550 --> 00:32:16,550
+You need to try.
+
+356
+00:32:16,550 --> 00:32:17,550
+You need to try.
+
+357
+00:32:17,550 --> 00:32:18,550
+Okay.
+
+358
+00:32:18,550 --> 00:32:21,550
+Try that and you will not match it, because this is something advanced.
+
+359
+00:32:21,550 --> 00:32:28,230
+So, when my timing is matching with your timing, your opening timing, then that is
+
+360
+00:32:28,230 --> 00:32:29,230
+also combo.
+
+361
+00:32:29,230 --> 00:32:32,050
+Understood?
+
+362
+00:32:32,050 --> 00:32:41,040
+Sir, as you say, one candle, bank nifty candle make you 3000 to 4000 points.
+
+363
+00:32:41,040 --> 00:32:42,960
+Is it this system or it's?
+
+364
+00:32:42,960 --> 00:32:44,520
+No, no, no, no, no, no.
+
+365
+00:32:45,120 --> 00:32:50,520
+That is actually combination timing, which I am going to teach you after this.
+
+366
+00:32:50,520 --> 00:32:51,520
+Okay.
+
+367
+00:32:51,520 --> 00:32:54,370
+Okay, Pranav.
+
+368
+00:32:54,370 --> 00:32:58,610
+Sir, what about the timing?
+
+369
+00:32:58,610 --> 00:33:02,610
+Sir, what about the timing in Bitcoin, like the first?
+
+370
+00:33:02,610 --> 00:33:03,610
+Same thing, boss.
+
+371
+00:33:03,610 --> 00:33:04,610
+Opening price, do that, no.
+
+372
+00:33:04,610 --> 00:33:07,610
+No, I mean the timing, like 12 o'clock, 5 minutes.
+
+373
+00:33:07,610 --> 00:33:11,610
+That and all, don't know whether Bitcoin is opening at 12 o'clock or 3, Bitcoin
+
+374
+00:33:11,610 --> 00:33:12,610
+is opening at 12 o'clock.
+
+375
+00:33:12,610 --> 00:33:17,610
+Maybe somebody people will say it's at 3.30, someone will say 5.30, someone will
+
+376
+00:33:17,610 --> 00:33:18,610
+say 5.34 hours.
+
+377
+00:33:18,610 --> 00:33:19,610
+Yes.
+
+378
+00:33:19,610 --> 00:33:20,610
+Whichever you want to take, you take.
+
+379
+00:33:20,610 --> 00:33:23,610
+But according to me, the opening price candle, you go and check in Google, which
+
+380
+00:33:23,610 --> 00:33:25,610
+is the opening price of Bitcoin.
+
+381
+00:33:25,610 --> 00:33:29,610
+Then you take that particular opening price, pull it in the Excel sheet.
+
+382
+00:33:29,610 --> 00:33:30,740
+Okay.
+
+383
+00:33:30,740 --> 00:33:31,740
+Thank you.
+
+384
+00:33:31,740 --> 00:33:32,740
+Sir, I missed.
+
+385
+00:33:32,740 --> 00:33:33,740
+I'm sorry to tell you, sir.
+
+386
+00:33:33,740 --> 00:33:35,740
+I missed the initial part of 5-6 minutes.
+
+387
+00:33:35,740 --> 00:33:37,740
+Can you explain it again, sir, if you don't mind?
+
+388
+00:33:37,740 --> 00:33:38,740
+I'm sorry, sir.
+
+389
+00:33:38,740 --> 00:33:39,740
+Little bit difficult.
+
+390
+00:33:39,740 --> 00:33:41,640
+Venkatesan.
+
+391
+00:33:41,640 --> 00:33:43,640
+My question is also that, sir.
+
+392
+00:33:43,640 --> 00:33:52,090
+Please give the gist of today's 45 minutes teaching, sir.
+
+393
+00:33:52,090 --> 00:33:57,090
+Let me tell you that, Guruji, you have to take the opening price of the day.
+
+394
+00:33:57,090 --> 00:34:04,270
+Put the opening price here, you will get the candle you try to trade.
+
+395
+00:34:04,270 --> 00:34:08,270
+Exactly match that candle to the mid of the day.
+
+396
+00:34:08,270 --> 00:34:09,880
+Yeah.
+
+397
+00:34:10,880 --> 00:34:13,200
+If the candle is very small, then?
+
+398
+00:34:13,200 --> 00:34:14,200
+Huh?
+
+399
+00:34:14,200 --> 00:34:16,200
+If the candle is very small, then?
+
+400
+00:34:16,200 --> 00:34:17,200
+Be happy, no?
+
+401
+00:34:17,200 --> 00:34:19,200
+It's very good, no?
+
+402
+00:34:19,200 --> 00:34:22,200
+But the target and that POB will be very small, no?
+
+403
+00:34:22,200 --> 00:34:27,200
+Then you use the previous high if it close below, otherwise previous low if it close above.
+
+404
+00:34:27,200 --> 00:34:28,200
+POB.
+
+405
+00:34:28,200 --> 00:34:29,330
+Okay.
+
+406
+00:34:29,330 --> 00:34:31,330
+Abhinandan, otherwise wait till 3.15 and close the system.
+
+407
+00:34:31,330 --> 00:34:32,330
+Abhinandan.
+
+408
+00:34:32,330 --> 00:34:37,330
+Sir, Dhan, does he give the 907 number, sir?
+
+409
+00:34:37,330 --> 00:34:38,840
+Dhan, ah?
+
+410
+00:34:38,840 --> 00:34:39,840
+Ah, sir.
+
+411
+00:34:39,840 --> 00:34:40,840
+Dhan is a broker.
+
+412
+00:34:40,840 --> 00:34:41,840
+Yeah.
+
+413
+00:34:41,840 --> 00:34:42,840
+I think it will give.
+
+414
+00:34:42,840 --> 00:34:43,840
+Trading we only know it will give.
+
+415
+00:34:43,840 --> 00:34:44,840
+Okay, sir.
+
+416
+00:34:44,840 --> 00:34:47,280
+Okay.
+
+417
+00:34:47,280 --> 00:34:48,280
+Yeah.
+
+418
+00:34:48,280 --> 00:34:49,280
+Darshan.
+
+419
+00:34:49,280 --> 00:34:50,280
+Sir, this calculation sheet is not with us, sir.
+
+420
+00:34:50,280 --> 00:34:51,280
+I am sending you, boss.
+
+421
+00:34:51,280 --> 00:34:52,280
+Don't worry, boss.
+
+422
+00:34:52,280 --> 00:34:53,340
+Okay, sir.
+
+423
+00:34:53,340 --> 00:34:54,340
+Fine, sir.
+
+424
+00:34:54,340 --> 00:34:56,490
+Vairaksha.
+
+425
+00:34:56,490 --> 00:34:57,490
+Hello, sir.
+
+426
+00:34:57,490 --> 00:34:58,490
+Ah.
+
+427
+00:34:58,490 --> 00:35:01,490
+It is a intraday strategy only.
+
+428
+00:35:01,490 --> 00:35:02,490
+Am I right?
+
+429
+00:35:02,490 --> 00:35:03,490
+Intraday.
+
+430
+00:35:03,490 --> 00:35:04,490
+Okay.
+
+431
+00:35:04,490 --> 00:35:08,490
+And how to trade if combo is come is 16 and 32 is nifty.
+
+432
+00:35:08,490 --> 00:35:10,490
+So, we trade on 32 candles?
+
+433
+00:35:10,490 --> 00:35:16,490
+I, whenever I get combo, I will watch 16 and 32, but my predominant candle is 32.
+
+434
+00:35:16,490 --> 00:35:18,040
+Okay.
+
+435
+00:35:18,040 --> 00:35:19,580
+Thank you.
+
+436
+00:35:19,580 --> 00:35:20,580
+Because it is center point.
+
+437
+00:35:20,580 --> 00:35:22,540
+Okay, sir.
+
+438
+00:35:22,540 --> 00:35:23,540
+Yeah.
+
+439
+00:35:23,540 --> 00:35:24,540
+Govindesh.
+
+440
+00:35:24,540 --> 00:35:27,560
+Sir, sorry.
+
+441
+00:35:27,560 --> 00:35:32,560
+Sir, in one of the previous discussion you had told to consider the timings before
+
+442
+00:35:32,560 --> 00:35:37,560
+12.30 or something so that we get some, we give some time to the market to move.
+
+443
+00:35:37,560 --> 00:35:39,560
+Now, in the previous example we discussed.
+
+444
+00:35:39,560 --> 00:35:40,560
+The same thing you can do.
+
+445
+00:35:40,560 --> 00:35:41,560
+The same thing you can do.
+
+446
+00:35:41,560 --> 00:35:42,560
+Yeah, 120 to 125.
+
+447
+00:35:42,560 --> 00:35:46,560
+In that case, how to consider that time, sir?
+
+448
+00:35:46,560 --> 00:35:47,560
+That's okay, boss.
+
+449
+00:35:47,560 --> 00:35:48,560
+Not a problem, boss.
+
+450
+00:35:48,560 --> 00:35:49,560
+This is another method.
+
+451
+00:35:49,560 --> 00:35:50,560
+That is different method.
+
+452
+00:35:50,560 --> 00:35:52,550
+This is different method.
+
+453
+00:35:52,550 --> 00:35:54,550
+You need to give at least two and a half hour to market, boss.
+
+454
+00:35:54,550 --> 00:35:55,550
+That's all.
+
+455
+00:35:55,550 --> 00:35:57,610
+Thank you.
+
+456
+00:35:57,610 --> 00:35:58,610
+Yeah.
+
+457
+00:35:58,610 --> 00:36:02,070
+Nanda.
+
+458
+00:36:02,070 --> 00:36:03,230
+Nanda.
+
+459
+00:36:03,230 --> 00:36:09,230
+You had, sir, you had said only two or three trades enough for the whole
+
+460
+00:36:09,230 --> 00:36:11,230
+month, that combo candle.
+
+461
+00:36:11,230 --> 00:36:13,230
+Which one is that, sir?
+
+462
+00:36:13,230 --> 00:36:14,230
+Which one?
+
+463
+00:36:14,230 --> 00:36:17,490
+Only two or three trades in Bank Nifty.
+
+464
+00:36:17,490 --> 00:36:19,490
+The whole month is over.
+
+465
+00:36:19,490 --> 00:36:20,490
+That I will show you.
+
+466
+00:36:20,490 --> 00:36:21,490
+That I will show you.
+
+467
+00:36:21,490 --> 00:36:22,490
+Don't worry.
+
+468
+00:36:22,490 --> 00:36:23,490
+Makesh.
+
+469
+00:36:23,490 --> 00:36:24,490
+Okay.
+
+470
+00:36:24,490 --> 00:36:25,520
+Makesh.
+
+471
+00:36:25,520 --> 00:36:26,520
+Hello, sir.
+
+472
+00:36:26,520 --> 00:36:28,520
+Here you mentioned 16 and 25, sir.
+
+473
+00:36:28,520 --> 00:36:31,520
+So, 25 into 2 we have to multiply, sir?
+
+474
+00:36:31,520 --> 00:36:36,090
+No, you can take 25 into 2, but if you take the 50th candle you are going to
+
+475
+00:36:36,090 --> 00:36:40,090
+give only less, you know, trading opportunity.
+
+476
+00:36:40,090 --> 00:36:42,090
+No, you can take even 25.
+
+477
+00:36:42,090 --> 00:36:43,090
+25 and 50.
+
+478
+00:36:43,090 --> 00:36:46,320
+What is the most number here?
+
+479
+00:36:46,320 --> 00:36:47,320
+We can consider 25.
+
+480
+00:36:47,320 --> 00:36:49,320
+That is what I am telling you, boss.
+
+481
+00:36:49,320 --> 00:36:50,320
+You can take 25 or 50.
+
+482
+00:36:50,320 --> 00:36:51,320
+50 is the best.
+
+483
+00:36:51,320 --> 00:36:53,790
+Okay, sir.
+
+484
+00:36:53,790 --> 00:36:55,080
+Venkatesan.
+
+485
+00:36:55,080 --> 00:36:56,080
+Sorry, Pranav.
+
+486
+00:36:56,080 --> 00:36:57,080
+Viji.
+
+487
+00:36:57,080 --> 00:36:58,530
+Pranav.
+
+488
+00:36:58,530 --> 00:36:59,720
+Yes, sir.
+
+489
+00:36:59,720 --> 00:37:05,040
+Sir, the predominant candle we are choosing is like the decimal one, isn't it?
+
+490
+00:37:05,040 --> 00:37:07,040
+Like if it is not a combo candle.
+
+491
+00:37:07,040 --> 00:37:09,040
+Trade only the decimal candle.
+
+492
+00:37:09,040 --> 00:37:10,040
+Okay.
+
+493
+00:37:10,040 --> 00:37:11,040
+Okay.
+
+494
+00:37:11,040 --> 00:37:12,040
+Thank you.
+
+495
+00:37:12,040 --> 00:37:13,040
+Gresh.
+
+496
+00:37:13,040 --> 00:37:14,040
+It has the first part.
+
+497
+00:37:14,040 --> 00:37:17,490
+Sir, my question is regarding that pitchfork, sir.
+
+498
+00:37:17,490 --> 00:37:19,490
+Will you be taking that one?
+
+499
+00:37:19,490 --> 00:37:21,490
+Pitchfork is a little difficult, boss.
+
+500
+00:37:21,490 --> 00:37:22,490
+Today it will be difficult.
+
+501
+00:37:22,490 --> 00:37:25,490
+Maybe I will try for tomorrow night.
+
+502
+00:37:25,490 --> 00:37:26,490
+Abhinav.
+
+503
+00:37:26,490 --> 00:37:33,490
+Sir, you mentioned that we put the, once we get this 25th candle, you also plotted
+
+504
+00:37:33,490 --> 00:37:35,490
+the cyclical time on that.
+
+505
+00:37:35,490 --> 00:37:36,610
+Correct, sir?
+
+506
+00:37:36,610 --> 00:37:40,610
+And you said we can trade more trades based on the cyclical candles also.
+
+507
+00:37:40,610 --> 00:37:42,610
+First candle happened on 25th candle.
+
+508
+00:37:42,610 --> 00:37:44,610
+Second candle happened on 50th candle.
+
+509
+00:37:44,610 --> 00:37:45,610
+Here it made the bottom.
+
+510
+00:37:45,610 --> 00:37:46,610
+Here it made the top.
+
+511
+00:37:46,610 --> 00:37:47,610
+Okay.
+
+512
+00:37:47,610 --> 00:37:49,610
+So, we can take both the trades, sir?
+
+513
+00:37:49,610 --> 00:37:50,610
+Yes, you can take.
+
+514
+00:37:50,610 --> 00:37:51,610
+Thank you, sir.
+
+515
+00:37:51,610 --> 00:37:52,610
+Not a problem.
+
+516
+00:37:52,610 --> 00:37:53,610
+Amruta.
+
+517
+00:37:53,610 --> 00:37:56,920
+Amruta.
+
+518
+00:37:56,920 --> 00:37:57,920
+Okay.
+
+519
+00:37:57,920 --> 00:37:58,920
+Ari.
+
+520
+00:37:58,920 --> 00:37:59,950
+Hello.
+
+521
+00:37:59,950 --> 00:38:00,950
+Wait, wait, wait, Ari.
+
+522
+00:38:00,950 --> 00:38:01,950
+Wait, Ari.
+
+523
+00:38:01,950 --> 00:38:02,950
+Amruta.
+
+524
+00:38:02,950 --> 00:38:04,950
+Sir, sorry to trouble you again.
+
+525
+00:38:04,950 --> 00:38:07,950
+I searched the excel sheet in both this time trending and fortune.
+
+526
+00:38:07,950 --> 00:38:09,950
+Can you please recent, sir?
+
+527
+00:38:09,950 --> 00:38:13,950
+The excel sheet of the stocks of the O&M, which you mentioned.
+
+528
+00:38:13,950 --> 00:38:14,950
+Okay, I'll send you.
+
+529
+00:38:14,950 --> 00:38:15,950
+Not a problem.
+
+530
+00:38:15,950 --> 00:38:16,950
+Please.
+
+531
+00:38:16,950 --> 00:38:21,010
+I take the volatility and time cycles, but other than if there, then please, sir.
+
+532
+00:38:21,010 --> 00:38:22,010
+I'll send you.
+
+533
+00:38:22,010 --> 00:38:23,010
+Ari P.
+
+534
+00:38:23,010 --> 00:38:24,010
+Thank you, sir.
+
+535
+00:38:24,010 --> 00:38:25,010
+Yeah.
+
+536
+00:38:25,010 --> 00:38:27,010
+So, at 9.07 candle, I have to just check the opening price.
+
+537
+00:38:27,010 --> 00:38:31,010
+But will it be visible in Zerodha Trading View, sir?
+
+538
+00:38:31,010 --> 00:38:32,010
+100%.
+
+539
+00:38:32,010 --> 00:38:33,010
+100%.
+
+540
+00:38:33,010 --> 00:38:34,050
+Okay, sir.
+
+541
+00:38:34,050 --> 00:38:35,050
+Chaitanya.
+
+542
+00:38:35,050 --> 00:38:40,210
+Can you hear me?
+
+543
+00:38:40,210 --> 00:38:41,210
+Hello.
+
+544
+00:38:41,210 --> 00:38:42,210
+Chaitanya.
+
+545
+00:38:42,210 --> 00:38:52,210
+As you mentioned, if it is like 16 and 32, let's say if it is, if the price is matching,
+
+546
+00:38:52,210 --> 00:39:02,210
+like if in the 16th candle, it is like 24,000 and in the 32, 32 minute, like five
+
+547
+00:39:02,210 --> 00:39:08,310
+minutes candle, if it is again 24, can we expect a blast on either side?
+
+548
+00:39:08,310 --> 00:39:10,310
+No, no, it's not like that.
+
+549
+00:39:10,310 --> 00:39:14,310
+It has nothing to do with the blast or blast and whatever it is, it's price time square.
+
+550
+00:39:14,310 --> 00:39:17,310
+This is just a timing combination.
+
+551
+00:39:17,310 --> 00:39:19,890
+This is not price time square.
+
+552
+00:39:19,890 --> 00:39:22,890
+For example, let's say tomorrow the Nifty is opening here.
+
+553
+00:39:22,890 --> 00:39:25,740
+What you will do?
+
+554
+00:39:25,740 --> 00:39:28,740
+Six, six, six candle.
+
+555
+00:39:28,740 --> 00:39:31,740
+Five into three or four into four.
+
+556
+00:39:31,740 --> 00:39:35,030
+Six into four.
+
+557
+00:39:35,030 --> 00:39:38,830
+Six into five or six into six.
+
+558
+00:39:38,830 --> 00:39:41,620
+Got it?
+
+559
+00:39:41,620 --> 00:39:43,200
+Okay.
+
+560
+00:39:43,200 --> 00:39:44,200
+Amul Joshi.
+
+561
+00:39:44,200 --> 00:39:51,200
+Just for curiosity, can we take this strategy as a monthly beginning of the January month
+
+562
+00:39:51,200 --> 00:39:54,200
+and check for the whole year?
+
+563
+00:39:54,200 --> 00:39:55,200
+No?
+
+564
+00:39:55,200 --> 00:39:56,200
+Yeah.
+
+565
+00:39:56,200 --> 00:39:57,200
+This is 100% internal.
+
+566
+00:39:57,200 --> 00:39:58,200
+Okay.
+
+567
+00:39:58,200 --> 00:39:59,200
+Thank you.
+
+568
+00:39:59,200 --> 00:40:00,200
+Right.
+
+569
+00:40:00,200 --> 00:40:02,200
+Now, I am giving you Bank Nifty timing candle.
+
+570
+00:40:02,200 --> 00:40:04,200
+I am giving you Bank Nifty timing candle.
+
+571
+00:40:04,200 --> 00:40:07,200
+That is advanced cyclic line.
+
+572
+00:40:07,200 --> 00:40:09,200
+The recent candle is here.
+
+573
+00:40:09,200 --> 00:40:15,200
+Kindly go and mark this as a recent combination candle and trade for the entire year by
+
+574
+00:40:15,200 --> 00:40:16,200
+using cyclic line.
+
+575
+00:40:16,200 --> 00:40:18,200
+Connect these two.
+
+576
+00:40:18,200 --> 00:40:22,200
+For example, I will connect now, I will go to Bank Nifty.
+
+577
+00:40:26,040 --> 00:41:12,700
+5 minutes, now 17th July, 1 0 5 to 1 10, 17th July, 17th July, 27th July, 3 20 to 3 25,
+
+578
+00:41:13,700 --> 00:41:34,210
+27th July. Now, keep this as a cyclic line, mark it in cyclic line and save it and use
+
+579
+00:41:34,210 --> 00:41:40,210
+this time cycle for your entire life. Maybe this time it has not given the return, but
+
+580
+00:41:40,210 --> 00:41:45,660
+we have checked, I am using this timing candle for the last 4 years, the same combination.
+
+581
+00:41:45,660 --> 00:41:50,660
+I am not giving the old one because you will not get the data, since you don't have...
+
+582
+00:41:50,660 --> 00:41:54,660
+How do you do the dates, sir? Is it going to be same always, 17th and 27th?
+
+583
+00:41:54,660 --> 00:42:00,980
+No, no, this cyclic line advance combination happened 4 years back.
+
+584
+00:42:00,980 --> 00:42:01,980
+Ok, sir.
+
+585
+00:42:01,980 --> 00:42:04,980
+But why I am giving this candle now is if I go back, you will not get the candle
+
+586
+00:42:04,980 --> 00:42:07,980
+because most of the people doesn't have the paid version.
+
+587
+00:42:08,980 --> 00:42:13,980
+And that is why I am giving, simply mark this candle and you are going to get the timing candle for your life.
+
+588
+00:42:13,980 --> 00:42:19,980
+Trade only this candle for 750,000 points in Bank Nifty, but from year to year, it is 9 days duration.
+
+589
+00:42:19,980 --> 00:42:27,500
+Sir, can you provide for Nifty also, sir? Something of this kind.
+
+590
+00:42:27,500 --> 00:42:32,500
+Nifty, there is no combination. Nifty, there is no combination. So, use Bank Nifty, it is working pucca.
+
+591
+00:42:32,500 --> 00:42:34,500
+Bad cap sense, mid cap sense, sir?
+
+592
+00:42:34,500 --> 00:42:35,500
+No, it is not.
+
+593
+00:42:35,500 --> 00:42:37,500
+Sir, show the date again, sir.
+
+594
+00:42:37,500 --> 00:42:40,500
+The date is already here, madam. I am going to share this excel sheet, madam, don't worry.
+
+595
+00:42:40,500 --> 00:42:44,460
+This excel sheet will be given to you, don't worry.
+
+596
+00:42:45,580 --> 00:42:47,580
+The 4th cycle keeps like this.
+
+597
+00:42:47,580 --> 00:42:51,580
+You can trade the 4th cycle also. 4th cycle cannot be traded only in daily.
+
+598
+00:42:52,620 --> 00:42:56,620
+Right. The second one, the last one which is very powerful.
+
+599
+00:42:56,620 --> 00:43:04,180
+In Nifty, we have 369 combination candle. Remember in the introduction webinar which I showed you.
+
+600
+00:43:04,180 --> 00:43:06,180
+See, in Nifty...
+
+601
+00:43:06,180 --> 00:43:07,180
+No war.
+
+602
+00:43:07,180 --> 00:43:08,180
+Yes, sir.
+
+603
+00:43:08,180 --> 00:43:10,180
+Then watch the advanced cyclic line video.
+
+604
+00:43:10,180 --> 00:43:28,660
+In Nifty, we said 19th October 2021, 20th December 2021 and 18th January 2022.
+
+605
+00:43:28,660 --> 00:43:31,660
+This is the combination of Nifty. Correct, remember?
+
+606
+00:43:31,660 --> 00:43:34,820
+Yes, half cycle.
+
+607
+00:43:34,820 --> 00:43:39,880
+Half cycle. The same happened in gold.
+
+608
+00:43:39,880 --> 00:43:42,190
+Okay.
+
+609
+00:43:42,190 --> 00:43:49,300
+This is the old combination. In 2008, it happened.
+
+610
+00:43:49,300 --> 00:43:54,200
+In case if you are not able to get to this date, the recent one is this.
+
+611
+00:43:54,200 --> 00:43:59,200
+Mark this candle high and low, whichever candle is matching this.
+
+612
+00:43:59,200 --> 00:44:03,490
+This is called mother candle of the year for gold.
+
+613
+00:44:03,490 --> 00:44:07,220
+Now I will go to the gold and I will show you.
+
+614
+00:44:07,220 --> 00:44:23,330
+Let us go to gold. What was the date? 31st Jan.
+
+615
+00:44:23,330 --> 00:44:26,330
+3025.
+
+616
+00:44:26,330 --> 00:44:34,040
+Please keep quiet.
+
+617
+00:44:34,040 --> 00:44:37,040
+31st Jan 2025.
+
+618
+00:44:37,040 --> 00:45:09,680
+Then 29th July 2025.
+
+619
+00:45:09,680 --> 00:45:13,680
+29th July 2025.
+
+620
+00:45:13,680 --> 00:45:24,140
+Now mark the cyclic line.
+
+621
+00:45:24,140 --> 00:45:36,810
+So now from year to year, 126 days, which is nothing but 63 x 2.
+
+622
+00:45:36,810 --> 00:45:42,510
+So this is actually a combination of 21, 42 and 63 which happened in 2008.
+
+623
+00:45:42,510 --> 00:45:46,510
+I have already given the date here also. If you want, you can go and mark.
+
+624
+00:45:46,510 --> 00:45:51,060
+The old date I have given for gold, the old date I have given for Nifty.
+
+625
+00:45:51,060 --> 00:45:55,060
+If you want, you can do. Otherwise, you can mark the recent one to get the mother candle.
+
+626
+00:45:56,060 --> 00:46:01,060
+Now this is the mother candle for gold and you can use it for your entire life.
+
+627
+00:46:01,060 --> 00:46:09,700
+Now the mother candle in gold happened recently here.
+
+628
+00:46:09,700 --> 00:46:15,330
+This is the mother candle of the year.
+
+629
+00:46:15,330 --> 00:46:17,330
+This is for life, no sir?
+
+630
+00:46:17,330 --> 00:46:19,360
+For the entire life.
+
+631
+00:46:19,360 --> 00:46:25,210
+So till it is closed above, it gave the retracement.
+
+632
+00:46:25,210 --> 00:46:32,210
+Till it is going to be above this candle, it is going to be bullish till 13th Jan 2027.
+
+633
+00:46:32,210 --> 00:46:39,570
+13th Jan 2027. So now this is the mother candle which you can use.
+
+634
+00:46:39,570 --> 00:46:43,570
+So in this, I have given you the timing candle of Nifty,
+
+635
+00:46:43,570 --> 00:46:49,570
+the combination candle of Bank Nifty, the God candle of gold,
+
+636
+00:46:49,570 --> 00:46:55,460
+the God candle of Nifty. I am going to give this to you.
+
+637
+00:46:55,460 --> 00:47:01,460
+Sir, it should be always on daily, that marking of timing.
+
+638
+00:47:01,460 --> 00:47:04,740
+Always boss. This is in 5 minutes boss.
+
+639
+00:47:04,740 --> 00:47:08,740
+This is also positional. Everything is positional. This is intraday.
+
+640
+00:47:08,740 --> 00:47:16,110
+This is intraday. Before asking any doubt, just think boss.
+
+641
+00:47:16,110 --> 00:47:18,110
+Please. Okay.
+
+642
+00:47:18,110 --> 00:47:20,110
+Jatin, what is the doubt?
+
+643
+00:47:20,110 --> 00:47:25,880
+Sir, how to mark cyclic lines if there are 3 dates?
+
+644
+00:47:25,880 --> 00:47:32,880
+First connect one date. How I thought you the advanced cyclic line.
+
+645
+00:47:32,880 --> 00:47:35,880
+Go and watch the advanced cyclic line. You will understand.
+
+646
+00:47:35,880 --> 00:47:37,880
+One more thing. Please put the hands down.
+
+647
+00:47:37,880 --> 00:47:41,880
+We will have the doubt clearing session on Monday, tomorrow night.
+
+648
+00:47:41,880 --> 00:47:47,010
+And first thing I want to tell you is, in case I was angry with you
+
+649
+00:47:47,010 --> 00:47:51,010
+when I was teaching all the sessions, I am extremely sorry for that.
+
+650
+00:47:51,010 --> 00:47:55,010
+I don't want to hurt you from my heart.
+
+651
+00:47:55,010 --> 00:47:58,010
+Maybe sometimes I would have even lost my control
+
+652
+00:47:58,010 --> 00:48:03,010
+because maybe somebody would have interrupted in the beginning when I was talking.
+
+653
+00:48:03,010 --> 00:48:05,010
+So, maybe I would have got some angry because of that.
+
+654
+00:48:05,010 --> 00:48:10,010
+So, in case if I hurt your feelings, I am extremely sorry for that.
+
+655
+00:48:10,010 --> 00:48:13,010
+Never sir. Never sir. Never.
+
+656
+00:48:13,010 --> 00:48:15,010
+No, no, no. Wait, wait, wait.
+
+657
+00:48:15,010 --> 00:48:18,010
+No sir. Wait, wait, wait. Let me finish. Let me finish.
+
+658
+00:48:18,010 --> 00:48:20,010
+Okay. Number 1. Number 2.
+
+659
+00:48:20,010 --> 00:48:22,170
+I told you already, if you want to stay...
+

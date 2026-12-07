@@ -1,0 +1,808 @@
+{
+  "video": "Session_9_options_part1.mp4",
+  "duration_sec": 6371.233333,
+  "fps": 60.0,
+  "total_candidates": 180,
+  "extracted_count": 60,
+  "frames": [
+    {
+      "index": 1,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_001_00-00-00.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_001_00-00-00.jpg",
+      "timestamp_sec": 0.0,
+      "timestamp_hms": "00:00:00",
+      "frame_number": 0,
+      "reasons": [
+        "lecture_start",
+        "scene_change(diff=999.0)",
+        "periodic_interval"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 2,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_002_00-00-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_002_00-00-16.jpg",
+      "timestamp_sec": 16.0,
+      "timestamp_hms": "00:00:16",
+      "frame_number": 960,
+      "reasons": [
+        "scene_change(diff=92.6)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 3,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_003_00-00-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_003_00-00-32.jpg",
+      "timestamp_sec": 32.0,
+      "timestamp_hms": "00:00:32",
+      "frame_number": 1920,
+      "reasons": [
+        "scene_change(diff=19.5)",
+        "transcript_trigger:option chain"
+      ],
+      "transcript_context": "I never seen option chain analysis in my life."
+    },
+    {
+      "index": 4,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_004_00-01-56.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_004_00-01-56.jpg",
+      "timestamp_sec": 116.0,
+      "timestamp_hms": "00:01:56",
+      "frame_number": 6960,
+      "reasons": [
+        "scene_change(diff=115.9)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 5,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_005_00-05-24.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_005_00-05-24.jpg",
+      "timestamp_sec": 324.0,
+      "timestamp_hms": "00:05:24",
+      "frame_number": 19440,
+      "reasons": [
+        "scene_change(diff=15.6)",
+        "transcript_trigger:chart",
+        "periodic_interval"
+      ],
+      "transcript_context": "Now, let us go to the chart and we will see this."
+    },
+    {
+      "index": 6,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_006_00-09-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_006_00-09-32.jpg",
+      "timestamp_sec": 572.0,
+      "timestamp_hms": "00:09:32",
+      "frame_number": 34320,
+      "reasons": [
+        "scene_change(diff=26.9)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 7,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_007_00-12-52.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_007_00-12-52.jpg",
+      "timestamp_sec": 772.0,
+      "timestamp_hms": "00:12:52",
+      "frame_number": 46320,
+      "reasons": [
+        "scene_change(diff=24.6)",
+        "periodic_interval"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 8,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_008_00-18-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_008_00-18-16.jpg",
+      "timestamp_sec": 1096.0,
+      "timestamp_hms": "00:18:16",
+      "frame_number": 65760,
+      "reasons": [
+        "scene_change(diff=31.1)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 9,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_009_00-18-32.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_009_00-18-32.jpg",
+      "timestamp_sec": 1112.0,
+      "timestamp_hms": "00:18:32",
+      "frame_number": 66720,
+      "reasons": [
+        "scene_change(diff=33.2)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 10,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_010_00-18-52.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_010_00-18-52.jpg",
+      "timestamp_sec": 1132.0,
+      "timestamp_hms": "00:18:52",
+      "frame_number": 67920,
+      "reasons": [
+        "scene_change(diff=32.6)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 11,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_011_00-19-24.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_011_00-19-24.jpg",
+      "timestamp_sec": 1164.0,
+      "timestamp_hms": "00:19:24",
+      "frame_number": 69840,
+      "reasons": [
+        "scene_change(diff=30.9)",
+        "transcript_trigger:hour"
+      ],
+      "transcript_context": "Now, once you have kept this, go to one hour time."
+    },
+    {
+      "index": 12,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_012_00-24-48.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_012_00-24-48.jpg",
+      "timestamp_sec": 1488.0,
+      "timestamp_hms": "00:24:48",
+      "frame_number": 89280,
+      "reasons": [
+        "scene_change(diff=21.1)",
+        "transcript_trigger:square"
+      ],
+      "transcript_context": "Now, as of now, concentrate only on the square."
+    },
+    {
+      "index": 13,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_013_00-26-52.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_013_00-26-52.jpg",
+      "timestamp_sec": 1612.0,
+      "timestamp_hms": "00:26:52",
+      "frame_number": 96720,
+      "reasons": [
+        "scene_change(diff=20.1)",
+        "transcript_trigger:target"
+      ],
+      "transcript_context": "The targets are first one is 576. The second target is 729."
+    },
+    {
+      "index": 14,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_014_00-33-36.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_014_00-33-36.jpg",
+      "timestamp_sec": 2016.0,
+      "timestamp_hms": "00:33:36",
+      "frame_number": 120960,
+      "reasons": [
+        "scene_change(diff=20.9)",
+        "transcript_trigger:chart"
+      ],
+      "transcript_context": "you need to mark this number in your chart. If this number is getting old, we"
+    },
+    {
+      "index": 15,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_015_00-35-28.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_015_00-35-28.jpg",
+      "timestamp_sec": 2128.0,
+      "timestamp_hms": "00:35:28",
+      "frame_number": 127680,
+      "reasons": [
+        "scene_change(diff=24.6)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 16,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_016_00-40-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_016_00-40-20.jpg",
+      "timestamp_sec": 2420.0,
+      "timestamp_hms": "00:40:20",
+      "frame_number": 145200,
+      "reasons": [
+        "scene_change(diff=21.1)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 17,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_017_00-43-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_017_00-43-20.jpg",
+      "timestamp_sec": 2600.0,
+      "timestamp_hms": "00:43:20",
+      "frame_number": 156000,
+      "reasons": [
+        "scene_change(diff=24.0)",
+        "transcript_trigger:strike"
+      ],
+      "transcript_context": "Now, let's go to the aggressive strike price."
+    },
+    {
+      "index": 18,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_018_00-50-12.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_018_00-50-12.jpg",
+      "timestamp_sec": 3012.0,
+      "timestamp_hms": "00:50:12",
+      "frame_number": 180720,
+      "reasons": [
+        "scene_change(diff=20.0)",
+        "transcript_trigger:strike"
+      ],
+      "transcript_context": "So 25059, so which strike price we can take?"
+    },
+    {
+      "index": 19,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_019_00-53-36.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_019_00-53-36.jpg",
+      "timestamp_sec": 3216.0,
+      "timestamp_hms": "00:53:36",
+      "frame_number": 192960,
+      "reasons": [
+        "scene_change(diff=23.6)",
+        "transcript_trigger:strike"
+      ],
+      "transcript_context": "When you are selecting the strike price you need to know whether you need to be"
+    },
+    {
+      "index": 20,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_020_00-57-00.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_020_00-57-00.jpg",
+      "timestamp_sec": 3420.0,
+      "timestamp_hms": "00:57:00",
+      "frame_number": 205200,
+      "reasons": [
+        "scene_change(diff=27.2)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 21,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_021_00-59-00.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_021_00-59-00.jpg",
+      "timestamp_sec": 3540.0,
+      "timestamp_hms": "00:59:00",
+      "frame_number": 212400,
+      "reasons": [
+        "scene_change(diff=23.1)",
+        "transcript_trigger:strike"
+      ],
+      "transcript_context": "Then you will get all your strike price to trade."
+    },
+    {
+      "index": 22,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_022_01-01-04.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_022_01-01-04.jpg",
+      "timestamp_sec": 3664.0,
+      "timestamp_hms": "01:01:04",
+      "frame_number": 219840,
+      "reasons": [
+        "scene_change(diff=28.7)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 23,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_023_01-02-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_023_01-02-20.jpg",
+      "timestamp_sec": 3740.0,
+      "timestamp_hms": "01:02:20",
+      "frame_number": 224400,
+      "reasons": [
+        "scene_change(diff=25.9)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 24,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_024_01-03-12.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_024_01-03-12.jpg",
+      "timestamp_sec": 3792.0,
+      "timestamp_hms": "01:03:12",
+      "frame_number": 227520,
+      "reasons": [
+        "scene_change(diff=29.7)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 25,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_025_01-04-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_025_01-04-20.jpg",
+      "timestamp_sec": 3860.0,
+      "timestamp_hms": "01:04:20",
+      "frame_number": 231600,
+      "reasons": [
+        "scene_change(diff=30.0)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 26,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_026_01-04-48.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_026_01-04-48.jpg",
+      "timestamp_sec": 3888.0,
+      "timestamp_hms": "01:04:48",
+      "frame_number": 233280,
+      "reasons": [
+        "scene_change(diff=31.6)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 27,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_027_01-05-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_027_01-05-08.jpg",
+      "timestamp_sec": 3908.0,
+      "timestamp_hms": "01:05:08",
+      "frame_number": 234480,
+      "reasons": [
+        "scene_change(diff=110.9)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 28,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_028_01-05-36.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_028_01-05-36.jpg",
+      "timestamp_sec": 3936.0,
+      "timestamp_hms": "01:05:36",
+      "frame_number": 236160,
+      "reasons": [
+        "scene_change(diff=15.0)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 29,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_029_01-07-28.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_029_01-07-28.jpg",
+      "timestamp_sec": 4048.0,
+      "timestamp_hms": "01:07:28",
+      "frame_number": 242880,
+      "reasons": [
+        "scene_change(diff=25.8)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 30,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_030_01-08-12.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_030_01-08-12.jpg",
+      "timestamp_sec": 4092.0,
+      "timestamp_hms": "01:08:12",
+      "frame_number": 245520,
+      "reasons": [
+        "scene_change(diff=29.5)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 31,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_031_01-09-52.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_031_01-09-52.jpg",
+      "timestamp_sec": 4192.0,
+      "timestamp_hms": "01:09:52",
+      "frame_number": 251520,
+      "reasons": [
+        "scene_change(diff=25.7)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 32,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_032_01-10-56.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_032_01-10-56.jpg",
+      "timestamp_sec": 4256.0,
+      "timestamp_hms": "01:10:56",
+      "frame_number": 255360,
+      "reasons": [
+        "scene_change(diff=26.0)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 33,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_033_01-11-36.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_033_01-11-36.jpg",
+      "timestamp_sec": 4296.0,
+      "timestamp_hms": "01:11:36",
+      "frame_number": 257760,
+      "reasons": [
+        "scene_change(diff=32.0)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 34,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_034_01-11-52.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_034_01-11-52.jpg",
+      "timestamp_sec": 4312.0,
+      "timestamp_hms": "01:11:52",
+      "frame_number": 258720,
+      "reasons": [
+        "scene_change(diff=30.7)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 35,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_035_01-12-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_035_01-12-08.jpg",
+      "timestamp_sec": 4328.0,
+      "timestamp_hms": "01:12:08",
+      "frame_number": 259680,
+      "reasons": [
+        "scene_change(diff=53.5)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 36,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_036_01-13-12.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_036_01-13-12.jpg",
+      "timestamp_sec": 4392.0,
+      "timestamp_hms": "01:13:12",
+      "frame_number": 263520,
+      "reasons": [
+        "scene_change(diff=20.4)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 37,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_037_01-15-52.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_037_01-15-52.jpg",
+      "timestamp_sec": 4552.0,
+      "timestamp_hms": "01:15:52",
+      "frame_number": 273120,
+      "reasons": [
+        "scene_change(diff=33.1)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 38,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_038_01-16-12.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_038_01-16-12.jpg",
+      "timestamp_sec": 4572.0,
+      "timestamp_hms": "01:16:12",
+      "frame_number": 274320,
+      "reasons": [
+        "scene_change(diff=33.2)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 39,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_039_01-16-28.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_039_01-16-28.jpg",
+      "timestamp_sec": 4588.0,
+      "timestamp_hms": "01:16:28",
+      "frame_number": 275280,
+      "reasons": [
+        "scene_change(diff=29.3)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 40,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_040_01-17-04.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_040_01-17-04.jpg",
+      "timestamp_sec": 4624.0,
+      "timestamp_hms": "01:17:04",
+      "frame_number": 277440,
+      "reasons": [
+        "scene_change(diff=19.3)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 41,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_041_01-23-44.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_041_01-23-44.jpg",
+      "timestamp_sec": 5024.0,
+      "timestamp_hms": "01:23:44",
+      "frame_number": 301440,
+      "reasons": [
+        "scene_change(diff=104.0)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 42,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_042_01-24-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_042_01-24-08.jpg",
+      "timestamp_sec": 5048.0,
+      "timestamp_hms": "01:24:08",
+      "frame_number": 302880,
+      "reasons": [
+        "scene_change(diff=11.5)",
+        "transcript_trigger:candle,magical"
+      ],
+      "transcript_context": "I am just giving the number. Magical candle."
+    },
+    {
+      "index": 43,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_043_01-26-00.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_043_01-26-00.jpg",
+      "timestamp_sec": 5160.0,
+      "timestamp_hms": "01:26:00",
+      "frame_number": 309600,
+      "reasons": [
+        "scene_change(diff=11.7)",
+        "transcript_trigger:example"
+      ],
+      "transcript_context": "Wait, wait, wait. I will show you one more example. Watch this."
+    },
+    {
+      "index": 44,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_044_01-26-44.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_044_01-26-44.jpg",
+      "timestamp_sec": 5204.0,
+      "timestamp_hms": "01:26:44",
+      "frame_number": 312240,
+      "reasons": [
+        "scene_change(diff=33.2)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 45,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_045_01-27-04.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_045_01-27-04.jpg",
+      "timestamp_sec": 5224.0,
+      "timestamp_hms": "01:27:04",
+      "frame_number": 313440,
+      "reasons": [
+        "scene_change(diff=15.2)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 46,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_046_01-29-56.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_046_01-29-56.jpg",
+      "timestamp_sec": 5396.0,
+      "timestamp_hms": "01:29:56",
+      "frame_number": 323760,
+      "reasons": [
+        "scene_change(diff=11.4)",
+        "transcript_trigger:lot"
+      ],
+      "transcript_context": "Right. Sir, the lot size will be 3? Of course,"
+    },
+    {
+      "index": 47,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_047_01-31-12.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_047_01-31-12.jpg",
+      "timestamp_sec": 5472.0,
+      "timestamp_hms": "01:31:12",
+      "frame_number": 328320,
+      "reasons": [
+        "scene_change(diff=112.2)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 48,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_048_01-31-28.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_048_01-31-28.jpg",
+      "timestamp_sec": 5488.0,
+      "timestamp_hms": "01:31:28",
+      "frame_number": 329280,
+      "reasons": [
+        "scene_change(diff=84.4)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 49,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_049_01-32-00.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_049_01-32-00.jpg",
+      "timestamp_sec": 5520.0,
+      "timestamp_hms": "01:32:00",
+      "frame_number": 331200,
+      "reasons": [
+        "scene_change(diff=84.5)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 50,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_050_01-33-20.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_050_01-33-20.jpg",
+      "timestamp_sec": 5600.0,
+      "timestamp_hms": "01:33:20",
+      "frame_number": 336000,
+      "reasons": [
+        "scene_change(diff=44.3)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 51,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_051_01-33-44.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_051_01-33-44.jpg",
+      "timestamp_sec": 5624.0,
+      "timestamp_hms": "01:33:44",
+      "frame_number": 337440,
+      "reasons": [
+        "scene_change(diff=21.7)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 52,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_052_01-35-44.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_052_01-35-44.jpg",
+      "timestamp_sec": 5744.0,
+      "timestamp_hms": "01:35:44",
+      "frame_number": 344640,
+      "reasons": [
+        "scene_change(diff=20.1)",
+        "transcript_trigger:stop loss"
+      ],
+      "transcript_context": "If you buy at 1296, where is my stop loss?"
+    },
+    {
+      "index": 53,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_053_01-37-44.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_053_01-37-44.jpg",
+      "timestamp_sec": 5864.0,
+      "timestamp_hms": "01:37:44",
+      "frame_number": 351840,
+      "reasons": [
+        "scene_change(diff=21.6)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 54,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_054_01-39-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_054_01-39-08.jpg",
+      "timestamp_sec": 5948.0,
+      "timestamp_hms": "01:39:08",
+      "frame_number": 356880,
+      "reasons": [
+        "scene_change(diff=54.7)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 55,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_055_01-40-28.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_055_01-40-28.jpg",
+      "timestamp_sec": 6028.0,
+      "timestamp_hms": "01:40:28",
+      "frame_number": 361680,
+      "reasons": [
+        "scene_change(diff=29.7)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 56,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_056_01-41-16.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_056_01-41-16.jpg",
+      "timestamp_sec": 6076.0,
+      "timestamp_hms": "01:41:16",
+      "frame_number": 364560,
+      "reasons": [
+        "scene_change(diff=28.1)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 57,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_057_01-42-08.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_057_01-42-08.jpg",
+      "timestamp_sec": 6128.0,
+      "timestamp_hms": "01:42:08",
+      "frame_number": 367680,
+      "reasons": [
+        "scene_change(diff=30.3)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 58,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_058_01-42-24.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_058_01-42-24.jpg",
+      "timestamp_sec": 6144.0,
+      "timestamp_hms": "01:42:24",
+      "frame_number": 368640,
+      "reasons": [
+        "scene_change(diff=32.8)",
+        "transcript_trigger:vix"
+      ],
+      "transcript_context": "Let it go to the VIX actually."
+    },
+    {
+      "index": 59,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_059_01-42-48.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_059_01-42-48.jpg",
+      "timestamp_sec": 6168.0,
+      "timestamp_hms": "01:42:48",
+      "frame_number": 370080,
+      "reasons": [
+        "scene_change(diff=30.6)"
+      ],
+      "transcript_context": ""
+    },
+    {
+      "index": 60,
+      "video": "Session_9_options_part1.mp4",
+      "filename": "frame_060_01-44-28.jpg",
+      "path": "/home/bpsurya96/projects/Option_trading/lecture_videos/analysis/extracted_frames/Session_9_options_part1/frame_060_01-44-28.jpg",
+      "timestamp_sec": 6268.0,
+      "timestamp_hms": "01:44:28",
+      "frame_number": 376080,
+      "reasons": [
+        "scene_change(diff=30.5)"
+      ],
+      "transcript_context": ""
+    }
+  ]
+}

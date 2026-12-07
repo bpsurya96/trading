@@ -1,0 +1,266 @@
+{
+  "video": "Session_11_Combo.mp4",
+  "model": "qwen2.5vl:7b",
+  "total_extracted_frames": 60,
+  "frames_analyzed": 18,
+  "frames": [
+    {
+      "index": 3,
+      "filename": "frame_003_00-00-44.jpg",
+      "timestamp_sec": 44.0,
+      "timestamp_hms": "00:00:44",
+      "frame_number": 2640,
+      "reasons": [
+        "scene_change(diff=201.2)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "Now, let's say we are going to trade this candle, which is yesterday's candle.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 51.73,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY 50 Index - 1D - NSE\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: The chart shows a horizontal line at 24,383.60, which appears to be a support level. There are no other visible price levels, drawings, stop-loss (SL) levels, or target levels.\n5. Trade Setup / Pattern / On-Screen Text: The chart shows a series of candlesticks with a downward trend. There are buy and sell signals visible at the top of the chart. The text \"FS: FREE FROM EMOTIONS\" is also visible at the bottom of the chart."
+    },
+    {
+      "index": 5,
+      "filename": "frame_005_00-02-16.jpg",
+      "timestamp_sec": 136.0,
+      "timestamp_hms": "00:02:16",
+      "frame_number": 8160,
+      "reasons": [
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "Now this is the first candle, where is the first candle?",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 17.55,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY 50 Index - 5 - NSE (5-minute timeframe)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the screenshot.\n5. Trade Setup / Pattern / On-Screen Text: The chart shows a price range with some candlestick patterns. There are buy and sell signals visible at the top of the chart. The on-screen text indicates that the meeting is being recorded and the AI Companion is on. There are also some watchlist symbols and their last prices on the right side of the screen."
+    },
+    {
+      "index": 8,
+      "filename": "frame_008_00-03-24.jpg",
+      "timestamp_sec": 204.0,
+      "timestamp_hms": "00:03:24",
+      "frame_number": 12240,
+      "reasons": [
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "The next candle is this candle.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 28.24,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: NIFTY, 5m\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - Horizontal lines at 24,366.70, 24,370.15, 24,401.10\n   - Blue horizontal line at 24,370.15\n   - Red horizontal line at 24,366.70\n5. Trade Setup / Pattern / On-Screen Text: \n   - The chart shows a candlestick pattern with various candlesticks.\n   - There are annotations and labels indicating price levels and potential support/resistance levels.\n   - On-screen text includes \"This meeting is being recorded and AI Companion is on.\" and \"Fortune Signals-v3 With FSB 20,069 20,039 20,073 20,369 44,444 44,444 false 0900-0930\"."
+    },
+    {
+      "index": 13,
+      "filename": "frame_013_00-08-00.jpg",
+      "timestamp_sec": 480.0,
+      "timestamp_hms": "00:08:00",
+      "frame_number": 28800,
+      "reasons": [
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "Normally in index, normally in index, you will not get non decimal candle, not more",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 14.11,
+      "analysis": "1. Screen Type: Excel\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: The text \"NIFTY\", \"BANK NIFTY\", \"FINNIFTY\", \"DIXON\", and \"AMBER\" are visible, along with \"Intraday TC\" and some numbers. There is also a handwritten note saying \"Combo\" with an arrow pointing to the numbers."
+    },
+    {
+      "index": 15,
+      "filename": "frame_015_00-09-56.jpg",
+      "timestamp_sec": 596.0,
+      "timestamp_hms": "00:09:56",
+      "frame_number": 35760,
+      "reasons": [
+        "transcript_trigger:example"
+      ],
+      "transcript_context": "Now for example, let's take Dixen. Now Dixen, what is the opening price on this day?",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 10.34,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: Dixon Technologies (India) Ltd. - 1D - NSE\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: \"SELL\" and \"BUY\" signals are visible."
+    },
+    {
+      "index": 18,
+      "filename": "frame_018_00-14-04.jpg",
+      "timestamp_sec": 844.0,
+      "timestamp_hms": "00:14:04",
+      "frame_number": 50640,
+      "reasons": [
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "If I trade 16 candle, every 16th candle, okay, now I will go to the Dixson. I will go to 5 minutes.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 17.37,
+      "analysis": "1. Screen Type: Excel\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: The text visible includes \"NIFTY\", \"Intraday TC\", \"BANK NIFTY\", \"FINNIFTY\", \"DIXON\", and \"AMBER\". There are also numerical values and some text indicating \"Intraday TC\" and \"36\", \"34\", \"44\", \"16\", \"33\", and \"27\". The formula in cell C16 is \"=SUM(D16:L16)\"."
+    },
+    {
+      "index": 21,
+      "filename": "frame_021_00-16-28.jpg",
+      "timestamp_sec": 988.0,
+      "timestamp_hms": "00:16:28",
+      "frame_number": 59280,
+      "reasons": [
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "So now, try to trade this particular candle. Again, you know how to trade the candle.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 27.42,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: Dixon Technologies (India) Ltd. - 5 + NSE (5-minute timeframe)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: A blue horizontal line at 14,532 and a red horizontal line at 14,500 are visible. There are no visible stop-loss (SL) or target levels.\n5. Trade Setup / Pattern / On-Screen Text: The chart shows a sell signal at 14,049 and a buy signal at 14,049. There are annotations indicating a 32-bar, 2-hour 40-minute period with a volume of 195.39K. The text \"Fortune Signals-v3 With FSB 20,069 20,039 20,693 20,369 44,444 44,444 false 0900-0930\" is also visible."
+    },
+    {
+      "index": 25,
+      "filename": "frame_025_00-20-20.jpg",
+      "timestamp_sec": 1220.0,
+      "timestamp_hms": "00:20:20",
+      "frame_number": 73200,
+      "reasons": [
+        "scene_change(diff=11.8)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "So, now what was the opening price? 4103360, 4103, 4103, 4103.360. Now 17th candle.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 14.14,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: XAUUSD (Gold Spot / U.S. Dollar) - 1D (Daily)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the screenshot.\n5. Trade Setup / Pattern / On-Screen Text: The chart shows a daily price action with candlesticks. There are no visible buy/sell signals, arrows, annotations, or on-screen text indicating specific trade setups or patterns."
+    },
+    {
+      "index": 28,
+      "filename": "frame_028_00-22-08.jpg",
+      "timestamp_sec": 1328.0,
+      "timestamp_hms": "00:22:08",
+      "frame_number": 79680,
+      "reasons": [
+        "transcript_trigger:candle,chart"
+      ],
+      "transcript_context": "It's 15 minutes chart sir. Oh, sorry boss. Okay. This is my first candle.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 13.26,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: XAUUSD (Gold Spot / U.S. Dollar) - 15m\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the screenshot.\n5. Trade Setup / Pattern / On-Screen Text: The chart shows a price movement with candlesticks. There are no visible buy/sell signals, arrows, annotations, or on-screen text indicating trade setups or patterns."
+    },
+    {
+      "index": 32,
+      "filename": "frame_032_00-26-28.jpg",
+      "timestamp_sec": 1588.0,
+      "timestamp_hms": "00:26:28",
+      "frame_number": 95280,
+      "reasons": [
+        "transcript_trigger:stop loss"
+      ],
+      "transcript_context": "got hit. Then again, I need to go short. My stop loss is the recent time. That's",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 15.75,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: XAUUSD / 5m (5-minute timeframe)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - Blue horizontal line at 4,057.425\n   - Red horizontal line at 4,054.738\n   - Yellow vertical line at 16:15\n5. Trade Setup / Pattern / On-Screen Text: \n   - No clear buy/sell signals, arrows, or annotations are visible in the screenshot."
+    },
+    {
+      "index": 35,
+      "filename": "frame_035_00-27-48.jpg",
+      "timestamp_sec": 1668.0,
+      "timestamp_hms": "00:27:48",
+      "frame_number": 100080,
+      "reasons": [
+        "transcript_trigger:pob,target"
+      ],
+      "transcript_context": "Always try for one time. Okay, okay. Tejas. Thank you, sir. Tejas. Sir, target? POB.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 8.2,
+      "analysis": "1. Screen Type: Excel\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Not visible"
+    },
+    {
+      "index": 40,
+      "filename": "frame_040_00-30-20.jpg",
+      "timestamp_sec": 1820.0,
+      "timestamp_hms": "00:30:20",
+      "frame_number": 109200,
+      "reasons": [
+        "scene_change(diff=203.0)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "24, 316.45, if we added, we got one candle.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 11.06,
+      "analysis": "1. Screen Type: Slide\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Daily forecast from 31st July, various stock indices and their high and low ranges for different time periods, and specific trading advice for the week and upcoming days."
+    },
+    {
+      "index": 41,
+      "filename": "frame_041_00-32-48.jpg",
+      "timestamp_sec": 1968.0,
+      "timestamp_hms": "00:32:48",
+      "frame_number": 118080,
+      "reasons": [
+        "scene_change(diff=100.7)",
+        "transcript_trigger:timing"
+      ],
+      "transcript_context": "That is actually combination timing, which I am going to teach you after this.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 10.79,
+      "analysis": "1. Screen Type: Slide\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Daily forecast from 31st July. Contains information about astro events, stock ranges, and trading advice for specific stocks and indices."
+    },
+    {
+      "index": 45,
+      "filename": "frame_045_00-36-56.jpg",
+      "timestamp_sec": 2216.0,
+      "timestamp_hms": "00:36:56",
+      "frame_number": 132960,
+      "reasons": [
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "Sir, the predominant candle we are choosing is like the decimal one, isn't it?",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 25.62,
+      "analysis": "1. Screen Type: Excel\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: The text includes \"NIFTY\", \"Intraday TC\", \"BANK NIFTY\", \"FINNIFTY\", \"DIXON\", and \"GOLD\". There are also numbers and labels such as \"24361\", \"24361.45\", \"59967\", \"59967.00\", \"69289\", \"69289.37\", \"14335\", \"14335.00\", and \"4103\". There is a handwritten annotation in the middle of the sheet with a circle and some symbols."
+    },
+    {
+      "index": 50,
+      "filename": "frame_050_00-42-40.jpg",
+      "timestamp_sec": 2560.0,
+      "timestamp_hms": "00:42:40",
+      "frame_number": 153600,
+      "reasons": [
+        "scene_change(diff=12.7)",
+        "transcript_trigger:excel"
+      ],
+      "transcript_context": "The date is already here, madam. I am going to share this excel sheet, madam, don't worry.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 15.09,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: BANKNIFTY, 5m\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the screenshot.\n5. Trade Setup / Pattern / On-Screen Text: The chart shows a \"SELL\" signal at 57,264.85 and a \"BUY\" signal at 57,255.80. There are also some annotations and a watchlist on the right side of the screen."
+    },
+    {
+      "index": 54,
+      "filename": "frame_054_00-45-44.jpg",
+      "timestamp_sec": 2744.0,
+      "timestamp_hms": "00:45:44",
+      "frame_number": 164640,
+      "reasons": [
+        "transcript_trigger:nifty"
+      ],
+      "transcript_context": "The old date I have given for gold, the old date I have given for Nifty.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 18.13,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: XAUUSD (Gold Spot) - 1D (Daily)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: \n   - A horizontal line is drawn at approximately 4,045.165.\n   - A horizontal line is drawn at approximately 3,718.846.\n5. Trade Setup / Pattern / On-Screen Text: \n   - The chart shows a price action with a trend line drawn from the bottom left to the top right.\n   - There are no visible buy/sell signals, arrows, annotations, or slide/table text in the screenshot."
+    },
+    {
+      "index": 55,
+      "filename": "frame_055_00-46-00.jpg",
+      "timestamp_sec": 2760.0,
+      "timestamp_hms": "00:46:00",
+      "frame_number": 165600,
+      "reasons": [
+        "scene_change(diff=12.2)",
+        "transcript_trigger:candle"
+      ],
+      "transcript_context": "Now this is the mother candle for gold and you can use it for your entire life.",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 15.24,
+      "analysis": "1. Screen Type: TradingView chart\n2. Instrument & Timeframe: XAUUSD (Gold Spot / U.S. Dollar - 1D)\n3. Indicators & Settings: Not visible in the screenshot.\n4. Key Price Levels / Drawings / SL / Targets: Not visible in the screenshot.\n5. Trade Setup / Pattern / On-Screen Text: The chart shows a price movement with a sell signal at 4,043.960 and a buy signal at 4,046.370. There are no visible annotations or on-screen text indicating specific trade setups or patterns."
+    },
+    {
+      "index": 58,
+      "filename": "frame_058_00-47-40.jpg",
+      "timestamp_sec": 2860.0,
+      "timestamp_hms": "00:47:40",
+      "frame_number": 171600,
+      "reasons": [
+        "scene_change(diff=116.8)"
+      ],
+      "transcript_context": "",
+      "model": "qwen2.5vl:7b",
+      "inference_sec": 8.25,
+      "analysis": "1. Screen Type: Video call\n2. Instrument & Timeframe: Not visible\n3. Indicators & Settings: Not visible\n4. Key Price Levels / Drawings / SL / Targets: Not visible\n5. Trade Setup / Pattern / On-Screen Text: Not visible"
+    }
+  ]
+}

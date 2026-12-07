@@ -1,0 +1,1661 @@
+# Transcript: Session_9_options_part1.mp4
+# Detected Language: en (verified; low-conf non-ASCII chunks re-decoded as en)
+# Model: faster-whisper medium (cuda, int8_float16)
+
+[00:00:00 -> 00:00:01] What do you learn?
+[00:00:01 -> 00:00:03] So, please allow me to talk for two minutes.
+[00:00:03 -> 00:00:04] Of course.
+[00:00:04 -> 00:00:07] I manually done without knowing anything.
+[00:00:07 -> 00:00:08] Okay.
+[00:00:08 -> 00:00:11] Options, you know, is what, you know, we have learnt, you know.
+[00:00:11 -> 00:00:12] I can adjust.
+[00:00:12 -> 00:00:13] Basis.
+[00:00:13 -> 00:00:17] 95, they will take the option course for three days.
+[00:00:17 -> 00:00:20] After you come out, you do not know which one to apply and you will be literally
+[00:00:20 -> 00:00:24] confused and finally, you know, you will end up in loss.
+[00:00:24 -> 00:00:30] So, now we are not going to talk about any of those and especially option chain.
+[00:00:30 -> 00:00:34] We do not want chain at all.
+[00:00:34 -> 00:00:35] We do not need chain.
+[00:00:35 -> 00:00:38] I never seen option chain analysis in my life.
+[00:00:38 -> 00:00:45] Believe me, many people told me that, sir, you need to learn these strategies like
+[00:00:45 -> 00:00:49] bull spread, back spread, you know, whatever spread which is there in the market, you
+[00:00:49 -> 00:00:50] need to learn.
+[00:00:50 -> 00:00:51] So, honestly, I tried.
+[00:00:51 -> 00:00:52] Honestly, I tried.
+[00:00:52 -> 00:00:53] I joined the course also.
+[00:00:53 -> 00:00:59] But believe me, after 30 minutes, I said, this is not my cup of tea.
+[00:00:59 -> 00:01:00] So, I left it.
+[00:01:00 -> 00:01:06] But the gentleman who taught us is a is very good, but I am not able to understand anything
+[00:01:06 -> 00:01:08] and it is too complicated.
+[00:01:08 -> 00:01:13] So, I do not need to complicate things when it comes to the market.
+[00:01:13 -> 00:01:16] Make it easy so that, you know, we can trade and make money.
+[00:01:16 -> 00:01:17] No, it will give loss.
+[00:01:17 -> 00:01:19] I am not telling no to it.
+[00:01:19 -> 00:01:23] But at least we know the direction and we know where it is going to go.
+[00:01:23 -> 00:01:25] So that I understood very clearly.
+[00:01:25 -> 00:01:30] So I left all these kind of, you know, jargons which was used in the options,
+[00:01:30 -> 00:01:33] you know, market or option course and all that.
+[00:01:33 -> 00:01:35] Mine is very, very simple.
+[00:01:35 -> 00:01:38] Even a nine year old kid can trade option.
+[00:01:38 -> 00:01:40] And that is what you are going to learn.
+[00:01:40 -> 00:01:41] Okay.
+[00:01:41 -> 00:01:42] Now let us go to the something.
+[00:01:42 -> 00:01:43] Something, some noise is coming.
+[00:01:43 -> 00:01:44] I do not know.
+[00:01:44 -> 00:01:45] Okay.
+[00:01:45 -> 00:01:46] Right.
+[00:01:46 -> 00:02:02] Now, first and foremost, we need to know when the market is going to trend.
+[00:02:04 -> 00:02:08] While we are not an option writer, we will go to the option writer later.
+[00:02:08 -> 00:02:13] But predominantly, if you say that there are more than 150 people on the webinar,
+[00:02:13 -> 00:02:19] 95% are option buyers.
+[00:02:19 -> 00:02:20] Okay.
+[00:02:20 -> 00:02:25] Because option sellers very few and you need a bigger capital.
+[00:02:25 -> 00:02:28] So that is why most of the people, they do not go for option selling, they go
+[00:02:28 -> 00:02:30] for option buying only.
+[00:02:30 -> 00:02:34] But fortunately, option selling will be more profitable than option buying.
+[00:02:34 -> 00:02:36] I am not telling no to it.
+[00:02:36 -> 00:02:43] But we are going to work on this, how to make money in option buying.
+[00:02:43 -> 00:02:44] Okay.
+[00:02:44 -> 00:02:45] No.
+[00:02:45 -> 00:02:50] For that, first we need to know when the market is going to expand.
+[00:02:50 -> 00:02:55] Because if the market is going to trade within this range, the option buyer will
+[00:02:55 -> 00:02:56] not make money.
+[00:02:56 -> 00:02:59] Yes or no?
+[00:02:59 -> 00:03:01] The option sellers will make money.
+[00:03:01 -> 00:03:02] Yes, sir.
+[00:03:02 -> 00:03:03] Yes, sir.
+[00:03:03 -> 00:03:04] Yes.
+[00:03:04 -> 00:03:05] Options.
+[00:03:05 -> 00:03:06] Buyers will make money only above here.
+[00:03:06 -> 00:03:07] Correct.
+[00:03:07 -> 00:03:08] Correct.
+[00:03:08 -> 00:03:12] So, we need to understand when the market is going to trade.
+[00:03:12 -> 00:03:15] Now, let us talk about index first.
+[00:03:15 -> 00:03:16] Okay.
+[00:03:16 -> 00:03:20] Now, this is a very simple calculation, nothing, you know, jargon here.
+[00:03:20 -> 00:03:27] First, what you need to do, this is the yearly closing of Nifty, yearly.
+[00:03:27 -> 00:03:32] For example, December 31st, 2025, market ended at 26,130.
+[00:03:32 -> 00:03:36] So, I am taking that number.
+[00:03:36 -> 00:03:48] On that day, what was the Wix closing, India Wix, which is 9.475, then number of days
+[00:03:48 -> 00:03:59] in a year, then square root of B, which is nothing but square root of 365, which
+[00:03:59 -> 00:04:07] is 19, then A divided by C, which is 0.5.
+[00:04:10 -> 00:04:17] Now, this 0.5 will be multiplied with this number, the closing price of the yearly number,
+[00:04:17 -> 00:04:22] then you will get one number here.
+[00:04:22 -> 00:04:24] Why this number is important?
+[00:04:24 -> 00:04:32] So, whenever, this is on a daily closing basis, whenever the Nifty is going to trade
+[00:04:32 -> 00:04:48] within 130 points, for consecutive two days or three days, the market is going to expand.
+[00:04:48 -> 00:04:53] First we need to understand when it is going to expand, for that we are doing this simple
+[00:04:53 -> 00:04:54] rule.
+[00:04:54 -> 00:05:00] Again, when it comes to Bank Nifty, yearly closing, yearly Wix, 365 days, square root
+[00:05:00 -> 00:05:02] of 365, and then you will get this number.
+[00:05:02 -> 00:05:10] Whenever Bank Nifty is going to trade within 300 points, continuously for two days or three
+[00:05:10 -> 00:05:14] days, the fourth day will be explosion.
+[00:05:14 -> 00:05:20] So, you can capture the explosion rather than trading within that 300 points.
+[00:05:20 -> 00:05:23] Now, let us go to the chart and we will see this.
+[00:05:23 -> 00:05:27] Now, let us go to daily.
+[00:05:27 -> 00:05:39] Now, let us take this recent one.
+[00:05:39 -> 00:05:45] So, now if you take this iron low, more or less it is within 130 points.
+[00:05:45 -> 00:05:52] Then again if you go and see here, this is much bigger, you know, it is 200 points
+[00:05:52 -> 00:05:56] move and again if you see here, it is again 130 points.
+[00:05:56 -> 00:06:03] So, if you are going to see within that 130 points in three days time frame, minimum
+[00:06:03 -> 00:06:06] two days, the market is going to burst.
+[00:06:06 -> 00:06:14] Again, if you see on the top side, if you check here, the high and low, it is more
+[00:06:14 -> 00:06:16] or less within 150 points.
+[00:06:16 -> 00:06:21] Again, this is not 150 points, it is 200 points and again if you go and see here,
+[00:06:21 -> 00:06:24] it is 150 points or 130 points.
+[00:06:24 -> 00:06:28] So, if that going to be there, then possibility of an expansion.
+[00:06:28 -> 00:06:37] So, first we are figuring out when the market is going to expand.
+[00:06:37 -> 00:06:43] You can go and apply anywhere, you will get that, you know, momentum after the third
+[00:06:43 -> 00:06:46] day or exactly on the fourth day, you will get the momentum.
+[00:06:46 -> 00:06:51] The price is also converse and the price is also contracting.
+[00:06:51 -> 00:06:55] So, it has to expand and the expansion will be there.
+[00:06:55 -> 00:07:01] So, now first we need to understand when the market is going to expand so that we
+[00:07:01 -> 00:07:04] can go and trade that market.
+[00:07:04 -> 00:07:07] Okay, now next, how to select the strike price?
+[00:07:07 -> 00:07:13] Too much of confusion, too much of confusion, how to select the strike price?
+[00:07:13 -> 00:07:16] Now, I am going to teach you a very simple method.
+[00:07:16 -> 00:07:21] Even the 0-0 player or the people those who are having a smallest capital or
+[00:07:21 -> 00:07:27] the medium capital or the bigger capital, a simple calculation will do under.
+[00:07:27 -> 00:07:30] Yes, Naga Madam.
+[00:07:30 -> 00:07:33] Sir, this range will be applicable for the whole year.
+[00:07:33 -> 00:07:35] Entire year.
+[00:07:35 -> 00:07:40] And again we will calculate in end of 2026 for 2027.
+[00:07:40 -> 00:07:41] That's all.
+[00:07:41 -> 00:07:44] One minute work, one minute work your game is over for the entire year.
+[00:07:44 -> 00:07:46] Sir, will you be sharing this excel sheet?
+[00:07:46 -> 00:07:48] Yeah, yeah, of course.
+[00:07:48 -> 00:07:53] And sir, how many candles should I consider when I am counting these 130 points or 150?
+[00:07:53 -> 00:07:54] Maximum three.
+[00:07:54 -> 00:07:56] Maximum three, okay.
+[00:07:56 -> 00:08:01] And with the help of FS, we can see the trend which upper side, down side.
+[00:08:01 -> 00:08:02] That we will talk about later.
+[00:08:02 -> 00:08:03] Forget the FS now.
+[00:08:03 -> 00:08:05] Concentrate only on the numbers.
+[00:08:05 -> 00:08:06] Okay, sir.
+[00:08:06 -> 00:08:09] Okay, I will answer all your queries.
+[00:08:09 -> 00:08:10] Don't ask now.
+[00:08:10 -> 00:08:12] Just I finish that then I will come to you.
+[00:08:12 -> 00:08:13] Okay.
+[00:08:13 -> 00:08:15] Now, how to select the strike price?
+[00:08:15 -> 00:08:19] Very simple method.
+[00:08:19 -> 00:08:21] So, now what you need to do?
+[00:08:21 -> 00:08:26] This is for monthly and this is for weekly.
+[00:08:26 -> 00:08:28] That's all.
+[00:08:28 -> 00:08:31] Now, what you need to do?
+[00:08:31 -> 00:08:32] For example, this week.
+[00:08:32 -> 00:08:34] For example, we will take this week.
+[00:08:34 -> 00:08:37] How we are going to trade or how we are going to select the strike price?
+[00:08:37 -> 00:08:41] Now, the closing price of the week.
+[00:08:41 -> 00:08:43] What is the closing price of the week here?
+[00:08:43 -> 00:08:45] 24, 334.
+[00:08:45 -> 00:08:46] Correct.
+[00:08:46 -> 00:08:49] Yes or no?
+[00:08:49 -> 00:08:50] Yes, sir.
+[00:08:50 -> 00:08:51] Yes, sir.
+[00:08:51 -> 00:08:53] Please be with me or anybody be with me.
+[00:08:53 -> 00:08:54] Okay.
+[00:08:54 -> 00:08:55] 24, 334.
+[00:08:55 -> 00:08:59] Just come here and put 24, 334.
+[00:08:59 -> 00:09:00] That's all.
+[00:09:00 -> 00:09:03] Now, weekly expiry we have only Sensex.
+[00:09:03 -> 00:09:04] Okay.
+[00:09:04 -> 00:09:05] So, now let us go to Sensex.
+[00:09:05 -> 00:09:12] What is the weekly closing?
+[00:09:12 -> 00:09:13] 78, 151.
+[00:09:13 -> 00:09:14] Correct.
+[00:09:14 -> 00:09:15] Yes, sir.
+[00:09:15 -> 00:09:16] Yes, sir.
+[00:09:16 -> 00:09:17] I want to come here.
+[00:09:17 -> 00:09:18] 78, 151.
+[00:09:18 -> 00:09:23] Now, I know the strike price to trade.
+[00:09:23 -> 00:09:36] If you are having monthly, you need to.
+[00:09:36 -> 00:09:37] Yes, sir.
+[00:09:37 -> 00:09:40] Now.
+[00:09:40 -> 00:09:41] Yes, sir.
+[00:09:41 -> 00:09:43] Okay.
+[00:09:43 -> 00:09:45] So, now are you able to see my excel sheet?
+[00:09:45 -> 00:09:46] Yes, sir.
+[00:09:46 -> 00:09:47] Yes, sir.
+[00:09:47 -> 00:09:53] Now, I put my weekly closing number for Nifty and I put my weekly closing number
+[00:09:53 -> 00:09:54] for Sensex.
+[00:09:54 -> 00:09:58] So, now when it comes to monthly, you need to put the monthly closing price here.
+[00:09:58 -> 00:09:59] Understood?
+[00:10:00 -> 00:10:08] Yes sir. Yes sir. Done. Done. Now, how I am getting the strike price here? Very simple calculation.
+[00:10:09 -> 00:10:20] First, I divide this number by 2, I got this number. Then I divide this number by 10,
+[00:10:21 -> 00:10:30] I got this number. Then I divide this number by 2, I got this number. Then I divide this number
+[00:10:30 -> 00:10:36] by 2, I got this number. Any doubt in this? No sir. Sir, we have to write the steps?
+[00:10:36 -> 00:10:42] Yes sir. We will have to write the steps or? You don't need to write the step.
+[00:10:42 -> 00:10:46] Okay sir. Once I give this excel sheet, just put the closing price here. That's all. Your
+[00:10:46 -> 00:10:49] game is over. You don't need to do anything. Everything will get automatically updated.
+[00:10:50 -> 00:10:56] Okay sir. Sir, just one doubt. Any particular reason as to why we are taking these numbers,
+[00:10:57 -> 00:11:01] in terms of like divided by 2 and then 10 percent of it and then divided by 2 and then
+[00:11:01 -> 00:11:06] divided by 2 again? Because these numbers will match the option price.
+[00:11:07 -> 00:11:11] When I go to the option number, you will understand. I got it sir.
+[00:11:11 -> 00:11:17] Yes. Okay. Right. Now, what I am going to do, first I am going to add, no no keep quiet
+[00:11:17 -> 00:11:29] please. First, I am going to add this 608 plus 24334. I got this number. Then the 304
+[00:11:29 -> 00:11:35] plus this number, I got this number. Any doubt in this? So once again, once again.
+[00:11:36 -> 00:11:41] So now, you know how I got these numbers? Yes sir.
+[00:11:43 -> 00:11:49] Now, to get the strike price, I am doing two things. One, I am adding this 608 points with
+[00:11:49 -> 00:12:02] the closing price of 50. I got this number. Okay. Yes sir. Yes sir. Again, I am subtracting
+[00:12:02 -> 00:12:09] this number with this number. I got this number here. Yes sir. Yes sir. Yes sir. Now,
+[00:12:10 -> 00:12:16] next, again I am adding this number with this number to get this strike price. Got it? Yes
+[00:12:16 -> 00:12:22] sir. Yes sir. Again, I am minusing this number with this number, subtracting this number. So,
+[00:12:22 -> 00:12:29] I got this number. Understood. Any doubt in this? No sir. No sir. Now, we are going to
+[00:12:29 -> 00:12:35] trade within this strike price only. Now, which one is suitable for who? For example,
+[00:12:35 -> 00:12:41] if your capital is very very less and you don't want to buy the higher prices in option like
+[00:12:41 -> 00:12:51] 200, 300, 400, 500. We can't hear you sir. Again, light is connected. Yeah.
+[00:12:53 -> 00:13:00] Good. Then divide by 2, I got this number. Yeah. Yes sir. Right. Yes sir. The power has come now,
+[00:13:00 -> 00:13:03] so most probably there won't be any problem hereafter. So now, again I am telling,
+[00:13:04 -> 00:13:11] we are going to put the closing price here. The first one is divide by 2, I got this number.
+[00:13:11 -> 00:13:17] Then divide by 10, I got this number. Then divide by 2, I got this number. Then divide by
+[00:13:17 -> 00:13:23] 2, I got this number. So now, to get the strike price, first I am going to add this number to
+[00:13:23 -> 00:13:28] this number, I got this number. Then I am going to minus this same number with this number,
+[00:13:28 -> 00:13:36] I got this number. So now, when it comes to the conservative, I am adding this number with
+[00:13:36 -> 00:13:41] this number, I got this number. I am minusing this number with this number, I got this number.
+[00:13:41 -> 00:13:46] So now I have my strike price ready.
+[00:13:46 -> 00:13:56] The best option is to trade this strike price, which is ATM, always.
+[00:13:56 -> 00:14:07] It means if it is 24,334, you can go and trade 24,400 or 24,300.
+[00:14:07 -> 00:14:14] Now, this 24,334 is near to 24,400 or 300?
+[00:14:14 -> 00:14:15] 300.
+[00:14:15 -> 00:14:19] So our job is over.
+[00:14:19 -> 00:14:25] We need to trade only that 24,300 call or 24,300 put.
+[00:14:25 -> 00:14:30] Now coming to the aggressive strike price, 24,942.
+[00:14:30 -> 00:14:37] So this 24,942 is near to 24,900 or 25,000?
+[00:14:37 -> 00:14:38] Absolutely.
+[00:14:38 -> 00:14:39] That's all.
+[00:14:39 -> 00:14:40] So your strike price is selected.
+[00:14:40 -> 00:14:41] Now when it comes to the put, you will be selecting 24,700 put.
+[00:14:41 -> 00:14:42] Understood?
+[00:14:42 -> 00:14:43] Yes, sir.
+[00:14:43 -> 00:14:44] Yes, sir.
+[00:14:44 -> 00:14:45] We need to match.
+[00:14:45 -> 00:14:46] 23,700 sir.
+[00:14:46 -> 00:14:47] 23,700.
+[00:14:47 -> 00:14:48] So we need to match this number to the nearest strike price.
+[00:14:48 -> 00:14:49] Any doubt in this?
+[00:14:49 -> 00:14:50] No, sir.
+[00:14:50 -> 00:14:51] Clear?
+[00:14:51 -> 00:14:52] Yes, sir.
+[00:14:52 -> 00:14:53] Clear.
+[00:14:53 -> 00:14:54] Right.
+[00:14:54 -> 00:14:55] Yes.
+[00:14:55 -> 00:14:58] So now this is how we trade the strike price.
+[00:14:58 -> 00:15:14] The best of the best will be trading ATM.
+[00:15:14 -> 00:15:23] But if you feel that the premium is very high, 1000, 1200, 1800, 600, many people
+[00:15:23 -> 00:15:24] doesn't buy.
+[00:15:25 -> 00:15:30] They always go for the minimum number so that they think it is going to move.
+[00:15:31 -> 00:15:32] It's not like that.
+[00:15:32 -> 00:15:35] But anyway, you know, that's how the people think the option market.
+[00:15:35 -> 00:15:36] Anyway, no problem.
+[00:15:36 -> 00:15:37] You can go for it.
+[00:15:37 -> 00:15:38] Okay.
+[00:15:38 -> 00:15:39] Now, next one.
+[00:15:39 -> 00:15:42] So now you understood how to select the strike price.
+[00:15:42 -> 00:15:43] Correct?
+[00:15:43 -> 00:15:44] Yes, sir.
+[00:15:44 -> 00:15:45] Now let's go to monthly.
+[00:15:45 -> 00:15:46] Let's go to monthly.
+[00:15:46 -> 00:15:52] Now let's go to this one and let's go to nifty.
+[00:15:52 -> 00:15:53] Go to monthly.
+[00:15:53 -> 00:15:54] Now I am in monthly chart.
+[00:15:54 -> 00:15:57] Now we need to select the strike price.
+[00:15:58 -> 00:16:01] Just tell me.
+[00:16:01 -> 00:16:05] Ya, Swetha.
+[00:16:05 -> 00:16:08] Ya, Swetha.
+[00:16:08 -> 00:16:09] Normal one.
+[00:16:09 -> 00:16:10] Normal one.
+[00:16:10 -> 00:16:12] Normal one.
+[00:16:12 -> 00:16:13] Thank you.
+[00:16:13 -> 00:16:14] Bye.
+[00:16:14 -> 00:16:15] Bye.
+[00:16:15 -> 00:16:16] Bye.
+[00:16:16 -> 00:16:17] Okay.
+[00:16:17 -> 00:16:18] Now.
+[00:16:18 -> 00:16:19] So now we are going to select the strike price.
+[00:16:19 -> 00:16:20] So what is the June month closing price?
+[00:16:20 -> 00:16:21] 23, 866.
+[00:16:21 -> 00:16:22] Correct?
+[00:16:22 -> 00:16:24] Yes, sir.
+[00:16:24 -> 00:16:29] So simply I am going to put here 23, 866.
+[00:16:29 -> 00:16:31] Then let's go to bank nifty.
+[00:16:31 -> 00:16:34] What is the closing price?
+[00:16:34 -> 00:16:35] 57, 543.
+[00:16:35 -> 00:16:39] Give over.
+[00:16:39 -> 00:16:42] Any doubt in this?
+[00:16:42 -> 00:16:50] So in this I am not taking this into consideration because this is monthly.
+[00:16:50 -> 00:16:55] Now again what I did?
+[00:16:55 -> 00:16:58] I divided this number by 2.
+[00:16:58 -> 00:17:03] I divided this number by 10.
+[00:17:03 -> 00:17:05] I divided this number by 2.
+[00:17:05 -> 00:17:06] Any doubt in this?
+[00:17:06 -> 00:17:08] No, sir.
+[00:17:08 -> 00:17:09] No, sir.
+[00:17:09 -> 00:17:10] No, sir.
+[00:17:10 -> 00:17:12] I am adding this number to this number.
+[00:17:12 -> 00:17:14] I got this number.
+[00:17:14 -> 00:17:19] I am subtracting this number with this number.
+[00:17:19 -> 00:17:20] I got this number.
+[00:17:20 -> 00:17:21] Any doubt in this?
+[00:17:21 -> 00:17:22] No, sir.
+[00:17:22 -> 00:17:23] No, sir.
+[00:17:23 -> 00:17:24] Yes.
+[00:17:24 -> 00:17:26] Then again I am adding this number with this number.
+[00:17:26 -> 00:17:27] I got this.
+[00:17:27 -> 00:17:31] Again I am subtracting this number with this number.
+[00:17:31 -> 00:17:32] I got this.
+[00:17:32 -> 00:17:33] Any doubt in this?
+[00:17:33 -> 00:17:34] Yes.
+[00:17:34 -> 00:17:35] Yes, sir.
+[00:17:35 -> 00:17:36] So strike price.
+[00:17:36 -> 00:17:37] Select.
+[00:17:37 -> 00:17:39] Now we are going to trade.
+[00:17:39 -> 00:17:43] Now we are going to trade.
+[00:17:43 -> 00:17:49] Now let's start with ATM, then we will go to the aggressive strike price, then we will
+[00:17:49 -> 00:17:52] go to the conservative strike price, okay.
+[00:17:52 -> 00:17:56] Now let's go to, first we will go to the monthly because already 15 days over we will
+[00:17:56 -> 00:17:57] go to monthly.
+[00:17:57 -> 00:17:59] Now which strike price we are going to trade?
+[00:17:59 -> 00:18:00] The 23,900.
+[00:18:00 -> 00:18:14] Excellent, 23,900 call or a put, now let's go to the option chart.
+[00:18:14 -> 00:18:17] The 23,900 of which month?
+[00:18:17 -> 00:18:18] Monthly boss.
+[00:18:18 -> 00:18:19] July.
+[00:18:19 -> 00:18:20] Which month sir?
+[00:18:20 -> 00:18:21] July.
+[00:18:22 -> 00:19:06] Okay, I have July monthly call and I need to open one more thing, the July put, I don't
+[00:19:06 -> 00:19:14] know why it read is doing this.
+[00:19:14 -> 00:19:26] Understood now, what to do first?
+[00:19:26 -> 00:19:27] Yes.
+[00:19:27 -> 00:19:31] Now, once you have kept this, go to one hour time.
+[00:19:32 -> 00:19:41] Now we are going to trade only these two strike price till 15th of the month.
+[00:19:41 -> 00:19:46] We selected the strike price based on the previous month closing and we are going to
+[00:19:46 -> 00:19:51] trade only this strike price till 15th of July, understood?
+[00:19:51 -> 00:19:52] Yes.
+[00:19:52 -> 00:19:53] Yes sir.
+[00:19:53 -> 00:19:54] Yes sir.
+[00:19:54 -> 00:19:56] Now, what I need to do?
+[00:19:56 -> 00:19:58] First, go to nifty spot chart.
+[00:20:06 -> 00:20:11] Now, the first day of the month, don't think about expiry.
+[00:20:11 -> 00:20:16] Sir, the expiry happened on Tuesday, sir. The new expiry happened started on Wednesday, sir.
+[00:20:16 -> 00:20:21] But why you are taking the month beginning, sir? Forget what happened with the expiry.
+[00:20:21 -> 00:20:28] The bigger players will trade only the monthly, not the expiry to expiry.
+[00:20:28 -> 00:20:35] So, always concentrate on monthly opening, which is 1st of July or 1st of August or whenever the first day.
+[00:20:35 -> 00:20:41] It may be, in case if May 1st is holiday, then may 2nd, the first day of the month.
+[00:20:41 -> 00:20:47] Ok, the trading day of the month. So, now let's go to the first day of the month.
+[00:20:47 -> 00:20:59] So, first day of the month was here, correct? 1st of July? Yes, sir.
+[00:20:59 -> 00:21:08] Now, if you want to trade based on daily candle also good, otherwise trade based on 1 hour candle of the first day.
+[00:21:08 -> 00:21:15] Trade based on the 1 hour candle of the first day. This is the 1 hour candle of the first day? Yes, sir.
+[00:21:15 -> 00:21:31] Now, what I am going to do, very simple. I am going to mark the candle high and I am going to mark the candle low.
+[00:21:31 -> 00:21:37] Any difficulty in this? No, sir. Clear? Yeah.
+[00:21:37 -> 00:21:44] The next one. After that, a candle closed above or below? Above, sir.
+[00:21:44 -> 00:21:51] If it is above, if it is above, then we need to go and buy the call, correct? Yes, sir.
+[00:21:51 -> 00:21:59] If it is below, then we are going to concentrate on put. Yes, sir. Any doubts? No, sir.
+[00:21:59 -> 00:22:02] Very simple. No doubts, sir. Very simple? Yes.
+[00:22:02 -> 00:22:07] Now, the same thing, we are going to do an option. Now, why we are selecting this?
+[00:22:07 -> 00:22:15] Because we need to know whether we need to buy the call or a put to be with the direction.
+[00:22:15 -> 00:22:23] So, we selected the strike price. Now, we know whether to buy the call or a put from the first 1 hour candle of the month. Any doubt in this?
+[00:22:23 -> 00:22:26] No, sir. Clear? Yes, sir.
+[00:22:26 -> 00:22:33] Now, I am going to concentrate only on the call. Now, I am going to talk about buyers. Later on, I will come to sellers.
+[00:22:33 -> 00:22:45] Now, nifty option. We already selected the strike price based on the closing price or based on how to select the strike price model.
+[00:22:45 -> 00:23:01] Now, we are going to the first day. Now, this is in daily candle. Now, I need to change it to hourly candle. Any doubt in this?
+[00:23:01 -> 00:23:04] No, sir. So far, so good.
+[00:23:04 -> 00:23:10] Now, I need to mark the candle high. I need to mark the candle low.
+[00:23:10 -> 00:23:23] Sir, both charts should be in RTH.
+[00:23:24 -> 00:23:28] All in RTH. The trading will be in RTH. We will come to know that later.
+[00:23:28 -> 00:23:29] Okay, sir.
+[00:23:29 -> 00:23:39] Okay. I marked by I n low. My deal is done. Now, watch the magic now.
+[00:23:39 -> 00:23:51] The entire option market, the entire how to trade the option market is there in one excel sheet. If you master that excel sheet, option is over.
+[00:23:51 -> 00:23:57] For that, you need to pass third standard.
+[00:23:59 -> 00:24:04] You all passed the third standard, correct? Thank God, I have passed the third standard.
+[00:24:04 -> 00:24:07] Thank God. Very difficult, but somehow we passed.
+[00:24:07 -> 00:24:11] Somehow we passed the third standard and then we have passed the third standard.
+[00:24:11 -> 00:24:19] What we learned in third standard is more or less, correct?
+[00:24:19 -> 00:24:20] Yes, sir.
+[00:24:20 -> 00:24:21] Yes, sir.
+[00:24:21 -> 00:24:26] One into one is one. One into two is two. One into three is three. Any difficulty in this?
+[00:24:26 -> 00:24:27] No, sir.
+[00:24:27 -> 00:24:28] No, sir.
+[00:24:28 -> 00:24:32] Absolute. Then option course is over.
+[00:24:32 -> 00:24:37] Over, boss. Seriously, I am telling you. Option course is over.
+[00:24:37 -> 00:24:41] If you know the tables, your option course is over.
+[00:24:41 -> 00:24:50] Now, let us go and see that. That is all. Option course is over.
+[00:24:50 -> 00:24:56] Now, as of now, concentrate only on the square.
+[00:24:56 -> 00:25:00] Don't concentrate on the cube. Cube we will talk about later.
+[00:25:00 -> 00:25:03] Don't concentrate on the cube. Concentrate only on the square.
+[00:25:03 -> 00:25:10] Now, in this what it is saying, 3 into 3, 9, correct?
+[00:25:10 -> 00:25:11] Yes, sir.
+[00:25:11 -> 00:25:13] 6 into 6, correct?
+[00:25:13 -> 00:25:14] Yes.
+[00:25:14 -> 00:25:15] Correct?
+[00:25:15 -> 00:25:16] Yes.
+[00:25:16 -> 00:25:17] Correct?
+[00:25:17 -> 00:25:18] Yes.
+[00:25:18 -> 00:25:23] Like that, the numbers got derived. Understood. Any doubt in this?
+[00:25:23 -> 00:25:24] No, sir.
+[00:25:24 -> 00:25:25] No.
+[00:25:25 -> 00:25:26] Very clear?
+[00:25:26 -> 00:25:27] Yes.
+[00:25:27 -> 00:25:30] Now, let us go to the call first. So, now we are going to the call.
+[00:25:30 -> 00:25:32] Now, what is the I of the call?
+[00:25:37 -> 00:25:39] So, 514.
+[00:25:39 -> 00:25:40] 457.
+[00:25:40 -> 00:25:41] 457.
+[00:25:41 -> 00:25:42] 457. Okay?
+[00:25:42 -> 00:25:43] Yes.
+[00:25:43 -> 00:25:44] Come to the excel sheet.
+[00:25:44 -> 00:25:49] No, it is 728. No, sir. I of the call. Oh, sorry, sir. On that candle, we have to take.
+[00:25:49 -> 00:25:50] Oh, sorry.
+[00:25:50 -> 00:25:51] Oh, candle.
+[00:25:51 -> 00:25:52] It is 57, sir.
+[00:25:52 -> 00:25:53] That candle.
+[00:25:53 -> 00:25:54] Yeah.
+[00:25:54 -> 00:25:55] Now, 457. Correct?
+[00:25:55 -> 00:25:56] Yes.
+[00:25:56 -> 00:25:57] Yes.
+[00:25:57 -> 00:26:01] Now, what we need to do, where is this 457 in that excel sheet?
+[00:26:01 -> 00:26:05] That is what we need to understand. Now, we are going to the excel sheet.
+[00:26:05 -> 00:26:17] 141. Correct. Yes. This is the number very near to 457, correct? Yes, sir.
+[00:26:17 -> 00:26:29] Now, suppose, now watch this very carefully. Suppose, if I buy at 441, my targets are 1, 2, 3.
+[00:26:32 -> 00:26:38] My stop loss is this, understood? Yes, sir. Any doubt in this?
+[00:26:38 -> 00:26:40] No, sir. Very easy.
+[00:26:40 -> 00:26:48] Yes. Now, let us go and check that. So, now it closed above. Now, we need to put the targets.
+[00:26:48 -> 00:26:57] The targets are first one is 576. The second target is 729.
+[00:27:00 -> 00:27:04] Very nice, sir. No, wait boss. Just a trailer boss. Wait, trailer.
+[00:27:04 -> 00:27:18] Now, this 729 is the number, I do not know how many of you attended my introduction webinar,
+[00:27:18 -> 00:27:22] I used to talk about this number, 729, 729. Yes, sir.
+[00:27:22 -> 00:27:24] Do you remember? Yes, sir.
+[00:27:24 -> 00:27:26] 144 also. 144 and 729.
+[00:27:26 -> 00:27:35] But see how exactly the I was 729. 727 seen, sir.
+[00:27:35 -> 00:27:37] 729, very near to 729. Yes, near to 729.
+[00:27:37 -> 00:27:47] More or less, this number holds the key of the market. Why? Because if you go here,
+[00:27:48 -> 00:27:52] the 729 is here. Yes or no? Yes, sir.
+[00:27:53 -> 00:27:56] The same 729 is here also, no? Yes, sir.
+[00:27:58 -> 00:28:04] Whenever the number is coming in square number and the number is coming in cube number,
+[00:28:04 -> 00:28:08] this number will play a vital role in stock market.
+[00:28:09 -> 00:28:12] Okay, sir. Now, if you go here,
+[00:28:20 -> 00:28:22] we are able to see that number separately I have given you.
+[00:28:24 -> 00:28:28] Yes, sir. Very, very vital number.
+[00:28:28 -> 00:28:33] Okay. Okay. Now, forget that. So, now what happened here? First and foremost,
+[00:28:33 -> 00:28:36] we got two targets. Yes or no? Yes, sir.
+[00:28:37 -> 00:28:43] Now, when you are buying this monthly option or the weekly option, we need to trade
+[00:28:44 -> 00:28:52] minimum three lots. That is the condition. Once you get one target achieved, exit one lot.
+[00:28:53 -> 00:28:57] Once you get the target to exit one lot. So, two targets, two
+[00:28:58 -> 00:29:01] position you already exited and we are holding one position with us. Correct?
+[00:29:02 -> 00:29:03] Yes, sir. Correct?
+[00:29:04 -> 00:29:08] Yes, sir. Now, the stop loss.
+[00:29:09 -> 00:29:17] So, now suppose once it close above 729, we can move the stop loss to 576, yes or no?
+[00:29:18 -> 00:29:23] Yes, sir. And the stop loss got triggered.
+[00:29:23 -> 00:29:24] Okay. So, you are out of the market?
+[00:29:25 -> 00:29:27] Right. On the call side,
+[00:29:27 -> 00:29:29] you are out of the market? Yes, sir.
+[00:29:29 -> 00:29:30] Correct. Yes, sir.
+[00:29:30 -> 00:29:34] Watch the fun. Watch the fun. Now, again, I am going to nifty spot.
+[00:29:36 -> 00:29:39] Whether nifty spot close to below that one hour candle?
+[00:29:43 -> 00:29:46] Which candle, sir? No, sir.
+[00:29:46 -> 00:29:49] No, sir, it is not. Suppose if you
+[00:29:49 -> 00:29:53] trade this candle iron low, what is the stop loss for the month?
+[00:29:54 -> 00:29:55] Red one, sir.
+[00:29:57 -> 00:30:05] This is the stop loss? Recent low. Recent low is the stop loss? Yes. What market is saying,
+[00:30:05 -> 00:30:13] I am bullish only. Whenever it come back and touches this number, take the entry here,
+[00:30:13 -> 00:30:20] stop loss, recent low. Correct? Yes. This is the rule we follow? Yes sir. In spot,
+[00:30:20 -> 00:30:24] it is not close to below. It is not close to below the stop loss. But when it goes
+[00:30:24 -> 00:30:34] to option, it close to below. Yes or no? Yes sir. This is what happens like if we. Because,
+[00:30:34 -> 00:30:41] because, this is because of the time decay. We have lesser time means the option will
+[00:30:41 -> 00:30:48] lose the value. So, no problem sir. The option will lose the value. I already exceeded
+[00:30:48 -> 00:30:54] two lots. I am holding one lot. That also stop loss. No problem sir. But whether
+[00:30:54 -> 00:31:00] I need to be in long or short, that I need to know. Whether I should focus more on the short
+[00:31:00 -> 00:31:06] or more on the long, that I need to know because that one hour nifty candle, the spot
+[00:31:06 -> 00:31:12] candle is still holding. Yes or no? Yes sir. I need to concentrate only on the buying rather
+[00:31:12 -> 00:31:28] than selling. Now, the number here was, this is our buy number? Yes sir. This is our stop
+[00:31:28 -> 00:31:38] loss? Yes. Now, you need to understand only one thing. The two numbers in this entire excel
+[00:31:38 -> 00:31:49] sheet is the miracle. If you able to buy guard that two number, your option course is done.
+[00:31:49 -> 00:31:54] Whether you are able to buy guard the two number, I will give you two number now. Are
+[00:31:54 -> 00:32:09] you able to buy guard it? Why not? Are you ready? Are you ready? Yes sir. Option course
+[00:32:09 -> 00:32:19] over. Okay sir. Option course over. So, 144 is the group and then right sir? Yes.
+[00:32:19 -> 00:32:28] This is nothing but Jupiter. Yes. This is nothing but Venus. Okay sir. Because Jupiter
+[00:32:28 -> 00:32:37] takes 12 years to revolve the sun. So, 12 into 12 is 144. 15 into 15. Venus takes 225
+[00:32:37 -> 00:32:46] days to revolve the sun. So, the entire option market is ruled by only two numbers
+[00:32:46 -> 00:32:56] and the two numbers are in front of you. Okay sir. Now, what you need to understand
+[00:32:56 -> 00:33:04] here is, if the market is going to hold 225 in option number, you need to be in
+[00:33:04 -> 00:33:10] bullish only. Because this is the king point for the entire month. That number holds the
+[00:33:10 -> 00:33:18] key for the entire month. Sir, up to 15 or up to 30 entire month? Entire month, up
+[00:33:18 -> 00:33:21] to 15. Then we are going to change only the strike price. The number remains the
+[00:33:21 -> 00:33:28] same. Okay sir. This number won't change for your entire life. We are going to
+[00:33:28 -> 00:33:31] select the strike price. That's all. Now, let's go and check what happened at 225.
+[00:33:31 -> 00:33:38] So, now when you are able, when you are going to analyze the option chart, first
+[00:33:38 -> 00:33:48] you need to mark this number in your chart. If this number is getting old, we
+[00:33:48 -> 00:33:56] can only go long. See how beautifully it happened here. That no option
+[00:33:56 -> 00:34:07] strategy player can design this. Yes. Beautiful. Absolutely beautiful sir. One number
+[00:34:07 -> 00:34:15] dictates everything. Why you need a standard list angle, a butterfly, a cat, a dog, a bull spreader,
+[00:34:15 -> 00:34:22] batch adjustment, option chart analysis, PCR ratio, implied volatility? Yes sir. One
+[00:34:22 -> 00:34:31] number knows everything. Sir, if 225 holds, then 144 already holds, right sir? Yeah. So, when
+[00:34:31 -> 00:34:36] you are taking the monthly expiry, we need to concentrate on this particular
+[00:34:36 -> 00:34:45] number which is 225. For weekly it is different. Understood? Yes sir. So now, you can start
+[00:34:45 -> 00:34:50] watching this number right from June 11th also. Whenever this is going to
+[00:34:50 -> 00:34:55] hold, but that time the strike price will not be same. It is not 23,900.
+[00:34:55 -> 00:34:58] It may be some other strike price. But we are not worried about what
+[00:34:58 -> 00:35:04] happened. We are here to check whether this number is holding or not. That is
+[00:35:04 -> 00:35:14] our job. Right sir. Understood? Yes. Now, what you can do here, this closed below, but the option,
+[00:35:14 -> 00:35:24] but the spot chart not closed below, correct? Yes sir. Now, below 441, what is the number?
+[00:35:24 -> 00:35:39] 324. 324 sir. Now, let us go and put that particular number. More or less that is the
+[00:35:39 -> 00:35:56] support area. Yes or no? Yes sir. How many times it is bouncing? One, two, three, four, at least five times sir.
+[00:35:56 -> 00:36:04] Six times. Let us say, suppose if I buy at 324, what is my stop-loss?
+[00:36:04 -> 00:36:21] 225. Closing below 225. Closing below 225 is my stop-loss. Right. In this case, it achieved two targets. Fine, no problem.
+[00:36:21 -> 00:36:32] And remaining my stop-loss got hit, but still my 225 is holding. And I don't want to buy at 324. I am not that great
+[00:36:32 -> 00:36:40] to buy exactly at the bottom. I don't want to buy, but I will always try to buy at 441. Yes or no? Yes.
+[00:36:40 -> 00:36:49] But I will keep my stop-loss of 324 based on the closing price because my spot is holding. That is what you need to understand in your mind.
+[00:36:49 -> 00:36:57] My spot is holding, my spot is holding, my spot is holding, so I will be in long, I will be in long, I will be in long. Understood? Yes.
+[00:36:57 -> 00:37:04] If the spot closed below the first one-hour candle, then I am not long. I will be concentrating only on the puttu, puttu, puttu. Understood?
+[00:37:04 -> 00:37:15] Sir, in that case, what about 225 in option? It will come down. Yeah, obviously it will close below. Then this strike price will go to zero. Okay, sir. Okay.
+[00:37:15 -> 00:37:24] Now let's apply the same number in the puttu. Sir, this 225 will come in every chart. Of course, yes sir.
+[00:37:24 -> 00:37:33] Sir, all of this is very mesmerizing. I am not able to believe. You will not believe. Anyway, today you are not going to sleep at all.
+[00:37:33 -> 00:37:43] Those who paid 1 lakh, 2 lakhs and all, don't go to terrace. You may even commit suicide. Don't go near to the wall. I am not responsible for your head.
+[00:37:43 -> 00:38:06] Now, let's go to first one-hour candle of the month. Correct? Yes. Now, I am going to mark the candle I. Sir, why not choose 24000, put Y23900?
+[00:38:06 -> 00:38:14] That was the number we derived here. No. That is the monthly number we derived from this calculation. Okay, sir. Okay.
+[00:38:14 -> 00:38:27] Closing price number we are taking. ATM. State ATM we are trading. I will explain this also. Don't worry about it. Right now we are trading ATM. Understood? Yes, sir.
+[00:38:27 -> 00:38:33] This is not valid for this month right now because it is 19th. Right now it is valid. No, it is running. No, I am showing it. No.
+[00:38:33 -> 00:38:41] No, but you said we can only do it till 15th. We will go to the 15th later. As of now, this is running. We will go to the 15th later.
+[00:38:41 -> 00:38:49] Because more or less Nifty is trading at this point only. Even on 3 days back itself, it was trading that number only. Nothing moved this month. Right.
+[00:38:49 -> 00:39:02] Now, watch again. What is I of this candle? I am low, sir. What is the low of this candle? 266.
+[00:39:02 -> 00:39:25] There also we talked about only 324. Here also we are talking only about 324. Yes, sir. Near 324. Right. Now, in this case it closed below. Yes, sir.
+[00:39:25 -> 00:39:44] Now, this number is 260. Correct? Yes, sir. Right. Yes, sir. Now, if I want to go short, I don't want to go short at 260. But I can go short at 225. Yes or no? Because that is my number. Yes, sir. Yes, sir.
+[00:39:46 -> 00:39:54] I went short now. You can even go short here also, no problem at all but the number is
+[00:39:54 -> 00:40:01] 225 and i will be going short there only. Now once it's below 225 what is my target?
+[00:40:01 -> 00:40:21] 144. Below 144 where it'll come? 81. You need to remember your tables there. You
+[00:40:21 -> 00:40:42] need to remember your table there. So what is the number here? 81. Deal done! Now below
+[00:40:42 -> 00:40:48] it's going go 36, below 36 will be 9 and below 9 it'll 0 now I know all the targets
+[00:41:00 -> 00:41:10] Wait wait now again the market gave 2 targets. Again it went up, watch this very carefully
+[00:41:10 -> 00:41:18] whether any candle closed above the put candle i? No sir no but when it goes to call it
+[00:41:18 -> 00:41:29] close below 1 hour number yes or not? Yes Sir! It close below here? Yes Sir.
+[00:41:29 -> 00:41:34] But put has not closed about so clearly telling I am still on long side only in
+[00:41:34 -> 00:41:41] this market understood or not? Yes Sir! Please repeat sir once. No no here see first of
+[00:41:41 -> 00:41:47] all spot not closed below the 1 hour candle i and low, first day of
+[00:41:47 -> 00:41:51] the one-hour candle I and low, spot is still holding yes when it comes to
+[00:41:51 -> 00:41:57] call it close to be lower than 1 hour candle of that option correct yes you
+[00:41:57 -> 00:42:02] may think are you closed below we need go short correct? Correct! But
+[00:42:02 -> 00:42:08] when you go to the put whether it closed above? No Sir! So,
+[00:42:08 -> 00:42:16] It is still saying that put is weak only go short. Okay be on the call side so same
+[00:42:16 -> 00:42:21] option player can sell this now for example now you sold here
+[00:42:22 -> 00:42:28] You are talking about put high yeah put high only okay
+[00:42:28 -> 00:42:36] So, now you sold here option seller the stop loss is 324 correct yes or no? Yes Sir!
+[00:42:40 -> 00:42:46] Is there any candle closed above nothing more or less this call will be
+[00:42:46 -> 00:42:52] This put will be zero. Zero that means it's not going up
+[00:42:53 -> 00:42:57] That means your stock will not go down again and again
+[00:42:57 -> 00:43:03] You can go short but 324 stop last light sir
+[00:43:03 -> 00:43:07] On a closing basis 324 stop loss you can even take 15 minutes also on
+[00:43:07 -> 00:43:16] A closing basis. You can exit no problem understood understood yes sir
+[00:43:17 -> 00:43:20] Now let's go to the aggressive strike price now how we are going
+[00:43:20 -> 00:43:23] To select that aggressive strike price? Now, going here
+[00:43:24 -> 00:43:29] No Sir! 324 220 grand all very big Sir I have
+[00:43:29 -> 00:43:32] Very small amount Sir tell me 10 rupees 20 rupees i will buy
+[00:43:32 -> 00:43:37] Yes or no? Yes Sir! We were looking for this to come actually
+[00:43:38 -> 00:43:41] But when I say how many laddu you want i want 10 laddus
+[00:43:46 -> 00:43:50] There, I will make ten quantity 20 quantity.
+[00:43:50 -> 00:43:52] I'll increase my quantity and make money
+[00:43:52 -> 00:43:55] You need to trade only three lots
+[00:43:56 -> 00:43:58] Okay now let's go the next aggressive people
+[00:43:58 -> 00:44:01] So from here which one is very nearby
+[00:44:05 -> 00:44:09] 324 4400 500 this is nearby
+[00:44:11 -> 00:44:16] So now which call I am going to take 24 500
+[00:44:19 -> 00:44:21] Be ready for the goosebumps okay
+[00:44:24 -> 00:44:29] First we will go to the call 24 500 correct
+[00:44:32 -> 00:44:36] Why i'm selecting call instead of put because
+[00:44:36 -> 00:44:43] Because it is bullish because the one hour candle is still bullish
+[00:44:43 -> 00:44:47] The 1-hour candle closed above correct you are right
+[00:44:48 -> 00:44:54] Okay now I put that call so first what we need to do
+[00:44:57 -> 00:44:58] First one hour sir
+[00:44:58 -> 00:45:02] First day 1-hour candle correct first day one hour candle
+[00:45:04 -> 00:45:10] Yes Sir! So watch the miracle now
+[00:45:37 -> 00:45:39] On that our number only
+[00:45:42 -> 00:45:45] 1.4 only yes sir so
+[00:45:45 -> 00:45:54] Now if you go here in the monthly ATM call we concentrate on this number correct
+[00:45:55 -> 00:45:58] Yes sir and you kept a stop loss of this number correct
+[00:46:00 -> 00:46:02] Now we are going aggressive so
+[00:46:02 -> 00:46:05] This is the number two strike price below
+[00:46:08 -> 00:46:11] Exactly 144 yeah
+[00:46:11 -> 00:46:13] So now have you understood why I told
+[00:46:13 -> 00:46:16] You that if you buy guard these two numbers your option course is over
+[00:46:17 -> 00:46:20] Yes yes sir yes or no
+[00:46:20 -> 00:46:21] Yes Sir!
+[00:46:22 -> 00:46:29] Now let's go to 144 okay the 144 is holding now
+[00:46:29 -> 00:46:35] The high is 169 you can even go and buy about 225 also
+[00:46:43 -> 00:46:47] Not a problem but still it is holding this number
+[00:46:47 -> 00:46:49] You can try at 169
+[00:46:49 -> 00:46:51] Or he can try even at 144
+[00:46:51 -> 00:46:52] And stay long
+[00:46:52 -> 00:46:53] And targets are 2
+[00:46:59 -> 00:47:00] 324
+[00:47:00 -> 00:47:06] Sir but after the 1-hour candle we would have gotten to buy right
+[00:47:06 -> 00:47:06] and then
+[00:47:06 -> 00:47:09] We would have seen that 225 is held
+[00:47:09 -> 00:47:11] But not crossing 324
+[00:47:12 -> 00:47:13] So my criteria
+[00:47:14 -> 00:47:17] Mine I need to see whether 144 is holding or not
+[00:47:18 -> 00:47:19] Yeah it's below
+[00:47:19 -> 00:47:19] That so
+[00:47:19 -> 00:47:20] It's not a buy
+[00:47:20 -> 00:47:21] Not now
+[00:47:21 -> 00:47:23] I am talking about the first
+[00:47:24 -> 00:47:25] Starting of the month
+[00:47:26 -> 00:47:28] That is what I was going to say
+[00:47:28 -> 00:47:31] i would have bought initially after the 1-hour candle
+[00:47:33 -> 00:47:34] Now it is a sell
+[00:47:35 -> 00:47:38] I forget don't check this
+[00:47:39 -> 00:47:41] First be here we will come to that later
+[00:47:41 -> 00:47:42] Okay sir
+[00:47:43 -> 00:47:45] now so my 144 is holding
+[00:47:48 -> 00:47:49] okay
+[00:47:49 -> 00:47:51] So,I got the first target but second
+[00:47:51 -> 00:47:53] Target not achieved why timeline
+[00:47:54 -> 00:47:55] The time is decaying
+[00:47:55 -> 00:47:58] So if I trade the ATM call
+[00:47:58 -> 00:47:59] i got the second target 729
+[00:47:59 -> 00:48:00] But here whether
+[00:48:00 -> 00:48:01] I got it here
+[00:48:01 -> 00:48:01] No
+[00:48:03 -> 00:48:05] Because you want small kallu beddha manga
+[00:48:08 -> 00:48:08] That is the problem
+[00:48:09 -> 00:48:09] no problems
+[00:48:10 -> 00:48:12] You got one target
+[00:48:12 -> 00:48:14] And then next targets top loss got it
+[00:48:14 -> 00:48:14] Yes or no
+[00:48:15 -> 00:48:16] yes
+[00:48:18 -> 00:48:21] Okay now watch this very carefully
+[00:48:26 -> 00:48:27] When we are buying here
+[00:48:28 -> 00:48:30] Earlier I said if it holds 225
+[00:48:30 -> 00:48:31] My job is done
+[00:48:31 -> 00:48:32] Yes or no
+[00:48:33 -> 00:48:33] yes
+[00:48:34 -> 00:48:35] In the previous
+[00:48:36 -> 00:48:38] Now,we're going aggressive
+[00:48:38 -> 00:48:40] So i need to hold
+[00:48:40 -> 00:48:42] The market has to hold this number
+[00:48:43 -> 00:48:43] But
+[00:48:44 -> 00:48:47] The overall option price
+[00:48:47 -> 00:48:48] If It holds
+[00:48:48 -> 00:48:49] This number
+[00:48:51 -> 00:48:52] Still
+[00:48:52 -> 00:48:53] It is in buy only
+[00:48:55 -> 00:48:56] What you need to understand
+[00:48:57 -> 00:48:57] If
+[00:48:57 -> 00:49:00] You are taking the aggressive strike price
+[00:49:00 -> 00:49:01] And check where
+[00:49:01 -> 00:49:02] The market is open
+[00:49:03 -> 00:49:04] Go to
+[00:49:04 -> 00:49:06] Price below that
+[00:49:06 -> 00:49:06] and put
+[00:49:06 -> 00:49:07] That number
+[00:49:07 -> 00:49:08] And check whether it
+[00:49:08 -> 00:49:08] Is holding
+[00:49:08 -> 00:49:09] That number
+[00:49:10 -> 00:49:11] if yes
+[00:49:11 -> 00:49:12] Possibility
+[00:49:12 -> 00:49:12] That
+[00:49:12 -> 00:49:13] It is going
+[00:49:13 -> 00:49:13] To go on
+[00:49:13 -> 00:49:14] The upside
+[00:49:14 -> 00:49:15] So now we
+[00:49:15 -> 00:49:15] Are going
+[00:49:15 -> 00:49:16] To put that number
+[00:49:17 -> 00:49:17] 36
+[00:49:24 -> 00:49:24] Holding
+[00:49:28 -> 00:49:28] Holding
+[00:49:31 -> 00:49:33] But now because we are on 19th
+[00:49:33 -> 00:49:33] Or we
+[00:49:33 -> 00:49:34] Are on 20th
+[00:49:34 -> 00:49:35] That is why this happened
+[00:49:35 -> 00:49:37] Now after 15
+[00:49:37 -> 00:49:38] We're going to change
+[00:49:38 -> 00:49:38] The strike price
+[00:49:38 -> 00:49:39] Yes or no
+[00:49:41 -> 00:49:41] You will go
+[00:49:41 -> 00:49:42] To the strike price
+[00:49:42 -> 00:49:42] And then
+[00:49:42 -> 00:49:43] We'll talk about
+[00:49:43 -> 00:49:43] That
+[00:49:43 -> 00:49:44] but as of
+[00:49:44 -> 00:49:44] Now
+[00:49:44 -> 00:49:45] Till it is holding
+[00:49:45 -> 00:49:46] 36
+[00:49:46 -> 00:49:46] There's
+[00:49:46 -> 00:49:47] No problem
+[00:49:49 -> 00:49:50] If It goes below
+[00:49:50 -> 00:49:51] 36
+[00:49:55 -> 00:50:01] Now, let us go to the very aggressive strike price, very very conservative, sir I will
+[00:50:01 -> 00:50:06] put only 20 rupees 30 rupees, so for that we will go, 20 rupees 30 rupees people are here,
+[00:50:06 -> 00:50:07] yes or no?
+[00:50:07 -> 00:50:08] Yes sir.
+[00:50:08 -> 00:50:09] We have many numbers sir.
+[00:50:09 -> 00:50:10] Yes sir.
+[00:50:10 -> 00:50:11] I know.
+[00:50:11 -> 00:50:12] We are waiting for that.
+[00:50:12 -> 00:50:13] I know.
+[00:50:13 -> 00:50:16] So 25059, so which strike price we can take?
+[00:50:16 -> 00:50:17] 25,000.
+[00:50:17 -> 00:50:18] 25,100.
+[00:50:18 -> 00:50:25] Always try to trade, always try to trade the rounding number, so 25,000 call.
+[00:50:25 -> 00:50:29] Now let us go to 25,000 call.
+[00:50:29 -> 00:50:36] Sir we will first target here.
+[00:50:36 -> 00:50:37] Ok.
+[00:50:37 -> 00:51:09] Now, first one hour candle of the month, now which number I need to check in this
+[00:51:09 -> 00:51:13] case if I am going deep out of the money, which number I need to check here?
+[00:51:13 -> 00:51:14] 36.
+[00:51:14 -> 00:51:15] 36.
+[00:51:15 -> 00:51:16] 9.
+[00:51:16 -> 00:51:17] 9.
+[00:51:17 -> 00:51:18] 36.
+[00:51:18 -> 00:51:19] Below 9, 0.
+[00:51:19 -> 00:51:20] 10.
+[00:51:20 -> 00:51:21] Below 9, 0.
+[00:51:23 -> 00:51:24] Below 9, 0.
+[00:51:24 -> 00:51:28] So I need to check, see previously we checked this number.
+[00:51:28 -> 00:51:29] 154.
+[00:51:29 -> 00:51:34] But now the first one, the ATM we checked this number.
+[00:51:34 -> 00:51:35] Yes sir.
+[00:51:35 -> 00:51:36] 320.
+[00:51:36 -> 00:51:39] Now when you are going deep out, which number?
+[00:51:39 -> 00:51:40] 36.
+[00:51:40 -> 00:51:42] Stop loss.
+[00:51:42 -> 00:51:45] Now let us go to, stop loss is 9.
+[00:51:45 -> 00:51:47] Now let us go to 36.
+[00:51:47 -> 00:51:54] So here it yielded 36 correct?
+[00:51:54 -> 00:51:55] Yes or no?
+[00:51:55 -> 00:51:56] Yes sir.
+[00:51:56 -> 00:51:57] Yes sir.
+[00:51:57 -> 00:52:01] Now after 36 what is your target?
+[00:52:01 -> 00:52:02] 9.
+[00:52:02 -> 00:52:03] 81.
+[00:52:03 -> 00:52:04] 81 sir.
+[00:52:04 -> 00:52:05] 81.
+[00:52:05 -> 00:52:11] More or less it missed by 2-3 points.
+[00:52:11 -> 00:52:15] But normally it will go and achieve it.
+[00:52:15 -> 00:52:16] Ok.
+[00:52:16 -> 00:52:17] Now watch this very carefully.
+[00:52:17 -> 00:52:22] Now it closed below and what is the ultimate number we need to watch?
+[00:52:22 -> 00:52:23] 9.
+[00:52:23 -> 00:52:24] 9.
+[00:52:24 -> 00:52:34] 9.
+[00:52:34 -> 00:52:35] 9.
+[00:52:35 -> 00:52:36] 9.
+[00:52:36 -> 00:52:37] 9.
+[00:52:37 -> 00:52:38] 9.
+[00:52:38 -> 00:52:39] 9.
+[00:52:39 -> 00:52:41] 9.
+[00:52:41 -> 00:52:44] Sir but we can't buy until it crosses 36 right sir?
+[00:52:44 -> 00:52:45] No.
+[00:52:45 -> 00:52:49] You can take a chance here at 9 rupees by keeping a stop loss of 6 rupees.
+[00:52:49 -> 00:52:50] Ok.
+[00:52:50 -> 00:52:53] Because you want only put small but you want the entire tree to be with you.
+[00:52:53 -> 00:52:54] Yes or no?
+[00:52:54 -> 00:52:57] Not even two mango.
+[00:52:57 -> 00:52:58] Full tree.
+[00:52:58 -> 00:53:08] Otherwise you can try at 36 not a problem.
+[00:53:08 -> 00:53:12] Because only above 36 it will become bullish.
+[00:53:12 -> 00:53:13] Otherwise no.
+[00:53:13 -> 00:53:16] This will become zero.
+[00:53:16 -> 00:53:17] Understood.
+[00:53:17 -> 00:53:22] Sir here we can apply the multiple lots and then book profit because it is going above
+[00:53:22 -> 00:53:23] and below when we go out of them.
+[00:53:23 -> 00:53:28] And all after seeing the chart you will do all the information you want to do.
+[00:53:28 -> 00:53:29] No no I am asking sir.
+[00:53:29 -> 00:53:30] Should we do that or should we just hold?
+[00:53:30 -> 00:53:31] You can do.
+[00:53:31 -> 00:53:35] So now what you need to understand here is now watch this very carefully.
+[00:53:35 -> 00:53:43] When you are selecting the strike price you need to know whether you need to be
+[00:53:43 -> 00:53:45] in the long side or on the short side.
+[00:53:45 -> 00:53:55] So any option premium you take 23, 400, 23, 500, 600, 900, 24, 200, 25,000 anything
+[00:53:55 -> 00:54:03] what you need to understand if it is monthly if it is monthly option it has to hold
+[00:54:03 -> 00:54:04] this number.
+[00:54:06 -> 00:54:08] It means what?
+[00:54:08 -> 00:54:14] This number is called ward.
+[00:54:14 -> 00:54:15] What is this ward?
+[00:54:16 -> 00:54:22] When you go into the hospital first they will put you in emergency ward or on the normal
+[00:54:22 -> 00:54:23] ward.
+[00:54:23 -> 00:54:24] Yes or no?
+[00:54:24 -> 00:54:25] Yes.
+[00:54:25 -> 00:54:26] Yes sir.
+[00:54:26 -> 00:54:33] So if the option strike price is going to old 81 there is a possibility that from
+[00:54:33 -> 00:54:35] the ward you can go to home.
+[00:54:35 -> 00:54:36] Yes or no?
+[00:54:36 -> 00:54:37] Yes sir.
+[00:54:37 -> 00:54:38] Yes.
+[00:54:39 -> 00:54:49] But in case if the problem escalates then possibility that you will go to ICU.
+[00:54:49 -> 00:54:50] Yes.
+[00:54:50 -> 00:54:56] The ICU is 36.
+[00:54:56 -> 00:54:59] The ward is 81.
+[00:54:59 -> 00:55:04] Now in case if you are going you know in case your health is deteriorating in
+[00:55:04 -> 00:55:09] ICU also from there where it will go where it will go?
+[00:55:09 -> 00:55:10] Ventilator.
+[00:55:10 -> 00:55:11] Ventilator.
+[00:55:12 -> 00:55:13] Coma.
+[00:55:13 -> 00:55:14] Coma.
+[00:55:14 -> 00:55:15] Coma or ventilator.
+[00:55:15 -> 00:55:16] Yes or no?
+[00:55:16 -> 00:55:17] Ventilator.
+[00:55:17 -> 00:55:18] Yes.
+[00:55:18 -> 00:55:19] Now you are in ventilator.
+[00:55:19 -> 00:55:22] The 9 is nothing but the ventilator.
+[00:55:22 -> 00:55:23] Yes.
+[00:55:23 -> 00:55:29] Now from 9 possibility that you can come back to ICU.
+[00:55:29 -> 00:55:30] Yes or no?
+[00:55:30 -> 00:55:32] Yes sir.
+[00:55:32 -> 00:55:33] You are not in mortuary.
+[00:55:33 -> 00:55:34] Below 9 mortuary only.
+[00:55:34 -> 00:55:35] Finished.
+[00:55:35 -> 00:55:36] Your chapter is over.
+[00:55:36 -> 00:55:39] Stay in mortuary and the option price will be 0.
+[00:55:40 -> 00:55:43] But possibility from Coma you can turn around to ICU.
+[00:55:43 -> 00:55:45] They will shift you to ICU.
+[00:55:45 -> 00:55:48] Then from ICU they will also shift you to the ward.
+[00:55:48 -> 00:55:51] Then from ward you will go to home.
+[00:55:51 -> 00:55:52] That home is now 144.
+[00:55:52 -> 00:55:53] Got it?
+[00:55:53 -> 00:55:54] Yes sir.
+[00:55:54 -> 00:55:55] Amazing.
+[00:55:55 -> 00:56:00] Why I am telling this number is because if any deep out of the money option
+[00:56:00 -> 00:56:17] the strike price which we already selected if it is in 9 possibility that bloody I will
+[00:56:17 -> 00:56:24] go to ICU, ICU to ward, ward to home.
+[00:56:24 -> 00:56:31] So now what it is saying now is this strike price which is 23000 whatever, 25000 call
+[00:56:31 -> 00:56:39] possibility that I may go to ward because I have another 10 days time.
+[00:56:39 -> 00:56:44] But when I will try to go to ward once I crosses my ICU.
+[00:56:44 -> 00:56:45] It is resistance.
+[00:56:46 -> 00:56:47] 36 will be a major resistance.
+[00:56:47 -> 00:56:53] So hope you are able to see it whenever I put any option number 36, 36, 39, 36,
+[00:56:53 -> 00:56:54] 33.
+[00:56:54 -> 00:56:55] This is what I am roaming around.
+[00:56:55 -> 00:56:56] Yes or no?
+[00:56:56 -> 00:56:57] Yes sir.
+[00:56:57 -> 00:57:02] In my whatsapp calls because that is the ICU.
+[00:57:02 -> 00:57:07] So it will say from ICU possibility that you will go to ward or you will go to.
+[00:57:07 -> 00:57:08] No sir.
+[00:57:08 -> 00:57:09] Option number simplified.
+[00:57:09 -> 00:57:16] Sir this is the premium number right?
+[00:57:16 -> 00:57:17] Always premium.
+[00:57:17 -> 00:57:20] We are going to trade only the premium ones.
+[00:57:20 -> 00:57:23] We do not care what is happening in the money.
+[00:57:23 -> 00:57:29] Sir in the whole saga we have to stay on the hourly only from starting of the month.
+[00:57:29 -> 00:57:34] It is always best to stay on the hourly when it comes to monthly.
+[00:57:34 -> 00:57:37] But weekly you cannot do like this no, weekly expiry.
+[00:57:37 -> 00:57:38] Yes sir.
+[00:57:38 -> 00:57:39] We need to change no.
+[00:57:39 -> 00:57:40] But numbers are same.
+[00:57:40 -> 00:57:45] Number will not change whether it is weekly or monthly or you know quarterly or half
+[00:57:45 -> 00:57:46] yearly.
+[00:57:46 -> 00:57:47] Numbers will not change.
+[00:57:47 -> 00:57:48] Numbers is done.
+[00:57:48 -> 00:57:51] You have already learned this in third standard finished.
+[00:57:52 -> 00:57:55] Your option class you have already learned on third standard itself.
+[00:57:55 -> 00:57:58] But you are not practicing it.
+[00:57:58 -> 00:58:01] Sir you are telling it today.
+[00:58:01 -> 00:58:08] Sir in monthly options strikes when there is a one week left for that month then
+[00:58:08 -> 00:58:09] I think you should avoid it.
+[00:58:09 -> 00:58:12] No you are going to shift after the expiry.
+[00:58:12 -> 00:58:19] For example now when we are going to shift the strike price after 15th correct?
+[00:58:19 -> 00:58:24] The number which I showed till now it is based on 15th.
+[00:58:24 -> 00:58:36] So now when you go to 15th more or less we are at that number only 23,900, 23,800
+[00:58:36 -> 00:58:41] same we are at 23,900 only or 24,000 call only.
+[00:58:41 -> 00:58:49] Suppose if the market on 15th of July the market is here will you trade 23,800 call
+[00:58:49 -> 00:58:52] no you will be trading this ATM correct?
+[00:58:52 -> 00:59:00] So what you can do if on 15th come here and change this number whatever is the closing
+[00:59:00 -> 00:59:01] price of 15th understood?
+[00:59:01 -> 00:59:06] Then you will get all your strike price to trade.
+[00:59:06 -> 00:59:10] Apply the number trade.
+[00:59:10 -> 00:59:16] But even if we are always going with ATM then no issue.
+[00:59:16 -> 00:59:20] If you are with ATM no problem at all but most of the people they don't trade.
+[00:59:20 -> 00:59:22] See why I am not giving call at ATM.
+[00:59:22 -> 00:59:27] If I give call at ATM buy at 800 rupees you will not buy.
+[00:59:27 -> 00:59:31] Do you always want zero zero?
+[00:59:31 -> 00:59:32] Zero to zero.
+[00:59:32 -> 00:59:34] You always want zero zero correct?
+[00:59:34 -> 00:59:37] That is the problem.
+[00:59:37 -> 00:59:39] After 15th still be weekly only right?
+[00:59:39 -> 00:59:43] After 15th still be weekly only you can trade right?
+[00:59:44 -> 00:59:55] You are saying on 15th, after 15th we will come on this tab again and change to closing.
+[00:59:55 -> 00:59:58] That's all 14th closing or 15th closing you put it here?
+[00:59:58 -> 01:00:05] It doesn't have to be a Friday just has that day closing exactly on Friday year there
+[01:00:05 -> 01:00:12] is no question of expiry 15th whatever is the date closing price yes sir suppose it
+[01:00:12 -> 01:00:20] is a Thursday I will do the closing here Thursday ok sir understood right so now we know
+[01:00:20 -> 01:00:24] the option target, whether it's bullish or not but
+[01:00:24 -> 01:00:29] We need to know where this going to go forget the option number no.
+[01:00:29 -> 01:00:30] We need to
+[01:00:30 -> 01:00:31] Know
+[01:00:31 -> 01:00:34] Where
+[01:00:34 -> 01:00:35] This
+[01:00:35 -> 01:00:36] Market
+[01:00:36 -> 01:00:37] Is
+[01:00:37 -> 01:00:38] Going
+[01:00:38 -> 01:00:39] To
+[01:00:39 -> 01:00:40] Hit
+[01:00:40 -> 01:00:41] Nifty
+[01:00:41 -> 01:00:42] Where
+[01:00:43 -> 01:00:51] The Nifty will go yes or no yes sir that I need to decide on the 30th of June itself
+[01:00:51 -> 01:00:52] i
+[01:00:52 -> 01:00:53] Need
+[01:00:53 -> 01:00:54] To
+[01:00:54 -> 01:00:56] Decide
+[01:00:56 -> 01:00:57] When
+[01:00:57 -> 01:00:59] Where
+[01:00:59 -> 01:01:02] The
+[01:01:02 -> 01:01:03] Market
+[01:01:03 -> 01:01:04] Is
+[01:01:04 -> 01:01:05] Going
+[01:01:05 -> 01:01:08] To
+[01:01:08 -> 01:01:09] Go
+[01:01:09 -> 01:01:10] In
+[01:01:10 -> 01:01:15] July
+[01:01:15 -> 01:01:16] And
+[01:01:16 -> 01:01:17] How
+[01:01:17 -> 01:01:18] To
+[01:01:18 -> 01:01:23] Get
+[01:01:23 -> 01:01:24] That
+[01:01:24 -> 01:01:25] Is
+[01:01:25 -> 01:01:26] What
+[01:01:26 -> 01:01:27] Is
+[01:01:27 -> 01:01:28] Fixed
+[01:01:28 -> 01:01:38] One is P O B E one is range calculation correct yes sir right now we are going to concentrate
+[01:01:38 -> 01:01:39] on range
+[01:01:39 -> 01:01:40] Calculation and
+[01:01:40 -> 01:01:41] Right
+[01:01:41 -> 01:01:45] Now
+[01:01:45 -> 01:01:46] We
+[01:01:46 -> 01:01:47] Are
+[01:01:47 -> 01:01:48] Going
+[01:01:48 -> 01:01:49] To
+[01:01:49 -> 01:01:51] Concentrate
+[01:01:51 -> 01:01:52] On
+[01:01:52 -> 01:01:53] Monthly
+[01:01:53 -> 01:01:54] Nifty
+[01:01:54 -> 01:01:55] I am
+[01:01:55 -> 01:01:58] Going
+[01:01:58 -> 01:01:59] To
+[01:01:59 -> 01:02:01] Open
+[01:02:01 -> 01:02:02] That
+[01:02:02 -> 01:02:03] Is
+[01:02:03 -> 01:02:04] Called
+[01:02:04 -> 01:02:05] Range
+[01:02:05 -> 01:02:06] Calculation and
+[01:02:06 -> 01:02:07] Actually
+[01:02:07 -> 01:02:08] Right
+[01:02:08 -> 01:02:09] Now
+[01:02:09 -> 01:02:11] This
+[01:02:11 -> 01:02:12] Number
+[01:02:12 -> 01:02:13] Is
+[01:02:13 -> 01:02:14] Not
+[01:02:14 -> 01:02:15] Right
+[01:02:15 -> 01:02:16] Because
+[01:02:16 -> 01:02:17] The
+[01:02:17 -> 01:02:21] Market
+[01:02:21 -> 01:02:27] Is
+[01:02:27 -> 01:02:28] Closed
+[01:02:28 -> 01:02:29] If
+[01:02:29 -> 01:02:30] The
+[01:02:30 -> 01:02:31] Market
+[01:02:31 -> 01:02:32] Opens
+[01:02:32 -> 01:02:33] On
+[01:02:33 -> 01:02:34] Monday
+[01:02:34 -> 01:02:35] At
+[01:02:35 -> 01:02:38] 915
+[01:02:38 -> 01:02:39] This
+[01:02:39 -> 01:02:40] Number
+[01:02:40 -> 01:02:41] Exactly
+[01:02:41 -> 01:02:42] Will
+[01:02:42 -> 01:02:43] Come
+[01:02:43 -> 01:02:44] And
+[01:02:44 -> 01:02:45] Try
+[01:02:45 -> 01:02:46] To
+[01:02:46 -> 01:02:47] Touch
+[01:02:47 -> 01:02:48] This
+[01:02:48 -> 01:02:49] Number
+[01:02:49 -> 01:02:51] Which
+[01:02:51 -> 01:02:52] Is
+[01:02:52 -> 01:02:53] 22,929
+[01:02:53 -> 01:02:55] So
+[01:02:55 -> 01:02:56] Now
+[01:02:56 -> 01:02:57] We
+[01:02:57 -> 01:02:58] Know
+[01:02:58 -> 01:02:59] The
+[01:02:59 -> 01:03:00] Target
+[01:03:00 -> 01:03:01] Sir
+[01:03:01 -> 01:03:02] Whether
+[01:03:02 -> 01:03:04] It
+[01:03:04 -> 01:03:05] Be
+[01:03:05 -> 01:03:06] Long
+[01:03:06 -> 01:03:07] Or
+[01:03:07 -> 01:03:08] Short
+[01:03:08 -> 01:03:09] You
+[01:03:09 -> 01:03:10] Can
+[01:03:10 -> 01:03:11] Do
+[01:03:11 -> 01:03:12] That
+[01:03:12 -> 01:03:13] Otherwise
+[01:03:13 -> 01:03:15] Very
+[01:03:15 -> 01:03:16] Close
+[01:03:16 -> 01:03:17] In
+[01:03:17 -> 01:03:18] Our
+[01:03:18 -> 01:03:19] Candle
+[01:03:19 -> 01:03:28] What
+[01:03:28 -> 01:03:29] Is
+[01:03:29 -> 01:03:30] The
+[01:03:30 -> 01:03:31] Opening
+[01:03:31 -> 01:03:32] Price
+[01:03:32 -> 01:03:33] Of
+[01:03:33 -> 01:03:34] That
+[01:03:34 -> 01:03:35] Candles
+[01:03:35 -> 01:03:36] 23,99
+[01:03:36 -> 01:03:37] 23,99
+[01:03:42 -> 01:03:43] 23,99
+[01:03:43 -> 01:03:44] This
+[01:03:44 -> 01:03:45] Is
+[01:03:45 -> 01:03:46] My
+[01:03:46 -> 01:03:47] Number
+[01:03:47 -> 01:03:49] Whether
+[01:03:49 -> 01:03:50] On
+[01:03:50 -> 01:03:52] That
+[01:03:52 -> 01:03:53] Day
+[01:03:53 -> 01:03:54] Any
+[01:03:54 -> 01:03:55] Candle
+[01:03:55 -> 01:03:56] Close
+[01:03:56 -> 01:04:00] To
+[01:04:00 -> 01:04:01] Below
+[01:04:01 -> 01:04:02] The
+[01:04:02 -> 01:04:03] Opening
+[01:04:03 -> 01:04:04] Price
+[01:04:04 -> 01:04:05] Of
+[01:04:05 -> 01:04:06] The
+[01:04:06 -> 01:04:07] Month
+[01:04:07 -> 01:04:08] No
+[01:04:08 -> 01:04:09] Close
+[01:04:09 -> 01:04:10] I need
+[01:04:10 -> 01:04:11] To
+[01:04:11 -> 01:04:12] Be
+[01:04:12 -> 01:04:13] Long
+[01:04:13 -> 01:04:14] Only
+[01:04:14 -> 01:04:15] Long
+[01:04:15 -> 01:04:16] Only
+[01:04:16 -> 01:04:17] It
+[01:04:17 -> 01:04:18] Closed
+[01:04:18 -> 01:04:19] But
+[01:04:19 -> 01:04:20] Did
+[01:04:20 -> 01:04:21] Not
+[01:04:21 -> 01:04:23] Stop
+[01:04:23 -> 01:04:24] Okay
+[01:04:24 -> 01:04:25] Now
+[01:04:25 -> 01:04:26] If
+[01:04:26 -> 01:04:27] I
+[01:04:27 -> 01:04:28] Go
+[01:04:28 -> 01:04:29] Where
+[01:04:29 -> 01:04:30] Is
+[01:04:30 -> 01:04:31] My
+[01:04:31 -> 01:04:33] Target
+[01:04:33 -> 01:04:34] 24,711
+[01:04:34 -> 01:04:35] 24,7 11
+[01:04:35 -> 01:04:36] 24,7
+[01:04:36 -> 01:04:37] 11
+[01:04:37 -> 01:04:38] Now
+[01:04:38 -> 01:04:39] You
+[01:04:39 -> 01:04:40] Know
+[01:04:40 -> 01:04:41] The
+[01:04:41 -> 01:04:42] Target
+[01:04:42 -> 01:04:43] No
+[01:04:43 -> 01:04:44] Yes
+[01:04:44 -> 01:04:45] Sir
+[01:04:45 -> 01:04:46] This
+[01:04:46 -> 01:04:47] Also
+[01:04:47 -> 01:04:48] Came
+[01:04:48 -> 01:04:49] From
+[01:04:49 -> 01:04:50] Range
+[01:04:50 -> 01:04:51] Calculation
+[01:04:51 -> 01:04:52] Yes
+[01:04:52 -> 01:04:53] Madam
+[01:04:53 -> 01:04:54] Now
+[01:04:54 -> 01:04:55] I
+[01:04:55 -> 01:04:56] Will
+[01:04:56 -> 01:04:57] Show
+[01:04:57 -> 01:05:17] You
+[01:05:17 -> 01:05:21] The
+[01:05:21 -> 01:05:22] Range
+[01:05:22 -> 01:05:23] Calculation
+[01:05:23 -> 01:05:24] Now
+[01:05:24 -> 01:05:25] First
+[01:05:25 -> 01:05:26] Closing
+[01:05:26 -> 01:05:27] Price
+[01:05:27 -> 01:05:28] Of
+[01:05:28 -> 01:05:29] The
+[01:05:29 -> 01:05:30] Week
+[01:05:30 -> 01:05:31] I
+[01:05:31 -> 01:05:32] Am
+[01:05:32 -> 01:05:35] Going
+[01:05:35 -> 01:05:36] To
+[01:05:36 -> 01:05:37] Show
+[01:05:37 -> 01:05:38] You
+[01:05:38 -> 01:05:39] Now
+[01:05:39 -> 01:05:40] For
+[01:05:40 -> 01:05:41] Coming
+[01:05:41 -> 01:05:42] Week
+[01:05:42 -> 01:05:43] What
+[01:05:43 -> 01:05:44] Is
+[01:05:44 -> 01:05:45] Closing
+[01:05:45 -> 01:05:46] Price
+[01:05:46 -> 01:05:47] Of
+[01:05:47 -> 01:05:48] The
+[01:05:48 -> 01:05:49] Week
+[01:05:49 -> 01:05:50] 24,340
+[01:05:50 -> 01:05:51] 334
+[01:05:51 -> 01:05:52] 334
+[01:05:52 -> 01:05:53] It
+[01:05:53 -> 01:05:54] Is
+[01:05:54 -> 01:05:55] Last
+[01:05:55 -> 01:05:56] We
+[01:05:56 -> 01:05:57] Are
+[01:05:57 -> 01:05:58] Taking
+[01:05:58 -> 01:05:59] Closing
+[01:05:59 -> 01:06:00] Right
+[01:06:00 -> 01:06:01] Sir
+[01:06:01 -> 01:06:02] Yeah
+[01:06:02 -> 01:06:06] Boss
+[01:06:06 -> 01:06:08] Okay
+[01:06:08 -> 01:06:09] Now
+[01:06:09 -> 01:06:10] Where
+[01:06:10 -> 01:06:11] Is
+[01:06:11 -> 01:06:15] The
+[01:06:15 -> 01:06:17] Week
+[01:06:17 -> 01:06:18] Closing
+[01:06:18 -> 01:06:20] 1315
+[01:06:20 -> 01:06:21] No
+[01:06:21 -> 01:06:22] Thirteen
+[01:06:22 -> 01:06:23] Point
+[01:06:23 -> 01:06:24] Then
+[01:06:24 -> 01:06:25] How
+[01:06:25 -> 01:06:26] Many
+[01:06:26 -> 01:06:27] Days
+[01:06:27 -> 01:06:28] To
+[01:06:28 -> 01:06:29] Expiry
+[01:06:29 -> 01:06:30] Weekly
+[01:06:30 -> 01:06:31] If
+[01:06:31 -> 01:06:32] We
+[01:06:32 -> 01:06:33] Choose
+[01:06:33 -> 01:06:34] What
+[01:06:34 -> 01:06:36] Calculate
+[01:06:36 -> 01:06:37] Now
+[01:06:37 -> 01:06:38] You
+[01:06:38 -> 01:06:39] Got
+[01:06:39 -> 01:06:40] The
+[01:06:40 -> 01:06:41] Numbers
+[01:06:41 -> 01:06:42] Sir
+[01:06:42 -> 01:06:43] If
+[01:06:43 -> 01:06:44] We
+[01:06:44 -> 01:06:45] Are
+[01:06:45 -> 01:06:46] Putting
+[01:06:46 -> 01:06:47] It
+[01:06:47 -> 01:06:48] On Friday
+[01:06:48 -> 01:06:49] Price
+[01:06:49 -> 01:06:50] Then
+[01:06:50 -> 01:06:51] Expiry
+[01:06:51 -> 01:06:52] Is
+[01:06:52 -> 01:06:56] On
+[01:06:56 -> 01:06:57] Week
+[01:06:57 -> 01:06:59] Closing
+[01:06:59 -> 01:07:00] Price
+[01:07:00 -> 01:07:03] Of
+[01:07:03 -> 01:07:04] The
+[01:07:04 -> 01:07:05] Week
+[01:07:05 -> 01:07:06] Stay
+[01:07:06 -> 01:07:07] With
+[01:07:07 -> 01:07:08] The
+[01:07:08 -> 01:07:12] Bigger
+[01:07:13 -> 01:07:14] Yes
+[01:07:14 -> 01:07:15] Sir
+[01:07:15 -> 01:07:16] Now
+[01:07:16 -> 01:07:17] The
+[01:07:17 -> 01:07:19] Low
+[01:07:19 -> 01:07:20] Number
+[01:07:21 -> 01:07:22] Is
+[01:07:23 -> 01:07:24] What
+[01:07:25 -> 01:07:26] 23956
+[01:07:27 -> 01:07:29] Yes
+[01:07:30 -> 01:07:31] Sir
+[01:07:32 -> 01:07:33] If
+[01:07:34 -> 01:07:35] The
+[01:07:36 -> 01:07:37] Market
+[01:07:38 -> 01:07:40] Is
+[01:07:41 -> 01:07:42] Going
+[01:07:43 -> 01:07:44] To
+[01:07:44 -> 01:07:45] Week
+[01:07:45 -> 01:07:46] The
+[01:07:47 -> 01:07:48] Target
+[01:07:49 -> 01:07:50] Is
+[01:07:51 -> 01:07:52] Here
+[01:07:54 -> 01:07:55] Understood
+[01:07:56 -> 01:07:57] One hour
+[01:07:58 -> 01:07:59] Or
+[01:08:00 -> 01:08:01] Daily
+[01:08:02 -> 01:08:03] Sir
+[01:08:04 -> 01:08:05] Okay
+[01:08:06 -> 01:08:08] Now
+[01:08:09 -> 01:08:10] You
+[01:08:11 -> 01:08:12] Know
+[01:08:13 -> 01:08:14] Where
+[01:08:14 -> 01:08:15] Go
+[01:08:16 -> 01:08:17] To
+[01:08:18 -> 01:08:19] Monthly
+[01:08:20 -> 01:08:21] What
+[01:08:22 -> 01:08:23] Was
+[01:08:24 -> 01:08:25] The
+[01:08:26 -> 01:08:27] Last
+[01:08:28 -> 01:08:29] Month
+[01:08:30 -> 01:08:31] Closing
+[01:08:32 -> 01:08:33] Price
+[01:08:38 -> 01:08:39] Now
+[01:08:40 -> 01:08:41] I
+[01:08:42 -> 01:08:44] Am
+[01:08:49 -> 01:08:50] Going
+[01:08:52 -> 01:08:53] To
+[01:08:54 -> 01:08:55] 13.6
+[01:08:56 -> 01:08:59] 13.6
+[01:09:00 -> 01:09:01] Now
+[01:09:03 -> 01:09:04] Days to expiry
+[01:09:05 -> 01:09:06] How many
+[01:09:07 -> 01:09:08] 20
+[01:09:09 -> 01:09:10] 30
+[01:09:11 -> 01:09:14] Don't try
+[01:09:15 -> 01:09:16] To calculate
+[01:09:17 -> 01:09:18] Monday,
+[01:09:19 -> 01:09:20] Holiday
+[01:09:21 -> 01:09:22] Tuesday
+[01:09:23 -> 01:09:24] Simply
+[01:09:25 -> 01:09:26] Put
+[01:09:27 -> 01:09:28] 30
+[01:09:29 -> 01:09:30] From 5
+[01:09:31 -> 01:09:32] To
+[01:09:33 -> 01:09:34] 3
+[01:09:36 -> 01:09:37] But in
+[01:09:38 -> 01:09:40] Monthly
+[01:09:41 -> 01:09:42] 100%
+[01:09:44 -> 01:09:45] It should be
+[01:09:46 -> 01:09:47] In
+[01:09:48 -> 01:09:49] 30
+[01:09:50 -> 01:09:54] Only
+[01:09:55 -> 01:09:56] Now
+[01:09:58 -> 01:09:59] Calculate
+[01:09:58 -> 01:10:09] Based on today's learning, first you know where the market is going to go. That we will know at 3.35 on Friday evening itself, yes or no?
+[01:10:00 -> 01:10:01] Got
+[01:10:02 -> 01:10:03] The
+[01:10:04 -> 01:10:05] Number
+[01:10:09 -> 01:10:11] Yes.
+[01:10:11 -> 01:10:16] And when the month close, you know the next month where Nifty is going to go, yes or no?
+[01:10:16 -> 01:10:19] Yes.
+[01:10:19 -> 01:10:22] The correction is the biggest problem for the option player.
+[01:10:22 -> 01:10:23] Yes.
+[01:10:23 -> 01:10:25] Now we got the direction?
+[01:10:25 -> 01:10:27] Yes sir.
+[01:10:27 -> 01:10:30] Now the next problem is selecting the strike price?
+[01:10:30 -> 01:10:33] That problem is also over.
+[01:10:33 -> 01:10:41] Now when to exit, when to enter and when to exit, that is the third problem. The number is there with you?
+[01:10:41 -> 01:10:44] Correct.
+[01:10:44 -> 01:10:59] That's all. Now sir, this is monthly sir. Now let's talk about weekly sir. This is monthly. Now let's talk about weekly.
+[01:10:59 -> 01:11:02] So now weekly we have already done the calculation here, yes or no?
+[01:11:02 -> 01:11:06] Yes.
+[01:11:06 -> 01:11:07] Yes or no?
+[01:11:07 -> 01:11:08] Yes sir.
+[01:11:08 -> 01:11:22] Now let's go and check this. Now first we will go with the ATM. 23334, sorry 24334. So 24334 is equal to 20, which type price you will trade?
+[01:11:22 -> 01:11:24] 24300.
+[01:11:24 -> 01:11:34] You are right. Now first I am going to do my analysis to trade for the next week. Now first I am going for the call.
+[01:11:34 -> 01:11:57] 24300 call and 24300 put. Done. Any doubt with this?
+[01:11:57 -> 01:12:04] Sir, call you have selected 28.
+[01:12:04 -> 01:12:11] Oh sorry, sorry.
+[01:12:11 -> 01:12:16] Now what I need to check here?
+[01:12:16 -> 01:12:18] 25.
+[01:12:18 -> 01:12:20] Sir, opening price of the month for first hour.
+[01:12:20 -> 01:12:21] 144 sir.
+[01:12:21 -> 01:12:26] That is to trade for tomorrow. The trade is not started, no.
+[01:12:26 -> 01:12:28] 144 sir.
+[01:12:28 -> 01:12:37] When we are going to trade the next week, we are going to first concentrate on 30 minutes because this is weekly. Only in monthly it is hourly.
+[01:12:37 -> 01:12:38] Yes.
+[01:12:38 -> 01:12:40] When it comes to weekly 30 minutes?
+[01:12:40 -> 01:12:41] Yes.
+[01:12:41 -> 01:12:45] If it is going to hold the opening price you are going to be in buy side?
+[01:12:45 -> 01:12:46] Buy side, yes.
+[01:12:46 -> 01:12:50] If it is going to be below the opening number you are going to be on the sell side?
+[01:12:50 -> 01:12:51] Right sir.
+[01:12:51 -> 01:12:52] Yes sir.
+[01:12:52 -> 01:12:54] We will decide only tomorrow after 30 minutes no?
+[01:12:54 -> 01:12:55] Yes sir.
+[01:12:55 -> 01:12:57] But what I need to do now?
+[01:12:57 -> 01:13:00] Mark 144.
+[01:13:00 -> 01:13:05] First we will go and check.
+[01:13:05 -> 01:13:08] Weekly, weekly, weekly, weekly.
+[01:13:08 -> 01:13:11] 30 minutes sir.
+[01:13:11 -> 01:13:18] Weekly start with the ward of the monthly.
+[01:13:18 -> 01:13:24] Weekly start with the ward of the monthly. In monthly this is the ward, yes or no?
+[01:13:24 -> 01:13:25] Right sir.
+[01:13:25 -> 01:13:26] Yes sir.
+[01:13:26 -> 01:13:27] Yes.
+[01:13:27 -> 01:13:35] But for weekly this is the main number. This is your in, you are already in there. If it holds you are okay otherwise you are dead.
+[01:13:35 -> 01:13:37] Correct.
+[01:13:37 -> 01:13:46] Now let us go and put that number first of all to know whether it is going to be on the long side or on the short side?
+[01:13:46 -> 01:13:51] As of now holding?
+[01:13:51 -> 01:13:57] Sir when you say hold does it mean ever in the month or on particular day?
+[01:13:57 -> 01:14:10] Anywhere it should hold that particular number. It may be here also, last month also, this month also don't care. It has to hold that 81 number, holding or not?
+[01:14:10 -> 01:14:12] Holding sir.
+[01:14:12 -> 01:14:14] It is not close to below no?
+[01:14:14 -> 01:14:16] Hold.
+[01:14:16 -> 01:14:22] Now if I am going to hold 81 then where I will enter?
+[01:14:22 -> 01:14:24] 144.
+[01:14:24 -> 01:14:27] 144.
+[01:14:27 -> 01:14:29] Now stop loss is intact?
+[01:14:29 -> 01:14:30] Yes sir.
+[01:14:30 -> 01:14:32] Now my target?
+[01:14:32 -> 01:14:33] 225.
+[01:14:33 -> 01:14:36] 225 sir.
+[01:14:36 -> 01:14:45] This is happened last week no? Now coming week only we are going to trade.
+[01:14:45 -> 01:14:46] Yes sir.
+[01:14:46 -> 01:14:49] So that means as per daily all the price are the entry price.
+[01:14:49 -> 01:14:54] So as of now it closed about 225?
+[01:14:54 -> 01:14:56] Yes sir.
+[01:14:56 -> 01:14:58] Now my number moved to here?
+[01:14:58 -> 01:15:00] Yes stop loss.
+[01:15:00 -> 01:15:04] If it is going to hold 144 I will be in the call side only understood or not?
+[01:15:04 -> 01:15:06] Yes sir.
+[01:15:06 -> 01:15:08] Just one 30 minutes please.
+[01:15:08 -> 01:15:10] Let's go to put.
+[01:15:10 -> 01:15:12] Let's go to put.
+[01:15:12 -> 01:15:21] Now, first of all we need to ascertain the I. What is the I here?
+[01:15:21 -> 01:15:23] 566.
+[01:15:23 -> 01:15:26] I is 7.
+[01:15:26 -> 01:15:30] Now watch very carefully.
+[01:15:30 -> 01:15:32] 577.
+[01:15:32 -> 01:15:34] But our number is 576 correct?
+[01:15:34 -> 01:15:37] Yes sir.
+[01:15:37 -> 01:15:39] Not able to cross 576.
+[01:15:39 -> 01:15:44] Sorry to interrupt you. You have opened 21st for put and 28th for call.
+[01:15:44 -> 01:15:46] Yes sir.
+[01:15:46 -> 01:15:48] That's what I want.
+[01:15:48 -> 01:15:51] What this week only?
+[01:15:51 -> 01:15:53] Different dates.
+[01:15:53 -> 01:15:55] No.
+[01:15:55 -> 01:15:57] What 24300 put only?
+[01:15:57 -> 01:15:59] Sir for call only.
+[01:15:59 -> 01:16:01] Call is 28.
+[01:16:02 -> 01:16:04] Sir date.
+[01:16:04 -> 01:16:06] It's date.
+[01:16:06 -> 01:16:08] We selected 21st to put.
+[01:16:08 -> 01:16:10] Call sir.
+[01:16:10 -> 01:16:12] Not put.
+[01:16:12 -> 01:16:14] Put only no.
+[01:16:14 -> 01:16:17] Call also you selected 28 sir.
+[01:16:17 -> 01:16:20] Sir one year take.
+[01:16:20 -> 01:16:22] Monthly expiry.
+[01:16:22 -> 01:16:24] One year take on next week.
+[01:16:24 -> 01:16:28] So then only it will become next week?
+[01:16:28 -> 01:16:37] Yes.
+[01:16:37 -> 01:16:39] So now this is the one.
+[01:16:39 -> 01:16:41] Now where it closed?
+[01:16:41 -> 01:16:43] 141.
+[01:16:45 -> 01:16:52] Our number only.
+[01:16:52 -> 01:16:54] The option market is going to roll only in this number.
+[01:16:54 -> 01:16:57] Now what I need to check now?
+[01:16:57 -> 01:16:59] For the weekly what I need to check?
+[01:16:59 -> 01:17:01] 81 sir.
+[01:17:01 -> 01:17:03] 81 as well.
+[01:17:03 -> 01:17:05] Whether I am in ward or ICU?
+[01:17:05 -> 01:17:08] Correct sir.
+[01:17:08 -> 01:17:12] Now the ward will become in weekly is 36.
+[01:17:12 -> 01:17:15] The ward in monthly is 81 correct?
+[01:17:15 -> 01:17:18] Correct.
+[01:17:18 -> 01:17:20] In monthly this is my ward.
+[01:17:20 -> 01:17:22] This is my ICU.
+[01:17:22 -> 01:17:25] This is my coma.
+[01:17:25 -> 01:17:27] But when it comes to weekly.
+[01:17:27 -> 01:17:29] This is my ward.
+[01:17:29 -> 01:17:31] This is my ICU.
+[01:17:31 -> 01:17:36] And this is my coma.
+[01:17:36 -> 01:17:38] Understood or not?
+[01:17:38 -> 01:17:42] Yes sir.
+[01:17:42 -> 01:17:44] Sir we don't have to put 81 on this one?
+[01:17:44 -> 01:17:46] Weekly?
+[01:17:46 -> 01:17:48] Above 81 it is bullish.
+[01:17:48 -> 01:17:50] But we need to check whether it is holding 36.
+[01:17:50 -> 01:17:52] You are in ward.
+[01:17:52 -> 01:17:54] Whether it is holding ward or not?
+[01:17:54 -> 01:17:56] Ok sir.
+[01:17:56 -> 01:17:58] Now let's go to that particular number.
+[01:17:58 -> 01:18:05] 36.
+[01:18:05 -> 01:18:10] Yes sir.
+[01:18:10 -> 01:18:12] Holding.
+[01:18:12 -> 01:18:19] 39 to 36 is where the market will take from U turn from ward to home.
+[01:18:19 -> 01:18:21] 36 to 39.
+[01:18:21 -> 01:18:23] If you go and check my whatsapp again and again I use to write this number.
+[01:18:23 -> 01:18:30] If you need to turn you need to turn from here.
+[01:18:30 -> 01:18:32] Otherwise you are dead.
+[01:18:32 -> 01:18:35] The option is dead.
+[01:18:35 -> 01:18:37] So exactly if you see it was 39.
+[01:18:37 -> 01:18:42] Turned.
+[01:18:42 -> 01:18:45] Right sir.
+[01:18:45 -> 01:18:47] Now where is the first target?
+[01:18:47 -> 01:18:49] 81.
+[01:18:49 -> 01:18:53] Ok.
+[01:18:53 -> 01:18:55] Now where is the second target?
+[01:18:55 -> 01:18:59] 144.
+[01:18:59 -> 01:19:01] Now break about 144 where it will go?
+[01:19:01 -> 01:19:03] 225.
+[01:19:03 -> 01:19:08] Job over.
+[01:19:08 -> 01:19:10] Sir 39 is the ward.
+[01:19:10 -> 01:19:12] This is the stop loss or entry.
+[01:19:12 -> 01:19:14] No. If it is holding 39.
+[01:19:14 -> 01:19:16] 36 is the entry.
+[01:19:16 -> 01:19:19] Where is your stop loss?
+[01:19:19 -> 01:19:22] 9.
+[01:19:22 -> 01:19:24] Yes yes. Understood.
+[01:19:24 -> 01:19:26] Correct no?
+[01:19:26 -> 01:19:28] To summarize.
+[01:19:28 -> 01:19:32] If it holds 144 on this particular option chart for Monday for first half an hour.
+[01:19:32 -> 01:19:36] So we can enter this on any retracement or same level.
+[01:19:36 -> 01:19:38] On retracement you can enter.
+[01:19:38 -> 01:19:40] But where is my stop loss?
+[01:19:40 -> 01:19:42] 9.
+[01:19:42 -> 01:19:44] It is like 81.
+[01:19:44 -> 01:19:46] 81 is the stop loss.
+[01:19:46 -> 01:19:48] Where is the target?
+[01:19:48 -> 01:19:50] 225.
+[01:19:50 -> 01:19:52] 3 targets always.
+[01:19:52 -> 01:19:55] The first target is 225.
+[01:19:55 -> 01:19:57] Then 324.
+[01:19:57 -> 01:19:59] Understood.
+[01:19:59 -> 01:20:01] Yes sir.
+[01:20:01 -> 01:20:03] Understood or not?
+[01:20:03 -> 01:20:05] Yes sir.
+[01:20:05 -> 01:20:11] Now let us go to the put.
+[01:20:11 -> 01:20:13] Now.
+[01:20:13 -> 01:20:24] Correct only no? 21st January 24300 put. Ok now, which number I need to see?
+[01:20:24 -> 01:20:31] 81 sir. Now, possibility that till it holds 81, it
+[01:20:31 -> 01:20:34] is still having a value. Right sir.
+[01:20:34 -> 01:20:37] But it closed below 144 correct? Yes.
+[01:20:37 -> 01:20:45] Now, possibility that, possibility that if it is not going to cross 225, it will
+[01:20:45 -> 01:20:49] go to 0? Right sir.
+[01:20:49 -> 01:20:55] Now, I need to know two things. One, based on Monday opening, whether if it is going
+[01:20:55 -> 01:21:00] to hold the opening price of the week of the first 30 minutes, if it is going to be
+[01:21:00 -> 01:21:04] above that, this will go to 0? Right sir.
+[01:21:04 -> 01:21:06] Understood or not? Yes.
+[01:21:06 -> 01:21:13] Sir, please repeat sir. If tomorrow, this is the 30 minute scan
+[01:21:13 -> 01:21:19] and this is the opening price. If the market is going to close above this, the
+[01:21:19 -> 01:21:23] opening price, this put will go to 0? Yes or no?
+[01:21:23 -> 01:21:27] Yes sir, if it is not going above 225, it will go down low.
+[01:21:27 -> 01:21:33] Till it is below 225, it will go to 0? Yes sir.
+[01:21:33 -> 01:21:44] But, possibility, possibility, watch this. Take a U-turn from here, possible.
+[01:21:44 -> 01:21:51] Now, break below, where it will go? 36.
+[01:21:51 -> 01:21:59] 36 and then 9. Possibility it can turn around, correct?
+[01:21:59 -> 01:22:14] Now, correct. Right sir.
+[01:22:14 -> 01:22:18] Now, I need to know whether I need to be in long or short, no.
+[01:22:18 -> 01:22:22] So, what I will do, I will change to 15 minutes time frame.
+[01:22:22 -> 01:22:34] I will open fortune signal. If it is in red, this will go to 0, finished.
+[01:22:34 -> 01:22:40] Game over.
+[01:22:40 -> 01:22:44] In fortune, sir, it is giving bi-magic candle.
+[01:22:44 -> 01:22:52] No, no, no, don't talk about the bi-magical candle. Whether we are in G cell or not.
+[01:22:52 -> 01:22:56] Yes. If the market is going to hold this candle,
+[01:22:56 -> 01:23:01] it is going to turn upside down. The put will turn upside down. Correct.
+[01:23:01 -> 01:23:05] As of now, it closed exactly at the G cell. Yes or no?
+[01:23:05 -> 01:23:09] Yes. Right. If you are an option seller,
+[01:23:09 -> 01:23:14] I will give you one brahmastra now. Put this number and
+[01:23:14 -> 01:23:19] keep the option chart in 15 minutes time frame.
+[01:23:19 -> 01:23:26] If it is in red day, sell and sleep.
+[01:23:26 -> 01:23:32] If it is in red day, sell and sleep, it will go to 0. Option writer,
+[01:23:32 -> 01:23:38] not the option buyer. Writer means putna, sir.
+[01:23:38 -> 01:23:42] Writer means selling the option. Writer means
+[01:23:42 -> 01:23:47] selling the option, not buying the option.
+[01:23:47 -> 01:23:51] So, now let's go and check what happened last week.
+[01:23:51 -> 01:23:55] What happened last week, the same call, the same put.
+[01:23:55 -> 01:24:00] The last week, it started on 13th of July. Correct.
+[01:24:01 -> 01:24:08] We should see the previous Friday's closing now, sir. That's okay.
+[01:24:08 -> 01:24:18] I am just giving the number. Magical candle.
+[01:24:18 -> 01:24:22] And it is in red day. Correct.
+[01:24:22 -> 01:24:28] So, now what is the IE of this candle?
+[01:24:28 -> 01:24:35] Which number I need to go short?
+[01:24:35 -> 01:24:39] Which number I need to go short?
+[01:24:44 -> 01:24:49] So, I got two targets, 225 I got.
+[01:24:49 -> 01:24:54] 225 or 821.
+[01:24:54 -> 01:25:00] First target done on the first day. Second target is
+[01:25:00 -> 01:25:05] 144. Deal done.
+[01:25:05 -> 01:25:10] Option selling simplified. You go to any option course and ask for the
+[01:25:10 -> 01:25:14] option, how to sell the option. They will give you
+[01:25:14 -> 01:25:18] 10,000 jargons. Yes, Sundar sir.
+[01:25:19 -> 01:25:23] Immediately go and burn it. I can show you, sir.
+[01:25:23 -> 01:25:27] 6 months course, sir. Otherwise, use it in the toilet paper.
+[01:25:27 -> 01:25:31] But this diary and all cannot be used as a toilet paper also.
+[01:25:31 -> 01:25:35] It is not worth it.
+[01:25:35 -> 01:25:39] Sir, you are selling red red means the G cell or the
+[01:25:39 -> 01:25:43] top line. See, when it is in red itself,
+[01:25:43 -> 01:25:47] I am through us. No, no. The reds are confusing.
+[01:25:47 -> 01:25:51] I always go for the G cell.
+[01:25:51 -> 01:25:56] That you considering as the red.
+[01:25:56 -> 01:26:01] Wait, wait, wait. I will show you one more example. Watch this.
+[01:26:01 -> 01:26:06] Now, I am going to sell the monthly puttu. There is one guy called
+[01:26:06 -> 01:26:10] P. R. Sundar. You all know about that P. R. Sundar? Yes, sir.
+[01:26:10 -> 01:26:15] So, for you, he is Jambavan, correct?
+[01:26:15 -> 01:26:19] Those are one lakh course. One lakh course. He will tell you how to sell
+[01:26:19 -> 01:26:24] Rs. 33 rupees to get that 9 rupees target.
+[01:26:24 -> 01:26:28] For that, 1 lakh rupees course fee. For that, 1 lakh rupees course fee.
+[01:26:28 -> 01:26:32] No problem. No problem. Now, the opening price of the month,
+[01:26:32 -> 01:26:36] it was Rs. 23, 865. So, we took Rs. 23, 900
+[01:26:36 -> 01:26:40] call and puttu monthly. Yes, sir.
+[01:26:40 -> 01:26:44] I am going to say call and puttu. Now, watch this.
+[01:26:44 -> 01:26:48] But this month was little bit tricky but still okay.
+[01:26:48 -> 01:26:58] Rs. 23, 900 puttu. In 15 minutes, whether it is in cell
+[01:26:58 -> 01:27:02] or buy-in. Cell, sir.
+[01:27:02 -> 01:27:07] The market is cell only, cell only, cell only. Where you can sell?
+[01:27:07 -> 01:27:13] Rs. 225. Oh, 225 you sell because you want the red colour.
+[01:27:13 -> 01:27:17] Once fortune signals give the cell, be with the
+[01:27:17 -> 01:27:23] red colour, it will go to zero. Why you need 1 lakh rupees course fee?
+[01:27:23 -> 01:27:31] Fortune signals, whether it is in red or blue.
+[01:27:31 -> 01:27:36] It means the puttu is going to go to zero or
+[01:27:36 -> 01:27:41] it is going to go to the lower numbers. Now, it is below 81. Where it will go?
+[01:27:41 -> 01:27:45] 36. No, no. Now, you know the targets now.
+[01:27:45 -> 01:27:51] You are very clear and it is in cell. So, sell at the number.
+[01:27:51 -> 01:27:55] Keep at stop loss of 324 and enjoy. No. Sir, can you
+[01:27:55 -> 01:27:59] just go to first of the month because they should have been in buy.
+[01:27:59 -> 01:28:03] So, they should have been in buy. Which one, call or puttu?
+[01:28:03 -> 01:28:16] Puttu only, sir. From there, it is in cell only
+[01:28:16 -> 01:28:21] or G cell only. So, in this case, it never went above
+[01:28:21 -> 01:28:25] the candle. So, wait. When it goes to G cell, sell. Yeah. Now, it gave a G
+[01:28:25 -> 01:28:29] buy here. Yeah. Yes. Now, you can take an entry at
+[01:28:29 -> 01:28:33] 144. Stop loss is 81 and you can be with the trend. 324
+[01:28:33 -> 01:28:39] done. Yes. Yes, sir.
+[01:28:39 -> 01:28:43] Simply follow. One doubt, sir. Simply follow
+[01:28:43 -> 01:28:47] the number with the fortune signals in 15 minutes to trade the monthly. Game over.
+[01:28:47 -> 01:28:51] Yes. Beautiful. Sir, fortune signal settings for the option.
+[01:28:51 -> 01:28:55] You don't need any changes. Same setting.
+[01:28:55 -> 01:28:59] G cell, you said like in the earlier. I always go with the G cell.
+[01:28:59 -> 01:29:03] If I get the G cell confirmation, I will be in shot. This month it was
+[01:29:03 -> 01:29:07] tricky because suddenly one day the market came down. No.
+[01:29:07 -> 01:29:11] On that day only, it went like this. Normally, it
+[01:29:11 -> 01:29:16] won't happen. Normally, it won't happen.
+[01:29:16 -> 01:29:20] Okay. Now. Sir, one question, sir.
+[01:29:20 -> 01:29:24] For intraday, you said like G cell has to be unchecked
+[01:29:24 -> 01:29:28] and all other settings has to be there. That is intraday, boss.
+[01:29:28 -> 01:29:32] This is positional. This is positional, boss. Okay.
+[01:29:32 -> 01:29:37] I never came to intraday trading in option. Okay. We are talking about
+[01:29:37 -> 01:29:41] monthly and weekly only. Right. Right. Right. Both are positional.
+[01:29:41 -> 01:29:45] Yes. Weekly means position only. Correct. Yes, sir.
+[01:29:45 -> 01:29:49] When we come to daily, intraday I will come to that topic. That is different issue.
+[01:29:49 -> 01:29:53] Yes, sir. As of now, we are concentrating only on positional.
+[01:29:53 -> 01:29:57] Right. Sir, the lot size will be 3? Of course,
+[01:29:57 -> 01:30:02] boss. Then only you will make money, boss. See, if you
+[01:30:02 -> 01:30:10] trade 3 lots, let's say you are buying at 441.
+[01:30:10 -> 01:30:15] If you get 3 lots target, your money is
+[01:30:15 -> 01:30:20] more or less 60% done. Yes or no? Yes.
+[01:30:20 -> 01:30:25] Even if you get 2 targets.
+[01:35:45 -> 01:35:57] If you buy at 1296, where is my stop loss?
+[01:35:57 -> 01:35:59] 1089, 1089.
+[01:35:59 -> 01:36:02] Where are my targets?
+[01:36:02 -> 01:36:03] 1012.
+[01:36:03 -> 01:36:05] Correct.
+[01:36:05 -> 01:36:08] Now, before that, what I need to do.
+[01:36:08 -> 01:36:10] I need to do a little bit of analysis.
+[01:36:10 -> 01:36:18] ही तीखासकरीब चाग हो वो यह था एक लो और किछ्टी नहीं �操़ा?
+[01:36:21 -> 01:36:25] बांग निफ्टी बांग निफ्टी कषाए चाए यह देखासक।
+[01:36:25 -> 01:36:30] विपती बांग निफ्री पर लिख आका रहे है।
+[01:36:30 -> 01:36:34] metro number, when it comes to bank gravity,
+[01:36:34 -> 01:36:37] this is the holding number this has to hold this number,
+[01:36:37 -> 01:36:41] that call has to hold this number if it holds this number,
+[01:36:41 -> 01:36:47] possibility of come the opposite, if it is a put side it has to be above
+[01:36:47 -> 01:36:51] this number if it is the put is below this number the put is going for a toss.
+[01:36:51 -> 01:36:56] Now, let's go an check on call side 324,
+[01:36:56 -> 01:37:10] yes more or less only correct, yes or no, yes right.
+[01:39:24 -> 01:39:35] My stop loss remained at 802, so I went for 1089.
+[01:39:35 -> 01:39:39] Where is my stop loss?
+[01:39:39 -> 01:39:40] 900 sir.
+[01:39:40 -> 01:39:43] Correct.
+[01:39:43 -> 01:39:50] This month, my bank nifty was very much in trouble.
+[01:39:50 -> 01:39:53] Stop loss got it?
+[01:39:53 -> 01:39:54] Many times.
+[01:39:54 -> 01:39:59] This month, when the bank nifty collapsed, everything collapsed.
+[01:39:59 -> 01:40:04] So this month, my bank nifty was a little bit dilly-dally.
+[01:40:04 -> 01:40:06] Normally, it won't happen.
+[01:40:06 -> 01:40:07] This month, it was very bad.
+[01:40:07 -> 01:40:09] But now, what we need to understand here is
+[01:40:28 -> 01:40:35] The same put here, whether the put is also in buy, sell, both are sell.
+[01:40:35 -> 01:40:38] It means what? What market is saying now?
+[01:40:38 -> 01:40:43] One it is saying buy, one it is saying sell, sir.
+[01:40:43 -> 01:40:45] Both are in sell only, boss.
+[01:40:45 -> 01:40:50] Call also in sell, put also in sell.
+[01:40:50 -> 01:40:53] So it is clearly saying it is in sideways.
+[01:40:53 -> 01:41:01] Now the coming week will decide the trend.
+[01:41:01 -> 01:41:04] The coming week will decide the trend.
+[01:41:04 -> 01:41:06] Now let us go to the range calculation.
+[01:41:06 -> 01:41:08] Let us go to the range calculation.
+[01:41:08 -> 01:41:16] Now what is the range calculation of the monthly?
+[01:41:16 -> 01:41:18] 59802.
+[01:41:18 -> 01:41:20] What is the low for the range calculation?
+[01:41:20 -> 01:41:21] About 5284.
+[01:41:21 -> 01:41:23] 5284.
+[01:41:23 -> 01:41:55] Oh, now.
+[01:41:55 -> 01:41:56] Please, please.
+[01:41:56 -> 01:42:22] There is difference.
+[01:42:22 -> 01:42:25] Okay, okay, okay, okay.
+[01:42:25 -> 01:42:27] Let it go to the VIX actually.
+[01:42:27 -> 01:42:33] VIX is 1391.
+[01:42:33 -> 01:42:35] Okay, exactly match to my number?
+[01:42:35 -> 01:42:49] Yes.
+[01:42:49 -> 01:43:02] Now, till now, it is trading only within this number.
+[01:43:02 -> 01:43:03] Yes or no?
+[01:43:03 -> 01:43:05] Yes, sir.
+[01:43:05 -> 01:43:06] Yes, sir.
+[01:43:06 -> 01:43:10] So based on bank of feet is not that great.
+[01:43:10 -> 01:43:14] Once it breaks, fly.
+[01:43:14 -> 01:43:17] Once it breaks below, it will fly, but it will go down.
+[01:43:17 -> 01:43:23] But normally, normally in the range calculation, when it comes to index,
+[01:43:23 -> 01:43:30] it will try to touch this number or it will try to touch this number.
+[01:43:30 -> 01:43:32] Very rarely it will break out.
+[01:43:32 -> 01:43:36] Very rarely.
+[01:43:36 -> 01:43:40] But in weekly, it will try to match the high number or the low number.
+[01:43:40 -> 01:43:42] 95% of the time.
+[01:43:42 -> 01:43:48] 95% of the time.
+[01:43:48 -> 01:43:52] So now let us go and check the weekly number, range calculation.
+[01:43:52 -> 01:43:55] Now this is 5.
+[01:43:55 -> 01:43:59] And this is 15.
+[01:43:59 -> 01:44:04] And weekly closing price was 521.
+[01:44:04 -> 01:44:09] So this is my range calculation for the week.
+[01:44:09 -> 01:44:15] For the coming week.
+[01:44:15 -> 01:44:16] Yes or no?
+[01:44:16 -> 01:44:17] Yes, sir.
+[01:44:17 -> 01:44:20] Now, that number is matching here.
+[01:44:20 -> 01:44:24] 57.
+[01:44:24 -> 01:44:25] Right?
+[01:44:25 -> 01:44:26] Yes.
+[01:44:26 -> 01:44:31] Now, I go to 15 minutes.
+[01:44:31 -> 01:44:33] I open Watson Signals.
+[01:44:33 -> 01:44:36] As of now, whether I need to be in buy or sell?
+[01:44:36 -> 01:44:37] Buy.
+[01:44:37 -> 01:44:38] That's all.
+[01:44:38 -> 01:44:44] Then tomorrow when the market opens, I am going to check the opening price.
+[01:44:44 -> 01:44:49] If it is above the opening price, possibility that I am going to touch this number.
+[01:44:49 -> 01:44:50] Yes, sir.
+[01:44:50 -> 01:44:55] That's all.
+[01:44:55 -> 01:44:57] The same thing you can go and apply for sensor.
+[01:44:57 -> 01:45:00] The same thing you can apply for nifty, bang nifty, fin nifty and everything.
+[01:45:00 -> 01:45:02] I don't want to talk about intraday today.
+[01:45:02 -> 01:45:05] Because if I talk about intraday, you will get confused.
+[01:45:05 -> 01:45:09] So I want you to do the homework only in monthly.
+[01:45:09 -> 01:45:13] Sir, I have not gone through the FS signal videos.
+[01:45:13 -> 01:45:15] Which one to, sir?
+[01:45:15 -> 01:45:17] I have already given the video, sir.
+[01:45:17 -> 01:45:18] That was the first video.
+[01:45:18 -> 01:45:19] That basic videos.
+[01:45:19 -> 01:45:21] Everything was given.
+[01:45:21 -> 01:45:22] On the portal.
+[01:45:22 -> 01:45:23] It's all in the portal, sir.
+[01:45:23 -> 01:45:25] Kindly go and watch it, please.
+[01:45:25 -> 01:45:26] Okay?
+[01:45:26 -> 01:45:27] Sir, one question, sir.
+[01:45:27 -> 01:45:32] Like in the options, as we are trying to buy options like the end of the week,
+[01:45:32 -> 01:45:34] those are at very high cost, no, sir?
+[01:45:34 -> 01:45:37] And when, as soon as the week comes near, the options get up.
+[01:45:37 -> 01:45:38] Very simple.
+[01:45:38 -> 01:45:40] No, you know the side price to select, no?
+[01:45:40 -> 01:45:41] Go and select this, no?
+[01:45:41 -> 01:45:49] But if we buy it at a higher price and then it will, you know, go lower, lower, lower, then won't be in loss.
+[01:45:49 -> 01:45:50] Stop loss.
+[01:45:50 -> 01:45:51] Okay.
+[01:45:51 -> 01:45:57] Again, I am saying, many people do averaging in option.
+[01:45:57 -> 01:45:59] Right.
+[01:45:59 -> 01:46:02] Averaging in option is a crime.
+[01:46:02 -> 01:46:07] If it closed below our number, we need to exit first.
+[01:46:07 -> 01:46:10] That you need to remember.

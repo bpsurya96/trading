@@ -1,0 +1,29 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Raw lecture videos & intermediate audio (~13.2 GB)
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.wav
+*.mp3
+lecture_videos/analysis/audio/
+
+# Extracted binary video frame JPGs (keep manifest.json frame index)
+lecture_videos/analysis/extracted_frames/*/*.jpg
+
+# Intermediate pipeline checkpoints, partial chunk buffers & runtime logs
+lecture_videos/analysis/checkpoints/
+lecture_videos/analysis/logs/
+*_partial.jsonl
+
+# OS / WSL metadata artifacts
+*:Zone.Identifier
+.DS_Store
+Thumbs.db
