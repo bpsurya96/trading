@@ -27,3 +27,9 @@ lecture_videos/analysis/logs/
 *:Zone.Identifier
 .DS_Store
 Thumbs.db
+
+# Credentials & local historical market data exports
+.env
+*.env
+!.env.example
+data/
